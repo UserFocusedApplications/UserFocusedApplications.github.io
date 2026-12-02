@@ -1,0 +1,635 @@
+{
+  "meta": {
+    "title": "Impressumspflichten für eine werbefinanzierte kostenlose iOS-App in Tschechien, der Slowakei, Slowenien und Bulgarien",
+    "appContext": "Snow Explorer – kostenlose iOS-App, Refinanzierung ausschließlich über Google AdMob; kein Verkauf, keine In-App-Käufe, kein Abo.",
+    "providerContext": "Anbieter ist eine Einzelperson in Deutschland ohne Firma und ohne Gewerbeanmeldung.",
+    "created": "2026-12-02",
+    "scope": "Rechtslage in CZ, SK, SI und BG zum Stand 2. Dezember 2026; geprüft: Anwendbarkeit auf werbefinanzierte Gratis-Apps, Pflichtangaben, Postadresse/E-Mail/Telefon, USt-IdNr., Ausnahmen für Privatpersonen, Sanktionen, Sprachvorgaben, Herkunftslandprinzip.",
+    "methodology": "Primärquellen (Gesetzeskonsolidierungen von zakonyprolidi.cz, slov-lex.sk, pisrs.si, lex.bg sowie Ministerialtexte) wurden gegen die im Auftrag genannten Paragraphen geprüft. Zwei Zitatfehler im Auftrag wurden dabei festgestellt und korrigiert (siehe headlineFindings). Sekundärquellen nur zur Bestätigung von Sanktionsnormen und Behördenzuständigkeit.",
+    "fieldSemantics": {
+      "appliesToApp": "Materielle Frage: Erfasst das jeweilige nationale Impressums-/Informationsregime eine werbefinanzierte kostenlose App dem Grunde nach (wenn der Anbieter dort niedergelassen wäre)?",
+      "appliesToGermanProvider": "Territoriale Frage: Gilt die Pflicht tatsächlich für einen in Deutschland niedergelassenen Anbieter, der die App in diesem Markt anbietet? Maßgeblich ist das Herkunftslandprinzip der E-Commerce-Richtlinie 2000/31/EG.",
+      "addressType": "full_postal_address = vollständige Postanschrift (Sitz/Ort der Niederlassung) ist Pflichtangabe; email_only = E-Mail genügt."
+    },
+    "headlineFindings": [
+      "CZ: Die im Auftrag genannte Norm existiert in dieser Form nicht. § 4 zákona č. 480/2004 Sb. regelt die Haftung für automatisch zwischengespeicherte Inhalte (Caching), nicht Pflichtangaben. Das tschechische E-Commerce-Gesetz enthält überhaupt keine allgemeine Informationspflicht nach Art. 5 E-Commerce-Richtlinie. Impressumsgrundlage ist § 435 zákona č. 89/2012 Sb. (občanský zákoník).",
+      "BG: Die Pflichtangaben stehen in Art. 4 ЗЕТ, nicht in Art. 5. Art. 5 ЗЕТ regelt kommerzielle Kommunikation (Werbung), nicht die Anbieteridentifikation.",
+      "SI: Die im Auftrag genannte Langform 'Zakon o elektronskem poslovanju in elektronskem podpisu' bezeichnet das alte ZEPEP (vor 2006). Maßgeblich ist seit 2006 der Zakon o elektronskem poslovanju na trgu (ZEPT), Uradni list RS 61/06. Dessen Art. 5 ist die richtige Norm.",
+      "SK: § 4 zákona č. 22/2004 Z. z. ist korrekt zitiert und enthält den vollständigen Katalog der Pflichtangaben einschließlich E-Mail und Telefonnummer.",
+      "Alle vier Rechtsordnungen behandeln eine werbefinanzierte Gratis-App als Dienstleistung der Informationsgesellschaft: Unentgeltlichkeit gegenüber dem Nutzer schadet nicht, weil die Dienstleistung wirtschaftlich finanziert ist (Erwägungsgrund 18 der Richtlinie 2000/31/EG; Art. 1 Abs. 3 ЗЕТ 'обикновено са възмездни').",
+      "Keine der vier Rechtsordnungen lässt E-Mail allein genügen: Adresspflicht besteht überall; SK und BG verlangen zusätzlich ausdrücklich eine Telefonnummer.",
+      "Für einen in Deutschland niedergelassenen Anbieter greift in allen vier Staaten das Herkunftslandprinzip (Art. 3 Richtlinie 2000/31/EG, umgesetzt in § 9 z. č. 480/2004 Sb., § 3 Abs. 3–4 z. č. 22/2004 Z. z., Art. 12 ZEPT, Art. 19 ЗЕТ). Die nationalen Impressumspflichten sind danach nicht anwendbar; maßgeblich ist § 5 DDG.",
+      "Praktisch relevant bleiben: (a) App-Store-Vorgaben von Apple/Google, (b) verbraucherschutzrechtliche Sprach- und Informationsregeln, die als Verbraucherschutzmaßnahme nach Art. 3 Abs. 4 ECD geltend gemacht werden können, (c) freiwillige Angaben zur Vertrauensbildung."
+    ],
+    "disclaimer": "Keine Rechtsberatung. Die Einordnung zum Herkunftslandprinzip ist die herrschende Auslegung, ersetzt aber keine Prüfung des Einzelfalls durch einen Rechtsanwalt, insbesondere wenn die App gezielt in einem dieser Märkte beworben wird oder dort Umsätze erzielt werden."
+  },
+  "crossBorder": {
+    "question": "Gilt die Impressumspflicht eines Zielmarkts für einen in Deutschland niedergelassenen Anbieter?",
+    "answer": "Grundsätzlich nein.",
+    "principle": "Herkunftslandprinzip / country-of-origin principle, Art. 3 Abs. 1 und 2 der Richtlinie 2000/31/EG (E-Commerce-Richtlinie).",
+    "reasoning": [
+      "Art. 3 Abs. 1 ECD: Jeder Mitgliedstaat stellt sicher, dass die Dienste der Informationsgesellschaft, die von einem in seinem Hoheitsgebiet niedergelassenen Anbieter erbracht werden, den innerstaatlichen Vorschriften entsprechen.",
+      "Art. 3 Abs. 2 ECD: Ein Mitgliedstaat darf die Freiheit der Erbringung von Diensten der Informationsgesellschaft aus einem anderen Mitgliedstaat nicht aus Gründen beschränken, die in den koordinierten Bereich fallen.",
+      "Der koordinierte Bereich (Art. 2 lit. a ECD) umfasst ausdrücklich Anforderungen an das Verhalten des Anbieters, an Qualität und Inhalt der Dienstleistung einschließlich Werbung und Vertragsanforderungen. Die Informationspflichten des Art. 5 ECD gehören dazu.",
+      "Art. 3 Abs. 4 ECD erlaubt Ausnahmen nur für öffentliche Ordnung, öffentliche Gesundheit, öffentliche Sicherheit und Verbraucherschutz, und nur bei Verhältnismäßigkeit sowie grundsätzlich nach Notifizierungsverfahren. Die reine Impressumspflicht fällt nicht darunter."
+    ],
+    "appIsInformationSocietyService": true,
+    "appReasoning": "Eine App ist ein auf individuelle Anforderung des Nutzers elektronisch über das Internet erbrachter Dienst. Erwägungsgrund 18 der Richtlinie 2000/31/EG stellt klar: 'Information society services are not solely restricted to services giving rise to on-line contracting but also, in so far as they represent an economic activity, extend to services which are not remunerated by those who receive them, such as those offering on-line information or commercial communications, or those providing tools allowing for search, access and retrieval of data.'",
+    "adFinancing": "Die Gegenleistung des Nutzers ist nicht erforderlich. AdMob-Erlöse begründen die wirtschaftliche Natur der Tätigkeit; die App ist damit auch dann eine Dienstleistung der Informationsgesellschaft, wenn sie für den Nutzer kostenlos ist.",
+    "consequenceForGermanProvider": "Für den in Deutschland niedergelassenen Anbieter gilt deutsches Recht, insbesondere § 5 DDG (Impressum) sowie die DSGVO. Die Impressumspflichten von CZ, SK, SI und BG sind auf ihn nicht anwendbar.",
+    "residualRisks": [
+      "Verbraucherschutzrechtliche Sprach- und Informationsvorgaben (z. B. ZVPot-1 Art. 7 in SI, ЗЗП Art. 5 und 47 in BG, § 4 Abs. 1 lit. g z. č. 108/2024 Z. z. in SK) können als Verbraucherschutzmaßnahmen nach Art. 3 Abs. 4 ECD relevant werden, wenn der Anbieter gezielt an Verbraucher in diesen Märkten herantritt.",
+      "Apple und Google verlangen im App Store unabhängig vom Impressumsrecht einen erreichbaren Anbieterkontakt und – bei kostenpflichtigen Apps – die Angabe des Händlers (DSA-Händlernachweis).",
+      "Die praktische Durchsetzung nationaler Impressumsbußgelder gegen ausländische Anbieter ist selten, aber nicht ausgeschlossen, wenn ein Marktauftritt (lokalisierte Website, lokale Werbung, lokaler Support) eine Niederlassung im Zielstaat nahelegt.",
+      "Der Anbieter sollte die App nicht so gestalten, dass sie wie ein inländisches Angebot wirkt (z. B. lokale Telefonnummer, lokale Rechnungsadresse), ohne die dortigen Pflichten zu erfüllen."
+    ],
+    "recommendation": "Ein einheitliches Impressum in der App (Name, Postanschrift, E-Mail, ggf. USt-IdNr.) und auf der zugehörigen Website deckt alle vier Märkte kostengünstig ab, auch wenn rechtlich nur § 5 DDG zwingend ist."
+  },
+  "cz": {
+    "country": "Tschechien",
+    "iso": "CZ",
+    "law": "§ 435 zákona č. 89/2012 Sb., občanský zákoník (NOZ)",
+    "lawFull": "Zákon č. 89/2012 Sb., občanský zákoník, § 435 – údaje o podnikateli na obchodních listinách a v informacích zpřístupňovaných veřejnosti",
+    "lawUrl": "https://www.zakonyprolidi.cz/cs/2012-89#p435",
+    "citedProvisionCheck": {
+      "asCitedInTask": "§ 4 zákona č. 480/2004 Sb. (o některých službách informační společnosti)",
+      "finding": "Falsch. § 4 zákona č. 480/2004 Sb. lautet 'Odpovědnost poskytovatele služby za obsah automaticky dočasně meziukládaných informací' und regelt die Caching-Haftung. Das Gesetz enthält keine allgemeine Informationspflicht nach Art. 5 ECD.",
+      "actualProvision": "§ 435 NOZ",
+      "evidence": "§ 4 Abs. 1 z. č. 480/2004 Sb.: 'Poskytovatel služby, jež spočívá v přenosu informací poskytnutých uživatelem, odpovídá za obsah informací automaticky dočasně meziukládaných, jen pokud a) změní obsah informace, b) nevyhoví podmínkám přístupu k informaci, c) nedodržuje pravidla o aktualizaci informace…' – reine Haftungsregel, keine Pflichtangaben."
+    },
+    "provision": "§ 435 odst. 1 NOZ: 'Každý podnikatel musí uvádět na obchodních listinách a v rámci informací zpřístupňovaných veřejnosti prostřednictvím dálkového přístupu své jméno a sídlo. Podnikatel zapsaný v obchodním rejstříku uvede na obchodní listině též údaj o tomto zápisu včetně oddílu a vložky; podnikatel zapsaný v jiném veřejném rejstříku uvede údaj o svém zápisu do tohoto rejstříku; podnikatel nezapsaný ve veřejném rejstříku uvede údaj o svém zápisu do jiné evidence. Byl-li podnikateli přidělen identifikující údaj, uvede i ten.'",
+    "requiredFields": [
+      {
+        "field": "Jméno / název",
+        "required": true,
+        "detail": "Vor- und Nachname des Unternehmers, ggf. mit Zusatz, unter dem er auftritt; bei Gesellschaften die Firma."
+      },
+      {
+        "field": "Sídlo / místo podnikání (vollständige Adresse)",
+        "required": true,
+        "detail": "Für § 435 ausdrücklich auch auf der Website: 'své jméno a sídlo'. Bei Einzelunternehmern die im živnostenský rejstřík eingetragene Adresse (místo podnikání), nicht nur eine E-Mail."
+      },
+      {
+        "field": "IČO (identifikační číslo osoby)",
+        "required": true,
+        "detail": "§ 435 Abs. 1 letzter Satz: 'Byl-li podnikateli přidělen identifikující údaj, uvede i ten.'"
+      },
+      {
+        "field": "Údaj o zápisu do rejstříku / evidence",
+        "required": true,
+        "detail": "Bei GmbH: Handelsregister mit Gericht, Abteilung und Einlage; bei Einzelunternehmern: 'Fyzická osoba zapsaná v živnostenském rejstříku' oder entsprechende Angabe zur Gewerbeanmeldung."
+      },
+      {
+        "field": "Telefon",
+        "required": false,
+        "detail": "§ 435 verlangt keine Telefonnummer. Erst bei Verbraucherverträgen im Fernabsatz verlangt § 1820 NOZ Telefon und E-Mail."
+      },
+      {
+        "field": "E-Mail",
+        "required": false,
+        "detail": "Von § 435 nicht verlangt; praktisch gleichwohl empfohlen und bei Fernabsatzverträgen nach § 1820 NOZ Pflicht."
+      },
+      {
+        "field": "DIČ / USt-IdNr.",
+        "required": false,
+        "detail": "Keine gesetzliche Pflicht auf der Website. Nur bei Umsatzsteuerpflichtigkeit empfohlen."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "§ 435 erfasst 'informace zpřístupňované veřejnosti prostřednictvím dálkového přístupu'. Nach herrschender Auslegung sind damit Websites, App-Store-Seiten und Social-Media-Profile erfasst; für App-interne Impressums-Screens fehlt eine gefestigte Praxis, sie sind aber öffentlich abrufbar und werden von der Aufsicht regelmäßig wie Website-Angaben behandelt. Eine werbefinanzierte Gratis-App ist eine Dienstleistung der Informationsgesellschaft; die AdMob-Erlöse begründen die wirtschaftliche Tätigkeit. Voraussetzung ist, dass der Anbieter 'podnikatel' im Sinne des § 420 NOZ ist.",
+    "appliesToAppMedia": "Website (sicher erfasst) und/oder Impressums-Screen in der App (praktisch empfohlen, rechtlich nicht abschließend geklärt); die Pflicht ist nicht auf eine bestimmte Darstellungsform beschränkt.",
+    "appliesToGermanProvider": false,
+    "appliesToGermanProviderReason": "Nein. (1) § 435 adressiert 'jeden Podnikatel' im tschechischen Rechtsverkehr; ein in Deutschland niedergelassener Anbieter ohne tschechische Niederlassung ist kein tschechischer Podnikatel. (2) Im Ergebnis greift das Herkunftslandprinzip des Art. 3 ECD, das der Anwendung nationaler Impressumsregeln auf einen in einem anderen EU-Mitgliedstaat niedergelassenen Anbieter entgegensteht; § 9 Abs. 2 z. č. 480/2004 Sb. setzt dieses Prinzip für den koordinierten Bereich um (Ausnahmen nur öffentliche Ordnung, öffentliche Gesundheit, Staatssicherheit, Verbraucherschutz). Für den Anbieter gilt § 5 DDG.",
+    "territorialScope": "Tschechisches Recht gilt für Anbieter mit Niederlassung in Tschechien (§ 9 Abs. 1 z. č. 480/2004 Sb.). Anbieter aus anderen EU-Staaten unterliegen ihrem Heimatrecht (§ 9 Abs. 2).",
+    "addressType": "full_postal_address",
+    "addressDetail": "Vollständige Postanschrift des Sitzes bzw. des místo podnikání. Eine E-Mail-Adresse ersetzt sie nicht. Bei Privatadresse als Betriebsstätte ist die Veröffentlichung der Wohnadresse die gesetzliche Folge; dies ist bei der Rechtsformwahl zu bedenken.",
+    "phoneRequired": false,
+    "phoneDetail": "Nicht nach § 435. Telefonnummer ist erst bei Fernabsatzverträgen mit Verbrauchern nach § 1820 NOZ mitzuteilen.",
+    "emailRequired": false,
+    "emailDetail": "Nicht nach § 435. Bei Fernabsatzverträgen mit Verbrauchern nach § 1820 NOZ Pflicht.",
+    "vatRequired": false,
+    "vatDetail": "DIČ ist auf der Website nicht zwingend. Nur wenn der Anbieter Umsatzsteuerpflichtiger ist, ist die Angabe zu empfehlen (Transparenz, Rechnungsstellung).",
+    "registerRequired": true,
+    "registerDetail": "Angabe des Registers und der Registrierungsnummer; bei nicht im Handelsregister eingetragenen Einzelunternehmern Angabe der anderen Evidenz (typisch živnostenský rejstřík).",
+    "languageRequirement": "Keine gesetzliche Sprachvorgabe für die Identifikationsdaten.",
+    "languageDetail": "§ 435 enthält keine Sprachregel. Die Identifikationsdaten müssen aber auf jeder Sprachversion der Website/App vorhanden sein. Verbraucherschutzrechtliche Informationspflichten (§ 1811 ff. NOZ) sind in Tschechien praktisch in Tschechisch zu erfüllen.",
+    "penalties": {
+      "summary": "Bußgeld bis 100 000 CZK (ca. 4 000 EUR) für fehlende Pflichtangaben; bis 50 000 CZK (ca. 2 000 EUR) für irreführende Angaben.",
+      "amounts": [
+        {
+          "type": "fehlende Pflichtangaben",
+          "max": "100 000 CZK",
+          "eurApprox": "ca. 4 000 EUR",
+          "basis": "§ 9 odst. 2 písm. a) bod 1 i.V.m. § 9 odst. 3 písm. a) zákona č. 251/2016 Sb., o některých přestupcích"
+        },
+        {
+          "type": "irreführende Angaben auf Geschäftsdokumenten",
+          "max": "50 000 CZK",
+          "eurApprox": "ca. 2 000 EUR",
+          "basis": "§ 9 odst. 2 písm. b) zákona č. 251/2016 Sb."
+        },
+        {
+          "type": "Ordnungsgeld des Registergerichts (nur eingetragene Rechtsträger)",
+          "max": "100 000 CZK",
+          "basis": "zákon o veřejných rejstřících, nach fruchtloser Aufforderung"
+        }
+      ],
+      "authority": "Obecní živnostenský úřad (Gewerbeamt) bzw. obecní úřad obce s rozšířenou působností; bei eingetragenen Rechtsträgern zusätzlich das Registergericht.",
+      "notes": "Die Beträge sind Höchstgrenzen; in der Praxis liegen Bußgelder im vier- bis fünfstelligen CZK-Bereich. Die Aufsicht erfolgt stichprobenartig, häufig anlässlich anderer Kontrollen."
+    },
+    "privateIndividualExemption": "Ja, der Sache nach: § 435 verpflichtet nur 'podnikatele'. Wer die App rein privat und ohne Erwerbsabsicht betreibt, ist nicht Adressat. Die laufende Erzielung von AdMob-Erlösen kann jedoch die Unternehmereigenschaft nach § 420 NOZ begründen (selbständige, eigene Rechnung und Verantwortung, gewerbsmäßig, mit Gewinnerzielungsabsicht).",
+    "upcomingChanges": {
+      "law": "Zákon o digitální ekonomice (sněmovní tisk 69)",
+      "status": "Vom Abgeordnetenhaus am 4. 11. 2026 verabschiedet; im Senat behandelt und am 26. 11. 2026 zur erneuten Befassung zurückgegeben. Stand 2. 12. 2026 noch nicht im Sbírka zákonů verkündet, daher noch nicht in Kraft. Inkrafttreten 15 Tage nach Verkündung.",
+      "effect": "Hebt z. č. 480/2004 Sb. vollständig auf und führt in § 3 eine allgemeine Informationspflicht für Anbieter von Dienstleistungen der Informationsgesellschaft ein: Kontaktangaben einschließlich E-Mail oder eines anderen Kommunikationsmittels für schnelle, direkte und effektive Kommunikation; Angabe der Aufsichts-/Kontrollbehörde bei Genehmigungsvorbehalt; USt-IdNr. bzw. vergleichbare Kennung, wenn Umsatzsteuerpflichtiger. Eine ausdrückliche Postanschrift ist im Entwurf nicht genannt, die Kontaktangaben umfassen sie praktisch.",
+      "relevance": "Für einen deutschen Anbieter bleibt es beim Herkunftslandprinzip; die Neuregelung betrifft in Tschechien niedergelassene Anbieter."
+    },
+    "notes": [
+      "Die im Auftrag genannte Norm § 4 z. č. 480/2004 Sb. ist keine Informationspflicht, sondern die Caching-Haftungsnorm. Das tschechische E-Commerce-Gesetz setzt Art. 5 ECD nicht durch eigene Pflichtangaben um.",
+      "§ 435 gilt für 'obchodní listiny' und für 'informace zpřístupňované veřejnosti prostřednictvím dálkového přístupu'. Nach der Rechtsprechung und Verwaltungspraxis sind damit auch Websites erfasst; Apps werden gleich behandelt, wenn sie öffentlich abrufbare Anbieterinformationen enthalten.",
+      "Die Pflichtangaben sollten in jeder Sprachversion der Website/App identisch vorhanden sein.",
+      "Für die App-Store-Seite gilt zusätzlich: Apple verlangt im App Store Connect einen Support-Kontakt und eine Datenschutz-URL; Google Play verlangt eine Entwickler-E-Mail und – für die Verifizierung – eine Anschrift.",
+      "Praxisempfehlung: Name, Anschrift, E-Mail und ggf. USt-IdNr. in einem 'Impressum'-Screen und auf der Website; die tschechische IČO entfällt für einen deutschen Anbieter, stattdessen ggf. Steuernummer/USt-IdNr. angeben."
+    ],
+    "sources": [
+      {
+        "title": "Zákon č. 89/2012 Sb., občanský zákoník, § 435 (konsolidované znění)",
+        "url": "https://www.zakonyprolidi.cz/cs/2012-89#p435",
+        "type": "primary"
+      },
+      {
+        "title": "Zákon č. 480/2004 Sb., o některých službách informační společnosti (konsolidované znění, § 4 a § 9)",
+        "url": "https://www.zakonyprolidi.cz/cs/2004-480",
+        "type": "primary"
+      },
+      {
+        "title": "Zákon č. 251/2016 Sb., o některých přestupcích, § 9",
+        "url": "https://www.zakonyprolidi.cz/cs/2016-251",
+        "type": "primary"
+      },
+      {
+        "title": "Sněmovní tisk 69 – vládní návrh zákona o digitální ekonomice (stav projednání)",
+        "url": "https://www.dataprehledne.cz/tisk/69",
+        "type": "primary"
+      },
+      {
+        "title": "Vládní návrh zákona o digitální ekonomice – § 3 Informace poskytované uživatelům (Text návrhu)",
+        "url": "https://zakonyprolidi.cz/media2/file/2511/File79797.pdf",
+        "type": "primary"
+      },
+      {
+        "title": "Povinné údaje na webu 2026 – přehled (§ 435, sankce)",
+        "url": "https://www.podnikmag.cz/povinne-udaje-podnikatele-web-email/",
+        "type": "secondary"
+      },
+      {
+        "title": "Socionet: Povinné údaje na webu – pokuta podle § 9 zákona o některých přestupcích",
+        "url": "https://socionet.cz/blog/povinne-udaje-na-webu/",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "high",
+    "lastVerified": "2026-12-02"
+  },
+  "sk": {
+    "country": "Slowakei",
+    "iso": "SK",
+    "law": "§ 4 zákona č. 22/2004 Z. z., o elektronickom obchode",
+    "lawFull": "Zákon č. 22/2004 Z. z. o elektronickom obchode a o zmene a doplnení zákona č. 128/2002 Z. z. o štátnej kontrole vnútorného trhu vo veciach ochrany spotrebiteľa, § 4 – Všeobecné informačné povinnosti",
+    "lawUrl": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/22/",
+    "citedProvisionCheck": {
+      "asCitedInTask": "§ 4 zákona č. 22/2004 Z. z. (o elektronickom obchode)",
+      "finding": "Korrekt. § 4 enthält den vollständigen Katalog der allgemeinen Informationspflichten.",
+      "actualProvision": "§ 4 z. č. 22/2004 Z. z.",
+      "evidence": "§ 4 Abs. 1 lit. a–e; Abs. 3; Abs. 4."
+    },
+    "provision": "§ 4 Abs. 1: 'Poskytovateľ služieb je povinný príjemcovi služby na elektronickom zariadení poskytnúť najmä tieto informácie: a) názov, obchodné meno a sídlo poskytovateľa služieb, ak ide o právnickú osobu, alebo meno, priezvisko, miesto podnikania a adresu bydliska poskytovateľa služieb, ak ide o fyzickú osobu, b) daňové identifikačné číslo, ak je platiteľom dane z pridanej hodnoty, c) adresu elektronickej pošty a telefónne číslo, d) označenie registra, ktorý ho zapísal, a číslo zápisu, e) názov a adresu orgánu dozoru alebo dohľadu, ktorému činnosť poskytovateľa služieb podlieha.' § 4 Abs. 3: 'Informácie podľa odseku 1 a 2 musia byť príjemcovi služby ľahko a trvalo prístupné a rozlíšiteľné od komerčnej komunikácie.'",
+    "requiredFields": [
+      {
+        "field": "Názov / obchodné meno a sídlo (juristische Person)",
+        "required": true,
+        "detail": "Name, Firma und Sitz; bei Gesellschaften identisch mit dem Registereintrag."
+      },
+      {
+        "field": "Meno, priezvisko, miesto podnikania a adresa bydliska (natürliche Person)",
+        "required": true,
+        "detail": "Für Einzelpersonen: Vor- und Nachname, Ort der gewerblichen Tätigkeit und Wohnadresse. Beide Adressen sind ausdrücklich genannt."
+      },
+      {
+        "field": "DIČ (USt-IdNr.)",
+        "required": true,
+        "detail": "Nur wenn der Anbieter Umsatzsteuerpflichtiger (platiteľ DPH) ist; dann zwingend."
+      },
+      {
+        "field": "E-Mail-Adresse",
+        "required": true,
+        "detail": "Ausdrücklich in § 4 Abs. 1 lit. c genannt."
+      },
+      {
+        "field": "Telefonnummer",
+        "required": true,
+        "detail": "Ausdrücklich in § 4 Abs. 1 lit. c genannt – Besonderheit gegenüber CZ und SI."
+      },
+      {
+        "field": "Bezeichnung des Registers und Registernummer",
+        "required": true,
+        "detail": "§ 4 Abs. 1 lit. d: 'označenie registra, ktorý ho zapísal, a číslo zápisu'."
+      },
+      {
+        "field": "Name und Adresse der Aufsichtsbehörde",
+        "required": true,
+        "detail": "§ 4 Abs. 1 lit. e: 'názov a adresu orgánu dozoru alebo dohľadu, ktorému činnosť poskytovateľa služieb podlieha' – für Informationsgesellschaften die Slovenská obchodná inšpekcia."
+      },
+      {
+        "field": "Angaben zu regulierten Berufen",
+        "required": false,
+        "detail": "Nur bei Ausübung eines regulierten Berufs nach § 4 Abs. 2 (Kammer, Titel, Mitgliedstaat, Berufsregeln)."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "§ 4 Abs. 1 verlangt die Informationen ausdrücklich 'príjemcovi služby na elektronickom zariadení' – also auf dem elektronischen Gerät des Nutzers. Damit sind App-Inhalte unmittelbar erfasst, nicht nur eine Website. Eine werbefinanzierte Gratis-App ist eine Dienstleistung der Informationsgesellschaft i.S.d. § 2 lit. a (die 'spravidla za úhradu' erbracht wird; AdMob-Erlöse genügen).",
+    "appliesToAppMedia": "Direkt in der App (z. B. Einstellungen/Info-Screen) und zusätzlich auf der Website; § 4 Abs. 3 verlangt leichte und dauerhafte Zugänglichkeit sowie Trennung von kommerzieller Kommunikation.",
+    "appliesToGermanProvider": false,
+    "appliesToGermanProviderReason": "Nein. § 3 Abs. 3 und 4 z. č. 22/2004 Z. z.: Ein Anbieter, der Dienstleistungen der Informationsgesellschaft aus einem anderen Mitgliedstaat erbringt, wird nach dem Recht des Staates beurteilt, in dem er seinen Sitz hat. Slowakisches Recht gilt nur für die in § 3 Abs. 2 genannten Schutzbereiche (Staatssicherheit, öffentliche Ordnung, öffentliche Gesundheit, Umwelt, Verbraucherschutz). Für den Anbieter gilt § 5 DDG.",
+    "territorialScope": "Slowakisches Recht für Anbieter mit Sitz in der Slowakei; Anbieter aus anderen EU-Staaten unterliegen dem Heimatrecht (§ 3 Abs. 3 und 4).",
+    "addressType": "full_postal_address",
+    "addressDetail": "Vollständige Postanschrift ist zwingend: bei juristischen Personen Sitz, bei natürlichen Personen sowohl 'miesto podnikania' als auch 'adresa bydliska'. Eine reine E-Mail-Adresse genügt nicht.",
+    "phoneRequired": true,
+    "phoneDetail": "Ausdrücklich Pflichtangabe nach § 4 Abs. 1 lit. c. Eine E-Mail-Adresse allein erfüllt die Norm nicht.",
+    "emailRequired": true,
+    "emailDetail": "Ausdrücklich Pflichtangabe nach § 4 Abs. 1 lit. c.",
+    "vatRequired": true,
+    "vatDetail": "DIČ ist Pflicht, wenn der Anbieter Umsatzsteuerpflichtiger ist (§ 4 Abs. 1 lit. b). Ohne Umsatzsteuerpflicht entfällt die Angabe.",
+    "registerRequired": true,
+    "registerDetail": "Bezeichnung des Registers und Registernummer sind Pflicht (§ 4 Abs. 1 lit. d). Bei einem nicht registerpflichtigen Einzelunternehmer ist die einschlägige Evidenz (Gewerbeanmeldung/Handelsregister) anzugeben.",
+    "languageRequirement": "Für § 4 keine ausdrückliche Sprachvorgabe; Slowakisch gilt aber für Verbraucherinformationen und vorvertragliche Informationen.",
+    "languageDetail": "§ 5 Abs. 4 z. č. 22/2004 Z. z. verlangt die vorvertraglichen Informationen nach § 5 Abs. 3 lit. b in der Staatssprache. § 4 Abs. 1 lit. g z. č. 108/2024 Z. z. (ochrana spotrebiteľa) verlangt alle Informationen und Dokumente für Verbraucher in slowakischer Sprache oder – mit Zustimmung des Verbrauchers – in einer anderen verständlichen Sprache.",
+    "penalties": {
+      "summary": "Bußgeld 50 EUR bis 1 % des Umsatzes, höchstens 50 000 EUR; bei Wiederholung 100 EUR bis 2 %, höchstens 100 000 EUR.",
+      "amounts": [
+        {
+          "type": "Erstverstoß",
+          "range": "50 EUR bis 1 % des Umsatzes des vorangegangenen Geschäftsjahres, max. 50 000 EUR",
+          "basis": "§ 7a Abs. 1 z. č. 22/2004 Z. z."
+        },
+        {
+          "type": "Erstverstoß ohne feststellbaren Umsatz",
+          "range": "50 EUR bis 50 000 EUR",
+          "basis": "§ 7a Abs. 1 Satz 2 z. č. 22/2004 Z. z."
+        },
+        {
+          "type": "Wiederholungsverstoß innerhalb von 12 Monaten",
+          "range": "100 EUR bis 2 % des Umsatzes, max. 100 000 EUR (ohne Umsatz: 100 bis 100 000 EUR)",
+          "basis": "§ 7a Abs. 2 z. č. 22/2004 Z. z."
+        }
+      ],
+      "authority": "Slovenská obchodná inšpekcia (SOI) – § 7 z. č. 22/2004 Z. z.",
+      "notes": "Der Umsatz ist der Umsatz aus Dienstleistungen der Informationsgesellschaft ohne indirekte Steuern zuzüglich öffentlicher Beihilfen (§ 7a Abs. 3). Die Bemessung am Umsatz macht die Norm für kleine Anbieter moderat, für größere empfindlich."
+    },
+    "privateIndividualExemption": "Nein. § 2 lit. b definiert den Anbieter als 'fyzická osoba alebo právnická osoba, ktorá na účely podnikania alebo na iné účely poskytuje služby informačnej spoločnosti'. Die Norm erfasst damit auch nichtgewerbliche Zwecke. Eine ausdrückliche Ausnahme für Privatpersonen ohne Gewerbe besteht nicht.",
+    "notes": [
+      "§ 4 Abs. 1 ist bewusst gerätebezogen formuliert ('na elektronickom zariadení'); die Angaben müssen also in der App selbst auffindbar sein, nicht nur im Web.",
+      "§ 4 Abs. 3 verlangt leichte und dauerhafte Zugänglichkeit und Unterscheidbarkeit von kommerzieller Kommunikation – das Impressum darf nicht in Werbeeinblendungen untergehen.",
+      "Die Slowakei verlangt – anders als CZ und SI – ausdrücklich Telefonnummer und E-Mail. Ein Impressum nur mit E-Mail wäre unvollständig.",
+      "Für die App-Store-Präsenz gilt zusätzlich: Apple und Google verlangen eigene Entwicklerkontaktdaten; diese sind aber nicht mit dem gesetzlichen Impressum gleichzusetzen.",
+      "Praxisempfehlung: Slowakisches Impressum mit Name, Wohn-/Geschäftsadresse, E-Mail, Telefon und – falls vorhanden – USt-IdNr.; Registerangabe bei fehlender Registereintragung als 'živnostenské podnikanie' bzw. entsprechende deutsche Evidenz."
+    ],
+    "sources": [
+      {
+        "title": "Zákon č. 22/2004 Z. z. o elektronickom obchode (konsolidované znenie účinné od 28. 6. 2025), § 3, § 4, § 5, § 7a",
+        "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/22/",
+        "type": "primary"
+      },
+      {
+        "title": "Zákon č. 108/2024 Z. z. o ochrane spotrebiteľa, § 4 Abs. 1 lit. g (Sprachpflicht)",
+        "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2024/108/",
+        "type": "primary"
+      }
+    ],
+    "confidence": "high",
+    "lastVerified": "2026-12-02"
+  },
+  "sl": {
+    "country": "Slowenien",
+    "iso": "SI",
+    "law": "5. člen Zakona o elektronskem poslovanju na trgu (ZEPT)",
+    "lawFull": "Zakon o elektronskem poslovanju na trgu (ZEPT), Uradni list RS št. 61/06, uradno prečiščeno besedilo ZEPT-UPB2 (Uradni list RS št. 96/09), nazadnje spremenjen z ZEPT-B (Uradni list RS št. 19/15); 5. člen – splošna obveznost zagotavljanja podatkov",
+    "lawUrl": "https://pisrs.si/pregledPredpisa?id=ZAKO4600",
+    "citedProvisionCheck": {
+      "asCitedInTask": "Art. 5 ZEPT (Zakon o elektronskem poslovanju in elektronskem podpisu)",
+      "finding": "Artikelnummer richtig, Gesetzeslangform falsch. 'Zakon o elektronskem poslovanju in elektronskem podpisu' (ZEPEP, Uradni list RS 98/04) ist das Vorgängergesetz; dessen Art. 5 regelt die Herkunft elektronischer Nachrichten. Seit 2006 gilt der Zakon o elektronskem poslovanju na trgu (ZEPT), dessen Art. 5 die Informationspflicht enthält.",
+      "actualProvision": "5. člen ZEPT",
+      "evidence": "5. člen ZEPT: '(1) Ponudnik storitev mora na svojih spletnih straneh prejemnikom storitve in pristojnim organom poleg drugih zahtev v zvezi s podatki v skladu z veljavnimi predpisi zagotavljati lahek, neposreden in stalen dostop do: podatkov o podjetju in sedežu ponudnika storitev, veljavnega elektronskega naslova za hitro in učinkovito komuniciranje, matične številke, davčne številke, podatkov o dovoljenjih iz drugega odstavka prejšnjega člena in pristojnih nadzornih organih, pri reguliranih poklicih navedbe poklicnega združenja …'"
+    },
+    "provision": "5. člen ZEPT (1): 'Ponudnik storitev mora na svojih spletnih straneh prejemnikom storitve in pristojnim organom poleg drugih zahtev v zvezi s podatki v skladu z veljavnimi predpisi zagotavljati lahek, neposreden in stalen dostop do: – podatkov o podjetju in sedežu ponudnika storitev, – veljavnega elektronskega naslova za hitro in učinkovito komuniciranje, – matične številke, – davčne številke, – podatkov o dovoljenjih iz drugega odstavka prejšnjega člena in pristojnih nadzornih organih, – pri reguliranih poklicih navedbe poklicnega združenja, v katero je ponudnik včlanjen, poklicnega naziva in države, v kateri je bil podeljen naziv, ter napotila k uporabnim poklicnim pravilom v državi članici, v kateri je registrirana dejavnost, in načinom dostopa do njih.' (2): 'Ponudnik storitev mora dostop do podatkov iz prejšnjega odstavka omogočiti s povezavami, ki jih objavi na svoji glavni spletni strani.'",
+    "requiredFields": [
+      {
+        "field": "Podatki o podjetju in sedežu",
+        "required": true,
+        "detail": "Firma/Name und Sitz einschließlich Adresse. Bei Einzelunternehmern (s.p.) Name und Sitz der Niederlassung."
+      },
+      {
+        "field": "Veljaven elektronski naslov",
+        "required": true,
+        "detail": "Gültige E-Mail-Adresse für schnelle und effektive Kommunikation – ausdrücklich genannt."
+      },
+      {
+        "field": "Matična številka",
+        "required": true,
+        "detail": "Slowenische Registernummer (AJPES). Für ausländische Anbieter gibt es keine entsprechende Nummer; dann ist die heimische Registernummer zu nennen."
+      },
+      {
+        "field": "Davčna številka",
+        "required": true,
+        "detail": "Steuernummer – unabhängig davon, ob Umsatzsteuerpflicht besteht."
+      },
+      {
+        "field": "Podatki o dovoljenjih in pristojnih nadzornih organih",
+        "required": false,
+        "detail": "Nur wenn die Tätigkeit einer Genehmigung/einem Zulassungsvorbehalt unterliegt (Art. 4 Abs. 2 ZEPT)."
+      },
+      {
+        "field": "Podatki o reguliranem poklicu",
+        "required": false,
+        "detail": "Nur bei regulierten Berufen: Kammer, Berufsbezeichnung, Staat der Verleihung, Link zu den Berufsregeln."
+      },
+      {
+        "field": "Telefonnummer",
+        "required": false,
+        "detail": "Von Art. 5 ZEPT nicht verlangt; nur E-Mail-Adresse."
+      },
+      {
+        "field": "USt-IdNr. (ID za DDV)",
+        "required": false,
+        "detail": "Nicht ausdrücklich verlangt; die davčna številka ist die Pflichtangabe."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Art. 5 ZEPT erfasst Anbieter von Dienstleistungen der Informationsgesellschaft; eine werbefinanzierte Gratis-App ist eine solche (Art. 3 Nr. 11 ZEPT: 'storitev, ki se po navadi zagotavlja za plačilo, na daljavo, z elektronskimi sredstvi in na posamezno zahtevo'; AdMob-Finanzierung genügt). Einschränkung: Die Norm verlangt die Angaben ausdrücklich 'na svojih spletnih straneh' – also auf der Website des Anbieters, nicht im App-Interface selbst.",
+    "appliesToAppMedia": "Website (Art. 5 Abs. 1 und 2: Links auf der Hauptseite). Die App selbst ist nicht ausdrücklich als Ort genannt; die Pflicht wird über die App-Website erfüllt. Ein Impressum im App-Menü ist empfehlenswert, aber nicht der gesetzliche Ort.",
+    "appliesToGermanProvider": false,
+    "appliesToGermanProviderReason": "Nein. 12. člen ZEPT (načelo uporabe prava države sedeža ponudnika storitev): Ein Anbieter mit Sitz in einem anderen Mitgliedstaat darf im koordinierten Bereich nicht an slowenischen Anforderungen gemessen werden. Ausnahmen nach 13. und 14. člen ZEPT sind eng begrenzt (Urheberrecht, E-Geld, Investmentfonds, Versicherungen, Rechtswahl, Verbraucherverträge, Formvorschriften, unerbetene E-Mail-Werbung) und setzen ein Verfahren mit Notifizierung der Kommission voraus. Für den Anbieter gilt § 5 DDG.",
+    "territorialScope": "Slowenisches Recht für Anbieter mit Sitz in Slowenien (Art. 12 Abs. 1 ZEPT); Anbieter aus anderen EU-Staaten unterliegen dem Heimatrecht (Art. 12 Abs. 2).",
+    "addressType": "full_postal_address",
+    "addressDetail": "Vollständige Postanschrift des Sitzes ('podatki o podjetju in sedežu'). Eine E-Mail-Adresse allein genügt nicht.",
+    "phoneRequired": false,
+    "phoneDetail": "Art. 5 ZEPT verlangt nur eine gültige E-Mail-Adresse. Telefonnummer ist nicht vorgeschrieben.",
+    "emailRequired": true,
+    "emailDetail": "Ausdrücklich Pflichtangabe ('veljavnega elektronskega naslova za hitro in učinkovito komuniciranje').",
+    "vatRequired": false,
+    "vatDetail": "Die davčna številka ist immer Pflicht; die gesonderte USt-IdNr. (ID za DDV) nur, wenn der Anbieter umsatzsteuerpflichtig ist und sie führt.",
+    "registerRequired": true,
+    "registerDetail": "Matična številka (Registernummer) ist Pflichtangabe.",
+    "languageRequirement": "Keine ausdrückliche Sprachvorgabe in Art. 5 ZEPT; Verbrauchergeschäft ist in Slowenisch zu führen.",
+    "languageDetail": "Art. 7 Abs. 1 ZVPot-1: 'Podjetje s potrošniki posluje v slovenskem jeziku … Pri tem mora v pisnih sporočilih uporabljati celotno ime svoje firme in sedež.' Art. 7 Abs. 2 ZVPot-1: Informationen müssen in einer für Verbraucher in Slowenien verständlichen Sprache sein. Art. 7 Abs. 2 ZEPT verlangt bei Vertragsschluss zusätzlich die Angabe der Vertragssprachen 'poleg slovenščine'.",
+    "penalties": {
+      "summary": "Bußgeld 2 000 bis 20 000 EUR für Einzelunternehmer und sonstige Rechtsträger; 10 000 bis 50 000 EUR für mittlere und große Gesellschaften; 1 000 bis 4 000 EUR für die verantwortliche Person.",
+      "amounts": [
+        {
+          "type": "mittlere/große Kapitalgesellschaft",
+          "range": "10 000 – 50 000 EUR",
+          "basis": "20. člen Abs. 1 ZEPT"
+        },
+        {
+          "type": "sonstige juristische Person oder samostojni podjetnik posameznik (s.p.)",
+          "range": "2 000 – 20 000 EUR",
+          "basis": "20. člen Abs. 2 ZEPT"
+        },
+        {
+          "type": "verantwortliche Person",
+          "range": "1 000 – 4 000 EUR",
+          "basis": "20. člen Abs. 3 ZEPT"
+        }
+      ],
+      "authority": "Tržni inšpektorat Republike Slovenije (Marktinspektorat) – 16. člen ZEPT.",
+      "notes": "Der Bußgeldrahmen für s.p. ist für einen Einzelanbieter empfindlich; die Aufsicht erfolgt anlassbezogen (Anzeigen, Stichproben)."
+    },
+    "privateIndividualExemption": "Formal nein: Art. 3 Nr. 6 ZEPT erfasst 'vsaka fizična ali pravna oseba, ki ponuja storitve informacijske družbe'. Der Anwendungsbereich ist aber auf Dienstleistungen der Informationsgesellschaft 'kot gospodarskih dejavnosti' (Art. 1 Abs. 2 ZEPT) beschränkt; eine rein private, nicht wirtschaftliche App fällt heraus. AdMob-Erlöse begründen die wirtschaftliche Tätigkeit.",
+    "notes": [
+      "Die im Auftrag genannte Gesetzeslangform ist veraltet. ZEPEP (98/04) enthält in Art. 5 eine Regel über die Herkunft elektronischer Nachrichten; die Informationspflicht steht in Art. 5 ZEPT (61/06).",
+      "Art. 5 ZEPT ist websitebezogen. Wer nur eine App ohne Website betreibt, erfüllt den Wortlaut nicht; die App-Store-Seite ist keine 'spletna stran' des Anbieters. Empfehlung: einfache Anbieter-Website mit Impressum.",
+      "Zusätzlich zu ZEPT verlangt Art. 7 Abs. 1 ZVPot-1 in schriftlichen Mitteilungen an Verbraucher den vollständigen Firmennamen und den Sitz. Das ist eine zweite, verbraucherrechtliche Identifikationspflicht.",
+      "Sanktionsbewehrung der Sprachpflicht: Art. 240 ZVPot-1 (Tržni inšpektorat).",
+      "Praxisempfehlung: Name, Anschrift, E-Mail, Steuernummer und – soweit vorhanden – Registernummer auf einer Impressumsseite; Telefon optional."
+    ],
+    "sources": [
+      {
+        "title": "Zakon o elektronskem poslovanju na trgu (ZEPT), neuradno prečiščeno besedilo št. 7 (PISRS ZAKO4600), 5., 12., 16. in 20. člen",
+        "url": "https://pisrs.si/pregledPredpisa?id=ZAKO4600",
+        "type": "primary"
+      },
+      {
+        "title": "Zakon o varstvu potrošnikov (ZVPot-1), 7. člen – uporaba jezika",
+        "url": "https://pisrs.si/pregledNpb?idPredpisa=ZAKO7054",
+        "type": "primary"
+      },
+      {
+        "title": "Zakon o spremembah in dopolnitvah ZEPT (ZEPT-A) – Bußgeldrahmen, 20. člen",
+        "url": "https://pisrs.si/pregledPredpisa?id=ZAKO5557",
+        "type": "primary"
+      }
+    ],
+    "confidence": "high",
+    "lastVerified": "2026-12-02"
+  },
+  "bg": {
+    "country": "Bulgarien",
+    "iso": "BG",
+    "law": "Art. 4 ЗЕТ (Закон за електронната търговия)",
+    "lawFull": "Закон за електронната търговия (ЗЕТ), обн. ДВ бр. 51 от 23.06.2006 г., посл. изм. ДВ бр. 55 от 16.06.2026 г.; Глава втора 'Задължения за предоставяне на информация', чл. 4",
+    "lawUrl": "https://lex.bg/laws/ldoc/2135530547",
+    "citedProvisionCheck": {
+      "asCitedInTask": "Art. 5 ЗЕТ – Pflichtangaben",
+      "finding": "Falsch. Art. 5 ЗЕТ regelt kommerzielle Kommunikation ('Търговски съобщения') – also Werbung und deren Kennzeichnung. Die Anbieterinformationen stehen in Art. 4 ЗЕТ.",
+      "actualProvision": "чл. 4 ЗЕТ",
+      "evidence": "чл. 5 Abs. 1 ЗЕТ: 'Търговски съобщения по смисъла на този закон са рекламни или други съобщения, представящи пряко или косвено стоките, услугите или репутацията на лицето…' – Werbebegriff, keine Impressumspflicht."
+    },
+    "provision": "чл. 4 Abs. 1 ЗЕТ: 'Доставчикът на услуги на информационното общество е длъжен да предоставя безпрепятствен, пряк и постоянен достъп на получателите на услугите и на компетентните органи до следната информация: 1. името или наименованието си; 2. постоянния си адрес или седалището и адреса си на управление; 3. адреса, на който упражнява дейността си, ако е различен от адреса по т. 2; 4. данни за кореспонденция, включително телефон и адрес на електронна поща, за осъществяване на пряка и навременна връзка с него; 5. данни за вписване в търговски или друг публичен регистър; 6. информация за органа, осъществяващ контрол върху дейността му, когато тази дейност подлежи на уведомителен, регистрационен или лицензионен режим; 7. когато осъществява регулирана професия – информация за камарата, професионалния съюз или организацията…; 8. съответно указание, ако е регистриран по Закона за данък върху добавената стойност; 9. друга информация, предвидена в нормативен акт.'",
+    "requiredFields": [
+      {
+        "field": "Име / наименование",
+        "required": true,
+        "detail": "Name bzw. Firma des Anbieters."
+      },
+      {
+        "field": "Постоянен адрес (natürliche Person) bzw. седалище и адрес на управление (juristische Person)",
+        "required": true,
+        "detail": "Vollständige Anschrift; bei Gesellschaften Sitz und Verwaltungsadresse."
+      },
+      {
+        "field": "Адрес на упражняване на дейността",
+        "required": false,
+        "detail": "Nur wenn abweichend von der Adresse nach Nr. 2."
+      },
+      {
+        "field": "Данни за кореспонденция: Telefon und E-Mail",
+        "required": true,
+        "detail": "Ausdrücklich beide genannt ('включително телефон и адрес на електронна поща')."
+      },
+      {
+        "field": "Данни за вписване в търговски или друг публичен регистър",
+        "required": true,
+        "detail": "Registereintragung (Handelsregister oder vergleichbares öffentliches Register)."
+      },
+      {
+        "field": "Информация за контролния орган",
+        "required": false,
+        "detail": "Nur wenn die Tätigkeit einem Anmelde-, Registrierungs- oder Lizenzierungserfordernis unterliegt."
+      },
+      {
+        "field": "Информация за регулирана професия",
+        "required": false,
+        "detail": "Nur bei regulierten Berufen (Kammer/Berufsverband, Titel, Staat, Berufsregeln)."
+      },
+      {
+        "field": "Указание за регистрация по ЗДДС (USt-IdNr.)",
+        "required": true,
+        "detail": "Angabe, ob der Anbieter nach dem Umsatzsteuergesetz registriert ist – also auch die negative Angabe, wenn nicht."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Art. 4 Abs. 1 ЗЕТ verlangt 'безпрепятствен, пряк и постоянен достъп' – eine unbeschränkte, unmittelbare und dauerhafte Zugänglichkeit, ohne eine bestimmte Darstellungsform vorzuschreiben. Eine werbefinanzierte Gratis-App ist eine Dienstleistung der Informationsgesellschaft nach Art. 1 Abs. 3 ЗЕТ ('услуги, които обикновено са възмездни'); die AdMob-Finanzierung genügt. Die frühere Sonderregel für unentgeltliche Dienste (Art. 18 ЗЕТ) betraf nur die Haftungsprivilegien und wurde 2025 aufgehoben; sie ist für Art. 4 ohne Bedeutung.",
+    "appliesToAppMedia": "App und/oder Website – der Ort ist nicht vorgegeben, entscheidend ist die leichte, unmittelbare und dauerhafte Erreichbarkeit. Ein Impressum in den App-Einstellungen plus Website ist praktisch sicher.",
+    "appliesToGermanProvider": false,
+    "appliesToGermanProviderReason": "Nein. Art. 19 Abs. 1 ЗЕТ: Die Anforderungen an die Aufnahme und Ausübung der Tätigkeit der Informationsgesellschaft richten sich nach dem Recht des Staates, in dem der Anbieter seine Niederlassung hat (EU-Mitgliedstaat). Art. 19 Abs. 3 nennt die Ausnahmen (u. a. Waren, Urheberrecht, Rechtswahl, Verbraucherverträge, unerbetene E-Mail-Werbung). Für den Anbieter gilt § 5 DDG.",
+    "territorialScope": "Bulgarisches Recht für Anbieter mit Niederlassung in Bulgarien; Anbieter aus anderen EU-Staaten unterliegen dem Heimatrecht (Art. 19 ЗЕТ).",
+    "addressType": "full_postal_address",
+    "addressDetail": "Vollständige Postanschrift ist zwingend: 'постоянния си адрес' bei natürlichen Personen, 'седалището и адреса си на управление' bei juristischen Personen. Eine E-Mail-Adresse ersetzt sie nicht.",
+    "phoneRequired": true,
+    "phoneDetail": "Ausdrücklich Pflichtangabe nach Art. 4 Abs. 1 Nr. 4.",
+    "emailRequired": true,
+    "emailDetail": "Ausdrücklich Pflichtangabe nach Art. 4 Abs. 1 Nr. 4.",
+    "vatRequired": true,
+    "vatDetail": "Es ist anzugeben, ob eine Registrierung nach dem ЗДДС (Umsatzsteuergesetz) besteht. Die Angabe ist also auch dann geschuldet, wenn keine Registrierung vorliegt (negative Angabe).",
+    "registerRequired": true,
+    "registerDetail": "Angaben zur Eintragung in ein Handels- oder sonstiges öffentliches Register sind Pflicht (Art. 4 Abs. 1 Nr. 5).",
+    "languageRequirement": "ЗЕТ selbst enthält keine Sprachvorgabe; verbraucherrechtlich gilt Bulgarisch.",
+    "languageDetail": "Art. 5 Abs. 1 ЗЗП (Закон за защита на потребителите): In schriftlicher Form bereitgestellte Informationen müssen auf Bulgarisch sein. Art. 47 Abs. 7 ЗЗП: Informationen im Fernabsatzvertrag sind auf Bulgarisch zu erteilen. Für eine reine Gratis-App ohne Vertragsschluss greift Art. 47 nicht; Art. 5 ЗЗП bleibt bei schriftlicher Verbraucherinformation relevant.",
+    "penalties": {
+      "summary": "Geldbuße 200–1 000 BGN für natürliche Personen, 500–2 500 BGN für juristische Personen und Einzelkaufleute; bei Wiederholung 500–1 500 BGN bzw. 1 000–4 000 BGN.",
+      "amounts": [
+        {
+          "type": "natürliche Person (Erstverstoß)",
+          "range": "200 – 1 000 BGN",
+          "eurApprox": "102,26 – 511,29 EUR",
+          "basis": "чл. 23 Abs. 1 ЗЕТ"
+        },
+        {
+          "type": "juristische Person / едноличен търговец (Erstverstoß)",
+          "range": "500 – 2 500 BGN",
+          "eurApprox": "255,65 – 1 278,23 EUR",
+          "basis": "чл. 23 Abs. 2 ЗЕТ"
+        },
+        {
+          "type": "Wiederholungsverstoß natürliche Person",
+          "range": "500 – 1 500 BGN",
+          "eurApprox": "255,65 – 766,94 EUR",
+          "basis": "чл. 23 Abs. 3 ЗЕТ"
+        },
+        {
+          "type": "Wiederholungsverstoß juristische Person / едноличен търговец",
+          "range": "1 000 – 4 000 BGN",
+          "eurApprox": "511,29 – 2 045,17 EUR",
+          "basis": "чл. 23 Abs. 3 ЗЕТ"
+        }
+      ],
+      "authority": "Комисия за защита на потребителите (КЗП, Kommission für Verbraucherschutz) – чл. 20 Abs. 1 ЗЕТ.",
+      "notes": "Bulgarien ist zum 1. 1. 2026 dem Euro beigetreten; die konsolidierte ЗЕТ-Fassung beziffert die Sanktionen weiterhin in Lewa. Umrechnung zum unwiderruflichen Kurs 1 EUR = 1,95583 BGN. Die Beträge sind für einen Einzelanbieter niedrig, die formale Pflicht aber strikt."
+    },
+    "privateIndividualExemption": "Nein. Art. 3 Abs. 1 ЗЕТ definiert den Anbieter als 'физическо или юридическо лице, което предоставя услуги на информационното общество' – ohne Gewerbeerfordernis. Auch eine Privatperson ist Adressat, sofern sie Dienstleistungen der Informationsgesellschaft erbringt.",
+    "notes": [
+      "Die im Auftrag genannte Norm Art. 5 ЗЕТ ist der Werbebegriff; die Pflichtangaben stehen in Art. 4 ЗЕТ.",
+      "Art. 18 ЗЕТ ('Безплатно предоставяни услуги') betraf nur die Haftungsprivilegien der Art. 13–17 und wurde durch ДВ бр. 99/2025 (DSA-Umsetzung) aufgehoben. Die Informationspflicht nach Art. 4 gilt unabhängig davon, weil die Dienstleistung 'обикновено' entgeltlich ist.",
+      "Art. 4 Abs. 2 ЗЕТ verlangt zusätzlich klare Preisangaben mit Angabe, ob Steuern und Abgaben enthalten sind – für eine reine Gratis-App ohne Preise nicht einschlägig.",
+      "Die Angabe zur USt-Registrierung ist als Ja/Nein-Angabe zu verstehen; ein bloßes Weglassen ist unvollständig.",
+      "Praxisempfehlung: Name, Anschrift, Telefon, E-Mail, Registerangabe und USt-Status in einem Impressum; die bulgarische EIK/ЕИК entfällt für einen deutschen Anbieter, stattdessen Handelsregister-/Gewerbeangabe und USt-IdNr."
+    ],
+    "sources": [
+      {
+        "title": "Закон за електронната търговия (ЗЕТ), konsolidierte Fassung ДВ бр. 13 от 3.02.2026 – чл. 1, 3, 4, 5, 19, 20, 23",
+        "url": "https://www.mi.government.bg/file/2026/05/zet_03_02_26.pdf",
+        "type": "primary"
+      },
+      {
+        "title": "ЗЕТ – konsolidierte Fassung mit Änderung ДВ бр. 55 от 16.06.2026 (lex.bg)",
+        "url": "https://lex.bg/laws/ldoc/2135530547",
+        "type": "primary"
+      },
+      {
+        "title": "Закон за защита на потребителите (ЗЗП), чл. 5 Abs. 1 und чл. 47 Abs. 7 – Sprachpflicht",
+        "url": "https://mi.government.bg/file/2026/03/zzp_6.03.2026.pdf",
+        "type": "primary"
+      },
+      {
+        "title": "Министерство на икономиката: Управление на онлайн поръчки и продажби – Pflichtinformationen nach чл. 4 ЗЕТ",
+        "url": "https://www.mi.government.bg/general/upravlenie-na-onlain-porachki-i-prodajbi-na-produkti-i-uslug/",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "high",
+    "lastVerified": "2026-12-02"
+  },
+  "comparison": {
+    "postalAddressRequired": {
+      "cz": true,
+      "sk": true,
+      "sl": true,
+      "bg": true
+    },
+    "emailAloneSufficient": {
+      "cz": false,
+      "sk": false,
+      "sl": false,
+      "bg": false
+    },
+    "phoneRequired": {
+      "cz": false,
+      "sk": true,
+      "sl": false,
+      "bg": true
+    },
+    "emailRequired": {
+      "cz": false,
+      "sk": true,
+      "sl": true,
+      "bg": true
+    },
+    "vatIdRequired": {
+      "cz": false,
+      "sk": "nur bei USt-Pflicht",
+      "sl": "davčna številka immer, USt-IdNr. nur bei USt-Pflicht",
+      "bg": true
+    },
+    "registerNumberRequired": {
+      "cz": true,
+      "sk": true,
+      "sl": true,
+      "bg": true
+    },
+    "languageRequirement": {
+      "cz": "keine Vorgabe für Impressum; Tschechisch für Verbraucherinformationen",
+      "sk": "Slowakisch für Verbraucherinformationen (§ 4 Abs. 1 lit. g z. č. 108/2024 Z. z.); § 5 Abs. 4 Staatssprache",
+      "sl": "Slowenisch für Verbrauchergeschäft (Art. 7 ZVPot-1)",
+      "bg": "Bulgarisch für schriftliche Verbraucherinformationen (Art. 5, 47 ЗЗП)"
+    },
+    "maxFineEUR": {
+      "cz": 4000,
+      "sk": 50000,
+      "sl": 20000,
+      "bg": 1278
+    },
+    "appliesToGermanProvider": {
+      "cz": false,
+      "sk": false,
+      "sl": false,
+      "bg": false
+    },
+    "appliesToFreeAdFinancedApp": {
+      "cz": true,
+      "sk": true,
+      "sl": true,
+      "bg": true
+    },
+    "summary": "Alle vier Staaten kennen eine Impressumspflicht für Anbieter von Dienstleistungen der Informationsgesellschaft, die auch werbefinanzierte Gratis-Apps erfasst. Die Pflichten sind für einen in Deutschland niedergelassenen Anbieter wegen des Herkunftslandprinzips nicht anwendbar; maßgeblich ist § 5 DDG. Wer die App in einem dieser Märkte mit lokaler Niederlassung, lokaler Nummer oder lokalem Support betreibt, sollte die jeweilige Norm erfüllen. SK und BG sind am strengsten (Telefon + E-Mail + Adresse), SI verlangt die Angaben auf der Website, CZ knüpft an die Unternehmereigenschaft an."
+  }
+}

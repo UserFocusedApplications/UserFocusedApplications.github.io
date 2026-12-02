@@ -1,0 +1,558 @@
+{
+  "meta": {
+    "topic": "Impressumspflichten (Anbieterkennzeichnung) für eine kostenlose, werbefinanzierte iOS-App (Google AdMob) eines Einzelentwicklers mit Sitz in Deutschland",
+    "jurisdictions": ["nl", "pl", "ro"],
+    "researchedAt": "2026-12-02",
+    "legalCutoff": "2026-12-02",
+    "commonBaseline": "Alle drei Vorschriften (NL, PL, RO) setzen Artikel 5 der Richtlinie 2000/31/EG (E-Commerce-Richtlinie) um. Deren Pflichtangaben sind Mindestangaben und müssen leicht, direkt und ständig (dauerhaft) zugänglich sein. Zusätzliche Pflichten aus der Verbraucherrechte-Richtlinie (2011/83/EU) und der DSA-Verordnung (EU) 2022/2065 kommen hinzu, ersetzen die Impressumspflicht aber nicht.",
+    "method": "Primärquellen (konsolidierte Gesetzestexte, Behördenentscheidungen und -leitfäden) mit Stand 02.12.2026; Sekundärquellen nur zur Einordnung. Keine Rechtsberatung.",
+    "keyUncertainty": "Der Anbieter sitzt in Deutschland. Nach Art. 3 Abs. 1 und 2 der E-Commerce-Richtlinie gilt für die Informationspflichten des Art. 5 das Herkunftslandprinzip: maßgeblich ist deutsches Recht (§ 5 DDG), und NL/PL/RO dürfen den eingehenden Dienst grundsätzlich nicht mit eigenen Art.-5-Anforderungen beschränken. Die nationalen Pflichten gelten voll für Anbieter, die in dem jeweiligen Staat niedergelassen sind. Für eine App, die auf diese Märkte zielt, ist die freiwillige Einhaltung der lokalen Fassungen der praktisch sichere Weg (und für Sprache/Verbraucherschutz ohnehin relevant)."
+  },
+  "nl": {
+    "country": "Niederlande",
+    "countryCode": "NL",
+    "law": "Artikel 3:15d Burgerlijk Wetboek (BW), Boek 3, Titel 1, Afdeling 1A (Elektronisch vermogensrechtelijk rechtsverkeer), lid 1; Handhaving über Artikel 8.2 Wet handhaving consumentenbescherming (Whc)",
+    "lawShort": "Art. 3:15d BW",
+    "euBasis": "Art. 5 Richtlinie 2000/31/EG (E-Commerce-Richtlinie)",
+    "lawText": "„Degene die een dienst van de informatiemaatschappij verleent, maakt de volgende gegevens gemakkelijk, rechtstreeks en permanent toegankelijk voor degenen die gebruik maken van deze dienst, in het bijzonder om informatie te verkrijgen of toegankelijk te maken: a. zijn identiteit en adres van vestiging; b. gegevens die een snel contact en een rechtstreekse en effectieve communicatie met hem mogelijk maken, met inbegrip van zijn elektronische postadres; c. voor zover hij in een handelsregister of een vergelijkbaar openbaar register is ingeschreven: het register waar hij is ingeschreven en zijn inschrijvingsnummer, of een vergelijkbaar middel ter identificatie in dat register; d. voor zover een activiteit aan een vergunningsstelsel is onderworpen: de gegevens over de bevoegde toezichthoudende autoriteit; e. voor zover hij een gereglementeerd beroep uitoefent: de beroepsvereniging of -organisatie, de beroepstitel en de lidstaat van toekenning, een verwijzing naar de beroepsregels; f. voor zover hij een aan de BTW onderworpen activiteit uitoefent: het btw-identificatienummer als bedoeld in artikel 2a, eerste lid, onder g, Wet op de Omzetbelasting 1968.“",
+    "requiredFields": [
+      {
+        "field": "Identiteit",
+        "label": "identiteit",
+        "mandatory": true,
+        "detail": "Vollständiger Name der natürlichen Person. Bei Eintragung ins Handelsregister die dort eingetragene Handelsnaam; ein bloßes Logo oder ein App-Name genügt nicht.",
+        "legalBasis": "Art. 3:15d lid 1 sub a BW"
+      },
+      {
+        "field": "Anschrift der Niederlassung",
+        "label": "adres van vestiging",
+        "mandatory": true,
+        "detail": "Geschäftsanschrift („vestigingsadres“). Bei Tätigkeit von zu Hause ist das die Wohnadresse. Ein Postfach ist keine Niederlassungsanschrift und genügt nicht.",
+        "legalBasis": "Art. 3:15d lid 1 sub a BW"
+      },
+      {
+        "field": "Kontaktdaten für schnellen und direkten Kontakt, einschließlich E-Mail",
+        "label": "gegevens die een snel contact en een rechtstreekse en effectieve communicatie mogelijk maken, met inbegrip van zijn elektronische postadres",
+        "mandatory": true,
+        "detail": "E-Mail-Adresse ist ausdrücklich im Gesetzeswortlaut genannt und damit Pflicht. Nach der Rechtsprechung ist der Begriff technikneutral: auch ein Live-Chat kann ein „elektronisch postadres“ sein (Rechtbank Rotterdam, ECLI:NL:RBROT:2020:5682). Ein Kontaktformular allein ersetzt die E-Mail-Adresse nicht.",
+        "legalBasis": "Art. 3:15d lid 1 sub b BW; ECLI:NL:RBROT:2020:5682"
+      },
+      {
+        "field": "Handelsregister und Registernummer (KvK-Nummer)",
+        "label": "handelsregister en inschrijvingsnummer",
+        "mandatory": "conditional",
+        "detail": "Nur „voor zover“ der Anbieter eingetragen ist. Wer als Unternehmer im Handelsregister (KvK) steht, muss KvK-Nummer und Register nennen. Ein in Deutschland ansässiger Anbieter hat keine KvK-Nummer; die deutsche Steuernummer/Handelsregisternummer ist kein KvK-Ersatz. Wichtig: Wer in den NL eine Unternehmung betreibt (KvK-Kriterien: selbstständig, Entgelt mit Gewinnabsicht, regelmäßig für Dritte), muss sich nach der Handelsregisterwet 2007 eintragen lassen; dann wird die KvK-Nummer zur Pflichtangabe.",
+        "legalBasis": "Art. 3:15d lid 1 sub c BW; Handelsregisterwet 2007"
+      },
+      {
+        "field": "Aufsichtsbehörde bei Genehmigungsvorbehalt",
+        "label": "bevoegde toezichthoudende autoriteit",
+        "mandatory": false,
+        "detail": "Nur wenn die Aktivität einem Vergunningenstelsel unterliegt. Für eine Ski-/Wetter-App nicht einschlägig.",
+        "legalBasis": "Art. 3:15d lid 1 sub d BW"
+      },
+      {
+        "field": "Berufsverband, Berufstitel, Berufsregeln",
+        "label": "beroepsvereniging, beroepstitel, beroepsregels",
+        "mandatory": false,
+        "detail": "Nur für reglementierte Berufe. Nicht einschlägig.",
+        "legalBasis": "Art. 3:15d lid 1 sub e BW"
+      },
+      {
+        "field": "Btw-Identifikationsnummer",
+        "label": "btw-identificatienummer",
+        "mandatory": "conditional",
+        "detail": "Nur „voor zover“ eine der Btw unterliegende Tätigkeit ausgeübt wird. Bei Kleinunternehmern (KOR, § 25a Wet OB) oder nicht steuerbaren Einkünften besteht keine Pflicht – dann darf auch keine Nummer erfunden werden. Achtung: Es ist das btw-id (Format NL + 9 Zeichen + B + 2 Ziffern) anzugeben, nicht das interne omzetbelastingnummer.",
+        "legalBasis": "Art. 3:15d lid 1 sub f BW; Art. 2a lid 1 sub g Wet OB 1968"
+      }
+    ],
+    "requiredFieldsSummary": ["identiteit (naam)", "adres van vestiging", "e-mailadres (plus snelle contactmogelijkheid)", "KvK-nummer (nur wenn eingetragen)", "btw-identificatienummer (nur wenn btw-pflichtig)"],
+    "appliesToApp": true,
+    "appliesConfidence": "hoch",
+    "appliesReason": "Art. 3:15d lid 3 BW definiert die „dienst van de informatiemaatschappij“ als jede Dienstleistung, die gewöhnlich gegen Vergütung, auf elektronischem Weg, auf Distanz und auf individuelles Verlangen des Empfängers erbracht wird. Eine native iOS-App erfüllt das. Entscheidend für die Werbefinanzierung: Die niederländische Gesetzesgeschichte stellt ausdrücklich klar, dass auch „diensten waarvoor de afnemers niet betalen, voorzover zij een economische activiteit vormen“ erfasst sind – also unentgeltliche Dienste, die eine wirtschaftliche Tätigkeit darstellen (u. a. durch Werbung finanzierte Angebote). AdMob-Einnahmen begründen diese wirtschaftliche Tätigkeit. Ein reines Hobby-App ohne jede Monetarisierung wäre dagegen keine Dienstleistung der Informationsgesellschaft.",
+    "appliesToPrivateIndividuals": "Ja, aber nur bei wirtschaftlicher Tätigkeit. Die Norm richtet sich an „degene die een dienst van de informatiemaatschappij verleent“ und verlangt keine Rechtsform, kein Gewerbe und keine KvK-Eintragung. Eine Privatperson ohne Einnahmen ist nicht Adressat; mit AdMob-Erlösen wird die App zur wirtschaftlichen Tätigkeit und die Pflicht greift. Ob zusätzlich eine KvK-Eintragung nötig ist, ist eine separate Frage nach den KvK-Unternehmerkriterien.",
+    "addressType": "Vollständige Postanschrift der Niederlassung (Straße, Hausnummer, PLZ, Ort, Land). Bei Einzelperson die Wohn-/Geschäftsadresse. Kein Postfach. Wird die App von Deutschland aus betrieben, ist die deutsche Anschrift anzugeben; die Angabe muss „gemakkelijk, rechtstreeks en permanent toegankelijk“ sein – nach der Gesetzesgeschichte keine Kette von Weiterleitungen.",
+    "phoneRequired": false,
+    "phoneNote": "Der Gesetzeswortlaut verlangt kein Telefon, sondern „gegevens die een snel contact … mogelijk maken“. Die ACM führt in ihrem Leitfaden „Bedrijfsgegevens vermelden“ ein Telefonnummer allerdings als Pflichtangabe – das betrifft aber vor allem den Verkauf an Verbraucher (Art. 6:230m BW). Für eine kostenlose App ohne Vertragsschluss genügt eine erreichbare E-Mail-Adresse; eine Telefonnummer senkt das Beanstandungsrisiko.",
+    "emailRequired": true,
+    "emailNote": "Ausdrücklich im Gesetz („met inbegrip van zijn elektronische postadres“). Muss dauerhaft und ohne Hindernisse erreichbar sein; ein Kontaktformular ohne sichtbare E-Mail-Adresse genügt nicht.",
+    "vatRequired": "conditional",
+    "vatNote": "Nur bei Btw-Pflicht. Bei Inanspruchnahme der KOR oder bei nicht steuerbaren Einnahmen entfällt die Angabe; eine erfundene oder fremde Nummer wäre ein eigener Verstoß.",
+    "registryNumberRequired": "conditional",
+    "languageRequirement": {
+      "required": false,
+      "legalBasis": "keine spezielle Norm; Art. 6:233 BW (Transparenzgebot), Art. 6:193c/6:193d BW (irreführende Unterlassung)",
+      "detail": "Die Niederlande haben bei der Umsetzung der Verbraucherrechte- und der Warenkaufrichtlinie ausdrücklich auf Sprachvorschriften verzichtet; nach h. M. gibt es keine allgemeine Regel, dass Informationen oder AGB in den Niederlanden auf Niederländisch abgefasst sein müssen (Loos, TvC&H 2016, 269). Mittelbar gilt aber: Wer auf Niederländisch mit dem Markt kommuniziert, muss die Pflichtangaben so gestalten, dass ein niederländischer Verbraucher sie versteht; sonst drohen Transparenz- und Irreführungsrügen. Empfehlung: niederländische Fassung, wenn die App auf NL zielt.",
+      "penalty": "kein eigenständiges Sprach-Bußgeld; mittelbar über Art. 8.2 Whc (Informationspflicht) und Art. 8.8 Whc (unlautere Geschäftspraxis)"
+    },
+    "penalties": {
+      "type": "bestuurlijke boete (Verwaltungsbußgeld), daneben last onder dwangsom (Zwangsgeld)",
+      "legalBasis": "Art. 8.2 Whc i.V.m. Art. 3:15d BW; Art. 2.9 und Art. 2.15 Whc",
+      "max": "€ 900.000 oder – wenn höher – 1 % des Jahresumsatzes",
+      "category": "Bußgeldkategorie III (Basisbandbreite € 150.000–600.000) für Verstöße gegen Art. 8.2 Whc i.V.m. Art. 3:15d lid 1 sub a und c BW; so ausdrücklich im ACM-Bescheid gegen KeyService (2021), der insgesamt € 200.000 verhängte",
+      "authority": "Autoriteit Consument en Markt (ACM)",
+      "practice": "Die ACM verfolgt Verstöße von Amts wegen und auf Beschwerde; bei fehlenden Bedrijfsgegevens wird regelmäßig zuerst ein Zwangsgeld angedroht. Für einen kleinen Anbieter ist das finanzielle Risiko real, die praktische Verfolgungswahrscheinlichkeit bei einer Nischen-App aber niedrig."
+    },
+    "enforcementAuthority": "Autoriteit Consument en Markt (ACM)",
+    "territorialScope": "Art. 3:15d BW erfasst Dienste der Informationsgesellschaft, die in den Niederlanden erbracht werden. Für einen in Deutschland niedergelassenen Anbieter greift das Herkunftslandprinzip (Art. 3 Abs. 1 und 2 Richtlinie 2000/31/EG): primär gilt § 5 DDG, die ACM darf den eingehenden Dienst grundsätzlich nicht mit Art. 3:15d BW beschränken. Die Pflicht wird praktisch relevant, wenn der Anbieter in die NL zieht oder dort eine Niederlassung begründet.",
+    "notes": [
+      "Fundstelle ist nicht ein „Impressum“-Gesetz, sondern die Informationspflicht für Dienste der Informationsgesellschaft; sie gilt für Apps, Webshops und Websites gleichermaßen.",
+      "„Gemakkelijk, rechtstreeks en permanent toegankelijk“: Die Gesetzesgeschichte (Kamerstukken II 2001/02, 28 197, nr. 3, S. 36–37) verlangt, dass die Angaben ohne aufeinanderfolgende Weiterleitungen erreichbar sind und im Moment der Nutzung zur Verfügung stehen. Bei einer App heißt das: ein direkt sichtbarer Eintrag (z. B. Einstellungen → Rechtliches/Colofon) oder ein unmittelbar erreichbarer Link – nicht erst nach mehreren Klicks.",
+      "Preisangaben nach Art. 3:15d lid 2 BW (inkl. Btw und Lieferkosten) sind bei einer kostenlosen App ohne In-App-Käufe nicht einschlägig; bei In-App-Käufen oder Abos sind Preise klar und inklusive Steuern anzugeben.",
+      "Die Pflicht trifft den Anbieter, nicht Apple. Die App-Store-Produktseite ersetzt die Angaben nicht.",
+      "DSA: Nach Art. 30 und 31 der Verordnung (EU) 2022/2065 veröffentlicht Apple für „Trader“ Name, Anschrift, Telefon und E-Mail auf der EU-Produktseite. Das macht die Daten auffindbar, ersetzt aber die Impressumspflicht auf einer eigenen, dauerhaft zugänglichen Seite nicht.",
+      "KvK: Wer mit der App regelmäßig Erlöse erzielt, erfüllt typischerweise die KvK-Unternehmerkriterien und muss sich eintragen lassen (Handelsregisterwet 2007; Verstoß ist nach der Wet op de economische delicten strafbar). Dann sind KvK-Nummer und ggf. btw-id Pflichtangaben."
+    ],
+    "sources": [
+      {
+        "title": "Artikel 3:15d Burgerlijk Wetboek – Gesetzestext",
+        "url": "https://wetten.overheid.nl/BWBR0005291/",
+        "type": "Primärquelle (Gesetzestext, konsolidiert)",
+        "supports": "Wortlaut der Pflichtangaben, Definition der dienst van de informatiemaatschappij (lid 3)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Artikel 3:15d BW – wettekst en uitleg (lexparaat.nl)",
+        "url": "https://lexparaat.nl/wet/bw-3-15d",
+        "type": "Sekundärquelle mit Gesetzeswortlaut",
+        "supports": "Volltext der Norm, including lid 2 (Preisangaben) und lid 3 (Begriffsbestimmung)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "ACM – Bedrijfsgegevens vermelden",
+        "url": "https://www.acm.nl/nl/verkoop-aan-consumenten/consumenten-informeren/bedrijfsgegevens-vermelden",
+        "type": "Behördenleitfaden",
+        "supports": "Pflichtangaben in der Behördenpraxis (naam, vestigingsadres, e-mail, telefoon, KvK- en btw-nummer); Auffindbarkeit",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "ACM – Besluit boete KeyService (Verstoß gegen Art. 8.2 Whc i.V.m. Art. 3:15d BW)",
+        "url": "https://acm.nl/sites/default/files/documents/besluit-acm-legt-boete-op-aan-keyservice-voor-misleidende-en-agressieve-praktijken.pdf",
+        "type": "Behördenentscheidung",
+        "supports": "Einstufung in Boetecategorie III (€ 150.000–600.000); € 200.000 Gesamtbuße",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Rechtbank Rotterdam, ECLI:NL:RBROT:2020:5682",
+        "url": "https://recht.nl/rechtspraak/uitspraak?ecli=ECLI:NL:RBROT:2020:5682",
+        "type": "Rechtsprechung",
+        "supports": "„elektronisch postadres“ technikneutral; Kontaktformular/Live-Chat kann genügen; Auffindbarkeit der E-Mail-Adresse",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Diederich Legal – Welke gegevens moet je op je website vermelden?",
+        "url": "https://diederichlegal.nl/welke-gegevens-moet-je-op-je-website-vermelden/",
+        "type": "Sekundärquelle mit Zitat der Gesetzesgeschichte",
+        "supports": "Gesetzesgeschichte: auch unentgeltliche Dienste sind erfasst, „voorzover zij een economische activiteit vormen“",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Loos, De taal van algemene voorwaarden, TvC&H 2016-6, 269",
+        "url": "https://pure.uva.nl/ws/files/16174020/De_taal_van_algemene_voorwaarden.pdf",
+        "type": "Wissenschaftliche Quelle",
+        "supports": "Kein allgemeines niederländisches Spracherfordernis; Niederlande hat Sprachvorschriften bewusst nicht übernommen",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "KVK – Moet je je bedrijf inschrijven bij KVK?",
+        "url": "https://www.kvk.nl/starten/moet-ik-mijn-bedrijf-inschrijven-bij-kvk/",
+        "type": "Behördeninformation",
+        "supports": "Unternehmerkriterien; Folge der fehlenden Eintragung (Wet economische delicten)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Apple – Manage European Union Digital Services Act trader requirements",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements",
+        "type": "Plattformdokumentation",
+        "supports": "DSA Art. 30/31: Veröffentlichung von Adresse, Telefon und E-Mail auf der EU-Produktseite",
+        "accessed": "2026-12-02"
+      }
+    ]
+  },
+  "pl": {
+    "country": "Polen",
+    "countryCode": "PL",
+    "law": "Art. 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (uśude; tekst jednolity Dz.U. 2024 poz. 1413); Sanktion: Art. 23 uśude i.V.m. Art. 24 § 1 Kodeks wykroczeń; sprachliche Anforderungen: Art. 7 und Art. 7a ustawy z dnia 7 października 1999 r. o języku polskim (Dz.U. 2026 poz. 81 t.j.)",
+    "lawShort": "Art. 5 uśude",
+    "euBasis": "Art. 5 Richtlinie 2000/31/EG",
+    "lawText": "„1. Usługodawca podaje, w sposób wyraźny, jednoznaczny i bezpośrednio dostępny poprzez system teleinformatyczny, którym posługuje się usługobiorca, informacje podstawowe określone w ust. 2–5. 2. Usługodawca podaje: 1) adresy elektroniczne; 2) imię, nazwisko, miejsce zamieszkania i adres albo nazwę lub firmę oraz siedzibę i adres. 3. Jeżeli usługodawcą jest przedsiębiorca, podaje on również informacje dotyczące właściwego zezwolenia i organu zezwalającego, w razie gdy świadczenie usługi wymaga, na podstawie odrębnych przepisów, takiego zezwolenia. 4. Przepis ust. 3 nie narusza obowiązku określonego w art. 20 ust. 3 ustawy – Prawo przedsiębiorców w zakresie podawania w ofercie danych dotyczących numeru identyfikacji podatkowej (NIP).“",
+    "definitions": {
+      "usługodawca": "Art. 2 pkt 6 uśude: „osobę fizyczną, osobę prawną albo jednostkę organizacyjną nieposiadającą osobowości prawnej, która prowadząc, chociażby ubocznie, działalność zarobkową lub zawodową świadczy usługi drogą elektroniczną“",
+      "świadczenie usługi drogą elektroniczną": "Art. 2 pkt 4 uśude: Erbringung einer Dienstleistung ohne gleichzeitige Anwesenheit der Parteien, auf individuelle Anforderung des Empfängers, durch Datenübertragung mittels IT-Systemen"
+    },
+    "requiredFields": [
+      {
+        "field": "Elektronische Adressen (E-Mail)",
+        "label": "adresy elektroniczne",
+        "mandatory": true,
+        "detail": "Mindestens eine funktionierende E-Mail-Adresse. „Adresy elektroniczne“ ist weiter als E-Mail (auch andere elektronische Kommunikationssysteme), praktisch ist die E-Mail-Adresse gemeint. Ein Kontaktformular ohne E-Mail genügt nicht.",
+        "legalBasis": "Art. 5 ust. 2 pkt 1 uśude"
+      },
+      {
+        "field": "Name, Wohnsitz und Anschrift (natürliche Person) bzw. Firma, Sitz und Anschrift (Gesellschaft)",
+        "label": "imię, nazwisko, miejsce zamieszkania i adres albo nazwa lub firma oraz siedziba i adres",
+        "mandatory": true,
+        "detail": "Vollständige Postanschrift. „Miejsce zamieszkania“ ist der Wohnsitz, nicht nur eine Korrespondenzadresse; ein Postfach genügt nicht.",
+        "legalBasis": "Art. 5 ust. 2 pkt 2 uśude"
+      },
+      {
+        "field": "Angaben zu erforderlicher Erlaubnis und Erlaubnisbehörde",
+        "label": "informacje dotyczące właściwego zezwolenia i organu zezwalającego",
+        "mandatory": false,
+        "detail": "Nur für Unternehmer und nur, wenn die Tätigkeit nach anderen Vorschriften einer Erlaubnis bedarf. Für eine Ski-/Wetter-App nicht einschlägig.",
+        "legalBasis": "Art. 5 ust. 3 uśude"
+      },
+      {
+        "field": "Steueridentifikationsnummer (NIP)",
+        "label": "numer identyfikacji podatkowej (NIP)",
+        "mandatory": "conditional",
+        "detail": "Folgt nicht aus Art. 5 uśude selbst, sondern aus Art. 20 ust. 3 ustawy – Prawo przedsiębiorców: Wer Waren oder Dienstleistungen im Direktvertrieb oder im Fernabsatz über Massenmedien, IT-Netze oder adressierte Drucksachen anbietet, muss im Angebot mindestens Firma, NIP und Sitz bzw. Anschrift angeben. Gilt nur für „przedsiębiorca“; ein nicht registriert Tätiger hat keinen NIP und macht dazu keine Angabe. Für einen deutschen Anbieter ist die deutsche Steuernummer/USt-IdNr. das funktionale Äquivalent, ein polnischer NIP existiert nicht.",
+        "legalBasis": "Art. 5 ust. 4 uśude i.V.m. Art. 20 ust. 3 ustawy – Prawo przedsiębiorców"
+      },
+      {
+        "field": "Angaben zu Berufsvertretung, Berufstitel, Register, Berufsethik",
+        "label": "samorząd zawodowy, tytuł zawodowy, numer w rejestrze publicznym, zasady etyki zawodowej",
+        "mandatory": false,
+        "detail": "Nur für natürliche Personen in reglementierten Berufen. Nicht einschlägig.",
+        "legalBasis": "Art. 5 ust. 5 uśude"
+      }
+    ],
+    "requiredFieldsSummary": ["adresy elektroniczne (E-Mail)", "imię i nazwisko + miejsce zamieszkania i adres (bzw. firma + siedziba i adres)", "NIP (nur als przedsiębiorca, aus Art. 20 ust. 3 P.p.)", "Erlaubnisangaben (nur bei erlaubnispflichtiger Tätigkeit)"],
+    "appliesToApp": true,
+    "appliesConfidence": "hoch",
+    "appliesReason": "Art. 2 pkt 6 uśude knüpft die Eigenschaft als „usługodawca“ an das Betreiben einer „działalność zarobkowa lub zawodowa“ – und zwar „chociażby ubocznie“ (auch nur nebenbei). Erforderlich ist also keine eingetragene Firma, sondern eine auf Erwerb gerichtete Tätigkeit. AdMob-Erlöse sind eine solche Erwerbstätigkeit; die App ist eine elektronische Dienstleistung nach Art. 2 pkt 4 uśude (auf individuelle Anforderung, ohne gleichzeitige Anwesenheit, per Datenübertragung). Eine Zahlung des Nutzers ist nicht erforderlich.",
+    "appliesToPrivateIndividuals": "Ja, sobald die Tätigkeit erwerbsgerichtet ist – auch nebenbei und ohne Gewerbeanmeldung. Die Definition stellt auf „działalność zarobkowa lub zawodowa“ ab, nicht auf „działalność gospodarcza“. Auch eine nicht registrierte Nebentätigkeit („działalność nierejestrowana“) mit Einnahmen erfüllt nach der hier vertretenen Auslegung den Tatbestand, weil Art. 2 pkt 6 uśude nicht auf die gewerberechtliche Registrierung abstellt. Eine rein private App ohne jede Einnahme fällt nicht darunter.",
+    "addressType": "Vollständige Postanschrift: „miejsce zamieszkania i adres“ bei natürlichen Personen, „siedziba i adres“ bei Gesellschaften. Straße, Hausnummer, PLZ, Ort. Ein Postfach allein genügt nicht. Die Angaben müssen „bezpośrednio dostępny poprzez system teleinformatyczny, którym posługuje się usługobiorca“ sein – also in der App selbst oder über einen unmittelbar sichtbaren Link, nicht erst nach mehreren Klicks.",
+    "phoneRequired": false,
+    "phoneNote": "Art. 5 ust. 2 uśude nennt kein Telefon. Die früher verbreitete Annahme, eine Telefonnummer sei Pflicht, stützt sich auf ältere Textfassungen und trifft nach geltendem Wortlaut nicht zu. Eine Telefonnummer ist freiwillig (und sollte nur angegeben werden, wenn sie tatsächlich erreichbar ist).",
+    "emailRequired": true,
+    "emailNote": "„adresy elektroniczne“ ist die erste ausdrücklich genannte Pflichtangabe.",
+    "vatRequired": "conditional",
+    "vatNote": "Kein gesondertes „VAT number“-Erfordernis in Art. 5 ust. 2. Der NIP nach Art. 20 ust. 3 P.p. ist die Steueridentifikationsnummer; er ist nur für eingetragene Unternehmer relevant. Ein deutscher Anbieter ohne polnische Registrierung hat keinen NIP – die deutsche USt-IdNr. kann freiwillig als Steueridentifikation genannt werden.",
+    "registryNumberRequired": "conditional",
+    "languageRequirement": {
+      "required": true,
+      "legalBasis": "Art. 7 ust. 1 und 3, Art. 7a ust. 1 und 2, Art. 15 ust. 1 ustawy o języku polskim",
+      "detail": "Art. 7 ust. 1 u.j.p.: Auf dem Gebiet Polens wird im Verkehr mit Verbrauchern Polnisch verwendet, wenn der Verbraucher bei Vertragsschluss seinen Wohnsitz in Polen hat und der Vertrag in Polen ausgeführt werden soll. Art. 7 ust. 3 erstreckt die Regelung auf Dokumente und Informationen, deren Erstellung oder Bereitstellung sich aus anderen Vorschriften ergibt; Art. 7a ust. 1 nennt ausdrücklich „ostrzeżenia i informacje dla konsumentów wymagane na podstawie innych przepisów“ – dazu gehören die Angaben nach Art. 5 uśude. Art. 7a ust. 2: Fremdsprachige Beschreibungen, Angebote, Warnungen und Informationen müssen gleichzeitig in polnischer Fassung vorliegen. Für eine kostenlose App ohne Vertragsschluss ist die Anwendbarkeit von Art. 7 ust. 1 nicht völlig zweifelsfrei; die Informationspflicht nach Art. 5 uśude fällt aber über Art. 7 ust. 3/7a unter die Sprachregel, und die UOKiK-Praxis erwartet für verbrauchergerichtete Dienste eine polnische Fassung. Empfehlung: polnische Version der Pflichtangaben und der Rechtsseiten.",
+      "penalty": "Art. 15 ust. 1 u.j.p.: wer im Verkehr mit Verbrauchern ausschließlich fremdsprachige Bezeichnungen, Angebote, Warnungen oder Informationen verwendet, unterliegt einer Geldstrafe (grzywna, 20–5.000 PLN nach Art. 24 § 1 Kodeks wykroczeń)"
+    },
+    "penalties": {
+      "type": "wykroczenie (Ordnungswidrigkeit/Straftat eigener Art), Geldstrafe",
+      "legalBasis": "Art. 23 uśude („Kto wbrew obowiązkom określonym w art. 5 nie podaje danych … albo podaje dane nieprawdziwe lub niepełne, podlega karze grzywny.“)",
+      "min": "20 PLN",
+      "max": "5.000 PLN (Art. 24 § 1 Kodeks wykroczeń; Art. 23 uśude enthält keine abweichende Regelung)",
+      "authority": "Sąd rejonowy (Amtsgericht) auf Antrag der Polizei/Staatsanwaltschaft; die Aufsicht über die Einhaltung der uśude liegt bei den zuständigen Behörden, die Geldstrafe selbst ist eine Kriminalstrafe",
+      "additional": "UOKiK kann bei einer Verletzung kollektiver Verbraucherinteressen zusätzlich ein Bußgeld bis 10 % des Umsatzes verhängen, wenn das Fehlen vorgeschriebener Angaben als irreführende Unterlassung nach Art. 6 ust. 3 pkt 3 ustawy o przeciwdziałaniu nieuczciwym praktykom rynkowym zu bewerten ist. Das ist bei fehlenden Identitäts- und Kontaktangaben denkbar, in der Praxis aber der Ausnahmefall.",
+      "practice": "Art. 23 uśude wird selten verfolgt; das reale Risiko liegt eher in verbraucherrechtlichen Verfahren und in Reputationsschäden."
+    },
+    "enforcementAuthority": "Keine zentrale Impressum-Behörde; Strafverfolgung nach Art. 23 uśude durch die Polizei/Staatsanwaltschaft vor dem Sąd rejonowy. Verbraucherschutz: Prezes UOKiK; Sprachaufsicht: Polish Language Council (Rada Języka Polskiego) als Gutachter, Sanktion über Art. 15 u.j.p.",
+    "territorialScope": "Die uśude enthält keine ausdrückliche Beschränkung auf in Polen niedergelassene Anbieter; Art. 3 uśude regelt nur Ausnahmen (Rundfunk, persönliche E-Mail-Kommunikation, Telekommunikationsdienste, interne IT-Systeme). Für einen in Deutschland niedergelassenen Anbieter greift das Herkunftslandprinzip nach Art. 3 Abs. 1 und 2 Richtlinie 2000/31/EG; die polnische Sprachregel nach Art. 7 u.j.p. ist jedoch verbraucherschützend und kann für den polnischen Markt faktisch durchgreifen.",
+    "notes": [
+      "Die Angaben müssen „wyraźny, jednoznaczny i bezpośrednio dostępny“ sein – ausdrücklich, eindeutig und unmittelbar über das vom Nutzer verwendete IT-System erreichbar. Bei einer App: eigener Menüpunkt (z. B. „Informacje prawne“) oder direkt sichtbarer Link; nicht erst über mehrere Unterseiten.",
+      "Art. 5 ust. 2 ist abschließend für die Identifikationsdaten: kein Telefon, kein NIP, keine Handelsregisternummer im Wortlaut. NIP und ggf. KRS folgen aus Art. 20 ust. 3 P.p. bzw. dem KSH.",
+      "Art. 8 uśude verlangt zusätzlich einen „regulamin“ (Nutzungsbedingungen), der vor Vertragsschluss kostenlos und so bereitgestellt werden muss, dass er abgerufen, wiedergegeben und gespeichert werden kann. Fehlt er, ist der Nutzer an die nicht bereitgestellten Klauseln nicht gebunden (Art. 8 ust. 2).",
+      "Art. 6 uśude verlangt zusätzlich Informationen über besondere Gefahren der Nutzung und über Funktionen/Zweck von Software, die der Anbieter in das IT-System des Nutzers einbringt – für eine App mit AdMob-SDK und Tracking praktisch relevant.",
+      "Der polnische Gesetzestext ist seit der Konsolidierung 2024 unverändert; die Änderung durch Dz.U. 2026 poz. 1296 (DSA-Umsetzung, in Kraft 06.11.2026) betrifft Art. 5, 6 und 8 nicht.",
+      "DSA: Apple veröffentlicht für „Trader“ Name, Anschrift, Telefon und E-Mail auf der EU-Produktseite (Art. 30/31 DSA). Das ersetzt die Angaben nach Art. 5 uśude nicht."
+    ],
+    "sources": [
+      {
+        "title": "Art. 5 ustawy o świadczeniu usług drogą elektroniczną – Wortlaut",
+        "url": "https://lexlege.pb.pl/ustawa-o-swiadczeniu-uslug-droga-elektroniczna/art-5",
+        "type": "Primärquelle (konsolidierter Gesetzestext, Dz.U. 2024 poz. 1413)",
+        "supports": "Pflichtangaben nach Art. 5 ust. 2–5; Verweis auf Art. 20 ust. 3 P.p.",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Art. 2 ustawy o świadczeniu usług drogą elektroniczną – Begriffsbestimmungen",
+        "url": "https://lexlege.pb.pl/ustawa-o-swiadczeniu-uslug-droga-elektroniczna/art-2",
+        "type": "Primärquelle",
+        "supports": "Definition „usługodawca“ (pkt 6) und „świadczenie usługi drogą elektroniczną“ (pkt 4)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Art. 23 uśude – Strafvorschrift",
+        "url": "https://lexlege.pb.pl/ustawa-o-swiadczeniu-uslug-droga-elektroniczna/art-23",
+        "type": "Primärquelle",
+        "supports": "Geldstrafe bei Nichtangabe, unrichtigen oder unvollständigen Angaben",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Ustawa o świadczeniu usług drogą elektroniczną – konsolidierter Text (eli.gov.pl, Dz.U. 2024 poz. 1513)",
+        "url": "https://eli.gov.pl/api/acts/DU/2024/1513/text/U/D20241513Lj.pdf",
+        "type": "Primärquelle (amtliche Veröffentlichung)",
+        "supports": "Art. 1, 2, 5, 6 und 23 im amtlichen Wortlaut",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Art. 24 Kodeks wykroczeń – Grzywna",
+        "url": "https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/kodeks-wykroczen-16788218/art-24",
+        "type": "Primärquelle",
+        "supports": "Rahmen 20–5.000 PLN, soweit kein Gesetz etwas anderes bestimmt",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Art. 7 und 7a ustawy o języku polskim",
+        "url": "https://lexlege.pb.pl/ustawa-o-jezyku-polskim",
+        "type": "Primärquelle (Dz.U. 2026 poz. 81 t.j.)",
+        "supports": "Polnischpflicht im Verbraucherverkehr; Erstreckung auf Informationen nach anderen Vorschriften; Pflicht zur gleichzeitigen polnischen Fassung",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Art. 20 ustawy – Prawo przedsiębiorców",
+        "url": "https://lexlege.pb.pl/prawo-przedsiebiorcow/art-20",
+        "type": "Primärquelle",
+        "supports": "NIP-Pflicht im Angebot bei Fernabsatz über IT-Netze (ust. 3)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Pro.rp.pl – Instrukcje obsługi dla klienta tylko po polsku",
+        "url": "https://pro.rp.pl/prawo-w-firmie/art4918031-instrukcje-obslugi-dla-klienta-tylko-po-polsku",
+        "type": "Fachpresse",
+        "supports": "Reichweite von Art. 7/7a u.j.p. und Sanktion nach Art. 15 ust. 1 u.j.p.",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Apple – Manage European Union Digital Services Act trader requirements",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements",
+        "type": "Plattformdokumentation",
+        "supports": "DSA Art. 30/31: öffentliche Anzeige der Trader-Kontaktdaten",
+        "accessed": "2026-12-02"
+      }
+    ]
+  },
+  "ro": {
+    "country": "Rumänien",
+    "countryCode": "RO",
+    "law": "Art. 5 din Legea nr. 365/2002 privind comerțul electronic (republicată, mit Änderungen durch Legea nr. 50/2024); Sanktionen: Art. 21 (relative Nichtigkeit) und Art. 22 lit. b) (Contravenție); sprachliche Anforderung: Art. 6 alin. (7) OUG nr. 34/2014",
+    "lawShort": "Art. 5 Legea 365/2002",
+    "euBasis": "Art. 5 Richtlinie 2000/31/EG",
+    "lawText": "„(1) Furnizorul de servicii are obligația de a pune la dispoziție destinatarilor și autorităților publice mijloace care să permită accesul facil, direct, permanent și gratuit cel puțin la următoarele informații: a) numele sau denumirea furnizorului de servicii; b) domiciliul sau sediul furnizorului de servicii; c) numerele de telefon, fax, adresa de poștă electronică și orice alte date necesare contactării furnizorului de servicii în mod direct și efectiv; d) numărul de înmatriculare sau alte mijloace similare de identificare, în cazul în care furnizorul de servicii este înscris în registrul comerțului sau în alt registru public similar; e) codul de înregistrare fiscală; f) datele de identificare ale autorității competente, în cazul în care activitatea furnizorului de servicii este supusă unui regim de autorizare; g) titlul profesional și statul în care a fost acordat, corpul profesional …, în cazul în care furnizorul de servicii desfășoară o activitate profesională reglementată; h) tarifele aferente serviciilor oferite …; i) includerea sau neincluderea în preț a cheltuielilor de livrare …; j) orice alte informații pe care furnizorul de servicii este obligat să le pună la dispoziție destinatarilor, în conformitate cu prevederile legale în vigoare. (2) Obligația prevăzută la alin. (1) se consideră îndeplinită în cazul în care furnizorul unui serviciu afișează aceste informații într-o formă clară, vizibil și permanent, în interiorul paginii de web prin intermediul căreia este oferit serviciul respectiv …“",
+    "definitions": {
+      "furnizor de servicii": "Art. 2 pkt 3: „orice persoană fizică sau juridică ce pune la dispoziție unui număr determinat sau nedeterminat de persoane un serviciu al societății informaționale“",
+      "serviciu al societății informaționale": "Art. 2 pkt 1: jede mit elektronischen Mitteln erbrachte Dienstleistung, die (a) „în considerarea unui folos patrimonial, procurat ofertantului în mod obișnuit de către destinatar“, (b) ohne gleichzeitige physische Anwesenheit und (c) auf individuelle Anforderung des Empfängers erbracht wird"
+    },
+    "requiredFields": [
+      {
+        "field": "Name oder Bezeichnung des Anbieters",
+        "label": "numele sau denumirea furnizorului de servicii",
+        "mandatory": true,
+        "detail": "Vollständiger bürgerlicher Name bei natürlichen Personen; Firma und Rechtsform bei Gesellschaften.",
+        "legalBasis": "Art. 5 alin. (1) lit. a)"
+      },
+      {
+        "field": "Wohnsitz oder Sitz",
+        "label": "domiciliul sau sediul furnizorului de servicii",
+        "mandatory": true,
+        "detail": "Vollständige Anschrift (Straße, Hausnummer, Ort, Land). „Domiciliul“ ist der Wohnsitz der natürlichen Person; ein Postfach genügt nicht.",
+        "legalBasis": "Art. 5 alin. (1) lit. b)"
+      },
+      {
+        "field": "Telefon, Fax, E-Mail und sonstige Daten für direkten und effektiven Kontakt",
+        "label": "numerele de telefon, fax, adresa de poștă electronică și orice alte date necesare contactării … în mod direct și efectiv",
+        "mandatory": true,
+        "detail": "Der Wortlaut zählt Telefon, Fax und E-Mail kumulativ auf. E-Mail ist zwingend; eine Telefonnummer ist nach dem Wortlaut ebenfalls Pflicht (das Fax ist ein historisches Relikt und wird praktisch nicht verlangt). Kontaktformular ohne E-Mail und Telefon genügt nicht.",
+        "legalBasis": "Art. 5 alin. (1) lit. c)"
+      },
+      {
+        "field": "Handelsregisternummer oder vergleichbare Kennung",
+        "label": "numărul de înmatriculare sau alte mijloace similare de identificare",
+        "mandatory": "conditional",
+        "detail": "Nur wenn der Anbieter im Handelsregister (Registrul Comerțului) oder einem vergleichbaren öffentlichen Register eingetragen ist. PFA/II haben eine ONRC-Nummer; eine reine Privatperson nicht.",
+        "legalBasis": "Art. 5 alin. (1) lit. d)"
+      },
+      {
+        "field": "Steuerregistrierungscode (CUI/CIF)",
+        "label": "codul de înregistrare fiscală",
+        "mandatory": "conditional",
+        "detail": "Ohne die Einschränkung „dacă este cazul“ formuliert und damit strenger als lit. d). Für eine natürliche Person ohne steuerliche Registrierung existiert kein Code; sobald ein CUI/CIF vergeben ist (PFA, II, Gesellschaft, VAT-Registrierung), ist er anzugeben. Ein deutscher Anbieter hat keinen rumänischen CUI; die deutsche Steuernummer/USt-IdNr. ist das funktionale Äquivalent und kann freiwillig genannt werden.",
+        "legalBasis": "Art. 5 alin. (1) lit. e)"
+      },
+      {
+        "field": "Angaben zur zuständigen Genehmigungsbehörde",
+        "label": "datele de identificare ale autorității competente",
+        "mandatory": false,
+        "detail": "Nur bei genehmigungspflichtiger Tätigkeit. Nicht einschlägig.",
+        "legalBasis": "Art. 5 alin. (1) lit. f)"
+      },
+      {
+        "field": "Berufstitel, Berufsorganisation, Berufsregeln",
+        "label": "titlul profesional, corpul profesional, reglementările aplicabile profesiei",
+        "mandatory": false,
+        "detail": "Nur für reglementierte Berufe. Nicht einschlägig.",
+        "legalBasis": "Art. 5 alin. (1) lit. g)"
+      },
+      {
+        "field": "Tarife/Preise mit Mehrwertsteuerangabe",
+        "label": "tarifele aferente serviciilor oferite … cu precizarea scutirii, includerii sau neincluderii taxei pe valoarea adăugată",
+        "mandatory": false,
+        "detail": "Nur bei kostenpflichtigen Angeboten. Eine kostenlose App ohne In-App-Käufe hat keine Tarife; bei IAP/Abos sind Preise inkl. MwSt. anzugeben.",
+        "legalBasis": "Art. 5 alin. (1) lit. h)"
+      },
+      {
+        "field": "Angabe zu Lieferkosten",
+        "label": "includerea sau neincluderea în preț a cheltuielilor de livrare",
+        "mandatory": false,
+        "detail": "Nur bei Warenversand einschlägig.",
+        "legalBasis": "Art. 5 alin. (1) lit. i)"
+      }
+    ],
+    "requiredFieldsSummary": ["nume / denumire", "domiciliu / sediu (vollständige Anschrift)", "telefon + e-mail (Fax nach Wortlaut, praktisch obsolet)", "număr de înmatriculare (nur wenn eingetragen)", "cod de înregistrare fiscală (CUI/CIF, wenn vergeben)", "Genehmigungsbehörde (nur bei Genehmigungspflicht)"],
+    "appliesToApp": true,
+    "appliesConfidence": "mittel",
+    "appliesReason": "Art. 2 pkt 1 Legea 365/2002 erfasst jede elektronisch erbrachte Dienstleistung, die auf individuelle Anforderung, ohne gleichzeitige Anwesenheit und „în considerarea unui folos patrimonial“ erbracht wird. Eine App ist eine solche Dienstleistung. Für werbefinanzierte Gratis-Apps ist der Wortlaut enger als die Richtlinie, weil er auf einen „folos patrimonial … procurat ofertantului în mod obișnuit de către destinatar“ abstellt (Vorteil „vom Empfänger“). Erwägungsgrund 18 der Richtlinie 2000/31/EG und die unionsrechtskonforme Auslegung erfassen aber auch unentgeltliche Dienste, die eine wirtschaftliche Tätigkeit darstellen und sich über Werbung finanzieren. AdMob-Erlöse begründen diese wirtschaftliche Tätigkeit. Eine höchstrichterliche rumänische Klärung speziell für werbefinanzierte Gratis-Apps ist nicht ersichtlich – deshalb „mittel“.",
+    "appliesToPrivateIndividuals": "Ja. Art. 2 pkt 3 definiert „furnizor de servicii“ als „orice persoană fizică sau juridică“ – jede natürliche oder juristische Person, die einen Informationsgesellschaftsdienst einem bestimmten oder unbestimmten Personenkreis zur Verfügung stellt. Eine Rechtsform oder gewerbliche Registrierung wird nicht verlangt. Eine Privatperson ohne Einnahmen und ohne wirtschaftliche Tätigkeit fällt allerdings nicht unter die Definition des Dienstes.",
+    "addressType": "„Domiciliul“ (natürliche Person) bzw. „sediul“ (juristische Person): vollständige Postanschrift, kein Postfach. Art. 5 alin. (2) verlangt die Anzeige „într-o formă clară, vizibil și permanent, în interiorul paginii de web prin intermediul căreia este oferit serviciul“ – bei einer App eine dauerhaft erreichbare Informationsseite in der App oder eine unmittelbar verlinkte Seite.",
+    "phoneRequired": true,
+    "phoneNote": "Art. 5 alin. (1) lit. c) nennt „numerele de telefon, fax, adresa de poștă electronică“ ohne Einschränkung. Rumänien ist damit strenger als NL und PL. In der Praxis prüfen die Behörden eine erreichbare Telefonnummer und E-Mail; das Fax wird nicht mehr verlangt. Wer keine Telefonnummer nennen will, sollte wenigstens eine erreichbare Nummer (z. B. Mobil) angeben – das Weglassen ist ein formaler Verstoß.",
+    "emailRequired": true,
+    "emailNote": "Ausdrücklich in lit. c) genannt; zusätzlich seit OUG 58/2022 auch verbraucherrechtlich als Pflichtkanal abgesichert.",
+    "vatRequired": "conditional",
+    "vatNote": "„codul de înregistrare fiscală“ (lit. e) ist ohne „dacă este cazul“ formuliert. Eine natürliche Person ohne steuerliche Registrierung hat keinen Code; sobald CUI/CIF existiert, ist die Angabe Pflicht. Ein deutscher Anbieter hat keinen rumänischen CUI – die deutsche Steueridentifikation ist kein rumänischer Code und sollte als „Steueridentifikation (DE)“ kenntlich gemacht werden, wenn sie genannt wird.",
+    "registryNumberRequired": "conditional",
+    "languageRequirement": {
+      "required": "conditional",
+      "legalBasis": "Art. 6 alin. (7) OUG nr. 34/2014 (Verbraucherrechte); Art. 28 lit. j) OUG 34/2014 i.V.m. OUG nr. 58/2022; Legea 365/2002 enthält keine Sprachvorschrift",
+      "detail": "Legea 365/2002 verlangt nur „acces facil, direct, permanent și gratuit“, aber keine bestimmte Sprache. Eine rumänische Fassung ist gesetzlich vorgeschrieben für die vorvertraglichen und vertraglichen Informationen bei Fernabsatzverträgen: Art. 6 alin. (7) OUG 34/2014 – „Informațiile contractuale se prezintă în limba română într-o formă accesibilă, astfel încât acestea să fie înțelese cu ușurință de consumator, fără a exclude prezentarea acestora și în alte limbi.“ Für eine rein kostenlose App ohne Vertragsschluss greift OUG 34/2014 nicht unmittelbar; die Impressum-Angaben nach Art. 5 Legea 365/2002 sind nicht ausdrücklich sprachgebunden. Da die App aber auf rumänische Nutzer zielt und die Behördenpraxis eine verständliche Darstellung verlangt, ist die rumänische Fassung der Pflichtangaben und der Rechtsseiten dringend zu empfehlen – bei In-App-Käufen oder Abos ist sie zwingend.",
+      "penalty": "2.000–10.000 lei (Art. 28 lit. j) OUG 34/2014, eingefügt durch OUG 58/2022) bei Verstoß gegen die Rumänisch-Pflicht"
+    },
+    "penalties": {
+      "type": "contravenție (Verwaltungsübertretung)",
+      "legalBasis": "Art. 22 lit. b) Legea 365/2002 (Nichtbereitstellung, Unvollständigkeit oder Unrichtigkeit der Informationen nach Art. 5 lit. a)–i))",
+      "min": "1.000 lei",
+      "max": "100.000 lei (angehoben durch Legea nr. 50/2024 von zuvor 50.000 lei, in Kraft seit 18.04.2024)",
+      "authority": "Autoritatea pentru Digitalizarea României (ADR) bzw. die für den Sektor zuständige Behörde – Art. 23 alin. (2), geändert durch Legea nr. 50/2024. Die ANPC ist nicht mehr die primäre Stelle für Art. 22 lit. b), bleibt aber für verbraucherrechtliche Verstöße (OUG 34/2014, OG 21/1992) zuständig. Viele (auch aktuelle) Sekundärquellen nennen noch die ANPC – das ist nach der Reform 2024 überholt.",
+      "civilConsequence": "Art. 21 Legea 365/2002: Der Vertrag über Informationsgesellschaftsdienste ist auf Verlangen des Empfängers anfechtbar (nulitate relativă), wenn die Informationen nach Art. 5 lit. a)–i) nicht, nicht vollständig oder unrichtig bereitgestellt wurden.",
+      "evidence": "Art. 30 Legea 365/2002: In Streitigkeiten über Informationsgesellschaftsdienste trägt der Anbieter die Beweislast für die Erfüllung der Pflichten nach Art. 5, 6, 8 und 9, wenn der Empfänger Verbraucher ist.",
+      "practice": "Die ADR handelt auf Beschwerde oder von Amts wegen; die Geldbuße wird per Protokoll (proces-verbal de constatare) festgesetzt. Für kleine Anbieter sind die Untergrenzen (1.000 lei) realistisch, die Obergrenze betrifft schwere/repetitive Fälle."
+    },
+    "enforcementAuthority": "Autoritatea pentru Digitalizarea României (ADR); für Verbraucherrecht zusätzlich ANPC",
+    "territorialScope": "Legea 365/2002 gilt für Informationsgesellschaftsdienste, die in Rumänien erbracht werden. Für einen in Deutschland niedergelassenen Anbieter greift das Herkunftslandprinzip nach Art. 3 Abs. 1 und 2 Richtlinie 2000/31/EG; die rumänische Sprach- und Verbraucherschutzregel kann für den rumänischen Markt faktisch durchgreifen (Art. 6 Rom-I-VO).",
+    "notes": [
+      "Art. 5 alin. (2) beschreibt die Erfüllung ausdrücklich als Anzeige „în interiorul paginii de web prin intermediul căreia este oferit serviciul“ – für eine App ist eine dauerhaft erreichbare In-App-Seite (z. B. Einstellungen → Informații legale) oder eine direkt verlinkte Webseite der richtige Ort. Ein einmaliger Hinweis im Onboarding genügt nicht.",
+      "Art. 5 alin. (3) (seit Legea 50/2024): Die Informationen müssen aktuell gehalten werden und so gestaltet sein, dass Behörden sie für offizielle Mitteilungen nutzen können (Zustellfunktion).",
+      "Art. 21 und Art. 30 machen das Impressum nicht nur zu einer Ordnungswidrigkeit, sondern zu einem zivilrechtlichen Risiko: fehlende Angaben können zur Anfechtbarkeit von Verträgen führen, und der Anbieter muss im Streit die Einhaltung beweisen.",
+      "Art. 8 Legea 365/2002 verlangt zusätzlich vorvertragliche Informationen (technische Schritte, Speicherung des Vertrags, Korrekturmöglichkeit, Vertragssprache, Verhaltenskodizes) – relevant, sobald die App Verträge schließt (Abos/IAP).",
+      "Verbraucherrechtliche Zusatzpflicht: OUG 34/2014 (Fernabsatz) und OG 21/1992; seit 2026 außerdem die Anzeige des ANPC-Links auf der Startseite für Sites, die Bestellungen entgegennehmen oder Produkt-/Dienstleistungswerbung veröffentlichen (Ordinul ANPC nr. 505/2026). Für eine reine App ohne Shop ist das nicht einschlägig, für eine begleitende Website mit Werbung kann es relevant werden.",
+      "DSA: Apple veröffentlicht für „Trader“ Name, Anschrift, Telefon und E-Mail auf der EU-Produktseite (Art. 30/31 DSA). Das ersetzt die Pflichtangaben nach Art. 5 Legea 365/2002 nicht."
+    ],
+    "sources": [
+      {
+        "title": "Legea nr. 365/2002 privind comerțul electronic – konsolidierter Text (Portal Legislativ)",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/77218",
+        "type": "Primärquelle (amtlicher Gesetzestext)",
+        "supports": "Art. 5 (Pflichtangaben), Art. 21 (Nichtigkeit), Art. 22 (Contravenție), Art. 23 (Zuständigkeit), Art. 30 (Beweislast)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Legea nr. 365/2002 – Text bei der ANPC (PDF)",
+        "url": "https://anpc.ro/download/339/comert-electronic/60438/legea-nr-365-2002-privind-comertul-electronic.pdf",
+        "type": "Primärquelle (Behördenveröffentlichung)",
+        "supports": "Wortlaut Art. 5 und Art. 22",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "ADR – Legea nr. 365/2002 (Art. 5)",
+        "url": "https://adr.gov.ro/en/comert-electronic",
+        "type": "Behördenveröffentlichung",
+        "supports": "Aktueller Wortlaut des Art. 5 alin. (1)–(3)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Legea nr. 50/2024 – Änderungsgesetz (Art. 22, 23)",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/280106",
+        "type": "Primärquelle",
+        "supports": "Anhebung des Bußgeldrahmens auf 1.000–100.000 lei; Zuständigkeit der ADR",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "OUG nr. 34/2014 privind drepturile consumatorilor – konsolidierter Text",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/169141",
+        "type": "Primärquelle",
+        "supports": "Art. 6 alin. (7): Rumänisch-Pflicht für vertragliche Informationen; Art. 28 Sanktionen",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "OUG nr. 58/2022 – Änderung von OUG 34/2014 (Art. 28 lit. j)",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/254946",
+        "type": "Primärquelle",
+        "supports": "Bußgeld 2.000–10.000 lei für Verstoß gegen die Rumänisch-Pflicht",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Ordin ANPC nr. 225/2023 privind informarea consumatorilor în mediul online",
+        "url": "https://trusted.ro/ordin-anpc-225-2023",
+        "type": "Primärquelle (Verordnungstext)",
+        "supports": "Zusätzliche Identifikationspflichten für Online-Anbieter (keine Sprachvorschrift)",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "lawpedia.legal – Informații obligatorii pe site-ul firmei",
+        "url": "https://lawpedia.legal/ro/02-termeni-si-conditii/12-vanzare-online/obligatii-informare-site-firma",
+        "type": "Sekundärquelle (Fachkanzlei)",
+        "supports": "Einordnung von Art. 5/21/22 Legea 365/2002; Herkunftslandprinzip und Rom-I-Verweis",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "basetech.ro – Ce trebuie să conțină un site legal în România în 2026",
+        "url": "https://basetech.ro/blog/site-legal-romania-checklist-2026",
+        "type": "Sekundärquelle (technisch-juristischer Leitfaden)",
+        "supports": "Praxis der Pflichtangaben, Art. 21/30, Bußgeldrahmen",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Apple – Manage European Union Digital Services Act trader requirements",
+        "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements",
+        "type": "Plattformdokumentation",
+        "supports": "DSA Art. 30/31: öffentliche Anzeige der Trader-Kontaktdaten",
+        "accessed": "2026-12-02"
+      }
+    ]
+  },
+  "comparison": {
+    "strictest": "RO",
+    "matrix": {
+      "appliesToAdFinancedFreeApp": {
+        "nl": "ja (Gesetzesgeschichte: unentgeltliche Dienste mit wirtschaftlicher Tätigkeit ausdrücklich erfasst)",
+        "pl": "ja (działalność zarobkowa, chociażby ubocznie)",
+        "ro": "ja, aber Wortlaut enger („folos patrimonial … de către destinatar“); unionsrechtskonforme Auslegung erforderlich"
+      },
+      "appliesToPrivateIndividual": {
+        "nl": "ja, bei wirtschaftlicher Tätigkeit",
+        "pl": "ja, bei Erwerbstätigkeit (auch nebenbei, ohne Registrierung)",
+        "ro": "ja, jede natürliche Person als „furnizor de servicii“"
+      },
+      "email": {"nl": true, "pl": true, "ro": true},
+      "phone": {"nl": false, "pl": false, "ro": true},
+      "postalAddress": {"nl": true, "pl": true, "ro": true},
+      "registryNumber": {"nl": "nur wenn im Handelsregister (KvK)", "pl": "nur NIP als przedsiębiorca", "ro": "nur wenn im Handelsregister; CUI/CIF wenn vergeben"},
+      "vatNumber": {"nl": "nur wenn btw-pflichtig", "pl": "NIP nur als przedsiębiorca", "ro": "CUI/CIF, wenn vergeben"},
+      "localLanguage": {"nl": "nein (keine gesetzliche Pflicht)", "pl": "ja (Art. 7/7a u.j.p.)", "ro": "ja für Vertragsinformationen (Art. 6 Abs. 7 OUG 34/2014); für Art. 5 nicht ausdrücklich"},
+      "maxFine": {"nl": "€ 900.000 oder 1 % Umsatz", "pl": "5.000 PLN", "ro": "100.000 lei"}
+    },
+    "summary": [
+      "Alle drei Staaten verlangen Name, vollständige Postanschrift und E-Mail. Keiner verlangt eine reine „Impressum“-Überschrift; die Angaben müssen aber dauerhaft und direkt erreichbar sein.",
+      "Rumänien ist der strengste Markt: Telefonnummer ausdrücklich Pflicht, CUI/CIF ohne „dacă este cazul“, relative Nichtigkeit des Vertrags bei fehlenden Angaben und Beweislastumkehr.",
+      "Polen ist im Wortlaut am schlanksten (nur E-Mail + Name/Anschrift), hat aber die klarste gesetzliche Polnisch-Pflicht (Art. 7/7a u.j.p.) und eine zusätzliche Regulamin-Pflicht nach Art. 8 uśude.",
+      "Die Niederlande haben die geringsten Formalanforderungen, aber das höchste Bußgeldrisiko (ACM, bis € 900.000/1 %) und ebenfalls eine Pflicht zur direkten, dauerhaften Erreichbarkeit.",
+      "Der Sitz in Deutschland verschiebt die primäre Rechtsanwendung auf § 5 DDG (Herkunftslandprinzip, Art. 3 E-Commerce-Richtlinie). Die lokalen Fassungen sind trotzdem sinnvoll, weil Sprach- und Verbraucherschutzvorschriften faktisch durchgreifen und App-Store-/DSA-Anforderungen hinzukommen."
+    ]
+  },
+  "appRecommendation": {
+    "structure": "Ein einheitlicher Rechtsbereich in der App (Einstellungen → „Rechtliches / Informații legale / Informacje prawne“), erreichbar mit maximal einem Tap, mit vier lokalisierten Fassungen (DE, EN, NL, PL, RO).",
+    "minimumContent": [
+      "Vollständiger Name der natürlichen Person (kein Pseudonym, kein bloßer App-Name)",
+      "Vollständige Postanschrift (Straße, Hausnummer, PLZ, Ort, Land)",
+      "Funktionierende E-Mail-Adresse",
+      "Telefonnummer – für RO wegen Art. 5 Abs. 1 lit. c) Legea 365/2002 erforderlich, für NL/PL empfohlen",
+      "USt-IdNr., falls vorhanden (NL: btw-id; PL/RO: als deutsche Steueridentifikation kenntlich machen)",
+      "Keine erfundenen Register- oder Steuernummern; fehlende Angaben werden weggelassen, nicht durch Platzhalter ersetzt"
+    ],
+    "languageAdvice": "NL-Fassung empfohlen (kein gesetzliches Erfordernis, aber Transparenz/Irreführungsrisiko); PL-Fassung praktisch zwingend (Art. 7/7a u.j.p.); RO-Fassung praktisch zwingend (Art. 6 Abs. 7 OUG 34/2014 bei Verträgen, Behördenpraxis).",
+    "openPoints": [
+      "Klären, ob der Anbieter als Unternehmer/KvK-pflichtig bzw. als „przedsiębiorca“/PFA einzustufen ist – davon hängen KvK-/NIP-/CUI-Angaben ab.",
+      "Bei In-App-Käufen oder Abos zusätzlich Preisangaben inkl. Steuern und die vorvertraglichen Informationen nach Art. 6 OUG 34/2014 / Art. 8 uśude / Art. 3:15c BW aufnehmen.",
+      "App-Store-Produktseite (DSA Art. 30/31) und In-App-Impressum konsistent halten – abweichende Anschriften werden als Indiz für ein unrichtiges Impressum gewertet."
+    ]
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "fi": {
+    "country": "Finnland",
+    "language": "fi",
+    "lastVerified": "2026-12-02",
+    "law": "Laki tietoyhteiskunnan palvelujen tarjoamisesta (Gesetz über die Bereitstellung von Diensten der Informationsgesellschaft, 458/2002)",
+    "provision": "7 § (yleinen tiedonantovelvollisuus / allgemeine Informationspflicht); 8 § (Informationen vor der Bestellung); Sanktionen: 26–27 §",
+    "lawStatus": "In Kraft. Zuletzt geändert u. a. durch 905/2011, 677/2012 und 1207/2020.",
+    "correctionOfPremise": "Die im Auftrag genannte Fundstelle ist falsch. In der Laki sähköisen viestinnän palveluista (917/2014) ist 5 § die 'Ilmoitusluettelo' (Melderegister) und 6 § 'Verkkotoimilupaa edellyttävä toiminta' (netzbezogene Lizenzpflicht) – beides enthält keine Impressumspflicht. In 458/2002 regeln 5 § ('Palvelun tarjoamisen vapaus', Dienstleistungsfreiheit) und 6 § ('Suomen lain noudattaminen', Anwendung finnischen Rechts) ebenfalls keine Pflichtangaben. Die Pflichtangaben stehen in 7 § und 8 §.",
+    "requiredFields": [
+      {
+        "field": "Name des Diensteanbieters",
+        "term": "palvelun tarjoajan nimi",
+        "mandatory": true,
+        "note": "Bei einer natürlichen Person: Vor- und Nachname."
+      },
+      {
+        "field": "Geografische Anschrift im Niederlassungsstaat",
+        "term": "maantieteellinen osoite sijoittautumisvaltiossa",
+        "mandatory": true,
+        "note": "Straßenanschrift; Postfach genügt nicht."
+      },
+      {
+        "field": "E-Mail-Adresse",
+        "term": "sähköpostiosoite",
+        "mandatory": true,
+        "note": ""
+      },
+      {
+        "field": "Weitere Kontaktangaben für schnellen, direkten und effektiven Kontakt",
+        "term": "muut yhteystiedot, joiden avulla palvelun tarjoajaan voidaan saada yhteys nopeasti, suoraan ja tehokkaasti",
+        "mandatory": true,
+        "note": "Nur soweit für schnellen/direkten Kontakt erforderlich; bei funktionierender E-Mail regelmäßig erfüllt."
+      },
+      {
+        "field": "Handelsregister und Unternehmens-/Organisationskennung",
+        "term": "kaupparekisteri … sekä yritys- ja yhteisötunnus",
+        "mandatory": false,
+        "note": "Nur wenn der Anbieter eingetragen ist ('mahdollisesti'); Eintragung ist für Einzelunternehmer freiwillig."
+      },
+      {
+        "field": "Kontakt der zuständigen Aufsichtsbehörde",
+        "term": "asianomaisen valvontaviranomaisen yhteystiedot",
+        "mandatory": false,
+        "note": "Nur wenn die Tätigkeit eine Lizenz oder Registrierung erfordert."
+      },
+      {
+        "field": "Mehrwertsteuer-Identifikationsnummer",
+        "term": "arvonlisäverotunniste",
+        "mandatory": false,
+        "note": "Nur bei mehrwertsteuerpflichtiger Tätigkeit."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "2 § Nr. 4 verlangt einen Dienst, der 'tavallisesti vastiketta vastaan' (üblicherweise gegen Entgelt) erbracht wird. Erwägungsgrund 18 der RL 2000/31/EG stellt klar, dass auch Dienste erfasst sind, die nicht von den Empfängern vergütet werden, insbesondere durch Werbung finanzierte Angebote. AdMob-Erlöse begründen eine wirtschaftliche Tätigkeit; die App ist damit ein Dienst der Informationsgesellschaft. 3 § Nr. 1 definiert 'palvelun tarjoaja' ausdrücklich als natürliche oder juristische Person – eine Ausnahme für Kleinstanbieter, Hobby-Entwickler oder natürliche Personen besteht nicht.",
+    "privatePersonExemption": "Keine Ausnahme für Privatpersonen. 3 § Nr. 1 definiert 'palvelun tarjoaja' ausdrücklich als natürliche oder juristische Person. Allerdings ist eine rein private, nicht monetarisierte App kein Dienst 'tavallisesti vastiketta vastaan' und fällt schon nicht in den Anwendungsbereich; mit AdMob-Erlösen entfällt diese Argumentation.",
+    "appliesToGermanEstablishedProvider": false,
+    "countryOfOriginPrinciple": "5 § setzt Art. 3 der RL 2000/31/EG um: Einem in einem anderen EWR-Staat niedergelassenen Anbieter dürfen keine Anforderungen des 'yhteensovitettu ala' (koordinierter Bereich) auferlegt werden, zu dem die Informationspflichten des 7 § gehören. Für einen in Deutschland niedergelassenen Entwickler gilt daher deutsches Recht (§ 5 DDG), nicht 7 §. Die reine Veröffentlichung im App Store begründet keine Niederlassung in Finnland.",
+    "addressType": "Geografische Anschrift ('maantieteellinen osoite') im Niederlassungsstaat. Postfach genügt nicht; die Wohnanschrift einer natürlichen Person ist zulässig. Die Angaben müssen im Dienst selbst (App) dauerhaft verfügbar sein, nicht nur auf einer Website.",
+    "phoneRequired": false,
+    "phoneNote": "Das Gesetz verlangt kein Telefon. 7 § Nr. 1 nennt Name, Anschrift, E-Mail und 'weitere Kontaktangaben'; eine funktionierende E-Mail-Adresse erfüllt das regelmäßig.",
+    "emailRequired": true,
+    "vatRequired": "conditional",
+    "vatNote": "ALV-Tunnus nur bei mehrwertsteuerpflichtiger Tätigkeit. Kleinunternehmer mit Umsatz von höchstens 20.000 € im laufenden und im vorangegangenen Kalenderjahr sind nach AVL 3 § (seit 01.01.2025) nicht mehrwertsteuerpflichtig und müssen keinen ALV-Tunnus angeben.",
+    "orgNumberRequired": "conditional",
+    "orgNumberNote": "Y-tunnus nur bei Eintragung im Kaupparekisteri.",
+    "languageRequirement": "Keine ausdrückliche Sprachnorm in 458/2002. Das Kielilaki (423/2003) verpflichtet nur Behörden, nicht private Anbieter. Der Kuluttaja-asiamies geht in ständiger Praxis davon aus, dass bei finnischsprachiger Werbung auch die Kundeninformation auf Finnisch erhältlich sein muss; bei rein englischsprachigem Auftritt ist Englisch zulässig. Empfehlung: Finnisch, mindestens Englisch.",
+    "penalties": {
+      "summary": "Kein Bußgeld im engeren Sinne; Durchsetzung durch Verwaltungszwang und Verbraucherschutzrecht.",
+      "authority": "Liikenne- ja viestintävirasto Traficom (früher Viestintävirasto) sowie Kuluttaja-asiamies.",
+      "mechanism": "27 §: Traficom kann den Anbieter mit Frist zur Erfüllung auffordern und als Druckmittel ein uhkasakko (Zwangsgeld) nach dem Uhkasakkolaki (1113/1990) androhen. 26 §: Die Einhaltung der §§ 7–10 wird zusätzlich durch den Kuluttaja-asiamies nach den Regeln des Kuluttajansuojalaki überwacht. Verstößt die fehlende Angabe zugleich gegen KSL 2 luku 7 § (Vorenthalten wesentlicher Informationen), kann das Marktgericht auf Antrag des Kuluttaja-asiamies ein seuraamusmaksu verhängen.",
+      "maxFine": "Kein gesetzlicher Höchstbetrag für das uhkasakko. Seuraamusmaksu: höchstens 4 % des Jahresumsatzes, für eine natürliche Person höchstens 40.000 € (Laki kuluttajansuojaviranomaisten eräistä toimivaltuuksista 18 §).",
+      "criminal": "Keine Strafnorm in 458/2002."
+    },
+    "notes": [
+      "Die Angaben müssen 'helposti, välittömästi ja jatkuvasti' (leicht, unmittelbar und fortlaufend) für Nutzer und Behörden verfügbar sein – also in der App verlinkt, nicht nur auf einer separaten Website.",
+      "Zusätzlich gilt die Laki palvelujen tarjoamisesta (1166/2009), 2. Kapitel 7 §: Für Dienstleistungen allgemein sind u. a. Name, Rechtsform, Anschrift, Y-tunnus, ALV-Tunnus und eine etwaige Haftpflichtversicherung anzugeben. Auch hier greift für einen deutschen Anbieter die Dienstleistungsfreiheit.",
+      "Ein 'Impressum' nach deutschem Muster ist in Finnland nicht üblich; die Angaben stehen typischerweise unter 'Yhteystiedot' oder 'Tietoa palvelusta'.",
+      "Norwegen ist EWR-, nicht EU-Mitglied; für Finnland ist das ohne Belang, für die Parallelprüfung NO aber zu beachten."
+    ],
+    "bottomLine": "Würde die App von Finnland aus betrieben, wären Name, geografische Anschrift und E-Mail in der App Pflicht. Für den in Deutschland niedergelassenen Anbieter gilt 7 § wegen der Herkunftslandregel (5 §) nicht; die Angaben sind trotzdem ratsam.",
+    "sources": [
+      {
+        "title": "Finlex – Laki tietoyhteiskunnan palvelujen tarjoamisesta (458/2002), 7 §",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2002/458"
+      },
+      {
+        "title": "Finlex – Laki sähköisen viestinnän palveluista (917/2014), §§ 5–6 (Gegenprüfung)",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/917"
+      },
+      {
+        "title": "Finlex – Laki palvelujen tarjoamisesta (1166/2009), 2 luku 7 §",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/1166"
+      },
+      {
+        "title": "Finlex – Laki kuluttajansuojaviranomaisten eräistä toimivaltuuksista (566/2020), seuraamusmaksu",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2020/566"
+      },
+      {
+        "title": "KKV – Kuluttaja-asiamiehen valvontakeinot ja seuraamukset",
+        "url": "https://kkv.fi/kuluttaja-asiat/kuluttaja-asiamies/kuluttaja-asiamiehen-valvontakeinot-ja-seuraamukset"
+      },
+      {
+        "title": "Vero.fi – ALV-Rekisteröinti, 20.000-€-Grenze seit 2025",
+        "url": "https://vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/arvonlisaverotus/rekisterointi"
+      },
+      {
+        "title": "Richtlinie 2000/31/EG (E-Commerce-Richtlinie), Erwägungsgrund 18 und Art. 3/5",
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32000L0031"
+      }
+    ]
+  },
+  "sv": {
+    "country": "Schweden",
+    "language": "sv",
+    "lastVerified": "2026-12-02",
+    "law": "Lag (2002:562) om elektronisk handel och andra informationssamhällets tjänster (E-Handelsgesetz)",
+    "provision": "8 § (allmän informationsskyldighet); 2 § (Definition); 3 § und 5 § (Herkunftsland); 15 § (Sanktion)",
+    "lawStatus": "In Kraft, zuletzt geändert durch SFS 2025:989.",
+    "correctionOfPremise": "Die Fundstelle '§ 8 Informationsskyldighet' ist korrekt.",
+    "requiredFields": [
+      {
+        "field": "Name des Diensteanbieters",
+        "term": "namn",
+        "mandatory": true,
+        "note": ""
+      },
+      {
+        "field": "Anschrift im Niederlassungsstaat",
+        "term": "adress i etableringsstaten",
+        "mandatory": true,
+        "note": ""
+      },
+      {
+        "field": "E-Mail-Adresse",
+        "term": "e-postadress",
+        "mandatory": true,
+        "note": ""
+      },
+      {
+        "field": "Organisationsnummer",
+        "term": "organisationsnummer",
+        "mandatory": false,
+        "note": "'i förekommande fall' – eine enskild firma hat eine Organisationsnummer."
+      },
+      {
+        "field": "Mehrwertsteuer-Registrierungsnummer",
+        "term": "registreringsnummer för mervärdesskatt",
+        "mandatory": false,
+        "note": "'i förekommande fall'."
+      },
+      {
+        "field": "Zuständige Genehmigungsbehörde",
+        "term": "behörig tillståndsmyndighet",
+        "mandatory": false,
+        "note": "'i förekommande fall', wenn eine Genehmigung erforderlich ist."
+      },
+      {
+        "field": "Bei reglementiertem Beruf zusätzlich: Berufstitel, Staat, Berufsorganisation, Berufsregeln",
+        "term": "yrkestitel … yrkesorganisation … bestämmelser",
+        "mandatory": false,
+        "note": "Für einen App-Entwickler nicht einschlägig."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Konsumentverket stellt ausdrücklich klar: 'Även marknadsföring på nätet och tjänster som finansieras av reklamintäkter omfattas av lagen.' Die Definition in 2 § ('normalt utförs mot ersättning') verlangt keine Zahlung der Nutzer. AdMob-Werbung erfüllt das Merkmal der üblicherweise entgeltlichen Leistung. Eine Ausnahme für Kleinstanbieter besteht nicht.",
+    "privatePersonExemption": "Keine Ausnahme für Privatpersonen im Gesetz, aber eine Bereichsgrenze: Nach Konsumentverket gilt das Gesetz nicht für Geschäfte zwischen Privatpersonen; wer nicht berufs- oder geschäftsmäßig handelt, ist nicht erfasst. AdMob-Erlöse begründen Geschäftsmäßigkeit, eine reine Hobby-App ohne Monetarisierung bleibt außerhalb.",
+    "appliesToGermanEstablishedProvider": false,
+    "countryOfOriginPrinciple": "3 § setzt Art. 3 der RL 2000/31/EG um: Anbieter mit Niederlassung in einem anderen EWR-Staat dürfen ohne Hindernis schwedischer Regeln des koordinierten Bereichs Dienste nach Schweden erbringen. 5 § erklärt schwedisches Recht nur für Anbieter mit Niederlassung in Schweden für anwendbar. Die Informationspflicht des 8 § gehört zum koordinierten Bereich.",
+    "addressType": "Anschrift im Niederlassungsstaat ('adress i etableringsstaten'). Eine Zustell-/Postanschrift genügt; die Wohnanschrift einer Einzelperson ist zulässig. Das Gesetz verlangt keine Besuchsadresse.",
+    "phoneRequired": false,
+    "phoneNote": "8 § nennt nur Name, Anschrift und E-Mail; ein Telefonnummer ist nicht vorgeschrieben.",
+    "emailRequired": true,
+    "vatRequired": "conditional",
+    "vatNote": "Momsregistreringsnummer nur 'i förekommande fall'. Unternehmen mit jährlichem Umsatz von höchstens 120.000 SEK (seit 01.01.2025) können von der Momsbefreiung Gebrauch machen und haben dann keine Momsregistrierung.",
+    "orgNumberRequired": "conditional",
+    "orgNumberNote": "Organisationsnummer 'i förekommande fall'; eine enskild firma hat eine Organisationsnummer.",
+    "languageRequirement": "Keine ausdrückliche Sprachnorm. Das Språklag (2009:600) gilt nur für die öffentliche Verwaltung, nicht für private Anbieter. Die Information muss klar und leicht zugänglich sein. Bei schwedischsprachiger Bewerbung ist Schwedisch dringend zu empfehlen; reines Englisch ist zulässig, wenn die gesamte Kommunikation englisch ist.",
+    "penalties": {
+      "summary": "Kein Bußgeld; marktrechtliche Durchsetzung über das Marknadsföringslagen.",
+      "authority": "Konsumentombudsmannen (KO) und Patent- och marknadsdomstolen (PMD).",
+      "mechanism": "15 § erklärt das Marknadsföringslagen (2008:486) für anwendbar, jedoch mit Ausnahme der §§ 29–36 (marknadsstörningsavgift/marknadsföringsavgift). Konsumentombudsmannen kann ein föreläggande (Anordnung, die Information zu erteilen) mit vite erlassen; in wichtigeren Fällen klagt KO beim Patent- och marknadsdomstolen auf förbud oder åläggande, ebenfalls mit vite.",
+      "maxFine": "Kein gesetzlicher Höchstbetrag; das vite wird nach Ermessen festgesetzt und liegt in der Praxis häufig bei 1.000.000 SEK (NJA 2018 s. 833).",
+      "criminal": "Keine Strafbarkeit für den Verstoß gegen 8 §."
+    },
+    "notes": [
+      "Die Angaben müssen 'på ett enkelt, direkt och stadigvarande sätt' (einfach, direkt und dauerhaft) verfügbar sein – Fußzeile bzw. Info-Screen in der App.",
+      "Für Aktiebolag gilt zusätzlich 28 kap. 5 § aktiebolagslagen (Firma, Sitz und Organisationsnummer auf der Website). Für eine deutsche Einzelperson ohne schwedische AB nicht einschlägig.",
+      "Konsumentverket: Das Gesetz gilt nicht für Geschäfte zwischen Privatpersonen; ein rein privates, nicht monetarisiertes Angebot fällt nicht darunter. Mit AdMob ist die Grenze überschritten.",
+      "Einer der wenigen Staaten mit ausdrücklicher behördlicher Klarstellung, dass reklamfinanzierte Dienste erfasst sind – das ist der belastbarste Beleg der vier Länder."
+    ],
+    "bottomLine": "Würde die App von Schweden aus betrieben, wären Name, Anschrift und E-Mail nach 8 § Pflicht (plus Organisations- und Momsnummer, falls vorhanden). Für den deutschen Anbieter greift 3 § (Herkunftslandprinzip); die Angaben sind trotzdem ratsam.",
+    "sources": [
+      {
+        "title": "Riksdagen – Lag (2002:562) om elektronisk handel, 8 § und 15 §",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2002562-om-elektronisk-handel-och-andra_sfs-2002-562"
+      },
+      {
+        "title": "Konsumentverket – E-handelslagen: auch reklamfinanzierte Dienste erfasst",
+        "url": "https://www.konsumentverket.se/lagar/e-handelslagen-konsument"
+      },
+      {
+        "title": "lagen.nu – SFS 2002:562 (konsolidiert)",
+        "url": "https://lagen.nu/2002:562"
+      },
+      {
+        "title": "Riksdagen – Marknadsföringslag (2008:486)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/marknadsforingslag-2008486_sfs-2008-486"
+      },
+      {
+        "title": "NJA 2018 s. 833 – Vite regelmäßig 1 Mio. SEK",
+        "url": "https://lagen.nu/dom/nja/2018s833"
+      },
+      {
+        "title": "Skatteverket – Momsregistrering, 120.000-SEK-Grenze seit 2025",
+        "url": "https://skatteverket.se/foretag/moms/momsregistrering/ivissafallbehoverduinteregistreradittforetagformoms.4.3152d9ac158968eb8fd1efe.html"
+      },
+      {
+        "title": "Richtlinie 2000/31/EG (E-Commerce-Richtlinie), Erwägungsgrund 18 und Art. 3/5",
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32000L0031"
+      }
+    ]
+  },
+  "nb": {
+    "country": "Norwegen",
+    "language": "nb",
+    "lastVerified": "2026-12-02",
+    "law": "Lov 23. mai 2003 nr. 35 om visse sider av elektronisk handel og andre informasjonssamfunnstjenester (ehandelsloven)",
+    "provision": "§ 8 (tjenesteyterens opplysningsplikt om virksomheten); § 20a (Tilsyn og overtredelsesgebyr); § 5 (Herkunftsland)",
+    "lawStatus": "In Kraft. § 20a eingefügt durch Lov 16.06.2023 nr. 38, in Kraft seit 01.10.2023.",
+    "correctionOfPremise": "Die Fundstelle '§ 8 – Informasjonsplikt' ist korrekt. Norwegen ist EWR-Staat, nicht EU-Mitglied; die Richtlinie 2000/31/EG gilt über das EWR-Abkommen.",
+    "requiredFields": [
+      {
+        "field": "Name des Diensteanbieters",
+        "term": "navn",
+        "mandatory": true,
+        "note": ""
+      },
+      {
+        "field": "Adresse",
+        "term": "adresse",
+        "mandatory": true,
+        "note": "Nach Forbrukertilsynet: geografisk adresse, kein Postfach."
+      },
+      {
+        "field": "E-Mail-Adresse",
+        "term": "elektronisk postadresse",
+        "mandatory": true,
+        "note": ""
+      },
+      {
+        "field": "Weitere Angaben für direkten Kontakt",
+        "term": "øvrige opplysninger som gjør det mulig å komme i direkte forbindelse med tjenesteyteren",
+        "mandatory": true,
+        "note": "Forbrukertilsynet nennt hierfür ausdrücklich Telefonnummer oder Chat."
+      },
+      {
+        "field": "Foretaksregister, Organisationsnummer und Angabe zur MwSt-Pflicht",
+        "term": "det foretaksregister hvor tjenesteyteren er registrert, samt … organisasjonsnummer og om virksomheten er merverdiavgiftspliktig",
+        "mandatory": true,
+        "note": "Es ist anzugeben, OB MwSt-Pflicht besteht – nicht zwingend die MwSt-Nummer."
+      },
+      {
+        "field": "Erforderliche Genehmigungen und Genehmigungsbehörde",
+        "term": "eventuelle godkjenninger … og navn og adresse på den aktuelle godkjenningsmyndigheten",
+        "mandatory": false,
+        "note": "Nur wenn eine Genehmigung erforderlich ist."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "§ 1 Abs. 2 a definiert Informationsgesellschaftsdienste als 'enhver tjeneste som vanligvis ytes mot vederlag'. Erwägungsgrund 18 der RL 2000/31/EG, die über das EWR-Abkommen gilt, erfasst auch Dienste, die nicht von den Empfängern vergütet werden, insbesondere werbefinanzierte Angebote. AdMob-Erlöse begründen eine wirtschaftliche Tätigkeit. Eine Ausnahme für Kleinstanbieter besteht nicht.",
+    "privatePersonExemption": "Keine Ausnahme für Privatpersonen; 'tjenesteyter' ist jede physische oder juristische Person. Eine nicht monetarisierte Privat-App ist aber kein Dienst, der 'vanligvis ytes mot vederlag', und fällt aus dem Anwendungsbereich.",
+    "appliesToGermanEstablishedProvider": false,
+    "countryOfOriginPrinciple": "§ 5 setzt Art. 3 der RL 2000/31/EG um: Ein Anbieter mit Niederlassung in einem anderen EWR-Staat hat das Recht, norwegische Empfänger ohne Hindernis norwegischer Regeln des koordinierten Bereichs zu bedienen. Die Informationspflicht des § 8 gehört zum koordinierten Bereich. Für einen in Deutschland niedergelassenen Entwickler gilt daher deutsches Recht.",
+    "addressType": "Adresse im Sinne einer geografischen Anschrift ('geografisk adresse' nach Forbrukertilsynet). Ein Postfach allein genügt nicht; die Wohnanschrift einer natürlichen Person ist zulässig.",
+    "phoneRequired": true,
+    "phoneNote": "Im Gesetzestext nicht ausdrücklich, aber § 8 verlangt 'øvrige opplysninger som gjør det mulig å komme i direkte forbindelse'. Forbrukertilsynet nennt als Pflichtangaben ausdrücklich 'telefonnummer eller chat'. E-Mail allein erfüllt die Norm daher nicht – Norwegen ist hier strenger als FI/SE/DK.",
+    "emailRequired": true,
+    "vatRequired": "yes-disclosure",
+    "vatNote": "Es muss angegeben werden, ob das Unternehmen mehrwertsteuerpflichtig ist. Die Angabe der MwSt-Nummer ist nicht ausdrücklich vorgeschrieben, die Angabe 'MVA' hinter dem Organisationsnummer ist die übliche Praxis.",
+    "orgNumberRequired": "yes-if-registered",
+    "orgNumberNote": "Organisationsnummer und das Register, in dem der Anbieter eingetragen ist, sind Pflichtangaben.",
+    "languageRequirement": "§ 8 enthält keine Sprachnorm. Angrerettloven § 8 Abs. 3 verlangt Norwegisch, wenn sich die Werbung an norwegische Verbraucher richtet – das gilt aber nur für entgeltliche Fernabsatzverträge, nicht für eine kostenlose App. Forbrukertilsynet verlangt in seinen Leitlinien norwegische Vertragsbedingungen für digitale Dienste, die sich an norwegische Verbraucher richten. Empfehlung: Norwegisch (Bokmål).",
+    "penalties": {
+      "summary": "Seit 01.10.2023 ausdrückliches Aufsichts- und Sanktionsregime mit Verwaltungsgeld.",
+      "authority": "Forbrukertilsynet und Markedsrådet.",
+      "mechanism": "§ 20a: Forbrukertilsynet und Markedsrådet überwachen die §§ 8–12. Bei vorsätzlichen oder fahrlässigen Verstößen, die wesentlich sind oder wiederholt vorkommen, kann ein overtredelsesgebyr (Verwaltungsgeld) verhängt werden. Ergänzend gelten Markedsføringsloven §§ 41–42 mit tvangsmulkt und overtredelsesgebyr. Nach Markedsføringsloven § 8 sind Pflichtangaben stets 'vesentlige opplysninger'; ihr Fehlen ist eine unzulässige Geschäftspraxis.",
+      "maxFine": "Overtredelsesgebyr nach Markedsføringsloven § 42: bis 4 % des Jahresumsatzes oder 25 Mio. NOK, je nachdem welcher Betrag höher ist.",
+      "criminal": "Keine eigene Strafnorm für § 8; § 15 regelt nur die allgemeine Ersatz- und Strafhaftung nach allgemeinem Recht."
+    },
+    "notes": [
+      "§ 8 Abs. 1 verlangt die Informationen 'alltid' (jederzeit) bei Ausübung der Tätigkeit; § 8 Abs. 3 verlangt 'enkelt og direkte tilgjengelig' für Empfänger und Behörden – also in der App verlinkt.",
+      "Forbrukertilsynet zählt zu den Pflichtangaben: Foretaksnavn, Organisationsnummer, geografische Adresse, E-Mail-Adresse und Telefonnummer oder Chat.",
+      "Norwegen ist EWR, nicht EU – die DSGVO gilt seit 20.07.2018 über das EWR-Abkommen, die E-Commerce-Richtlinie ebenfalls.",
+      "Die Pflicht zur Angabe, ob MwSt-Pflicht besteht, ist norwegische Besonderheit; ein deutsches Unternehmen ohne norwegische Registrierung sollte dies klarstellend erwähnen, wenn es die Angaben freiwillig aufnimmt."
+    ],
+    "bottomLine": "Würde die App von Norwegen aus betrieben, wären Name, geografische Adresse, E-Mail und zusätzlich Telefon oder Chat sowie Organisationsnummer/MwSt-Status Pflicht. Für den deutschen Anbieter greift § 5 (Herkunftslandprinzip); freiwillige Angaben sollten dann Telefon oder Chat enthalten, um norwegischem Standard zu entsprechen.",
+    "sources": [
+      {
+        "title": "Lovdata – ehandelsloven (LOV-2003-05-23-35), § 8 und § 20a",
+        "url": "https://lovdata.no/dokument/NL/lov/2003-05-23-35"
+      },
+      {
+        "title": "Lovdata – markedsføringsloven (LOV-2009-01-09-2), §§ 8, 41, 42",
+        "url": "https://lovdata.no/dokument/NL/lov/2009-01-09-2"
+      },
+      {
+        "title": "Forbrukertilsynet – Pflichtangaben beim Onlinehandel (Name, Org.nr., Adresse, E-Mail, Telefon/Chat)",
+        "url": "https://forbrukertilsynet.no/vi-jobber-med/netthandel/hvilke-opplysninger-har-forbrukerne-krav-pa-nar-de-handler-ting-pa-internett"
+      },
+      {
+        "title": "Lovdata – angrerettloven (LOV-2014-06-20-27), § 8 Abs. 3 (norwegische Sprache)",
+        "url": "https://lovdata.no/dokument/NL/lov/2014-06-20-27"
+      },
+      {
+        "title": "Forbrukertilsynet – Konsequenzen bei Rechtsverstößen (tvangsmulkt, overtredelsesgebyr)",
+        "url": "https://forbrukertilsynet.no/vi-jobber-med/bolig/veileder-for-markedsforing-av-bolig/konsekvenser-ved-lovbrudd"
+      },
+      {
+        "title": "Richtlinie 2000/31/EG (E-Commerce-Richtlinie), Erwägungsgrund 18 und Art. 3/5",
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32000L0031"
+      }
+    ]
+  },
+  "da": {
+    "country": "Dänemark",
+    "language": "da",
+    "lastVerified": "2026-12-02",
+    "law": "Lov nr. 227 af 22.04.2002 om tjenester i informationssamfundet, herunder visse aspekter af elektronisk handel (e-handelsloven)",
+    "provision": "§ 7 (generel oplysningspligt); § 8 ist Preisangabepflicht; § 4 (Herkunftsland)",
+    "lawStatus": "In Kraft, geändert durch § 5 i lov nr. 569 af 10.05.2022 und § 18 i lov nr. 1765 af 28.12.2023.",
+    "correctionOfPremise": "Die im Auftrag genannte Fundstelle '§ 8 – Informationspligt' ist falsch. § 8 lautet: 'Når der gives oplysning om pris for en informationssamfundstjeneste, skal prisen angives klart og tydeligt.' Die Impressumspflicht steht in § 7 ('Generel oplysningspligt').",
+    "requiredFields": [
+      {
+        "field": "Name des Diensteanbieters",
+        "term": "tjenesteyderens navn",
+        "mandatory": true,
+        "note": ""
+      },
+      {
+        "field": "Physische Adresse der Niederlassung",
+        "term": "den fysiske adresse, hvor tjenesteyderen er etableret",
+        "mandatory": true,
+        "note": "Ausdrücklich 'fysisk' – kein Postfach."
+      },
+      {
+        "field": "E-Mail-Adresse (und ggf. Postadresse sowie weitere Kontaktangaben)",
+        "term": "e-post-adresse og eventuelt postadresse og andre oplysninger …",
+        "mandatory": true,
+        "note": "Die E-Mail ist zwingend; ein Kontaktformular ersetzt sie nach Forbrugerombudsmanden nicht."
+      },
+      {
+        "field": "CVR-Nummer",
+        "term": "CVR-nummeret",
+        "mandatory": false,
+        "note": "Nur wenn im CVR registriert."
+      },
+      {
+        "field": "Zugehörigkeit zu Genehmigungsordnungen einschließlich Aufsichtsbehörde",
+        "term": "tilhørsforhold til eventuelle godkendelsesordninger, herunder den relevante tilsynsmyndighed",
+        "mandatory": false,
+        "note": "Nur wenn einschlägig."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "§ 2 Nr. 1 definiert Informationsgesellschaftsdienste als 'enhver tjeneste, der har et kommercielt sigte' – ein Entgelt der Nutzer ist nicht erforderlich. Eine werbefinanzierte kostenlose App hat ein kommerzielles Ziel und ist damit erfasst. Dänemark ist hier begrifflich weiter als die anderen drei Länder, weil es nicht auf 'vederlag' abstellt.",
+    "privatePersonExemption": "Keine Ausnahme für Privatpersonen; 'tjenesteyder' ist jede physische oder juristische Person. Maßgeblich ist das kommerzielle Ziel ('kommercielt sigte') – bei Werbeerlösen eindeutig gegeben, bei einer rein privaten App ohne Monetarisierung zu verneinen.",
+    "appliesToGermanEstablishedProvider": false,
+    "countryOfOriginPrinciple": "§ 4 (in der Fassung seit 01.07.2022): Die Möglichkeit eines Anbieters mit Niederlassung in einem anderen EU/EWR-Staat, einen Informationsgesellschaftsdienst zu erbringen, darf nicht aus Gründen des koordinierten Bereichs beschränkt werden, selbst wenn sich der Dienst an Dänemark richtet. Die Informationspflicht des § 7 gehört zum koordinierten Bereich.",
+    "addressType": "Ausdrücklich 'den fysiske adresse, hvor tjenesteyderen er etableret' – eine physische Adresse, kein Postfach. Die Wohnanschrift einer Einzelperson genügt.",
+    "phoneRequired": false,
+    "phoneNote": "§ 7 verlangt kein Telefon. Die E-Mail-Adresse ist zwingend, weitere Kontaktangaben nur 'eventuelt'.",
+    "emailRequired": true,
+    "vatRequired": "conditional-cvr",
+    "vatNote": "CVR-Nummer nur, wenn im CVR registriert. Ein separates MwSt-Feld kennt § 7 nicht; das CVR-Nummer fungiert in Dänemark zugleich als MwSt-Identifikation. Ein deutsches Unternehmen ohne dänische Niederlassung hat keine CVR-Nummer, die Angabe entfällt.",
+    "orgNumberRequired": "conditional",
+    "orgNumberNote": "Siehe CVR-Nummer.",
+    "languageRequirement": "§ 7 enthält keine Sprachnorm. Forbrugerombudsmanden (Sag 15/12327): Wer auf Dänisch wirbt, muss die gesetzlichen Pflichtinformationen auf Dänisch erteilen; bei ausschließlich englischer Bewerbung genügt Englisch. Die Entscheidung betrifft Forbrugeraftaleloven § 8, die Linie ist auf § 7 übertragbar. Empfehlung: Dänisch, wenn dänisch beworben wird.",
+    "penalties": {
+      "summary": "Keine eigene Strafnorm in der e-handelsloven; Durchsetzung über Forbrugerombudsmanden und das Markedsføringsloven.",
+      "authority": "Forbrugerombudsmanden.",
+      "mechanism": "Der Forbrugerombudsmanden führt die Aufsicht über die e-handelsloven und kann påbud (Anordnungen) und forbud (Verbote) erlassen. Zuwiderhandlungen gegen ein påbud oder forbud sind nach Markedsføringsloven § 37 Abs. 1 mit Bøde oder bis zu 4 Monaten Haft strafbar. Fehlende Pflichtangaben können zudem als vildledende udeladelse nach Markedsføringsloven § 6 mit Bøde nach § 37 Abs. 3 geahndet werden.",
+      "maxFine": "Kein fester Höchstbetrag im Regelfall; bei grenzüberschreitenden Fällen sieht § 37 Abs. 9 eine Obergrenze von 4 % des Jahresumsatzes bzw. 2 Mio. EUR vor.",
+      "criminal": "Bøde oder Haft bis zu 4 Monaten, aber nur bei Verstoß gegen ein påbud/forbud (MFL § 37 Abs. 1)."
+    },
+    "notes": [
+      "§ 7 Abs. 3: 'let tilgængelig og vedvarende adgang' – die Angaben müssen dauerhaft und leicht zugänglich sein, also in der App verlinkt.",
+      "Die dänische Definition ('kommercielt sigte') ist die einzige der vier, die nicht auf Entgeltlichkeit abstellt; für eine werbefinanzierte App ist die Einordnung daher besonders eindeutig.",
+      "Forbrugerombudsmanden hat entschieden, dass ein Kontaktformular die Pflicht-E-Mail-Adresse nicht ersetzt (Kommentar zu § 7).",
+      "Norwegen ist EWR-, nicht EU-Mitglied; Dänemark ist EU-Mitglied, § 4 erfasst aber ausdrücklich beide."
+    ],
+    "bottomLine": "Würde die App von Dänemark aus betrieben, wären Name, physische Adresse und E-Mail nach § 7 Pflicht. Für den deutschen Anbieter greift § 4 (Herkunftslandprinzip); die Angaben sind trotzdem ratsam und sollten die E-Mail-Adresse direkt nennen, nicht nur ein Kontaktformular.",
+    "sources": [
+      {
+        "title": "Retsinformation – Lov nr. 227 af 22.04.2002 (e-handelsloven)",
+        "url": "https://www.retsinformation.dk/eli/lta/2002/227"
+      },
+      {
+        "title": "danskelove.dk – E-handelsloven, § 7 und § 8 im Volltext",
+        "url": "https://danskelove.dk/e-handelsloven"
+      },
+      {
+        "title": "Lovguiden – E-handelsloven § 7 mit Kommentar (Kontaktformular ersetzt E-Mail nicht)",
+        "url": "https://www.lovguiden.dk/loven/e-handelsloven/7"
+      },
+      {
+        "title": "Forbrugerombudsmanden – Pflichtinformationen auf Dänisch bei dänischer Bewerbung (Sag 15/12327)",
+        "url": "https://forbrugerombudsmanden.dk/find-sager/sager/forbrugeraftaleloven/ehandel/virksomheder-som-markedsfoerer-sig-paa-dansk-skal-give-lovpligtige-oplysninger-paa-dansk"
+      },
+      {
+        "title": "Lovguiden – Markedsføringsloven § 37 (Straf, Bøde)",
+        "url": "https://lovguiden.dk/loven/markedsføringsloven/37"
+      },
+      {
+        "title": "Richtlinie 2000/31/EG (E-Commerce-Richtlinie), Erwägungsgrund 18 und Art. 3/5",
+        "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32000L0031"
+      }
+    ]
+  }
+}

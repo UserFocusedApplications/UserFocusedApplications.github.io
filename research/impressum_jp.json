@@ -1,0 +1,343 @@
+{
+  "jp": {
+    "law": "特定商取引法（特定商取引に関する法律, Gesetz Nr. 57 von 1976, Fassung mit Wirkung zum 12.08.2026）— Kapitel 通信販売 (Versandhandel): Art. 2 Abs. 2 (Definition), Art. 11 (Werbeangaben), Art. 15-3 (Rückgaberecht), 施行規則 Art. 23 (10 weitere Angaben)",
+    "requiredFields": [],
+    "appliesToApp": false,
+    "appliesReason": "Nein. 通信販売 erfasst nach Art. 2 Abs. 2 特商法 nur den Verkauf von Waren bzw. 特定権利 oder die entgeltliche Erbringung von 役務. Die App ist kostenlos und bietet keine IAP, keine Abos, keine kostenpflichtigen Inhalte und keine Spende mit Gegenleistung; die Nutzer zahlen an den Anbieter nichts. Die AdMob-Erlöse fließen von Google (B2B-Werbevertrag), nicht aus einem Verbrauchergeschäft, und machen den Entwickler gegenüber den Nutzern nicht zum 販売業者. Ohne entgeltlichen Umsatz fehlt es an der Grundlage für die Angaben nach Art. 11. Bestätigt durch 消費者庁, 通信販売広告Q&A Q1 („対象は商品若しくは特定権利の販売又は有償で行う役務の提供“) und durch die Literatur, die werbefinanzierte Gratis-Apps ausdrücklich ausnimmt (弁護士法人 LEON: „広告収益型の無料ゲームであれば、基本的に特定商取引法は気にしなくても問題ありません“).",
+    "addressType": "Für diese App: keine Pflicht. Wird die App später kostenpflichtig (Kaufpreis, IAP, Abo), gilt: 住所 ist die tatsächlich ausgeübte Geschäftsadresse, straßengenau (番地まで). Ein Postfach (私書箱) erfüllt die Pflicht nicht (CAA Q19). Eine Virtual-Office- oder Plattformadresse ist nur unter den drei Bedingungen von CAA Q18 zulässig (reale Erreichbarkeit über diese Stelle, Vereinbarung mit dem Betreiber, Betreiber kennt die echte Anschrift und kann jederzeit kontaktiert werden). Eine japanische Adresse ist NICHT erforderlich: Nach dem 海外からのインターネット通信販売Q&A gilt 特商法 auch für ausländische Anbieter, die an in Japan ansässige Verbraucher verkaufen; anzugeben wäre dann die deutsche Anschrift. Weil das die Privatadresse öffentlich macht, ist die 開示請求-Lösung nach Art. 11 Satz 2 der praktische Ausweg: Im Werbetext steht nur „氏名・住所・電話番号はご請求により遅滞なく開示します“, und die Angaben werden auf Anfrage (auch per E-Mail) vor der Kaufentscheidung geliefert.",
+    "phoneRequired": false,
+    "emailRequired": false,
+    "vatRequired": false,
+    "languageRequirement": "特商法: keine ausdrückliche Sprachvorschrift, aber die Angaben müssen klar, lesbar und für japanische Verbraucher verständlich sein (明確かつ平易) — eine rein englische 特商法-Seite erfüllt das nicht, Japanisch ist de facto zwingend. 外部送信規律: Japanisch ist ausdrücklich vorgeschrieben (総務省: 「日本語で記載」, keine Fachbegriffe, keine Skalierung nötig). Apple: Metadaten und Support-URL werden je Storefront lokalisiert; die Review Guidelines verlangen eine funktionierende Support-URL.",
+    "penalties": "Für diese App: keine Sanktion nach 特商法, weil der Tatbestand nicht eröffnet ist — es gibt keine Buße dafür, eine 特商法表記 NICHT zu veröffentlichen, wenn man nichts verkauft. Würde die App kostenpflichtig und die Angaben nach Art. 11 fehlen: Das Fehlen selbst ist nicht unmittelbar strafbar. Es ergeht eine 指示 (Art. 14 Abs. 1) und, bei erheblicher Gefährdung oder Nichtbefolgung, eine 業務停止命令 bis zu 2 Jahre (Art. 15 Abs. 1) mit Veröffentlichung sowie eine 業務禁止命令 gegen die Organe (Art. 15-2). Strafbar wird der Verstoß erst durch Missachtung dieser Anordnungen (Art. 70 Nr. 3): bis 3 Jahre 拘禁刑 oder 3 Mio. Yen Geldstrafe, für juristische Personen bis 300 Mio. Yen (Art. 74 Abs. 1). Direkt strafbewehrt sind nur einzelne Pflichten, insbesondere die Angaben auf der Endbestätigungsseite (Art. 12-6, Art. 70 Nr. 2) und 誇大広告 (Art. 12). 電気通信事業法 (外部送信規律): 業務改善命令 (Art. 29 Abs. 2 Nr. 4), Verstoß dagegen bis 2 Mio. Yen Geldstrafe (Art. 186 Nr. 3), falsche Berichte bis 300.000 Yen, Namensveröffentlichung (Art. 167-2). 景品表示法: 措置命令, 課徴金 3 % des Umsatzes (bis 3 Jahre), Strafe bis 2 Jahre / 3 Mio. Yen (juristische Personen 300 Mio. Yen), seit 01.10.2024 auch Direktstrafe für 優良誤認/有利誤認. 消費者契約法: keine Geldbuße, aber Nichtigkeit bzw. Anfechtbarkeit von Klauseln und Unterlassungsansprüche 適格消費者団体.",
+    "notes": "- Entscheidend ist nicht „App“ oder „gewinnorientiert“, sondern ob der Nutzer ein Entgelt zahlt. Werbefinanzierung allein löst 特商法 nicht aus; erst Kaufpreis, IAP, Abo, kostenpflichtige Zusatzinhalte oder eine Spende mit Gegenleistung begründen 通信販売.\n- Würde die App kostenpflichtig, wäre der Entwickler trotz Apple-Vertrieb der 役務提供事業者: Apple handelt in Japan nach der gängigen Vertragsgestaltung als Vertreter (民法643条) und wickelt Zahlung und Rückerstattung ab, die Leistung erbringt aber der Entwickler. Deshalb veröffentlichen japanische Indie-Entwickler für bezahlte Apps eine 特商法表記.\n- Wenn 特商法 greift, sind 15 Punkte geschuldet (Art. 11 Nr. 1–5 + 施行規則 Art. 23 Nr. 1–10). 氏名, 住所 und 電話番号 dürfen nach Art. 11 Satz 2 im Werbetext weggelassen werden, wenn dort steht, dass sie auf Verlangen unverzüglich (遅滞なく) in Schriftform oder per E-Mail mitgeteilt werden, und wenn das tatsächlich vor der Kaufentscheidung und ohne Verzögerung funktioniert. Genau so machen es viele japanische Einzelentwickler; die Seite enthält dann nur den Hinweis 「氏名・住所・電話番号はご請求により開示」.\n- Ein Phantasiename, eine Marke oder nur der App-Name genügt nicht: Bei Einzelunternehmern ist der bürgerliche Name (戸籍上の氏名) oder ein eingetragener 商号 anzugeben (CAA Q16). Ein Postfach ist keine 住所 (Q19); ein Virtual Office ist es nur unter den Bedingungen von Q18.\n- Die 電話番号 muss erreichbar sein; eine reine Wegwerf-/Ansage-Nummer oder eine Nummer, an der absichtlich niemand abnimmt, erfüllt die Pflicht nicht. Außerhalb der Geschäftszeiten ist ein Anrufbeantworter zulässig (Q20).\n- 電気通信事業法 Art. 27-12 (外部送信規律, in Kraft seit 16.06.2023) ist die eigentliche Japan-Pflicht für diese App und hat mit einem Impressum nichts zu tun: Zu melden/veröffentlichen sind (1) die übermittelten Nutzerdaten, (2) Name des Empfängers, (3) Zweck — auf Japanisch, an gut sichtbarer Stelle (Startbildschirm oder von dort leicht erreichbar). App-Anbieter sind im 総務省-Material ausdrücklich als Adressaten genannt; die 4. Kategorie umfasst 「各種情報のオンライン提供」 (Nachrichten, Wetter, Karten). Eine Ski-Info-App mit Wetter-/Kartendaten und AdMob fällt darunter. Registrierung/Anmeldung ist als 第三号事業者 nicht nötig; die Pflicht gilt unabhängig von der Unternehmensgröße. Der Inhalt gehört in die Datenschutzerklärung (siehe jp.json, SDK-Tabelle).\n- 景品表示法 verlangt keine Anbieterkennzeichnung, aber wahrheitsgemäße Angaben zu der App als 役務: Die Store-Beschreibung darf keine Funktionen versprechen, die die App nicht hat (優良誤認), und „kostenlos“ muss stimmen (有利誤認). Seit 01.10.2023 gilt die ステマ-Regel: Wer Influencer oder Dritte für Bewertungen/Posts bezahlt oder anweist, ohne die Werbung kenntlich zu machen, begeht eine 不当表示; das trifft den Entwickler als Werbenden, nicht den Poster. Reine, inhaltlich ungesteuerte Bitte um Bewertungen bleibt zulässig.\n- 消費者契約法 begründet keine Kennzeichnungspflicht. Sie greift für die Nutzungsbedingungen (auch bei kostenlosen Apps), sodass überraschende oder einseitig benachteiligende Klauseln unwirksam sein können; Art. 3 Abs. 1 statuiert nur eine Informations-Effort-Pflicht zu Vertragsinhalt, nicht zur Identität des Anbieters.\n- Apple verlangt für Japans App Store keine 特商法-Seite. Pflicht ist nach Guideline 5.1.1(i) eine Datenschutzerklärung (Link in App Store Connect und in der App erreichbar) sowie eine funktionierende Support-URL. Der 販売元-Name im japanischen Store ist bei Einzel-Accounts der bürgerliche Name der Person — insoweit ist der Anbieter ohnehin namentlich sichtbar, aber ohne Anschrift. Eine Anschrift/Telefonnummer verlangt Apple nur im EU-Rahmen (DSA-Händlerangaben), nicht für Japan.\n- Praktische Folge: Eine freiwillige japanische 「運営者情報」-Seite mit Name und Kontakt-E-Mail ist sinnvoll (Nutzererwartung, APPI-Auskunftsweg, Apple-Support), aber sie sollte NICHT wie eine 特商法表記 aussehen. Ein 特商法-Template, das „販売価格: 無料“ und Rückgabebedingungen für ein Produkt auflistet, das es nicht gibt, ist irreführend und kann selbst Angriffsfläche nach 景表法 bieten.\n- Rechtsstand: Der im September 2026 veröffentlichte 中間取りまとめ zur 特商法-Reform (Dark Patterns, Chat-Werbung, Endbestätigungsseite) ist bis Ende November 2026 nicht Gesetz geworden; die geltende Fassung ist die vom 12.08.2026. Für eine kostenlose App ändert auch die geplante Reform nichts an der Entgeltlichkeitsschwelle.",
+    "requiredFieldsIfPaid": [
+      {
+        "field": "販売価格（役務の対価）・送料",
+        "article": "Art. 11 Nr. 1",
+        "note": "Endpreis inkl. Verbrauchsteuer; bei App-Verkauf der Store-Preis"
+      },
+      {
+        "field": "代金の支払時期・方法",
+        "article": "Art. 11 Nr. 2",
+        "note": "Bei iOS: Zahlung über App Store / Apple-Konto"
+      },
+      {
+        "field": "引渡時期（役務の提供時期）",
+        "article": "Art. 11 Nr. 3",
+        "note": "Zeitraum oder Frist, z. B. „sofort nach Kauf“"
+      },
+      {
+        "field": "申込みの期間に関する定め",
+        "article": "Art. 11 Nr. 4",
+        "note": "nur bei befristeten Aktionen"
+      },
+      {
+        "field": "申込みの撤回・解除（返品特約）",
+        "article": "Art. 11 Nr. 5, Art. 15-3",
+        "note": "Ohne Angabe 8-Tage-Rückgabe bei Waren; bei 役務 nur Kündigungs-/Erstattungsbedingungen"
+      },
+      {
+        "field": "氏名（名称）・住所・電話番号",
+        "article": "施行規則 Art. 23 Nr. 1",
+        "note": "Wahrheitsgemäßer bürgerlicher Name; per 開示請求 (Art. 11 Satz 2) im Werbetext weglassbar"
+      },
+      {
+        "field": "代表者または通信販売業務の責任者の氏名",
+        "article": "施行規則 Art. 23 Nr. 2",
+        "note": "nur juristische Personen bei Online-Werbung"
+      },
+      {
+        "field": "国内事務所の所在地・電話番号",
+        "article": "施行規則 Art. 23 Nr. 3",
+        "note": "nur ausländische Anbieter mit Büro in Japan"
+      },
+      {
+        "field": "価格・送料以外の購入者負担金",
+        "article": "施行規則 Art. 23 Nr. 4",
+        "note": "nur wenn vorhanden, mit Betrag"
+      },
+      {
+        "field": "契約不適合責任の特約",
+        "article": "施行規則 Art. 23 Nr. 5",
+        "note": "nur wenn eine Haftungsregelung vereinbart ist"
+      },
+      {
+        "field": "ソフトウェアの動作環境",
+        "article": "施行規則 Art. 23 Nr. 6",
+        "note": "bei Software/App-Verkauf: Geräte, OS-Version"
+      },
+      {
+        "field": "2回以上継続する契約の条件",
+        "article": "施行規則 Art. 23 Nr. 7",
+        "note": "bei Abo/Subscriptions"
+      },
+      {
+        "field": "販売数量の制限等の特別条件",
+        "article": "施行規則 Art. 23 Nr. 8",
+        "note": "nur bei besonderen Verkaufsbedingungen"
+      },
+      {
+        "field": "請求時書面等の費用",
+        "article": "施行規則 Art. 23 Nr. 9",
+        "note": "nur wenn für die 開示-Ausfertigung Geld verlangt wird"
+      },
+      {
+        "field": "電子メールアドレス",
+        "article": "施行規則 Art. 23 Nr. 10",
+        "note": "nur wenn Werbe-E-Mails versendet werden"
+      }
+    ],
+    "relatedLaws": [
+      {
+        "law": "電気通信事業法（Telecommunications Business Act）Art. 27-12 — 外部送信規律",
+        "appliesToApp": true,
+        "appliesReason": "Ja, mit hoher Wahrscheinlichkeit. Die Norm erfasst 電気通信事業者 und 第三号事業者, die eine der vier 対象役務 über Browser oder App anbieten: (1) Nachrichtenvermittlung, (2) SNS/Plattformen, (3) Suchdienste, (4) 「各種情報のオンライン提供」 — im 総務省-Material ausdrücklich mit Nachrichten-, Wetter-, Video- und Kartendiensten beispielhaft belegt (施行規則 Art. 22-2-27 Nr. 4). Eine Ski-Info-App liefert genau solche Inhalte (Pistenkarten, Wetter, Status) und überträgt über AdMob sowie Apple-Dienste Nutzerdaten vom Gerät nach außen. Registrierung oder Anmeldung ist als 第三号事業者 nicht erforderlich; die Pflicht gilt nach 総務省 unabhängig von der Unternehmensgröße. Gegenargument: Eine App, die ausschließlich eigene Inhalte zeigt, könnte wie eine Unternehmens-Website bzw. ein „個人ブログ“ außerhalb des 電気通信事業 liegen; wegen AdMob und der dynamischen Fremddaten ist diese Einordnung hier aber nicht tragfähig.",
+        "obligations": [
+          "Vor der Übermittlung mitteilen oder leicht auffindbar veröffentlichen: (1) welche Nutzerdaten übermittelt werden, (2) Name/Bezeichnung des Empfängers, (3) Verwendungszweck",
+          "Auf Japanisch, ohne Fachbegriffe, klar lesbar, ohne Zoom",
+          "In der App auf dem ersten Bildschirm oder von dort leicht erreichbar (nicht nur im App Store)",
+          "Ausnahmen: für die Diensterbringung zwingend nötige Informationen (OS, Sprache, Sicherheit), First-Party-IDs, sowie bei dokumentiertem Opt-out",
+          "Kein Impressum, keine Anschrift, keine Telefonnummer — nur Datenkategorien, Empfänger, Zweck"
+        ],
+        "penalties": "業務改善命令 (Art. 29 Abs. 2 Nr. 4); Verstoß bis 2 Mio. Yen Geldstrafe (Art. 186 Nr. 3), falsche Berichte bis 300.000 Yen; Namensveröffentlichung (Art. 167-2)."
+      },
+      {
+        "law": "消費者契約法（Consumer Contract Act, Gesetz Nr. 61/2000）",
+        "appliesToApp": "teilweise",
+        "appliesReason": "Keine Kennzeichnungspflicht. Das Gesetz regelt Anfechtung von Willenserklärungen und die Unwirksamkeit benachteiligender Klauseln in 消費者契約; die Nutzungsbedingungen einer kostenlosen App können solche Verträge sein, auch ohne Geldfluss. Art. 3 Abs. 1 begründet lediglich eine unvollkommene Pflicht, über Vertragsinhalt zu informieren — nicht über die Identität des Anbieters.",
+        "obligations": [
+          "Keine Anbieterkennzeichnung, keine Pflichtangaben",
+          "Nutzungsbedingungen dürfen keine überraschenden oder einseitig benachteiligenden Klauseln enthalten (sonst nichtig)",
+          "Bei späterer Bezahlung: Widerrufs-/Irreführungsregeln beachten"
+        ],
+        "penalties": "Keine Buße; zivilrechtlich Nichtigkeit/Anfechtbarkeit sowie Unterlassungsansprüche 適格消費者団体."
+      },
+      {
+        "law": "景品表示法（Act against Unjustifiable Premiums and Misleading Representations, Gesetz Nr. 134/1962）",
+        "appliesToApp": true,
+        "appliesReason": "Ja, dem Grunde nach: Der Anbieter ist 事業者 (Werbeeinnahmen), die App ist eine 役務. Die 表示規制 erfasst Aussagen zu Qualität und Inhalt der App (優良誤認) und zu Konditionen wie „kostenlos“ (有利誤認). Eine Pflicht, den Anbieter zu benennen, besteht nicht. Seit 01.10.2023 gilt zusätzlich die ステマ-Regel (「一般消費者が事業者の表示であることを判別することが困難である表示」): Beauftragt oder instruiert der Entwickler Dritte (Influencer, Testportale, Bewertungsdienste) für werbliche Aussagen, muss die Werbung kenntlich gemacht werden — Adressat der Regel ist der Werbende, nicht der Postende.",
+        "obligations": [
+          "Keine Anbieterkennzeichnung",
+          "Store-Beschreibung und In-App-Texte müssen wahr sein (keine nicht existierenden Funktionen, kein falsches „kostenlos“)",
+          "Bezahlte oder angewiesene Bewertungen/Posts als Werbung kennzeichnen (ステマ-Regel)",
+          "Irreführende Preisangaben („gratis“ mit versteckten Kosten) vermeiden"
+        ],
+        "penalties": "措置命令, 課徴金 3 % des Umsatzes (bis 3 Jahre), Strafe bis 2 Jahre/3 Mio. Yen (juristische Personen 300 Mio. Yen); seit 01.10.2024 Direktstrafe für 優良誤認/有利誤認."
+      },
+      {
+        "law": "Apple App Store Review Guidelines (insb. 5.1.1(i)) und App-Store-Connect-Vorgaben",
+        "appliesToApp": true,
+        "appliesReason": "Apple verlangt keine japanische 特商法-Seite und keine Anschrift. Pflicht ist eine Datenschutzerklärung mit Link im Metadatenfeld und in der App (5.1.1(i)) sowie eine erreichbare Support-URL. Der im japanischen Store angezeigte 販売元 ist bei Einzel-Accounts der bürgerliche Name der Person; eine Anschrift oder Telefonnummer erscheint für Japan nicht. Die EU-Händlerangaben (DSA) gelten nur für den EU-Vertrieb.",
+        "obligations": [
+          "Datenschutzerklärung verlinkt in App Store Connect und in der App erreichbar",
+          "Support-URL mit tatsächlich erreichbarem Kontakt",
+          "Seller/Legal Entity Name korrekt (bei Einzelperson: bürgerlicher Name, kein Pseudonym, kein Firmenname)",
+          "Keine erfundenen Bewertungen, keine Anreize für Bewertungen"
+        ],
+        "penalties": "Keine Geldbuße; Zurückweisung oder Entfernung der App, Kontosperre."
+      }
+    ],
+    "practicalRecommendation": [
+      "Keine 特商法-Seite veröffentlichen, solange die App kostenlos ist und bleibt — sie wäre inhaltlich falsch und unnötig.",
+      "Stattdessen eine kurze japanische 「運営者情報」-Seite (Name, Kontakt-E-Mail, Hinweis 「本アプリは無料です。課金・販売はありません。」) — das erfüllt Nutzererwartung und Apple-Support, ohne einen Verkauf zu behaupten.",
+      "Den 外部送信規律-Abschnitt in der japanischen Datenschutzerklärung vollständig halten (SDK-Tabelle mit Empfänger, Daten, Zweck) und in der App auf Japanisch erreichbar machen — das ist die einzige echte Japan-Pflicht für diese App.",
+      "Sobald die App kostenpflichtig wird (Kauf, IAP, Abo): 特商法表記 mit den 15 Punkten ergänzen und dabei 氏名・住所・電話番号 über die 開示請求-Klausel zurückhalten, solange keine japanische Niederlassung besteht.",
+      "Werbeinhalte und Store-Texte wahrheitsgemäß halten; bei bezahlten Testberichten/Influencer-Posts die Werbekennzeichnung sicherstellen."
+    ],
+    "sources": [
+      {
+        "id": "S01",
+        "title": "特定商取引に関する法律（昭和五十一年法律第五十七号）",
+        "publisher": "e-Gov 法令検索 (Digital Agency)",
+        "url": "https://laws.e-gov.go.jp/law/351AC0000000057",
+        "type": "Primärquelle — Gesetzestext",
+        "language": "ja",
+        "date": "aktuelle Fassung, Wirkung 12.08.2026",
+        "accessed": "2026-12-02",
+        "relevance": "Art. 2 Abs. 2 (Definition 通信販売, Entgeltlichkeit), Art. 11 (Werbeangaben und 開示請求-Vorbehalt), Art. 15-3 (Rückgabe), Art. 26 (Ausnahmen), Straf- und Verwaltungsvorschriften."
+      },
+      {
+        "id": "S02",
+        "title": "特定商取引に関する法律施行規則（昭和五十一年通商産業省令第八十九号）",
+        "publisher": "e-Gov 法令検索",
+        "url": "https://laws.e-gov.go.jp/law/351M50000400089",
+        "type": "Primärquelle — Verordnung",
+        "language": "ja",
+        "date": "aktuelle Fassung",
+        "accessed": "2026-12-02",
+        "relevance": "Art. 23 Nr. 1–10: die zehn zusätzlichen Pflichtangaben (Name/Anschrift/Telefon, Vertreter, Auslandsbüro, Nebenkosten, Mängelhaftung, Systemanforderungen, Abo, Mengenlimits, Gebühren, E-Mail)."
+      },
+      {
+        "id": "S03",
+        "title": "通信販売｜特定商取引法ガイド",
+        "publisher": "消費者庁 (Consumer Affairs Agency)",
+        "url": "https://www.no-trouble.caa.go.jp/what/mailorder/",
+        "type": "Aufsichtsbehörde — offizieller Leitfaden",
+        "language": "ja",
+        "date": "laufend aktualisiert",
+        "accessed": "2026-12-02",
+        "relevance": "Belegt die Definition (nur Warenverkauf oder bezahlte 役務), die Liste der 11-Angaben und die Tabelle, welche Angaben bei 開示請求 weggelassen werden dürfen (Name, Anschrift, Telefon: ja)."
+      },
+      {
+        "id": "S04",
+        "title": "通信販売広告Q&A",
+        "publisher": "消費者庁",
+        "url": "https://www.no-trouble.caa.go.jp/qa/advertising.html",
+        "type": "Aufsichtsbehörde — Q&A",
+        "language": "ja",
+        "date": "laufend aktualisiert",
+        "accessed": "2026-12-02",
+        "relevance": "Q1: Regelungsbereich nur bei entgeltlicher 役務. Q15–Q20: echter Name statt 屋号 (Q16), Anschrift/Telefon und 開示請求 (Q17), Virtual Office nur unter Bedingungen (Q18), Postfach unzulässig (Q19), Anrufbeantworter zulässig (Q20)."
+      },
+      {
+        "id": "S05",
+        "title": "海外からのインターネット通信販売Q&A",
+        "publisher": "消費者庁",
+        "url": "https://www.no-trouble.caa.go.jp/qa/foreign.html",
+        "type": "Aufsichtsbehörde — Q&A",
+        "language": "ja",
+        "accessed": "2026-12-02",
+        "relevance": "Ausländische Anbieter, die an in Japan ansässige Verbraucher verkaufen, unterliegen 特商法; nur Verkäufe an Personen außerhalb Japans sind nach Art. 26 Abs. 1 Nr. 2 ausgenommen. Daraus folgt: keine japanische Adresse nötig, deutsche Anschrift genügt."
+      },
+      {
+        "id": "S06",
+        "title": "ゲーム事業に必要な法律上の表示や届出（特定商取引法・電気通信事業法・資金決済法）",
+        "publisher": "弁護士法人 LEON",
+        "url": "https://legal-leon.jp/column/942/",
+        "type": "Anwaltskanzlei — Fachaufsatz",
+        "language": "ja",
+        "date": "21.09.2024",
+        "accessed": "2026-12-02",
+        "relevance": "Ausdrückliche Aussage, dass werbefinanzierte kostenlose Spiele 特商法 nicht auslösen, und dass erst Kaufpreis oder In-App-Käufe die 通信販売-Regeln aktivieren."
+      },
+      {
+        "id": "S07",
+        "title": "電気通信事業法（昭和五十九年法律第八十六号）Art. 27-12",
+        "publisher": "e-Gov 法令検索",
+        "url": "https://laws.e-gov.go.jp/law/359AC0000000086",
+        "type": "Primärquelle — Gesetzestext",
+        "language": "ja",
+        "date": "aktuelle Fassung",
+        "accessed": "2026-12-02",
+        "relevance": "外部送信規律: Adressaten (電気通信事業者/第三号事業者), Pflichten, 業務改善命令 (Art. 29) und Strafrahmen (Art. 186)."
+      },
+      {
+        "id": "S08",
+        "title": "外部送信規律（総務省 利用者情報の外部送信）",
+        "publisher": "総務省 (MIC)",
+        "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html",
+        "type": "Aufsichtsbehörde — offizielle Erläuterung",
+        "language": "ja",
+        "date": "laufend aktualisiert",
+        "accessed": "2026-12-02",
+        "relevance": "Nennt App-Anbieter ausdrücklich als Adressaten, die vier 対象役務 (inkl. 「各種情報のオンライン提供」) und die drei Pflichtangaben (Dateninhalt, Empfänger, Zweck) sowie die Vorgabe 「日本語で記載」."
+      },
+      {
+        "id": "S09",
+        "title": "外部送信規律FAQ",
+        "publisher": "総務省",
+        "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu_00002.html",
+        "type": "Aufsichtsbehörde — FAQ",
+        "language": "ja",
+        "accessed": "2026-12-02",
+        "relevance": "Fragen zu Adressatenkreis (Q1-8), 対象役務 (Q1-9), geringer Nutzerzahl (Q1-11) und zur Abgrenzung reiner Eigendarstellung/Online-Shops."
+      },
+      {
+        "id": "S10",
+        "title": "ウェブサイト等における利用者情報の外部送信に係る法令遵守事項及び望ましい対応事項（手引き）",
+        "publisher": "総務省 利用者情報に関するワーキンググループ",
+        "url": "https://www.soumu.go.jp/main_content/001099909.pdf",
+        "type": "Aufsichtsbehörde — Handleitung",
+        "language": "ja",
+        "date": "04.11.2026",
+        "accessed": "2026-12-02",
+        "relevance": "Aktuelle offizielle Handleitung zur Umsetzung; bestätigt Geltung unabhängig von der Unternehmensgröße."
+      },
+      {
+        "id": "S11",
+        "title": "電気通信事業法施行規則 Art. 22-2-27",
+        "publisher": "e-Gov 法令検索",
+        "url": "https://laws.e-gov.go.jp/law/360M50001000025",
+        "type": "Primärquelle — Verordnung",
+        "language": "ja",
+        "date": "aktuelle Fassung",
+        "accessed": "2026-12-02",
+        "relevance": "Definition der vier 対象役務; Nr. 4: 「不特定の利用者の求めに応じて情報を送信する…不特定の利用者による情報の閲覧に供することを目的とするもの」 — Kategorie für Nachrichten-, Wetter- und Kartendienste."
+      },
+      {
+        "id": "S12",
+        "title": "令和5年10月1日からステルスマーケティングは景品表示法違反となります",
+        "publisher": "消費者庁",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+        "type": "Aufsichtsbehörde — Informationsseite",
+        "language": "ja",
+        "date": "2023",
+        "accessed": "2026-12-02",
+        "relevance": "ステマ-Regel: erfasst den Werbenden (事業者), nicht den Poster; gilt für SNS-Posts und Reviews."
+      },
+      {
+        "id": "S13",
+        "title": "不当景品類及び不当表示防止法（昭和三十七年法律第百三十四号）",
+        "publisher": "e-Gov 法令検索",
+        "url": "https://laws.e-gov.go.jp/law/337AC0000000134",
+        "type": "Primärquelle — Gesetzestext",
+        "language": "ja",
+        "date": "aktuelle Fassung",
+        "accessed": "2026-12-02",
+        "relevance": "表示規制 (Art. 5), 課徴金 (Art. 8), 措置命令 und Strafrahmen."
+      },
+      {
+        "id": "S14",
+        "title": "消費者契約法（平成十二年法律第六十一号）",
+        "publisher": "e-Gov 法令検索",
+        "url": "https://laws.e-gov.go.jp/law/412AC0000000061",
+        "type": "Primärquelle — Gesetzestext",
+        "language": "ja",
+        "date": "aktuelle Fassung",
+        "accessed": "2026-12-02",
+        "relevance": "Definition 消費者契約, Anfechtung, Klauselkontrolle; belegt, dass keine Anbieterkennzeichnung geregelt ist."
+      },
+      {
+        "id": "S15",
+        "title": "App Reviewガイドライン（日本語版）",
+        "publisher": "Apple Inc.",
+        "url": "https://developer.apple.com/jp/app-store/review/guidelines/",
+        "type": "Plattform-Regelwerk",
+        "language": "ja",
+        "date": "laufend aktualisiert",
+        "accessed": "2026-12-02",
+        "relevance": "5.1.1(i): Datenschutzerklärung mit Link in App Store Connect und in der App; keine 特商法-Vorgabe, keine Anschriftspflicht."
+      },
+      {
+        "id": "S16",
+        "title": "プログラムへの登録（個人 vs. 組織）",
+        "publisher": "Apple Inc.",
+        "url": "https://developer.apple.com/jp/help/account/membership/program-enrollment",
+        "type": "Plattform-Dokumentation",
+        "language": "ja",
+        "accessed": "2026-12-02",
+        "relevance": "Bei Einzel-Accounts erscheint der bürgerliche Name als 販売元 im App Store; Firmenname/Pseudonym ist unzulässig."
+      },
+      {
+        "id": "S17",
+        "title": "デジタル取引・特定商取引法等検討会 中間取りまとめ",
+        "publisher": "消費者庁",
+        "url": "https://www.caa.go.jp/policies/policy/consumer_transaction/meeting_materials/review_meeting_005/",
+        "type": "Reformvorhaben — Statusprüfung",
+        "language": "ja",
+        "date": "10.09.2026",
+        "accessed": "2026-12-02",
+        "relevance": "Geplante Reform (Dark Patterns, Chat-Werbung, Endbestätigungsseite); bis Ende 11/2026 nicht in Kraft — ändert die Entgeltlichkeitsschwelle nicht."
+      }
+    ],
+    "meta": {
+      "researchedAt": "2026-12-02",
+      "app": "Snow Explorer (iOS), kostenlos, AdMob-finanziert, Anbieter: Einzelperson in Deutschland",
+      "scope": "Japanische Anbieterkennzeichnung (Impressum-Äquivalent): 特定商取引法, 電気通信事業法 外部送信規律, 消費者契約法, 景品表示法, Apple App Store Review Guidelines",
+      "result": "Keine 特商法-Kennzeichnungspflicht, solange die App kostenlos ist und keine IAP/Abos/Spenden mit Gegenleistung anbietet. Die einzige echte Pflicht ist die 外部送信規律-Offenlegung in der japanischen Datenschutzerklärung.",
+      "crossRef": "Datenschutzrechtliche Details (APPI, 外部送信規律, SDK-Tabelle) in research/jp.json",
+      "disclaimer": "Recherche-Zusammenfassung, keine Rechtsberatung. Für eine kostenpflichtige Version ist japanische Counsel-Prüfung empfehlenswert."
+    }
+  }
+}

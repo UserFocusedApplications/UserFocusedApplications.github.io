@@ -1,0 +1,356 @@
+{
+  "fr": {
+    "country": "Frankreich",
+    "researchDate": "2026-12-02",
+    "law": {
+      "name": "Loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN)",
+      "articles": [
+        "Art. 1-1 LCEN (früher Art. 6-III; seit Loi SREN n° 2024-449 vom 21.05.2024, in Kraft 23.05.2024)",
+        "Art. 1-2 LCEN (früher Art. 6-VI-2°; Strafvorschrift)"
+      ],
+      "scope": "Personen, deren Tätigkeit das Edieren eines Dienstes öffentlicher Online-Kommunikation ist (service de communication au public en ligne). Art. 1 LCEN definiert das weit: jede auf individuellen Abruf erfolgende Übertragung digitaler Daten, die nicht private Korrespondenz ist. Apps sind ausdrücklich erfasst."
+    },
+    "requiredFields": [
+      {
+        "field": "Nom et prénoms",
+        "mandatory": true,
+        "note": "Bei natürlichen Personen: vollständiger bürgerlicher Name."
+      },
+      {
+        "field": "Domicile (vollständige Postanschrift)",
+        "mandatory": true,
+        "note": "Wohnsitz bzw. geschäftliche Niederlassung. Ein Postfach allein genügt nicht."
+      },
+      {
+        "field": "Numéro de téléphone",
+        "mandatory": true,
+        "note": "Art. 1-1 I 1° LCEN nennt das Telefon ausdrücklich."
+      },
+      {
+        "field": "E-Mail-Adresse",
+        "mandatory": "de facto",
+        "note": "Im Gesetzestext von Art. 1-1 nicht ausdrücklich genannt; die offizielle Service-Public-Fiche und die Praxis verlangen sie. Für die App als Kontaktkanal unverzichtbar."
+      },
+      {
+        "field": "Numéro d'inscription RCS / RNE",
+        "mandatory": "conditional",
+        "note": "Nur wenn der Herausgeber den Formalitäten zur Eintragung ins Handels- und Gesellschaftsregister (RCS) oder ins nationale Unternehmensregister (RNE, Handwerkssektor) unterliegt. Ein deutscher Einzelentwickler ohne französische Registereintragung hat keine solche Nummer."
+      },
+      {
+        "field": "Capital social",
+        "mandatory": "conditional",
+        "note": "Nur bei Gesellschaften (personnes morales), nicht bei natürlichen Personen."
+      },
+      {
+        "field": "Nom du directeur ou codirecteur de la publication",
+        "mandatory": true,
+        "note": "Bei einer natürlichen Person ist der Herausgeber selbst Verantwortlicher; der Name muss veröffentlicht werden."
+      },
+      {
+        "field": "Hébergeur: Name/Bezeichnung, Adresse, Telefon",
+        "mandatory": true,
+        "note": "Art. 1-1 I 4° LCEN. Bei GitHub Pages ist GitHub Inc. der Hoster der Website; die App-Store-Distribution über Apple ist davon zu unterscheiden."
+      },
+      {
+        "field": "Name/Bezeichnung und Adresse der Dienstleister, die Daten für den Herausgeber speichern",
+        "mandatory": "conditional",
+        "note": "Art. 1-1 I 5° LCEN, neu durch Loi SREN. Nur wenn ein Dritter Daten für den Herausgeber speichert (Backend/Cloud). Bei rein lokaler Speicherung auf dem Gerät entfällt die Angabe."
+      },
+      {
+        "field": "Numéro de TVA intracommunautaire",
+        "mandatory": "conditional",
+        "note": "Nur bei umsatzsteuerpflichtiger Tätigkeit bzw. im elektronischen Geschäftsverkehr nach Art. 19 LCEN. Die App verkauft nichts; AdMob-Einnahmen können aber umsatzsteuerlich relevant sein."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "AdMob-Werbung ist eine wirtschaftliche Gegenleistung und begründet eine professionelle Herausgebertätigkeit. Die App ist ein service de communication au public en ligne im Sinne von Art. 1 LCEN. Die Privilegierung für nicht-professionelle Herausgeber (Art. 1-1 II) greift nicht mehr, sobald Einnahmen erzielt werden.",
+    "appliesToPrivateNonCommercial": false,
+    "nonProfessionalExemption": "Art. 1-1 II LCEN erlaubt nicht-professionellen Herausgebern, ihre Identität gegenüber der Öffentlichkeit zu verbergen. Sie müssen dann nur Name/Bezeichnung und Adresse des Hosters veröffentlichen und dem Hoster ihre vollständigen Identitätsdaten mitteilen. Das ist keine vollständige Befreiung, sondern eine Anonymitätsregel. Sie entfällt bei jeder wirtschaftlichen Gegenleistung.",
+    "professionalThreshold": "Kein fester Schwellenwert. Nach herrschender Auffassung genügt jede wirtschaftliche Gegenleistung, auch eine bescheidene: Werbebanner, Affiliate-Links, bezahlter Newsletter oder Verkaufsfläche. Ein mit AdMob finanzierter App-Store-Eintrag ist danach professionell. Die Rechtsprechung hat keinen exakten Betrag festgelegt; das Risiko einer Requalifizierung durch Wettbewerber, Rechteinhaber oder die DGCCRF ist real.",
+    "addressType": "full_postal_address",
+    "postalAddressRequired": true,
+    "phoneRequired": true,
+    "emailRequired": true,
+    "emailRequiredNote": "Art. 1-1 I 1° LCEN nennt nur Telefon, nicht E-Mail. Die offizielle Fiche Service-Public führt E-Mail und Telefon auf. Für die App sollte beides angegeben werden.",
+    "vatRequired": "conditional",
+    "taxIdRequired": "conditional",
+    "penalties": {
+      "naturalPerson": "1 Jahr Freiheitsstrafe und 75.000 EUR Geldstrafe",
+      "legalPerson": "375.000 EUR Geldstrafe",
+      "legalBasis": "Art. 1-2 LCEN (früher Art. 6-VI-2° LCEN)",
+      "notes": [
+        "Die Strafvorschrift richtet sich an die natürliche Person bzw. den rechtlichen oder faktischen Geschäftsführer der juristischen Person, die den Dienst ediert.",
+        "Zusätzlich kann die Nichteinhaltung von Registerangaben nach Art. R. 123-237 Code de commerce als Ordnungswidrigkeit der 4. Klasse geahndet werden (750 EUR natürliche Person / 3.750 EUR juristische Person).",
+        "Zahlreiche Online-Generatoren zitieren noch Art. 6-III/6-VI-2° LCEN. Seit dem 23.05.2024 sind diese Fundstellen falsch."
+      ]
+    },
+    "language": "Französisch. Die Loi Toubon (Art. 2 und 4) verlangt Französisch für die Bezeichnung, das Angebot, die Präsentation und die Gebrauchsanweisung gegenüber Verbrauchern. Eine fremdsprachige Fassung ist nur zulässig, wenn die französische ebenso lesbar und verständlich ist.",
+    "establishmentScope": "Art. 1-1 LCEN enthält keine ausdrückliche Niederlassungsklausel; er knüpft an die Tätigkeit des Edierens eines öffentlichen Online-Kommunikationsdienstes an. Unionsrechtlich gilt für einen in Deutschland niedergelassenen Anbieter primär deutsches Recht (Herkunftslandprinzip, Art. 3 RL 2000/31/EG; § 5 DDG). Französische Behörden und Verbraucher erwarten bei einer auf Frankreich ausgerichteten App dennoch eine französische Mentions-légales-Seite; praktisch ist sie dringend zu empfehlen.",
+    "authority": "DGCCRF (Verbraucher und Wettbewerb) bzw. Staatsanwaltschaft für die Strafverfolgung; keine zentrale Impressum-Behörde.",
+    "notes": [
+      "Die App ist ein service de communication au public en ligne. Die Mentions légales müssen auch aus der App selbst erreichbar sein, nicht nur über eine separate Website.",
+      "Pflichtangaben für eine natürliche Person: nom, prénoms, domicile, téléphone; ggf. Register-Nummer. Kapital nur bei Gesellschaften.",
+      "Hoster der Website (z. B. GitHub Pages) ist mit Name, Adresse und Telefon zu nennen. Apple ist beim App-Store-Vertrieb Distributionsplattform, nicht ohne Weiteres Hoster im Sinne der LCEN.",
+      "Die Wohnadresse ist bei werbefinanzierter Tätigkeit grundsätzlich zu veröffentlichen. Die Anonymitätsregel des Art. 1-1 II ist dann ausgeschlossen. Eine Domiciliation-Adresse kann zulässig sein, wenn sie rechtlich als domicile gilt; ein Postfach allein genügt nicht.",
+      "Der neue Art. 1-1 I 5° verlangt zusätzlich die Identität und Adresse von Dienstleistern, die Daten für den Herausgeber speichern. Bei einer App ohne Backend, die nur lokal speichert, ist diese Angabe regelmäßig nicht einschlägig; die Policy-Website auf GitHub Pages hat aber einen Hoster.",
+      "Die App fällt nicht unter die Informationspflichten des Art. 19 LCEN für den elektronischen Geschäftsverkehr, solange sie keine Waren oder Dienstleistungen zum Kauf anbietet. Reine Werbefinanzierung ist kein Verkauf an den Nutzer.",
+      "Achtung: Die Angabe einer erfundenen RCS-Nummer oder eines erfundenen Kapitals ist strafbar bzw. irreführend. Für einen deutschen Einzelentwickler bleiben diese Felder leer, sofern keine französische Registereintragung besteht."
+    ],
+    "sources": [
+      {
+        "title": "LCEN Art. 1-1 (Légifrance, konsolidiert)",
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568614",
+        "supports": "Pflichtangaben, nicht-professionelle Ausnahme"
+      },
+      {
+        "title": "LCEN Art. 1-2 (Légifrance, konsolidiert)",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049568616",
+        "supports": "Strafrahmen 1 Jahr / 75.000 EUR / 375.000 EUR"
+      },
+      {
+        "title": "Service-Public: Mentions obligatoires sur le site internet d'une entreprise",
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351",
+        "supports": "Pflichtangaben, E-Mail und Telefon, Sanktionen"
+      },
+      {
+        "title": "Loi SREN Art. 48 (Légifrance)",
+        "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000049563632",
+        "supports": "Neufassung und Umnummerierung von Art. 6 zu Art. 1-1/1-2"
+      },
+      {
+        "title": "Simonnet Avocat: Mentions légales d'un site internet (2026)",
+        "url": "https://www.simonnetavocat.fr/mentions-legales-dun-site-internet-obligations-sanctions-et-modele/",
+        "supports": "Professionelle Schwelle, Werbeeinnahmen, Apps, Sanktionen"
+      }
+    ]
+  },
+  "it": {
+    "country": "Italien",
+    "researchDate": "2026-12-02",
+    "law": {
+      "name": "D.Lgs. 9 aprile 2003, n. 70 (Attuazione della direttiva 2000/31/CE sul commercio elettronico)",
+      "articles": [
+        "Art. 7 D.Lgs. 70/2003 (Informazioni generali obbligatorie)",
+        "Art. 21 D.Lgs. 70/2003 (Sanzioni)",
+        "Art. 2 lit. a D.Lgs. 70/2003 (Definition Dienst der Informationsgesellschaft)",
+        "Art. 3 D.Lgs. 70/2003 (Herkunftslandprinzip)"
+      ],
+      "scope": "Il prestatore di un servizio della società dell'informazione. Art. 2 lit. a definiert diese als attività economiche svolte in linea sowie die Dienste nach Art. 1 Abs. 1 lit. b L. 317/1986. Entscheidend ist die wirtschaftliche Tätigkeit, nicht die Zahlung durch den Nutzer."
+    },
+    "requiredFields": [
+      {
+        "field": "Nome, denominazione oder ragione sociale",
+        "mandatory": true,
+        "note": "Bei einer natürlichen Person: Vor- und Nachname."
+      },
+      {
+        "field": "Domicilio oder sede legale",
+        "mandatory": true,
+        "note": "Vollständige physische Anschrift; ein Postfach allein genügt nicht."
+      },
+      {
+        "field": "Kontaktdaten für schnelle und direkte Kommunikation, einschließlich E-Mail-Adresse",
+        "mandatory": true,
+        "note": "Art. 7 Abs. 1 lit. c nennt die E-Mail ausdrücklich. Ein Telefon ist nicht ausdrücklich vorgeschrieben, aber als schneller Kontaktweg empfehlenswert."
+      },
+      {
+        "field": "Numero di iscrizione al REA oder al Registro delle imprese",
+        "mandatory": "conditional",
+        "note": "Nur wenn eine Eintragung besteht. Ein deutscher Einzelentwickler hat keine italienische REA-Nummer; keine Nummer erfinden."
+      },
+      {
+        "field": "Angaben zur Genehmigung/Konzession und zur Aufsichtsbehörde",
+        "mandatory": "conditional",
+        "note": "Nur bei Tätigkeiten, die einer Konzession, Lizenz oder Genehmigung bedürfen. Für eine Ski-Informations-App nicht einschlägig."
+      },
+      {
+        "field": "Berufsregister, Berufstitel, Berufsregeln",
+        "mandatory": "conditional",
+        "note": "Nur für regolamentierte Berufe (Art. 7 Abs. 1 lit. f). Nicht einschlägig."
+      },
+      {
+        "field": "Partita IVA oder eine im Niederlassungsstaat als gleichwertig anerkannte Identifikationsnummer",
+        "mandatory": "conditional",
+        "note": "Art. 7 Abs. 1 lit. g: nur wenn der Anbieter eine steuerpflichtige Tätigkeit ausübt. Bei einem deutschen Kleinunternehmer ohne Umsatzsteuer-IdNr. entfällt die Angabe; ggf. deutsche Steuernummer/USt-IdNr. als equivalent nennen."
+      },
+      {
+        "field": "Preise und Tarife der angebotenen Dienste",
+        "mandatory": "conditional",
+        "note": "Nur wenn Preise angeboten werden. Die App ist kostenlos; keine Preisangabe erforderlich."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Die App ist ein servizio della società dell'informazione. Art. 2 lit. a stellt auf die wirtschaftliche Tätigkeit ab; Werbeeinnahmen begründen diese auch dann, wenn die Nutzer nichts zahlen. Die App ist damit ein wirtschaftlich betriebener Onlinedienst, nicht ein rein privates Hobbyangebot.",
+    "appliesToPrivateNonCommercial": false,
+    "nonProfessionalExemption": "Das Dekret enthält keine ausdrückliche Befreiung für Privatpersonen. Der Anwendungsbereich setzt aber eine attività economica voraus. Ein rein privates, unentgeltliches Angebot ohne Werbung, Sponsoring oder sonstige Einnahmen ist kein Dienst der Informationsgesellschaft und fällt heraus. Werbeeinnahmen heben diese Ausnahme auf.",
+    "professionalThreshold": "Kein fester Schwellenwert. Entscheidend ist die fortgesetzte wirtschaftliche Tätigkeit. Werbeeinnahmen sind wirtschaftliche Tätigkeit, auch wenn sie unregelmäßig oder gering sind. Steuerliche Freigrenzen (z. B. die 5.000-EUR-Grenze für gelegentliche Arbeit) sind kein Maßstab für die Impressumspflicht.",
+    "addressType": "full_postal_address",
+    "postalAddressRequired": true,
+    "phoneRequired": false,
+    "emailRequired": true,
+    "emailRequiredNote": "Art. 7 Abs. 1 lit. c verlangt ausdrücklich die E-Mail-Adresse als Teil der schnellen Kontaktangaben. Ein Telefon ist nicht zwingend, aber empfohlen.",
+    "vatRequired": "conditional",
+    "taxIdRequired": "conditional",
+    "penalties": {
+      "range": "103 EUR bis 10.000 EUR",
+      "aggravated": "Bei besonderer Schwere oder Rückfall Verdopplung auf 206 EUR bis 20.000 EUR",
+      "legalBasis": "Art. 21 D.Lgs. 70/2003",
+      "notes": [
+        "Ordnungswidrigkeit (sanzione amministrativa pecuniaria), keine Strafhaft.",
+        "Zuständig für die Feststellung sind die Organi di polizia amministrativa; der Bericht geht an das Ministerium für wirtschaftliche Entwicklung (früher Ministero delle attività produttive).",
+        "Die Geldbuße kann auch gegen eine natürliche Person als Anbieter festgesetzt werden."
+      ]
+    },
+    "language": "Italienisch für italienische Nutzer. Eine rein englische Fassung wird von Garante und AGCM bei Verbraucherinformationen regelmäßig als unzureichend beanstandet. Die Note legali sollte italienisch sein, fremdsprachige Fassungen nur zusätzlich.",
+    "establishmentScope": "Art. 3 Abs. 1 D.Lgs. 70/2003: Die italienischen Vorschriften gelten für Anbieter, die auf italienischem Territorium niedergelassen sind. Art. 3 Abs. 2 schützt die Freizügigkeit von Diensten aus anderen EU-Staaten. Ein in Deutschland niedergelassener Entwickler unterliegt daher primär deutschem Recht (§ 5 DDG); die italienische Note legali ist bei einer auf Italien ausgerichteten App gleichwohl empfohlen und für die Store-Präsenz üblich.",
+    "authority": "Ministero delle Imprese e del Made in Italy (MIMIT) für die Bußgeldfestsetzung; AGCM und Garante Privacy für überschneidende Verbraucher- und Datenschutzfragen.",
+    "notes": [
+      "Art. 7 verlangt die Angaben leicht zugänglich, unmittelbar und dauerhaft (facilmente accessibili, in modo diretto e permanente). Eine Unterseite in der App oder Website genügt, wenn sie ohne Login erreichbar ist.",
+      "Für eine natürliche Person: nome e cognome, domicilio, E-Mail. Keine erfundene REA- oder Partita-IVA-Nummer.",
+      "Die Partita IVA ist nur anzugeben, wenn die Tätigkeit steuerbar ist. Bei einem deutschen Kleinunternehmer ohne USt-IdNr. entfällt sie; stattdessen kann die deutsche Steuernummer als equivalente Identifikationsnummer genannt werden.",
+      "Anders als in Frankreich ist der Hoster nicht gesetzlich zu nennen. Das D.Lgs. 70/2003 kennt keine dem französischen Art. 1-1 I 4° entsprechende Pflicht.",
+      "Art. 7 Abs. 3: Die Registrierung als telematica testata editoriale ist nur für Anbieter erforderlich, die die Vergünstigungen der L. 62/2001 in Anspruch nehmen wollen. Für eine normale App nicht einschlägig.",
+      "Die App darf keine italienische Rechtsform oder Registereintragung vortäuschen. Bei fehlender Niederlassung in Italien bleiben die italienischen Registerfelder leer."
+    ],
+    "sources": [
+      {
+        "title": "D.Lgs. 70/2003 Art. 7 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art7",
+        "supports": "Pflichtangaben"
+      },
+      {
+        "title": "D.Lgs. 70/2003 Art. 21 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art21",
+        "supports": "Sanktionsrahmen 103–10.000 EUR, Verdopplung"
+      },
+      {
+        "title": "D.Lgs. 70/2003 Art. 2 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art2",
+        "supports": "Begriff Dienst der Informationsgesellschaft und wirtschaftliche Tätigkeit"
+      },
+      {
+        "title": "D.Lgs. 70/2003 Art. 3 (Normattiva)",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-09;70~art3",
+        "supports": "Herkunftslandprinzip"
+      },
+      {
+        "title": "Parlamento: Volltext D.Lgs. 70/2003",
+        "url": "https://parlamento.it/parlam/leggi/deleghe/03070dl.htm",
+        "supports": "Volltext der Art. 2, 3, 7 und 21"
+      }
+    ]
+  },
+  "es": {
+    "country": "Spanien",
+    "researchDate": "2026-12-02",
+    "law": {
+      "name": "Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE)",
+      "articles": [
+        "Art. 10 LSSI (Información general)",
+        "Art. 38 LSSI (Infracciones)",
+        "Art. 39 LSSI (Sanciones)",
+        "Art. 2–4 LSSI (räumlicher Anwendungsbereich)",
+        "Anexo LSSI (Definitionen)"
+      ],
+      "scope": "Prestador de servicios de la sociedad de la información. Der Anexo definiert den Dienst als normalerweise entgeltlichen Dienst, erfasst aber ausdrücklich auch Dienste, die der Nutzer nicht bezahlt, sofern sie für den Anbieter eine actividad económica darstellen. Werbefinanzierung genügt."
+    },
+    "requiredFields": [
+      {
+        "field": "Nombre o denominación social",
+        "mandatory": true,
+        "note": "Bei einer natürlichen Person: Vor- und Nachname."
+      },
+      {
+        "field": "Residencia o domicilio",
+        "mandatory": true,
+        "note": "Vollständige physische Anschrift. Ein spanischer Sitz ist nicht erforderlich; die deutsche Wohnadresse genügt, solange kein establecimiento permanente in Spanien besteht. Ein Postfach allein reicht nicht."
+      },
+      {
+        "field": "Dirección de correo electrónico und ein weiteres Mittel direkter und effektiver Kommunikation",
+        "mandatory": true,
+        "note": "Art. 10.1 lit. a. Die E-Mail ist ausdrücklich genannt; ein Telefon ist nicht zwingend, aber als weiteres Kontaktmittel empfehlenswert."
+      },
+      {
+        "field": "Datos de inscripción en el Registro Mercantil oder einem anderen öffentlichen Register",
+        "mandatory": "conditional",
+        "note": "Nur wenn eine Eintragung besteht. Ein deutscher Einzelentwickler ohne spanische Registereintragung hat keine solchen Daten."
+      },
+      {
+        "field": "Datos de la autorización administrativa previa y órgano de supervisión",
+        "mandatory": "conditional",
+        "note": "Nur bei genehmigungspflichtiger Tätigkeit. Nicht einschlägig."
+      },
+      {
+        "field": "Datos del Colegio profesional, número de colegiado, título y normas profesionales",
+        "mandatory": "conditional",
+        "note": "Nur für reglementierte Berufe. Nicht einschlägig."
+      },
+      {
+        "field": "Número de identificación fiscal (NIF) bzw. ausländische Steuernummer",
+        "mandatory": true,
+        "note": "Art. 10.1 lit. e. Für einen deutschen Einzelunternehmer ist die deutsche Steuernummer bzw. USt-IdNr. die entsprechende Identifikationsnummer. Eine spanische NIF ist ohne spanische Niederlassung nicht erforderlich."
+      },
+      {
+        "field": "Informationen zu Preisen",
+        "mandatory": "conditional",
+        "note": "Nur wenn der Dienst auf Preise Bezug nimmt. Die App ist kostenlos; keine Preisangabe erforderlich."
+      },
+      {
+        "field": "Códigos de conducta",
+        "mandatory": "conditional",
+        "note": "Nur wenn der Anbieter einem Verhaltenskodex beigetreten ist."
+      }
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Die App ist ein servicio de la sociedad de la información. Nach der Definition im Anexo der LSSI genügt, dass der Dienst für den Anbieter eine actividad económica darstellt, auch wenn die Nutzer nichts zahlen. AdMob-Werbung begründet diese wirtschaftliche Tätigkeit.",
+    "appliesToPrivateNonCommercial": false,
+    "nonProfessionalExemption": "Art. 10 enthält keine ausdrückliche Ausnahme für Privatpersonen. Der Anwendungsbereich setzt aber eine actividad económica voraus. Ein rein privates, unentgeltliches Angebot ohne Werbung oder sonstige Einnahmen fällt heraus. Werbeeinnahmen begründen die actividad económica und damit die Pflicht.",
+    "professionalThreshold": "Kein fester Schwellenwert. Entscheidend ist die actividad económica, auch indirekt über Werbung. Steuerliche Freigrenzen sind kein Maßstab für die Impressumspflicht. Die offizielle LSSI-FAQ stellt auf jede actividad con trascendencia económica ab.",
+    "addressType": "full_postal_address",
+    "postalAddressRequired": true,
+    "phoneRequired": false,
+    "emailRequired": true,
+    "emailRequiredNote": "Art. 10.1 lit. a verlangt die E-Mail-Adresse ausdrücklich sowie cualquier otro dato, das eine direkte und effektive Kommunikation ermöglicht. Ein Telefon ist nicht zwingend.",
+    "vatRequired": "conditional",
+    "taxIdRequired": true,
+    "penalties": {
+      "serious": "30.001 EUR bis 150.000 EUR",
+      "minor": "bis 30.000 EUR",
+      "legalBasis": "Art. 38.3 lit. b, Art. 38.4 lit. b, Art. 39.1 LSSI",
+      "notes": [
+        "Ein signifikanter Verstoß gegen Art. 10.1 lit. a (Name, Anschrift, E-Mail) oder lit. f (Preise) ist eine infracción grave: 30.001–150.000 EUR.",
+        "Verstöße gegen die übrigen Informationspflichten des Art. 10.1 (lit. b, c, d, e, g) sind infracción leve: bis 30.000 EUR. Lit. a und f können auch leicht sein, wenn der Verstoß nicht signifikant ist.",
+        "Bei schweren und sehr schweren Verstößen kann die Sanktion zusätzlich die Veröffentlichung der Entscheidung auf Kosten des Sanktionierten umfassen (Art. 39.4).",
+        "Art. 39 bis erlaubt eine Milderung der Sanktionsstufe unter bestimmten Umständen; die Behörde kann statt einer Geldbuße auch eine Warnung (apercibimiento) aussprechen."
+      ]
+    },
+    "language": "Spanisch für spanische Nutzer. Eine rein englische Fassung wird von der AEPD bei Datenschutzinformationen regelmäßig beanstandet und ist auch beim Aviso legal gegenüber spanischen Verbrauchern riskant. Spanische Fassung, fremdsprachige Fassung nur zusätzlich.",
+    "establishmentScope": "Art. 2 LSSI gilt für Anbieter mit Niederlassung in Spanien. Art. 3 unterwirft Anbieter aus anderen EU-/EWR-Staaten nur den abschließend genannten Materien (u. a. Verbraucherverträge, unverlangte Werbe-E-Mails); die allgemeine Informationspflicht des Art. 10 ist nicht dabei. Art. 4 erfasst nur Anbieter aus Nicht-EU-Staaten, die sich gezielt an Spanien richten, und unterwirft sie allen Pflichten der LSSI. Ein in Deutschland niedergelassener Entwickler ist daher nicht unmittelbar an Art. 10 gebunden; ein spanisches Aviso legal ist bei einer auf Spanien ausgerichteten App dennoch dringend empfohlen.",
+    "authority": "Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales (SETELECO) bzw. die nach der LSSI zuständigen Verwaltungsorgane; AEPD nur für Datenschutz und Cookie-Verstöße nach Art. 22.2 LSSI.",
+    "notes": [
+      "Art. 10.2: Die Pflicht ist erfüllt, wenn die Angaben auf der Website bzw. in der App dauerhaft, leicht, direkt und kostenlos zugänglich sind.",
+      "Für einen deutschen Einzelentwickler bleiben die Registerfelder (Registro Mercantil, Colegio profesional) leer, wenn keine entsprechende Eintragung besteht. Keine spanische NIF und keine erfundene CIF eintragen.",
+      "Die NIF-Pflicht des Art. 10.1 lit. e ist für Ausländer über die entsprechende ausländische Steuernummer zu erfüllen; die deutsche Steuernummer oder USt-IdNr. ist die naheliegende Angabe.",
+      "Die App ist kein elektronischer Handel, solange sie nichts verkauft. Die Preisangabepflicht des Art. 10.1 lit. f ist dann nicht einschlägig.",
+      "Art. 4 ist für die Praxis wichtig: Würde die App von einem Anbieter außerhalb der EU (z. B. einer US-Gesellschaft) gezielt in Spanien angeboten, gälte Art. 10 vollständig. Für den deutschen Einzelentwickler greift Art. 3, der Art. 10 nicht umfasst.",
+      "Die spanische Fassung sollte den Anbieter, die Anschrift, die E-Mail und die Steuernummer klar und dauerhaft sichtbar nennen; ein Link im App-Menü genügt, wenn er ohne Login erreichbar ist."
+    ],
+    "sources": [
+      {
+        "title": "Ley 34/2002 (BOE, konsolidierter Text)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758",
+        "supports": "Art. 2–4, 10, 38, 39 und Anexo"
+      },
+      {
+        "title": "LSSI – Preguntas frecuentes (Gobierno de España)",
+        "url": "https://lssi.digital.gob.es/lssi/la-ley/preguntas-frecuentes",
+        "supports": "Pflichtangaben und wirtschaftliche Tätigkeit"
+      },
+      {
+        "title": "LSSI – Régimen sancionador",
+        "url": "https://lssi.digital.gob.es/lssi/la-ley/aspectos-basicos/regimen-sancionador",
+        "supports": "Sanktionsrahmen 150.001–600.000 / 30.001–150.000 / bis 30.000 EUR"
+      }
+    ]
+  }
+}

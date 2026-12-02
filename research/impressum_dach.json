@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "title": "Impressumspflichten (Anbieterkennzeichnung) für eine kostenlose, werbefinanzierte iOS-App in Deutschland, Österreich und der Schweiz",
+    "subject": "Snow Explorer – Skigebiete/Ski-Routen, kostenlose iOS-App mit Google AdMob, kein Verkauf, kein Abo; statische Website auf GitHub Pages (userfocusedapplications.github.io) mit Datenschutzerklärung in 17 Sprachen; Anbieter: Einzelperson in Ulm (DE), kein Unternehmen, keine USt-IdNr., keine Kammerzugehörigkeit.",
+    "generatedAt": "2026-12-02",
+    "scope": "Rechtslage DE/AT/CH, Stand 02.12.2026. Keine Rechtsberatung; vor Veröffentlichung anwaltlich prüfen lassen.",
+    "keyFindings": [
+      "DE: Die Impressumspflicht greift – eine kostenlose App, die sich über Werbung (AdMob) refinanziert, ist 'geschäftsmäßig' i.S.d. § 5 Abs. 1 DDG. Eine Gewerbeanmeldung ist dafür nicht erforderlich.",
+      "DE: Zusätzlich besteht die 'einfache' Impressumspflicht nach § 18 Abs. 1 MStV (Name + Anschrift) für jedes Telemedium, das nicht ausschließlich privaten/familiären Zwecken dient – also unabhängig von der Werbefinanzierung.",
+      "Adresse: In allen drei Ländern ist eine physische (ladungsfähige) Anschrift Pflicht; ein Postfach genügt nirgends. Eine Anwalts-/Treuhandadresse ersetzt die eigene Niederlassung nicht.",
+      "E-Mail: Die E-Mail-Adresse ist Pflicht, ersetzt aber nicht die Postanschrift. Telefon ist in keinem der drei Länder zwingend.",
+      "USt-IdNr./UID: nur anzugeben, wenn vorhanden – bei Kleinunternehmern (§ 19 UStG) bzw. nicht UID-registrierten Einzelpersonen entfällt die Angabe.",
+      "AT: § 5 ECG kennt keine Kleinstunternehmer-Ausnahme. Die oft zitierte Schwelle 'unter 10 Beschäftigte / 2 Mio. €' stammt aus dem Barrierefreiheitsgesetz (BaFG), nicht aus dem ECG.",
+      "CH: Art. 3 Abs. 1 lit. s UWG verlangt nur drei Angaben (Name, Postadresse, E-Mail); die Pflicht ist nicht auf entgeltliche Angebote beschränkt, die Behandlung rein kostenloser Angebote ist aber umstritten."
+    ]
+  },
+  "de": {
+    "country": "Deutschland",
+    "law": "§ 5 Digitale-Dienste-Gesetz (DDG) vom 6.5.2024, in Kraft seit 14.5.2024 (ersetzt § 5 TMG); ergänzend § 18 Abs. 1 Medienstaatsvertrag (MStV); Sanktionen §§ 33 Abs. 2 Nr. 1, Abs. 6 Nr. 3 DDG und § 115 Abs. 1 Satz 2 Nr. 1, Abs. 2 MStV",
+    "lawCitation": "§ 5 Abs. 1 DDG: 'Diensteanbieter haben für geschäftsmäßige, in der Regel gegen Entgelt angebotene digitale Dienste folgende Informationen, die leicht erkennbar und unmittelbar erreichbar sein müssen, ständig verfügbar zu halten: 1. den Namen und die Anschrift, unter der sie niedergelassen sind, ... 2. Angaben, die eine schnelle elektronische Kontaktaufnahme und eine unmittelbare Kommunikation mit ihnen ermöglichen, einschließlich der Adresse für die elektronische Post, ...'",
+    "requiredFields": [
+      "Vollständiger Name der natürlichen Person (Vor- und Nachname; ein reiner App-/Markenname genügt nicht)",
+      "Ladungsfähige Anschrift der Niederlassung: Straße, Hausnummer, Postleitzahl, Ort",
+      "E-Mail-Adresse",
+      "Angaben für schnelle elektronische Kontaktaufnahme und unmittelbare Kommunikation (mit der E-Mail-Adresse erfüllt; ein Kontaktformular als zweiter Weg ist empfehlenswert)"
+    ],
+    "conditionalFields": [
+      "Handelsregister/ähnliches Register + Registernummer – nur wenn eingetragen (Einzelperson ohne Registereintrag: entfällt)",
+      "Umsatzsteuer-Identifikationsnummer nach § 27a UStG oder Wirtschafts-Identifikationsnummer – nur 'sofern vorhanden' (§ 5 Abs. 1 Nr. 6 DDG); Kleinunternehmer nach § 19 UStG ohne USt-IdNr. müssen keine angeben",
+      "Zuständige Aufsichtsbehörde – nur bei zulassungspflichtiger Tätigkeit",
+      "Kammer, gesetzliche Berufsbezeichnung, Verleihungsstaat und berufsrechtliche Regelungen – nur bei reglementierten Berufen i.S.d. RL 89/48/EWG bzw. 92/51/EWG; App-Entwicklung ist kein solcher Beruf",
+      "Bei juristischen Personen zusätzlich Rechtsform, Vertretungsberechtigter, ggf. Stamm-/Grundkapital und ausstehende Einlagen",
+      "Bei audiovisuellen Mediendiensten: Sitzland und zuständige Regulierungs-/Aufsichtsbehörden"
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Ja. 'Geschäftsmäßig' ist weiter zu verstehen als 'gewerbsmäßig': Es genügt eine nachhaltige, auf Dauer angelegte Tätigkeit im wirtschaftlichen Interesse; eine Gewinnerzielungsabsicht ist nicht erforderlich und eine Gewerbeanmeldung ist keine Voraussetzung. Nach ständiger Praxis der Landesmedienanstalten gilt auch ein für Nutzer kostenloses Angebot als geschäftsmäßig, wenn es Werbung zur Refinanzierung enthält (hier: Google AdMob). Auch 'in der Regel gegen Entgelt' setzt kein tatsächlich erhobenes Entgelt voraus – es genügt, dass mit derartigen Angeboten am Markt Einkünfte erzielt werden können. Zusätzlich greift § 18 Abs. 1 MStV: Danach muss jedes Telemedium, das nicht ausschließlich persönlichen oder familiären Zwecken dient, Name und Anschrift bereithalten – unabhängig von Werbung oder Entgelt.",
+    "appliesToProvider": true,
+    "addressType": "ladungsfähige Anschrift (Straße, Hausnummer, PLZ, Ort)",
+    "addressDetails": "Die Anschrift muss eine Niederlassung sein, an der rechtliche Zustellungen (Gerichtsvollzieher, Behörden, Gerichte) tatsächlich möglich sind. Ein Postfach genügt nicht (vgl. BT-Drs. 14/6098, S. 21); ebenso wenig Packstation oder eine Adresse, die Post nur weiterleitet (BGH, Urt. v. 6.7.2023 – V ZR 210/22 zur Weiterleitungsadresse). Eine c/o-Adresse kann ausreichen, wenn unter ihr Post und Zustellungen tatsächlich für den Anbieter angenommen werden; höchstrichterlich ungeklärt. Eine Anwalts- oder Treuhandadresse ersetzt die eigene Niederlassung nicht. Wer ohne Büro von zu Hause arbeitet, muss grundsätzlich die Wohnadresse angeben; Alternative ist eine gemietete Geschäftsadresse mit Postannahme und Namensschild.",
+    "phoneRequired": false,
+    "phoneDetails": "Eine Telefonnummer ist nicht zwingend. § 5 Abs. 1 Nr. 2 DDG verlangt Angaben für schnelle elektronische Kontaktaufnahme und unmittelbare Kommunikation 'einschließlich der Adresse für die elektronische Post'. Nach EuGH, Urt. v. 16.10.2008 – C-298/07 (deutsche internet versicherung ag) genügt die E-Mail-Adresse; eine Telefonnummer ist nicht erforderlich. Die Medienanstalten empfehlen zusätzlich einen zweiten Kontaktweg (Telefon, Fax oder Kontaktformular).",
+    "emailRequired": true,
+    "vatRequired": false,
+    "vatDetails": "Nur wenn eine USt-IdNr. oder Wirtschafts-IdNr. tatsächlich vorhanden ist (§ 5 Abs. 1 Nr. 6 DDG). Die normale Steuernummer gehört nicht ins Impressum. Als Kleinunternehmer nach § 19 UStG ohne USt-IdNr. entfällt die Angabe ersatzlos – ein Hinweis 'Kleinunternehmer gem. § 19 UStG' ist nicht vorgeschrieben, aber unschädlich.",
+    "professionalInfoRequired": false,
+    "journalisticDisclosure": "§ 18 Abs. 2 MStV (presserechtlich Verantwortlicher mit Namen und Anschrift) gilt nur für journalistisch-redaktionell gestaltete Angebote, insbesondere solche, die Inhalte periodischer Druckerzeugnisse wiedergeben. Eine App-/Website-Präsenz mit Produktinformationen, Routen, Datenschutz- und Impressumstexten ist regelmäßig nicht journalistisch-redaktionell; die erweiterte Pflicht greift daher nicht. § 18 Abs. 1 MStV (Name + Anschrift) gilt gleichwohl.",
+    "penalties": "Ordnungswidrigkeit: Geldbuße bis 50.000 EUR (§ 33 Abs. 2 Nr. 1 i.V.m. Abs. 6 Nr. 3 DDG; ebenso § 115 Abs. 1 Satz 2 Nr. 1 i.V.m. Abs. 2 MStV für § 18 Abs. 1 MStV). Zuständig sind die Landesmedienanstalten. Daneben wettbewerbsrechtlich: Abmahnung und Unterlassungsklage durch Mitbewerber, Verbände oder Wettbewerbszentralen nach §§ 3, 3a, 8 UWG; typische Abmahnkosten für ein fehlendes/unvollständiges Impressum ca. 500–1.500 EUR (Streitwert 10.000–20.000 EUR), bei Wiederholung Vertragsstrafe.",
+    "abmahnRisk": "Hoch. Das fehlende oder unvollständige Impressum ist einer der häufigsten Abmahngründe in Deutschland; abgemahnt wird über § 3a UWG (Rechtsbruch) i.V.m. § 5 DDG. Bei Apps kommt hinzu, dass auch der Store-Eintrag und die App selbst als Vertriebsweg betroffen sind.",
+    "placement": "'Leicht erkennbar, unmittelbar erreichbar und ständig verfügbar'. In der App über maximal zwei Klicks erreichbar (z. B. Einstellungen → Rechtliches → Impressum); auf der Website als klar benannter 'Impressum'-Link im Footer jeder Seite. Ein reiner Link auf die Website-Startseite oder ein Store-Eintrag allein genügt nicht – die App braucht einen unmittelbar zu den vollständigen Angaben führenden Link. Bei Offline-Nutzung sollte das Impressum auch offline lesbar sein.",
+    "notes": "1) Die Pflicht trifft die Einzelperson unabhängig davon, ob ein Gewerbe angemeldet ist; die AdMob-Einnahmen können allerdings separat eine Gewerbeanmeldung nach § 14 GewO auslösen – das ist von der Impressumspflicht zu trennen. 2) Ein Postfach genügt nicht; wer die Privatadresse nicht veröffentlichen will, mietet eine ladungsfähige Geschäftsadresse (Vertrag, Postannahme, Namensschild). 3) E-Mail genügt als Kontaktweg, nicht als Anschrift – die Postanschrift ist separat Pflicht. 4) Keine Berufsbezeichnung, keine Kammer, keine Aufsichtsbehörde, kein Registereintrag, keine USt-IdNr. – diese Felder entfallen bei einer nicht registrierten Einzelperson. 5) Die Angaben müssen aktuell bleiben (Umzug → sofortige Änderung). 6) Zusätzlich verlangen Apple App Store und Google Play eigene Entwickler-/Trader-Angaben (Name, Adresse, E-Mail); seit den DSA-Pflichten (Art. 30 f. VO (EU) 2022/2065) werden Händlerangaben im EU-Store angezeigt. 7) DSGVO-Datenschutzerklärung ist eine separate Pflicht (Art. 13 DSGVO) und ersetzt das Impressum nicht.",
+    "sources": [
+      "https://www.gesetze-im-internet.de/ddg/__5.html",
+      "https://www.gesetze-im-internet.de/ddg/__33.html",
+      "https://lxgesetze.de/mstv/18",
+      "https://www.gesetze-bayern.de/Content/Document/MStV-115",
+      "https://www.lfk.de/service/dokumente-rechtsgrundlagen/leitfaden-zur-impressumspflicht-im-internet",
+      "https://www.medienanstalt-hessen.de/aufsicht/telemedien-digitale-dienste-internetaufsicht/impressumspflicht/",
+      "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/impressum-pflichtangaben-auf-websites-5271690",
+      "https://www.blm.de/de/wir-regulieren/impressum.cfm",
+      "https://curia.europa.eu/juris/liste.jsf?num=C-298/07",
+      "https://www.buzer.de/3a_UWG.htm"
+    ]
+  },
+  "at": {
+    "country": "Österreich",
+    "law": "§ 5 E-Commerce-Gesetz (ECG), BGBl. I Nr. 152/2001 idF BGBl. I Nr. 148/2020; ergänzend §§ 24 und 25 Mediengesetz (MedienG), Sanktionen § 26 ECG und § 27 MedienG",
+    "lawCitation": "§ 5 Abs. 1 ECG: 'Ein Diensteanbieter hat den Nutzern ständig zumindest folgende Informationen leicht und unmittelbar zugänglich zur Verfügung zu stellen: 1. seinen Namen oder seine Firma; 2. die geografische Anschrift, unter der er niedergelassen ist; 3. Angaben, auf Grund deren die Nutzer mit ihm rasch und unmittelbar in Verbindung treten können, einschließlich seiner elektronischen Postadresse; 4. sofern vorhanden, die Firmenbuchnummer und das Firmenbuchgericht; 5. soweit die Tätigkeit einer behördlichen Aufsicht unterliegt, die für ihn zuständige Aufsichtsbehörde; 6. bei einem Diensteanbieter, der gewerbe- oder berufsrechtlichen Vorschriften unterliegt, die Kammer, den Berufsverband ...; 7. sofern vorhanden, die Umsatzsteuer-Identifikationsnummer.'",
+    "requiredFields": [
+      "Name oder Firma (bei natürlichen Personen: Vor- und Nachname)",
+      "Geografische Anschrift der Niederlassung (Straße, Hausnummer, PLZ, Ort – kein Postfach)",
+      "Angaben für rasche und unmittelbare Kontaktaufnahme, einschließlich E-Mail-Adresse",
+      "Firmenbuchnummer und Firmenbuchgericht – nur sofern vorhanden",
+      "Zuständige Aufsichtsbehörde – nur soweit die Tätigkeit behördlicher Aufsicht unterliegt",
+      "Kammer/Berufsverband, Berufsbezeichnung, Mitgliedstaat und Hinweis auf berufsrechtliche Vorschriften – nur bei gewerbe- oder berufsrechtlich geregelter Tätigkeit",
+      "Umsatzsteuer-Identifikationsnummer (UID) – nur sofern vorhanden"
+    ],
+    "conditionalFields": [
+      "Firmenbuchnummer/Firmenbuchgericht (nur bei Firmenbucheintragung)",
+      "UID (nur wenn erteilt; Kleinunternehmer ohne UID: keine Angabe)",
+      "Aufsichtsbehörde (z. B. Bezirksverwaltungsbehörde) bei behördlich beaufsichtigter Tätigkeit",
+      "Kammer/Berufsverband und Berufsrecht bei Gewerbetreibenden (WKO empfiehlt, die Gewerbebehörde und die GewO mit RIS-Link zu nennen)",
+      "Bei Websites zusätzlich Offenlegung nach § 25 MedienG: Name/Firma, ggf. Unternehmensgegenstand und Wohnort/Sitz (Abs. 5); bei 'großen' Websites zusätzlich Beteiligungen und grundlegende Richtung (Abs. 2–4)"
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Ja, dem Grunde nach. Die WKO stellt ausdrücklich klar, dass die Informationspflichten des ECG 'für jede Form von elektronischen Inhalten' und 'auch für Apps' gelten; erfasst sind auch werbefinanzierte Angebote, weil 'Dienst der Informationsgesellschaft' i.S.d. § 3 Z 1 ECG ein 'in der Regel gegen Entgelt' bereitgestellter Dienst ist und Werbung als Gegenleistung genügt. Eine Ausnahme für Kleinstunternehmen enthält das ECG nicht. WICHTIG: Die Pflicht trifft in Österreich niedergelassene Diensteanbieter. Der Anbieter sitzt in Ulm; nach dem Herkunftslandprinzip der E-Commerce-Richtlinie 2000/31/EG gilt für ihn primär deutsches Recht. Die österreichischen Vorschriften sind daher nicht unmittelbar anwendbar, solange er in Österreich keine Niederlassung begründet – sie werden aber relevant, sobald er den AT-Markt gezielt bearbeitet oder dort niedergelassen ist, und sind als Benchmark für ein AT-taugliches Impressum sinnvoll.",
+    "appliesToProvider": false,
+    "addressType": "geografische Anschrift der Niederlassung (kein Postfach)",
+    "addressDetails": "§ 5 Abs. 1 Z 2 ECG verlangt die 'geografische Anschrift, unter der er niedergelassen ist'. Nach WKO muss sie für behördliche und gerichtliche Zustellungen tauglich sein. Ein Postfach genügt nicht; Einzelunternehmer ohne Geschäftsadresse geben die Privatadresse an. Eine Zustellanschrift (Anwalt, Steuerberater) kann die Niederlassung nicht ersetzen.",
+    "phoneRequired": false,
+    "phoneDetails": "Nicht ausdrücklich vorgeschrieben. § 5 Abs. 1 Z 3 ECG verlangt 'Angaben, auf Grund deren die Nutzer mit ihm rasch und unmittelbar in Verbindung treten können, einschließlich seiner elektronischen Postadresse'. Die E-Mail-Adresse ist damit zwingend; die WKO empfiehlt mindestens zwei Kontaktwege (E-Mail plus Telefon oder Kontaktformular), zwingend ist die Telefonnummer aber nicht.",
+    "emailRequired": true,
+    "vatRequired": false,
+    "vatDetails": "UID nur 'sofern vorhanden' (§ 5 Abs. 1 Z 7 ECG). Die umsatzsteuerliche Kleinunternehmerregelung befreit nicht von den Informationspflichten, lässt aber die UID-Zeile entfallen, wenn keine UID erteilt wurde.",
+    "professionalInfoRequired": false,
+    "journalisticDisclosure": "§ 25 MedienG (Offenlegung) gilt für 'periodische Medien'; Websites können 'wiederkehrende elektronische Medien' i.S.d. § 1 Abs. 1 Z 5a lit. b MedienG sein. § 25 Abs. 5 MedienG privilegiert 'kleine Websites': Weist das Medium keinen über die Darstellung des persönlichen Lebensbereichs oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt auf, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen, sind nur Name oder Firma, gegebenenfalls der Unternehmensgegenstand sowie Wohnort oder Sitz anzugeben; Abs. 3 und 4 entfallen. Eine reine App-Begleit-/Rechtstextseite erfüllt diese Voraussetzungen regelmäßig; eine Offenlegungspflicht nach § 25 MedienG ist dann auf das Minimum reduziert. § 24 MedienG (Impressum) betrifft Medienwerke und wiederkehrende elektronische Medien (Name/Firma und Anschrift des Medieninhabers und Herausgebers).",
+    "penalties": "Verwaltungsübertretung nach § 26 Abs. 1 Z 1 ECG: Geldstrafe bis 3.000 EUR (Behörde kann vorher eine Frist zur Behebung setzen, muss aber nicht). Fehlende/unvollständige Offenlegung nach § 25 MedienG: Geldstrafe bis 20.000 EUR nach § 27 Abs. 1 MedienG (Bezirksverwaltungsbehörde). Daneben UWG: Unterlassungsklage durch Mitbewerber/Verbände (§ 1, § 14 UWG), teilweise auch Verbandsklage nach § 28a KSchG. Das formale Abmahnwesen ist in AT schwächer ausgeprägt als in DE, Unterlassungsklagen kommen aber vor und sind teurer als die Verwaltungsstrafe.",
+    "abmahnRisk": "Mittel. Behördenwege (Bezirksverwaltungsbehörde) und UWG-Klagen von Mitbewerbern sind möglich; der OGH hat ein fehlendes Impressum auf Website und Social Media als Wettbewerbsverstoß qualifiziert. Das Massenabmahnwesen deutscher Prägung existiert in Österreich nicht.",
+    "notes": "1) Keine Kleinstunternehmer-Ausnahme im ECG: Die häufig zitierte Schwelle 'weniger als 10 Beschäftigte und höchstens 2 Mio. EUR Umsatz/Bilanzsumme' steht im Barrierefreiheitsgesetz (BaFG) und betrifft die Barrierefreiheit, nicht die Impressumspflicht. 2) Impressum (§ 5 ECG) und Offenlegung (§ 25 MedienG) sind zwei verschiedene Pflichten; sie dürfen auf einer Seite stehen. 3) Bei 'kleinen Websites' genügt nach § 25 Abs. 5 MedienG Name/Firma, ggf. Unternehmensgegenstand und Wohnort/Sitz. 4) Der Anbieter in Ulm unterliegt primär deutschem Recht; ein AT-Impressum ist nur bei Niederlassung oder gezielter Marktbearbeitung erforderlich. 5) Firmenbuch, Kammer, Aufsichtsbehörde und UID entfallen bei einer nicht registrierten Einzelperson ohne Gewerbe.",
+    "sources": [
+      "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703",
+      "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703&Paragraf=26",
+      "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719&Paragraf=25",
+      "https://www.jusline.at/gesetz/medieng/paragraf/27",
+      "https://www.wko.at/internetrecht/informationspflichten-nach-dem-e-commerce-gesetz--dem-unte",
+      "https://www.jusline.at/gesetz/ecg/paragraf/26",
+      "https://sozialministeriumservice.gv.at/Marktueberwachung_digitale_Barrierefreiheit/Informationen_fuer_Unternehmen/Ausnahme_Kleinstunternehmen/Ausnahmen-fuer-Kleinstunternehmen.de.html"
+    ]
+  },
+  "ch": {
+    "country": "Schweiz",
+    "law": "Art. 3 Abs. 1 lit. s Bundesgesetz gegen den unlauteren Wettbewerb (UWG, SR 241), in Kraft seit 1.4.2012; Sanktionen Art. 23 UWG, zivilrechtlich Art. 9, 10, 13 und 15 UWG",
+    "lawCitation": "Art. 3 Abs. 1 lit. s UWG: 'Unlauter handelt insbesondere, wer: ... Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet und es dabei unterlässt: 1. klare und vollständige Angaben über seine Identität und seine Kontaktadresse einschliesslich derjenigen der elektronischen Post zu machen, ...' Art. 3 Abs. 2 UWG nimmt Sprachtelefonie und Verträge, die ausschliesslich durch Austausch elektronischer Post oder vergleichbare individuelle Kommunikation geschlossen werden, aus.",
+    "requiredFields": [
+      "Name bzw. Firma: bei natürlichen Personen Vor- und Nachname, bei juristischen Personen der vollständige Firmenwortlaut inkl. Rechtsform",
+      "Postadresse: physische Anschrift mit Strasse, Nummer, PLZ, Ort",
+      "E-Mail-Adresse (im Gesetz ausdrücklich genannt)"
+    ],
+    "conditionalFields": [
+      "Telefonnummer – nicht Pflicht, aber empfohlen (KMU-Portal des Bundes)",
+      "UID (CHE-xxx.xxx.xxx) – keine gesetzliche Pflicht für die Website, aber üblich und vertrauensbildend",
+      "MWST-Nummer – nur wenn mehrwertsteuerpflichtig",
+      "Handelsregistereintrag/Nummer – nur bei eingetragenen Unternehmen",
+      "Verantwortliche Person (Geschäftsführer/Inhaber) – freiwillig, bei GmbH/AG üblich",
+      "Bei regulierten Berufen: Bewilligung und Aufsichtsbehörde"
+    ],
+    "appliesToApp": true,
+    "appliesReason": "Ja, mit Einschränkung. Art. 3 Abs. 1 lit. s UWG erfasst 'Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr'; nach herrschender Lehre fallen darunter auch Apps, Onlinemedien, Social-Media-Plattformen und Cloud-Dienste, sofern sie sich an Kunden in der Schweiz richten. Die Pflicht ist nach überwiegender Auffassung nicht auf gewerbliche oder entgeltliche Angebote beschränkt; bei kostenlosen Angeboten ist die Rechtslage aber nicht abschliessend geklärt. Eine werbefinanzierte App mit kommerziellem Zweck (AdMob) ist jedenfalls als geschäftliches Angebot zu qualifizieren. Die App wird über den Schweizer App Store vertrieben, richtet sich also an den CH-Markt. Für die reine Rechtstext-/Datenschutzseite ohne eigenes Angebot ist die Pflicht nach dem strikten Wortlaut fraglich – die Angaben sollten dennoch auf der Website und in der App stehen, weil die Website die beworbene App präsentiert und die Abgrenzung 'rein informativ' fliessend ist.",
+    "appliesToProvider": true,
+    "addressType": "Postadresse (physische Anschrift); ein Postfach genügt nicht",
+    "addressDetails": "Das Gesetz verlangt eine 'Kontaktadresse'. Nach KMU-Portal des Bundes und herrschender Lehre ist eine Postadresse mit Strasse und Nummer anzugeben; ein blosses Postfach wird als nicht genügend betrachtet. Bei einer Einzelperson ohne Geschäftsdomizil ist die Privatadresse anzugeben. Eine Anwaltsadresse kann die eigene Kontaktadresse nicht ersetzen.",
+    "phoneRequired": false,
+    "phoneDetails": "Die Telefonnummer ist nicht vorgeschrieben; das KMU-Portal des Bundes empfiehlt sie ausdrücklich. Ein Kontaktformular allein genügt nicht, weil das Gesetz die E-Mail-Adresse ausdrücklich verlangt.",
+    "emailRequired": true,
+    "vatRequired": false,
+    "vatDetails": "UID und MWST-Nummer sind keine gesetzlichen Pflichtangaben nach Art. 3 Abs. 1 lit. s UWG. Die MWST-Nummer ist nur anzugeben, wenn eine Mehrwertsteuerpflicht besteht; die UID ist freiwillig, aber üblich.",
+    "professionalInfoRequired": false,
+    "journalisticDisclosure": "Die Schweiz kennt keine dem § 18 MStV entsprechende Impressumspflicht für journalistisch-redaktionelle Angebote. Eine besondere Offenlegungspflicht besteht nur für gedruckte Zeitungen und Zeitschriften (Art. 322 Abs. 2 StGB, Impressum). Für Websites/Apps gilt ausschliesslich Art. 3 Abs. 1 lit. s UWG (E-Commerce).",
+    "penalties": "Kein behördliches Bussgeldverfahren. Strafrechtlich: Wer vorsätzlich unlauteren Wettbewerb nach Art. 3 UWG begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft (Art. 23 Abs. 1 UWG); antragsberechtigt sind die nach Art. 9 und 10 UWG Klageberechtigten. Zivilrechtlich: Beseitigungs-/Unterlassungsklage (Art. 9 UWG) durch Mitbewerber, Kunden und Verbände (Art. 10 UWG), Gewinnherausgabe (Art. 13 UWG), Veröffentlichung des Urteils (Art. 15 UWG). Prozesskosten nach Streitwert; bei Unterlassungsklagen sind Streitwerte von CHF 10.000–50.000 üblich.",
+    "abmahnRisk": "Tief bis mittel. Ein formelles Abmahnwesen wie in Deutschland existiert nicht; Ansprüche werden direkt gerichtlich geltend gemacht. Bei fehlendem Impressum sind Unterlassungsklagen von Mitbewerbern oder Konsumentenschutzorganisationen möglich, praktisch aber seltener. Das Risiko steigt, wenn die App in der Schweiz aktiv beworben wird.",
+    "notes": "1) Kein eigenes 'Impressumsgesetz': Die Pflicht steht im UWG (Lauterkeitsrecht), nicht im Datenschutz- oder Medienrecht. 2) Nur drei Angaben sind zwingend: Name, Postadresse, E-Mail. Telefon, UID und MWST sind freiwillig. 3) 'Impressum' als Seitenbezeichnung ist nicht vorgeschrieben, hat sich aber durchgesetzt; die Angaben können auch unter 'Kontakt' stehen. 4) Die Angaben müssen klar und vollständig sowie als Text (nicht als Bild) vorhanden sein. 5) Art. 3 Abs. 2 UWG nimmt Sprachtelefonie und rein individuelle E-Mail-Kommunikation aus. 6) Die Datenschutzerklärung nach Art. 19 DSG ist eine separate Pflicht und ersetzt das Impressum nicht; bei Verletzung von Art. 19 DSG drohen Bussen bis CHF 250.000 (Art. 60 DSG). 7) Für einen Anbieter in Deutschland gilt schweizerisches Lauterkeitsrecht nur, soweit der Schweizer Markt betroffen ist – bei Vertrieb über den CH-App-Store ist das regelmässig der Fall.",
+    "sources": [
+      "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_3",
+      "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23",
+      "https://law.ch/lawinfo/ict-law-informations-und-kommunikationstechnologie/impressumspflicht-e-commerce/",
+      "https://steigerlegal.ch/2012/04/01/impressumspflicht-im-e-commerce-fragen-und-antworten",
+      "https://www.kmu.admin.ch/kmu/de/home/praktisches-wissen/recht/onlinehandel.html",
+      "https://www.onlaw.ch/_files/ugd/745906_8a3653177b5b45af9a9399bb0ee86a78.pdf"
+    ]
+  },
+  "recommendation": {
+    "summary": "Ein einziges, DE-konformes Impressum deckt alle drei Rechtsordnungen ab, wenn es Name, ladungsfähige Anschrift, E-Mail und – falls vorhanden – USt-IdNr. enthält. Es sollte sowohl auf der GitHub-Pages-Website (Footer-Link 'Impressum') als auch in der App (max. 2 Klicks, z. B. Einstellungen → Rechtliches) und im Store-Eintrag erreichbar sein.",
+    "minimumFields": [
+      "Vor- und Nachname",
+      "Strasse, Hausnummer, PLZ, Ort (Ulm)",
+      "E-Mail-Adresse (funktionsfähig, auch für rechtliche Zustellungen)",
+      "Optional: Telefon oder Kontaktformular als zweiter Kontaktweg",
+      "Optional: Hinweis 'Kleinunternehmer im Sinne des § 19 UStG' (nicht vorgeschrieben)"
+    ],
+    "example": {
+      "anbieter": "Max Mustermann",
+      "anschrift": "Musterstrasse 1, 89073 Ulm, Deutschland",
+      "kontakt": "E-Mail: kontakt@example.com",
+      "hinweis": "Kleinunternehmer gemäss § 19 UStG; keine Umsatzsteuer-Identifikationsnummer vorhanden."
+    },
+    "openPoints": [
+      "Prüfen, ob für die AdMob-Einnahmen eine Gewerbeanmeldung nach § 14 GewO erforderlich ist (steuer-/gewerberechtlich, unabhängig vom Impressum).",
+      "Prüfen, ob eine ladungsfähige Geschäftsadresse (Virtual Office/Coworking mit Postannahme) statt der Privatadresse genutzt werden soll.",
+      "Impressum-Seite in alle 17 Sprachversionen verlinken (der Link muss von jeder Seite erreichbar sein).",
+      "Store-Einträge (App Store Connect, Google Play Console) mit denselben Anbieterdaten pflegen."
+    ]
+  }
+}
