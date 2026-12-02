@@ -1,0 +1,1511 @@
+{
+  "meta": {
+    "project": "SkiExplorer (iOS)",
+    "scope": "Länderspezifische Anforderungen an die Datenschutzerklärung für Slowenien (SI) und Bulgarien (BG)",
+    "created": "2026-12-02",
+    "author": "Hermes Agent",
+    "status": "Rechercheergebnis, keine Rechtsberatung",
+    "disclaimer": "Die Inhalte sind eine sorgfältige Recherche mit Stand 2. Dezember 2026, ersetzen aber keine anwaltliche Prüfung. Nationale Vorschriften und Aufsichtspraxis ändern sich; vor Veröffentlichung sollte die konkrete Fassung von einer Juristin oder einem Juristen mit SI/BG-Kenntnissen geprüft werden.",
+    "appContext": "SkiExplorer verarbeitet Standort lokal, Apple MapKit, Apple WeatherKit, Google AdMob (IDFA nur mit ATT und UMP), HealthKit (nur Schreiben), kein Konto, Kontaktformular über Formspree (USA)."
+  },
+  "countries": [
+    {
+      "code": "SI",
+      "name": "Slowenien",
+      "nameLocal": "Slovenija",
+      "languageCode": "sl",
+      "languageName": "Slowenisch",
+      "authority": "Informacijski pooblaščenec (IP)",
+      "authorityLocal": "Informacijski pooblaščenec",
+      "digitalConsentAge": 15,
+      "currency": "EUR",
+      "legalFramework": [
+        "GDPR / Splošna uredba (EU) 2016/679",
+        "Zakon o varstvu osebnih podatkov (ZVOP-2)",
+        "Zakon o elektronskih komunikacijah (ZEKom-2), insbesondere Art. 225",
+        "Zakon o javni rabi slovenščine (ZJRS)",
+        "Zakon o varstvu potrošnikov (ZVPot-1)"
+      ],
+      "marketRelevance": "SkiExplorer ist eine Ski-App; slowenische Skigebiete (Julische Alpen, Karawanken, Pohorje, Vogel, Krvavec) sind ein naheliegender Zielmarkt. Eine slowenische Fassung ist daher nicht nur rechtlich, sondern auch produktseitig sinnvoll.",
+      "notes": "Slowenien ist EU- und EWR-Mitglied. Die DSGVO gilt unmittelbar; ZVOP-2 ergänzt sie um Verfahren, Altersgrenzen, DPO-Regeln, Protokollierung und Sanktionen. Für Werbe-Tracking ist zusätzlich ZEKom-2 Art. 225 zu beachten, der auch mobile Apps und SDKs erfasst."
+    },
+    {
+      "code": "BG",
+      "name": "Bulgarien",
+      "nameLocal": "България",
+      "languageCode": "bg",
+      "languageName": "Bulgarisch",
+      "authority": "Комисия за защита на личните данни (КЗЛД)",
+      "authorityLocal": "Комисия за защита на личните данни",
+      "digitalConsentAge": 14,
+      "currency": "EUR (seit 1. Januar 2026)",
+      "legalFramework": [
+        "GDPR / ОРЗД (Регламент (ЕС) 2016/679)",
+        "Закон за защита на личните данни (ЗЗЛД)",
+        "Закон за електронната търговия (ЗЕТ), insbesondere Art. 4a",
+        "Закон за защита на потребителите (ЗЗП), insbesondere Art. 5 Abs. 1",
+        "Закон за електронните съобщения (ЗЕС)"
+      ],
+      "marketRelevance": "Bulgarische Skigebiete (Bansko, Borovets, Pamporovo) sind ein relevanter Markt. Bulgarisch ist die Amtssprache und wird in Kyrillisch geschrieben; eine lateinische Umschrift oder eine russische Übersetzung ist für eine Datenschutzerklärung nicht angemessen.",
+      "notes": "Bulgarien ist EU- und EWR-Mitglied. Die DSGVO gilt unmittelbar; ЗЗЛД ergänzt sie. Die Cookie-/Terminalgeräte-Regel steht nicht im ЗЕС, sondern in ЗЕТ Art. 4a; die Aufsicht ist geteilt: КЗП für ЗЕТ, КЗЛД für die DSGVO."
+    }
+  ],
+  "language": {
+    "policyLanguages": [
+      "de",
+      "en",
+      "sl",
+      "bg"
+    ],
+    "authoritative": "de",
+    "authoritativeNote": "Die deutsche Fassung bleibt die maßgebliche Version. Jede Übersetzung muss in der jeweiligen Sprache einen Satz enthalten, der dies klarstellt (z. B. „V primeru razlik prevlada nemška različica.“ / „При разминаване между версиите меродавен е немският текст.“).",
+    "urlParameter": "?lang=sl für Slowenisch, ?lang=bg für Bulgarisch",
+    "fallback": "en",
+    "switcherLabels": {
+      "sl": "Slovenščina",
+      "bg": "Български"
+    },
+    "general": {
+      "gdprArt12": "Art. 12 Abs. 1 DSGVO verlangt eine knappe, transparente, verständliche und leicht zugängliche Form sowie klare und einfache Sprache. Für Verbraucher in SI/BG bedeutet das praktisch: eine vollständige Fassung in der jeweiligen Landessprache, nicht nur eine englische Zusammenfassung.",
+      "englishFallback": "Englisch ist als zusätzliche Sprache zulässig, aber für eine Verbraucher-App in Slowenien oder Bulgarien kein Ersatz für die Landessprache. Die Aufsichtsbehörden korrespondieren und veröffentlichen in der Regel in der Landessprache.",
+      "machineTranslation": "Maschinenübersetzungen sind für rechtlich relevante Aussagen riskant. Eine falsch übersetzte Aussage zur Werbe-Datenverarbeitung ist schlechter als eine fehlende Übersetzung. Die SI/BG-Fassungen sollten von Muttersprachlern mit Datenschutz-Kenntnissen gegengelesen werden.",
+      "structure": "Die bestehende Struktur mit 12 Abschnitten beibehalten. In jeder Sprachfassung müssen dieselben Abschnitte vorhanden sein; ein fehlender Abschnitt (z. B. Formspree) macht die Übersetzung inhaltlich falsch.",
+      "htmlLang": "Korrekte Sprachattribute verwenden: <section lang=\"sl\"> und <section lang=\"bg\">. Nicht \"si\" (Ländercode) statt \"sl\" (Sprachcode) und nicht \"bg\" mit lateinischer Umschrift."
+    },
+    "sl": {
+      "code": "sl",
+      "name": "slovenščina",
+      "script": "Lateinisch, UTF-8, mit č, š, ž",
+      "status": "Für einen Auftritt gegenüber slowenischen Verbrauchern dringend empfohlen; je nach Konstellation auch rechtlich gefordert.",
+      "legalBasis": [
+        "ZJRS Art. 11 Abs. 1: Anbieter von Informationsgesellschafts-Diensten mit Sitz in der Republik Slowenien müssen ihre Inhalte und Dienste für Nutzer in Slowenien in slowenischer Sprache anbieten, es sei denn, sie arbeiten ausschließlich mit ausländischen Nutzern.",
+        "ZJRS Art. 11 Abs. 2: Bei Anbietern mit Sitz im Ausland wird die Verwendung des Slowenischen ausdrücklich gefördert, aber nicht zwingend vorgeschrieben.",
+        "ZJRS Art. 15 Abs. 1: Informationen zu Produkten und Dienstleistungen müssen in Slowenisch oder in einer für den Verbraucher in Slowenien leicht verständlichen Sprache bereitgestellt werden.",
+        "ZVPot-1: Verbraucherinformationen müssen in Slowenisch oder in einer für den Verbraucher verständlichen Sprache vorliegen.",
+        "DSGVO Art. 12 Abs. 1: klare und einfache Sprache für das Publikum."
+      ],
+      "notes": "Der Entwickler sitzt in Deutschland, daher greift ZJRS Art. 11 Abs. 1 nicht unmittelbar. Art. 15 Abs. 1 und die Verbrauchererwartung sprechen aber dafür, die Datenschutzerklärung und die App-Store-Texte auf Slowenisch anzubieten. Eine englische Fassung nur für Slowenien ist nicht ratsam."
+    },
+    "bg": {
+      "code": "bg",
+      "name": "български език",
+      "script": "Kyrillisch, UTF-8",
+      "status": "Für bulgarische Verbraucher erforderlich; nicht durch Russisch oder lateinische Umschrift ersetzen.",
+      "legalBasis": [
+        "ЗЗП Art. 5 Abs. 1: Wird die Information über Ware oder Dienstleistung schriftlich erteilt, muss sie zwingend auf Bulgarisch sein.",
+        "ЗЕТ Art. 4: Anbieter von Informationsgesellschafts-Diensten müssen den Nutzern und zuständigen Behörden die Anbieterinformationen leicht und unmittelbar zugänglich machen; die Informationen müssen klar und verständlich sein.",
+        "DSGVO Art. 12 Abs. 1: klare und einfache Sprache für das Publikum.",
+        "ЗЗЛД: nationale Ergänzung zur DSGVO; die Behördenkommunikation erfolgt auf Bulgarisch."
+      ],
+      "notes": "Ein eigenes „Gesetz über die bulgarische Sprache“ ist nach dem hier vorliegenden Stand nicht in Kraft; stützen Sie die Sprachanforderung auf ЗЗП Art. 5 Abs. 1, ЗЕТ Art. 4 und DSGVO Art. 12. Die bulgarische Fassung muss in Kyrillisch sein; „шльокавица“ (bulgarische Wörter in lateinischen Buchstaben) ist für einen Rechtstext ungeeignet."
+    }
+  },
+  "authority": [
+    {
+      "country": "SI",
+      "name": "Informacijski pooblaščenec",
+      "nameDE": "Informationsbeauftragter der Republik Slowenien",
+      "address": "Dunajska cesta 22, 1000 Ljubljana, Slovenija",
+      "email": "gp.ip@ip-rs.si",
+      "web": "https://www.ip-rs.si",
+      "phone": "+386 1 230 97 30",
+      "complaintInfo": "Beschwerden/Anzeigen wegen Datenschutzverstößen können per E-Mail an gp.ip@ip-rs.si oder über das Formular auf ip-rs.si eingereicht werden. Für Entscheidungen des Verantwortlichen gilt in Slowenien eine besondere 15-Tage-Frist (ZVOP-2 Art. 13/14).",
+      "role": "Unabhängige Aufsichtsbehörde für Datenschutz und Zugang zu öffentlichen Informationen; seit ZVOP-2 auch Befugnis, Geldbußen zu verhängen.",
+      "notes": "In der Datenschutzerklärung als zuständige Aufsichtsbehörde für Slowenien nennen. Die Behörde ist nicht identisch mit der deutschen Aufsichtsbehörde; slowenische Nutzer können sich an sie wenden."
+    },
+    {
+      "country": "BG",
+      "name": "Комисия за защита на личните данни (КЗЛД)",
+      "nameDE": "Kommission für den Schutz personenbezogener Daten",
+      "address": "бул. „Проф. Цветан Лазаров“ № 2, 1592 София, България",
+      "email": "kzld@cpdp.bg",
+      "web": "https://www.cpdp.bg",
+      "phone": "+359 2 915 3519",
+      "complaintInfo": "Beschwerden (жалби) können persönlich, per Post, per Fax oder per E-Mail an kzld@cpdp.bg eingereicht werden. Eine E-Mail-Beschwerde muss mit einer qualifizierten elektronischen Signatur (КЕП) versehen sein; eingescannte, unsignierte Beschwerden werden nicht bearbeitet.",
+      "role": "Unabhängige Aufsichtsbehörde für den Schutz personenbezogener Daten; kontrolliert die Einhaltung von DSGVO und ЗЗЛД.",
+      "notes": "In der Datenschutzerklärung als zuständige Aufsichtsbehörde für Bulgarien nennen. Für die Cookie-/Terminalgeräte-Regel nach ЗЕТ Art. 4a ist dagegen die КЗП (Kommission für Verbraucherschutz) zuständig; das ist eine wichtige Besonderheit."
+    }
+  ],
+  "nationalLaws": [
+    {
+      "country": "SI",
+      "law": "Zakon o varstvu osebnih podatkov (ZVOP-2)",
+      "reference": "Uradni list RS, št. 163/22; in Kraft seit 26. Januar 2023",
+      "relevantArticles": [
+        "8",
+        "9",
+        "13",
+        "14",
+        "22",
+        "45"
+      ],
+      "summary": "Nationale Ergänzung zur DSGVO. Wichtig für die App: Art. 8 setzt die Einwilligung in Informationsgesellschafts-Dienste bei 15 Jahren an; Art. 13/14 regeln die Bearbeitung von Betroffenenanträgen und eine 15-tägige Rechtsmittelfrist gegen Entscheidungen des Verantwortlichen; Art. 22 verlangt unter bestimmten Voraussetzungen ein Protokoll der Verarbeitungsvorgänge (dnevnik obdelave); Art. 45 erweitert die DPO-Pflichten für bestimmte Verantwortliche.",
+      "appRelevance": "Die Altersgrenze 15 muss in der Kinder-Sektion stehen. Die 15-Tage-Frist sollte in der Rechte-Sektion zumindest erwähnt werden. Ob Art. 22 anwendbar ist, hängt davon ab, ob die Werbe-/Trackingverarbeitung als regelmäßige und systematische Überwachung einzuordnen ist; das ist intern zu prüfen.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S7",
+        "S10",
+        "S24"
+      ]
+    },
+    {
+      "country": "SI",
+      "law": "Zakon o elektronskih komunikacijah (ZEKom-2)",
+      "reference": "Uradni list RS, št. 130/22, 18/23 – ZDU-1O",
+      "relevantArticles": [
+        "225",
+        "301"
+      ],
+      "summary": "Art. 225 setzt Art. 5 Abs. 3 der ePrivacy-Richtlinie um: Das Speichern von Daten oder der Zugriff auf Daten in der Endeinrichtung des Nutzers ist nur mit vorheriger, klarer und umfassender Information über den Verantwortlichen und die Zwecke sowie mit Einwilligung erlaubt. Ausnahmen gelten nur für die Übertragung einer Nachricht und für die ausdrücklich vom Nutzer angeforderte Informationsgesellschafts-Dienstleistung. Art. 301 enthält die Bußgeldrahmen.",
+      "appRelevance": "Die Regel ist technologieneutral und erfasst nach den IP-Smernicen auch mobile Apps, SDKs und Geräte-Fingerprinting. Der IDFA-Zugriff des AdMob-SDK ist daher ein Fall von Art. 225, nicht nur von DSGVO Art. 6.",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S8"
+      ]
+    },
+    {
+      "country": "SI",
+      "law": "Zakon o javni rabi slovenščine (ZJRS)",
+      "reference": "Uradni list RS, št. 86/04, 8/10, 32/24 (ZJRS-B)",
+      "relevantArticles": [
+        "11",
+        "14",
+        "15"
+      ],
+      "summary": "Art. 11 verpflichtet Anbieter von Informationsgesellschafts-Diensten mit Sitz in Slowenien, ihre Inhalte und Dienste für Nutzer in Slowenien in slowenischer Sprache anzubieten, außer bei ausschließlichem Auslandsgeschäft. Art. 15 verlangt Produkt- und Dienstleistungsinformationen in Slowenisch oder in einer für den Verbraucher leicht verständlichen Sprache. Art. 14 regelt die Geschäftskommunikation mit Kunden in Slowenien.",
+      "appRelevance": "Der Entwickler sitzt in Deutschland, daher ist Art. 11 Abs. 1 nicht unmittelbar anwendbar. Für die App-Store-Texte, die Datenschutzerklärung und die Kundenkommunikation ist Slowenisch dennoch die erwartbare und sichere Sprache; Art. 15 und die Verbrauchererwartung sprechen dafür.",
+      "sourceIds": [
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "country": "SI",
+      "law": "Zakon o varstvu potrošnikov (ZVPot-1)",
+      "reference": "Uradni list RS, št. 130/22; gilt seit 26. Januar 2023",
+      "relevantArticles": [
+        "18",
+        "130"
+      ],
+      "summary": "Verbraucher müssen vor Vertragsschluss die wesentlichen Informationen erhalten; diese Informationen müssen in Slowenisch oder in einer für den Verbraucher verständlichen Sprache vorliegen. Für eine reine Datenschutzerklärung ist ZVPot-1 nicht die primäre Rechtsgrundlage, aber ein Indiz dafür, dass die Landessprache der richtige Weg ist.",
+      "appRelevance": "Kein direktes Datenschutzgebot, aber für die Sprache der App-Store-Beschreibung, der AGB und der Datenschutzerklärung relevant.",
+      "sourceIds": [
+        "S6",
+        "S27"
+      ]
+    },
+    {
+      "country": "BG",
+      "law": "Закон за защита на личните данни (ЗЗЛД)",
+      "reference": "ДВ, бр. 1 от 04.01.2002; zuletzt geändert 2026",
+      "relevantArticles": [
+        "25а",
+        "25б",
+        "25в"
+      ],
+      "summary": "Nationale Ergänzung zur DSGVO. Art. 25а verpflichtet zur Rückgabe oder Löschung unrechtmäßig erhaltener Daten innerhalb eines Monats. Art. 25б verpflichtet zur Meldung des DPO an die КЗЛД (Name, EGN/ID, Kontaktdaten). Art. 25в setzt die Einwilligung in Informationsgesellschafts-Dienste bei 14 Jahren an; für jüngere Kinder ist die Zustimmung des Eltern-/Vormundschaftsberechtigten erforderlich.",
+      "appRelevance": "Die Altersgrenze 14 muss in der Kinder-Sektion stehen. Ein DPO ist für diese App voraussichtlich nicht zwingend; falls doch einer benannt wird, ist die Meldung nach Art. 25б ein nationales Detail. Die 14-Jahres-Grenze gilt nicht nur für Dienste, sondern für jede auf Einwilligung gestützte Verarbeitung von Daten Minderjähriger.",
+      "sourceIds": [
+        "S12",
+        "S14",
+        "S26"
+      ]
+    },
+    {
+      "country": "BG",
+      "law": "Закон за електронната търговия (ЗЕТ)",
+      "reference": "ДВ, бр. 51 от 23.06.2006; zuletzt geändert 2026",
+      "relevantArticles": [
+        "4",
+        "4а",
+        "24"
+      ],
+      "summary": "Art. 4 verpflichtet Anbieter von Informationsgesellschafts-Diensten zu leicht zugänglichen Anbieterinformationen. Art. 4а setzt Art. 5 Abs. 3 der ePrivacy-Richtlinie um: Das Speichern von Informationen im Endgerät des Nutzers oder der Zugriff darauf ist nur nach klarer und umfassender Information nach Art. 13 DSGVO und der Möglichkeit zur Ablehnung erlaubt; Ausnahmen gelten für die Übertragung einer Nachricht und für die ausdrücklich angeforderte Dienstleistung. Art. 24 enthält die Sanktionen.",
+      "appRelevance": "Das ist die bulgarische Cookie-/Terminalgeräte-Regel. Sie gilt technologieneutral und erfasst auch Apps und SDKs. Die КЗЛД liest die Regel in ihren Leitlinien als Erfordernis vorheriger Einwilligung; zuständig für die Durchsetzung von Art. 4а ist aber die КЗП, nicht die КЗЛД.",
+      "sourceIds": [
+        "S13",
+        "S16"
+      ]
+    },
+    {
+      "country": "BG",
+      "law": "Закон за защита на потребителите (ЗЗП)",
+      "reference": "ДВ, бр. 102 от 23.12.2005; zuletzt geändert 2026",
+      "relevantArticles": [
+        "5"
+      ],
+      "summary": "Art. 5 Abs. 1 verlangt, dass Informationen über Waren oder Dienstleistungen, wenn sie schriftlich erteilt werden, zwingend auf Bulgarisch und in SI-Einheiten angegeben werden. Die Regel ist Teil des Verbraucherschutzes, nicht des Datenschutzrechts, prägt aber die Sprache der Verbraucherkommunikation.",
+      "appRelevance": "Für die Datenschutzerklärung ist Art. 5 Abs. 1 nicht die unmittelbare Rechtsgrundlage, aber ein starkes Argument für eine vollständige bulgarische Fassung der App-Store-Texte und der rechtlichen Seiten. Eine nur englische Fassung ist für bulgarische Verbraucher nicht angemessen.",
+      "sourceIds": [
+        "S17"
+      ]
+    },
+    {
+      "country": "BG",
+      "law": "Закон за електронните съобщения (ЗЕС)",
+      "reference": "ДВ, бр. 41 от 2007; mehrfach geändert",
+      "relevantArticles": [
+        "261а"
+      ],
+      "summary": "Das ЗЕС regelt elektronische Kommunikationsnetze und -dienste, einschließlich der Vertraulichkeit der Kommunikation und der Vorratsdatenspeicherung. Art. 261а betrifft die Datenspeicherung und den Zugang für Sicherheitsbehörden, nicht die Cookie-Einwilligung.",
+      "appRelevance": "Wichtige Abgrenzung: Die Cookie-/Terminalgeräte-Regel steht nicht im ЗЕС, sondern in ЗЕТ Art. 4а. Wer in der Datenschutzerklärung oder intern mit „ЗЕС Art. 251/261а“ argumentiert, liegt bei der Cookie-Frage falsch. Die КЗЛД hat auf der Grundlage von ЗЕС Art. 261а(3)(2) wichtige Pflichten für Telekommunikationsunternehmen konkretisiert; für eine Ski-App ist das nicht der einschlägige Artikel.",
+      "sourceIds": [
+        "S13",
+        "S18"
+      ]
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "controller_identity",
+      "appliesTo": "both",
+      "title": "Identität und Kontaktdaten des Verantwortlichen",
+      "requirement": "Vollständiger Name, Postanschrift und eine erreichbare Kontaktmöglichkeit (E-Mail oder funktionierendes Formular). Ein Formular ist nur ausreichend, wenn es tatsächlich zustellt.",
+      "legalBasis": "DSGVO Art. 13 Abs. 1 lit. a",
+      "currentStatus": "partial",
+      "action": "Die bestehende Anschrift ist korrekt. Zusätzlich eine direkte E-Mail-Adresse für Datenschutzanfragen angeben; das Kontaktformular (Formspree) bleibt als zweiter Weg. Die E-Mail-Adresse muss auch in der SI/BG-Fassung identisch sein.",
+      "severity": "hoch"
+    },
+    {
+      "id": "purposes_and_legal_bases",
+      "appliesTo": "both",
+      "title": "Zwecke und Rechtsgrundlage je Verarbeitung",
+      "requirement": "Für jede Verarbeitung (Standort, Karten/Suche, Wetter, Werbung, HealthKit, Kontaktformular) müssen Zweck und Rechtsgrundlage genannt werden. Pauschale Formulierungen wie „zur Verbesserung der App“ genügen nicht.",
+      "legalBasis": "DSGVO Art. 13 Abs. 1 lit. c; IPRS-Meinung vom 28.04.2025; КЗЛД-Leitlinien für Online-Händler",
+      "currentStatus": "partial",
+      "action": "Die Abschnitte nennen die Zwecke, aber nicht durchgehend die Rechtsgrundlage. Ergänzen: Standort = Einwilligung (Art. 6 Abs. 1 lit. a) oder Vertrag (lit. b); Karten/Wetter = Vertrag/berechtigtes Interesse; Werbung/Tracking = Einwilligung (lit. a); HealthKit = ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a); Kontaktformular = berechtigtes Interesse (lit. f) oder vorvertraglich (lit. b).",
+      "severity": "hoch"
+    },
+    {
+      "id": "recipients",
+      "appliesTo": "both",
+      "title": "Empfänger und Auftragsverarbeiter",
+      "requirement": "Alle Empfänger oder Kategorien von Empfängern nennen, die Daten erhalten: Apple (MapKit, WeatherKit, HealthKit), Google Ireland Limited/AdMob, Formspree, Inc. (USA).",
+      "legalBasis": "DSGVO Art. 13 Abs. 1 lit. e",
+      "currentStatus": "covered",
+      "action": "Die Liste ist vorhanden. In den SI/BG-Fassungen darf kein Empfänger wegfallen; insbesondere Formspree und Google müssen in beiden Übersetzungen vollständig genannt bleiben. Bei AdMob-Mediation zusätzlich die Ad-Partner nennen oder auf die Liste im UMP-Dialog verweisen.",
+      "severity": "hoch"
+    },
+    {
+      "id": "third_country_transfers",
+      "appliesTo": "both",
+      "title": "Drittlandtransfers und Garantien",
+      "requirement": "Für jeden Transfer außerhalb des EWR (insbesondere USA) müssen Empfänger, Land und Transfergrundlage genannt werden (Angemessenheitsbeschluss, SCC, DPF).",
+      "legalBasis": "DSGVO Art. 13 Abs. 1 lit. f, Art. 44 ff.",
+      "currentStatus": "partial",
+      "action": "Formspree (USA, SCC) ist genannt. Für Apple und Google fehlt die ausdrückliche Nennung des Transfers und der Garantie. Ergänzen: Apple Distribution International/Apple Inc. und Google Ireland Limited/Google LLC mit den aktuell geltenden Garantien (SCC bzw. EU-US Data Privacy Framework). Vor Veröffentlichung prüfen, welche Mechanismen die Anbieter aktuell anbieten.",
+      "severity": "hoch"
+    },
+    {
+      "id": "retention",
+      "appliesTo": "both",
+      "title": "Speicherdauer oder Kriterien",
+      "requirement": "Für jede Kategorie konkrete Dauer oder nachvollziehbare Kriterien nennen; „so lange wie nötig“ allein genügt nicht.",
+      "legalBasis": "DSGVO Art. 13 Abs. 2 lit. a",
+      "currentStatus": "covered",
+      "action": "Die lokalen Daten und die Löschung sind beschrieben. Für Werbedaten die Google-Aufbewahrung nennen (bzw. auf Google verweisen); für das Kontaktformular die Löschung nach Erledigung bestätigen. Den Satz „Auf Servern speichert der Anbieter keine personenbezogenen Daten aus dieser App“ präzisieren: „Der Anbieter selbst betreibt keinen Server; Formspree und Google verarbeiten die genannten Daten.“",
+      "severity": "mittel"
+    },
+    {
+      "id": "data_subject_rights",
+      "appliesTo": "both",
+      "title": "Betroffenenrechte und Widerruf",
+      "requirement": "Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Widerruf der Einwilligung nennen; den Widerruf ebenso einfach machen wie die Einwilligung.",
+      "legalBasis": "DSGVO Art. 13 Abs. 2 lit. b/c, Art. 7 Abs. 3, Art. 15–22",
+      "currentStatus": "partial",
+      "action": "Die Rechte sind aufgezählt, der Widerruf der Einwilligung fehlt jedoch ausdrücklich. Ergänzen: „Du kannst deine Einwilligung jederzeit widerrufen; die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt.“ In der App muss der Widerruf über „Datenschutzoptionen“ möglich sein.",
+      "severity": "hoch"
+    },
+    {
+      "id": "complaint_authority",
+      "appliesTo": "both",
+      "title": "Beschwerderecht bei der Aufsichtsbehörde",
+      "requirement": "Das Recht auf Beschwerde bei einer Aufsichtsbehörde nennen; für SI und BG die jeweilige Behörde mit Kontaktdaten angeben.",
+      "legalBasis": "DSGVO Art. 13 Abs. 2 lit. d, Art. 77",
+      "currentStatus": "partial",
+      "action": "Die bestehende Formulierung „bei einer Datenschutz-Aufsichtsbehörde“ ist zu allgemein. In der SI-Fassung den Informacijski pooblaščenec (Dunajska cesta 22, 1000 Ljubljana, gp.ip@ip-rs.si, ip-rs.si), in der BG-Fassung die КЗЛД (бул. „Проф. Цветан Лазаров“ № 2, 1592 София, kzld@cpdp.bg, cpdp.bg) nennen.",
+      "severity": "hoch"
+    },
+    {
+      "id": "children",
+      "appliesTo": "both",
+      "title": "Kinder und Altersgrenzen",
+      "requirement": "Die Altersgrenze für Einwilligungen in Informationsgesellschafts-Dienste beachten und in der Kinder-Sektion korrekt wiedergeben.",
+      "legalBasis": "DSGVO Art. 8; ZVOP-2 Art. 8 (SI: 15 Jahre); ЗЗЛД Art. 25в (BG: 14 Jahre)",
+      "currentStatus": "missing",
+      "action": "Die aktuelle Fassung sagt „nicht an Kinder unter 13 Jahren“. Das ist für SI (15) und BG (14) falsch und auch für Deutschland (16) zu niedrig. Ersetzen durch eine länderspezifische Formulierung: SI „nicht an Kinder unter 15 Jahren; jüngere nur mit Zustimmung der Eltern/des Vormunds“; BG „nicht an Kinder unter 14 Jahren; jüngere nur mit Zustimmung der Eltern/des Vormunds“. Alternativ ganz ohne Zahl: „Die App richtet sich nicht an Kinder.“",
+      "severity": "hoch"
+    },
+    {
+      "id": "health_data",
+      "appliesTo": "both",
+      "title": "Gesundheitsdaten (HealthKit)",
+      "requirement": "Gesundheitsdaten sind besondere Kategorien personenbezogener Daten. Die Verarbeitung braucht eine Rechtsgrundlage nach Art. 6 und eine Ausnahme nach Art. 9 DSGVO; die Einwilligung muss ausdrücklich sein.",
+      "legalBasis": "DSGVO Art. 9 Abs. 1, Abs. 2 lit. a; ZVOP-2; ЗЗЛД; IPRS-Meinung vom 16.12.2024",
+      "currentStatus": "partial",
+      "action": "Klarstellen: Die App schreibt nur auf ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a) Trainingsdaten in HealthKit, liest keine Gesundheitsdaten und übermittelt keine an einen Server. Die Einwilligung ist jederzeit in den iOS-Einstellungen widerrufbar. Keine Formulierung verwenden, die HealthKit als „normale“ Daten behandelt.",
+      "severity": "hoch"
+    },
+    {
+      "id": "advertising_tracking",
+      "appliesTo": "both",
+      "title": "Werbe-Tracking, IDFA und Einwilligung",
+      "requirement": "Der Zugriff auf den IDFA und die Speicherung/den Zugriff auf Informationen im Endgerät durch das AdMob-SDK brauchen eine vorherige, informierte Einwilligung nach ePrivacy-Recht (SI: ZEKom-2 Art. 225; BG: ЗЕТ Art. 4a) und DSGVO. ATT ist eine zusätzliche Plattform-Berechtigung, ersetzt aber keine DSGVO-Einwilligung.",
+      "legalBasis": "ZEKom-2 Art. 225; ЗЕТ Art. 4a; DSGVO Art. 6 Abs. 1 lit. a; EDPB Guidelines 2/2023; Google EU User Consent Policy",
+      "currentStatus": "partial",
+      "action": "Sicherstellen, dass die UMP-Abfrage vor der ersten Anzeigenanfrage läuft und dass ohne Einwilligung kein IDFA übermittelt wird. In der Erklärung klar trennen: ATT = iOS-Systemdialog; UMP = Datenschutz-Einwilligung für Werbung. Der Widerruf muss über „Datenschutzoptionen“ möglich sein. Wenn die UMP-Abfrage nur für „EWR“ konfiguriert ist, prüfen, ob SI und BG tatsächlich erfasst sind (beide sind EWR).",
+      "severity": "hoch"
+    },
+    {
+      "id": "no_accounts",
+      "appliesTo": "both",
+      "title": "Keine Konten, kein Nutzerprofil",
+      "requirement": "Wenn die App keine Registrierung und kein Nutzerkonto hat, darf die Erklärung keine Kontodaten oder Profilbildung suggerieren. Werbliche Personalisierung durch Google ist davon zu unterscheiden.",
+      "legalBasis": "DSGVO Art. 5 Abs. 1 lit. a (Transparenz), Art. 13",
+      "currentStatus": "partial",
+      "action": "Den Satz „Die App legt kein Nutzerprofil an“ beibehalten, aber ergänzen: „Die Personalisierung von Anzeigen erfolgt durch Google nur mit deiner Einwilligung; dabei kann Google ein Werbeprofil bilden.“ Sonst ist die Aussage „kein Profil“ irreführend, wenn personalisierte Werbung aktiviert ist.",
+      "severity": "mittel"
+    },
+    {
+      "id": "contact_form",
+      "appliesTo": "both",
+      "title": "Kontaktformular und Formspree",
+      "requirement": "Formspree als Empfänger, das Land USA und die Transfergarantie nennen; Rechtsgrundlage und Löschung angeben.",
+      "legalBasis": "DSGVO Art. 13 Abs. 1 lit. e/f, Art. 6",
+      "currentStatus": "covered",
+      "action": "Die Angaben sind vorhanden. Die Rechtsgrundlage „Art. 6 Abs. 1 lit. b (Bearbeitung deiner Anfrage)“ ist rechtlich angreifbar, wenn kein Vertrag vorliegt. Besser: lit. f (berechtigtes Interesse an der Beantwortung) oder lit. a (Einwilligung), je nach Ausgestaltung. In den SI/BG-Fassungen dieselbe Rechtsgrundlage verwenden, nicht abweichend übersetzen.",
+      "severity": "mittel"
+    },
+    {
+      "id": "changes_version",
+      "appliesTo": "both",
+      "title": "Änderungen und Versionsdatum",
+      "requirement": "Die Erklärung muss eine Version und ein Datum tragen; bei Änderungen der Verarbeitung muss die Erklärung aktualisiert werden.",
+      "legalBasis": "DSGVO Art. 12 Abs. 1, Art. 13",
+      "currentStatus": "covered",
+      "action": "Ein einziges Datum für alle Sprachfassungen verwenden. In jeder Fassung den Hinweis auf die maßgebliche deutsche Version aufnehmen. Keine unterschiedlichen Daten in de/en/sl/bg.",
+      "severity": "mittel"
+    },
+    {
+      "id": "language_si",
+      "appliesTo": "SI",
+      "title": "Vollständige slowenische Fassung",
+      "requirement": "Eine vollständige, inhaltlich identische slowenische Fassung der Datenschutzerklärung und der App-Store-Texte.",
+      "legalBasis": "ZJRS Art. 15; DSGVO Art. 12 Abs. 1; ZVPot-1",
+      "currentStatus": "missing",
+      "action": "Abschnitt <section lang=\"sl\"> ergänzen, ?lang=sl unterstützen, Sprachschalter „Slovenščina“ ergänzen. Alle 12 Abschnitte und alle Empfänger (Apple, Google, Formspree) müssen enthalten sein. Keine Zusammenfassung, sondern eine vollständige Übersetzung.",
+      "severity": "hoch"
+    },
+    {
+      "id": "language_bg",
+      "appliesTo": "BG",
+      "title": "Vollständige bulgarische Fassung in Kyrillisch",
+      "requirement": "Eine vollständige, inhaltlich identische bulgarische Fassung in Kyrillisch, nicht in lateinischer Umschrift.",
+      "legalBasis": "ЗЗП Art. 5 Abs. 1; ЗЕТ Art. 4; DSGVO Art. 12 Abs. 1",
+      "currentStatus": "missing",
+      "action": "Abschnitt <section lang=\"bg\"> ergänzen, ?lang=bg unterstützen, Sprachschalter „Български“ ergänzen. Alle 12 Abschnitte und alle Empfänger müssen enthalten sein. Keine russische Übersetzung und keine „шльокавица“.",
+      "severity": "hoch"
+    },
+    {
+      "id": "si_15_day_appeal",
+      "appliesTo": "SI",
+      "title": "Slowenische 15-Tage-Frist für Rechtsmittel",
+      "requirement": "Gegen eine Entscheidung des Verantwortlichen über einen Betroffenenantrag (Art. 15–22 DSGVO) gilt in Slowenien eine 15-tägige Frist für die Anrufung der IP.",
+      "legalBasis": "ZVOP-2 Art. 13 Abs. 2, Art. 14 Abs. 2",
+      "currentStatus": "missing",
+      "action": "In der SI-Rechte-Sektion ergänzen: „Če vaši zahtevi ne ugodimo, lahko v 15 dneh od seznanitve z odločitvijo vložite prijavo pri Informacijskem pooblaščencu.“ Nicht mit der DSGVO-Antwortfrist von einem Monat verwechseln.",
+      "severity": "mittel"
+    },
+    {
+      "id": "bg_cookie_authority_split",
+      "appliesTo": "BG",
+      "title": "Bulgarische Aufsichtsteilung bei Cookie-/Gerätezugriff",
+      "requirement": "Die Einwilligung nach ЗЕТ Art. 4a wird von der КЗП kontrolliert; die DSGVO-Verarbeitung von der КЗЛД. Das muss intern klar sein und kann in der Erklärung kurz erklärt werden.",
+      "legalBasis": "ЗЕТ Art. 4а, Art. 24; ЗЗЛД; CPDP-Leitlinien",
+      "currentStatus": "missing",
+      "action": "In der BG-Fassung bei der Werbung einen Satz ergänzen: „За съхраняването на информация в устройството и достъпа до нея се прилага чл. 4а от Закона за електронната търговия; контролът по тази разпоредба се осъществява от Комисията за защита на потребителите.“ Das ist für Nutzer nicht zwingend, zeigt aber die Rechtsgrundlage und vermeidet die falsche Zuordnung zur КЗЛД.",
+      "severity": "niedrig"
+    },
+    {
+      "id": "direct_contact",
+      "appliesTo": "both",
+      "title": "Direkter Kontaktweg für Datenschutzanfragen",
+      "requirement": "Ein Kontaktformular ist zulässig, aber für Aufsichtsbehörden und Betroffene ist eine direkte E-Mail-Adresse belastbarer.",
+      "legalBasis": "DSGVO Art. 12 Abs. 2, Art. 13 Abs. 1 lit. a",
+      "currentStatus": "partial",
+      "action": "Eine E-Mail-Adresse (z. B. privacy@…) in der Erklärung und im App-Store-Eintrag nennen. Das Formular bleibt als Alternative. Prüfen, ob das Formspree-Formular tatsächlich an die richtige Adresse zustellt.",
+      "severity": "mittel"
+    },
+    {
+      "id": "representative",
+      "appliesTo": "both",
+      "title": "EU-Vertreter nach Art. 27 DSGVO",
+      "requirement": "Ein Vertreter in der EU ist nur erforderlich, wenn der Verantwortliche nicht in der EU niedergelassen ist.",
+      "legalBasis": "DSGVO Art. 27",
+      "currentStatus": "notApplicable",
+      "action": "Der Verantwortliche sitzt in Deutschland (EU), daher ist kein Art.-27-Vertreter erforderlich. Nicht in die Erklärung aufnehmen, solange sich der Sitz nicht ändert.",
+      "severity": "info"
+    }
+  ],
+  "wordingNotes": [
+    {
+      "country": "SI",
+      "termDE": "Verantwortlicher",
+      "recommended": "upravljavec osebnih podatkov (kurz: upravljavec)",
+      "avoid": [
+        "kontrolor",
+        "lastnik podatkov",
+        "nosilec obdelave"
+      ],
+      "note": "„Kontrolor“ ist ein falscher Freund aus dem Englischen und im slowenischen Datenschutzrecht nicht der gesetzliche Begriff. ZVOP-2 und DSGVO verwenden „upravljavec“.",
+      "example": "Upravljavec osebnih podatkov je Johannes Menzer, Leimgrubenweg 25, 89075 Ulm, Nemčija."
+    },
+    {
+      "country": "SI",
+      "termDE": "Auftragsverarbeiter",
+      "recommended": "obdelovalec osebnih podatkov",
+      "avoid": [
+        "procesor",
+        "podizvajalec"
+      ],
+      "note": "„Procesor“ ist im Slowenischen ein IT-Begriff (Prozessor), nicht der datenschutzrechtliche Auftragsverarbeiter. „Obdelovalec“ ist der gesetzliche Terminus."
+    },
+    {
+      "country": "SI",
+      "termDE": "betroffene Person",
+      "recommended": "posameznik, na katerega se nanašajo osebni podatki",
+      "avoid": [
+        "subjekt podatkov",
+        "uporabnik podatkov"
+      ],
+      "note": "Die wörtliche Übernahme von „data subject“ als „subjekt podatkov“ ist ein Anglizismus. Der slowenische Gesetzestext verwendet die lange Form; im Fließtext kann nach der ersten Nennung „posameznik“ genügen."
+    },
+    {
+      "country": "SI",
+      "termDE": "Einwilligung",
+      "recommended": "privolitev",
+      "avoid": [
+        "soglasje",
+        "dovoljenje"
+      ],
+      "note": "„Soglasje“ ist kroatisch/serbisch geprägt und im slowenischen Datenschutzrecht nicht der Fachbegriff. „Privolitev“ ist die gesetzliche Bezeichnung; das Verb lautet „privoliti“."
+    },
+    {
+      "country": "SI",
+      "termDE": "Datenschutzerklärung",
+      "recommended": "Politika zasebnosti; formeller: Izjava o varstvu osebnih podatkov",
+      "avoid": [
+        "politika privatnosti",
+        "izjava o privatnosti"
+      ],
+      "note": "„Zasebnost“ ist das slowenische Wort für Privatsphäre; „privatnost“ ist ein Kroatismus. Die IP verwendet beide Titel („politika zasebnosti“ und „izjava o varstvu osebnih podatkov“); für eine App ist „Politika zasebnosti“ verständlicher."
+    },
+    {
+      "country": "SI",
+      "termDE": "Aufsichtsbehörde",
+      "recommended": "nadzorni organ; konkret: Informacijski pooblaščenec",
+      "avoid": [
+        "nadzorna agencija",
+        "komisija za podatke"
+      ],
+      "note": "„Nadzorni organ“ ist der Oberbegriff. In der Erklärung die Behörde beim Namen nennen, damit Nutzer wissen, wohin sie sich wenden können."
+    },
+    {
+      "country": "SI",
+      "termDE": "Beschwerde",
+      "recommended": "prijava (an die IP); pritožba (gegen eine Entscheidung)",
+      "avoid": [
+        "tožba",
+        "obtožba"
+      ],
+      "note": "Eine Beschwerde gegen die Verarbeitung ist eine „prijava“ bei der IP. „Pritožba“ ist das Rechtsmittel gegen eine Entscheidung. Die beiden Begriffe nicht austauschen."
+    },
+    {
+      "country": "SI",
+      "termDE": "Werbe-ID / IDFA",
+      "recommended": "oglaševalski identifikator naprave (IDFA)",
+      "avoid": [
+        "reklamni ID",
+        "ID za reklame"
+      ],
+      "note": "„Oglaševalski“ ist das Adjektiv zu „oglaševanje“ (Werbung). IDFA als Markenbegriff unverändert lassen und beim ersten Vorkommen erklären."
+    },
+    {
+      "country": "SI",
+      "termDE": "Tracking",
+      "recommended": "sledenje",
+      "avoid": [
+        "treking",
+        "tracking"
+      ],
+      "note": "„Sledenje“ ist der slowenische Begriff. „Tracking“ kann in Klammern stehen, sollte aber nicht die Hauptbezeichnung sein."
+    },
+    {
+      "country": "SI",
+      "termDE": "Standort",
+      "recommended": "lokacija; natančna lokacija / približna lokacija",
+      "avoid": [
+        "pozicija",
+        "geolokacija"
+      ],
+      "note": "„Lokacija“ ist Standard. Zwischen präziser und ungefährer Lokation unterscheiden; die App nutzt präzise Lokation nur bei aktiver Nutzung."
+    },
+    {
+      "country": "SI",
+      "termDE": "Gesundheitsdaten",
+      "recommended": "podatki o zdravju; posebne vrste osebnih podatkov",
+      "avoid": [
+        "zdravstveni podatki (nicht falsch, aber weniger präzise)",
+        "medicinski podatki"
+      ],
+      "note": "Der DSGVO-Begriff ist „podatki o zdravju“. „Zdravstveni podatki“ wird umgangssprachlich verwendet, ist aber nicht der exakte Terminus. Für HealthKit beides erklären: Gesundheits- und Fitnessdaten."
+    },
+    {
+      "country": "SI",
+      "termDE": "Kontaktformular",
+      "recommended": "kontaktni obrazec",
+      "avoid": [
+        "forma za kontakt",
+        "kontaktna forma"
+      ],
+      "note": "„Obrazec“ ist das slowenische Wort für Formular. „Forma“ ist ein Anglizismus."
+    },
+    {
+      "country": "SI",
+      "termDE": "Du-Ansprache",
+      "recommended": "vi (formell, klein geschrieben)",
+      "avoid": [
+        "ti (es sei denn, die App verwendet durchgehend Du)",
+        "Vi (Großschreibung mitten im Satz)"
+      ],
+      "note": "Slowenische Rechtstexte verwenden in der Regel das formelle „vi“. Wenn die App den Nutzer duzt, kann „ti“ verwendet werden, aber dann konsequent in allen Abschnitten. Nicht zwischen „ti“ und „vi“ wechseln. „Vi“ wird im Slowenischen anders als im Deutschen nicht mitten im Satz großgeschrieben."
+    },
+    {
+      "country": "SI",
+      "termDE": "Datum",
+      "recommended": "1. december 2026",
+      "avoid": [
+        "01.12.2026 (nicht falsch, aber im Fließtext unüblich)",
+        "Dezember 1, 2026"
+      ],
+      "note": "Slowenische Datumsangaben: Tag. Monat Jahr, Monatsname klein. Dezimaltrennzeichen ist das Komma, Tausendertrennzeichen der Punkt."
+    },
+    {
+      "country": "SI",
+      "termDE": "GDPR",
+      "recommended": "Splošna uredba (EU) 2016/679; kurz GDPR",
+      "avoid": [
+        "GDPR uredba",
+        "evropska uredba o podatkih"
+      ],
+      "note": "Bei der ersten Nennung die vollständige Bezeichnung, danach „GDPR“ oder „Splošna uredba“. Die slowenische Abkürzung „GDPR“ ist gebräuchlich."
+    },
+    {
+      "country": "BG",
+      "termDE": "Verantwortlicher",
+      "recommended": "администратор на лични данни (kurz: администратор)",
+      "avoid": [
+        "контролер",
+        "собственик на данни",
+        "носител на обработка"
+      ],
+      "note": "„Контролер“ ist ein Anglizismus. Das bulgarische Datenschutzrecht verwendet „администратор“. „Администратор“ ist auch im Alltag die richtige Bezeichnung, nicht „мениджър“."
+    },
+    {
+      "country": "BG",
+      "termDE": "Auftragsverarbeiter",
+      "recommended": "обработващ лични данни",
+      "avoid": [
+        "процесор",
+        "подизпълнител"
+      ],
+      "note": "„Процесор“ ist im Bulgarischen ein Computer-Prozessor. Der datenschutzrechtliche Begriff ist „обработващ“."
+    },
+    {
+      "country": "BG",
+      "termDE": "betroffene Person",
+      "recommended": "субект на данни",
+      "avoid": [
+        "засегнато лице",
+        "потребител на данни"
+      ],
+      "note": "„Субект на данни“ ist der gesetzliche Terminus. „Засегнато лице“ ist umgangssprachlich und wird in der DSGVO nicht verwendet."
+    },
+    {
+      "country": "BG",
+      "termDE": "Einwilligung",
+      "recommended": "съгласие",
+      "avoid": [
+        "разрешение",
+        "одобрение"
+      ],
+      "note": "„Съгласие“ ist die DSGVO-Einwilligung. „Разрешение“ klingt nach behördlicher Genehmigung. Für die Elternzustimmung kann „съгласие от родител/настойник“ verwendet werden."
+    },
+    {
+      "country": "BG",
+      "termDE": "Datenschutzerklärung",
+      "recommended": "Политика за поверителност; formeller: Политика за защита на личните данни",
+      "avoid": [
+        "Политика за лични данни",
+        "Декларация за конфиденциалност"
+      ],
+      "note": "„Поверителност“ ist das bulgarische Wort für Privatsphäre/Vertraulichkeit. „Конфиденциалност“ ist ein Russizismus und im Bulgarischen unüblich. Die КЗЛД selbst verwendet „Политика за поверителност“."
+    },
+    {
+      "country": "BG",
+      "termDE": "Aufsichtsbehörde",
+      "recommended": "надзорен орган; konkret: Комисия за защита на личните данни (КЗЛД)",
+      "avoid": [
+        "надзорна агенция",
+        "комисия по данните"
+      ],
+      "note": "„Надзорен орган“ ist der Oberbegriff. Die Behörde heißt offiziell „Комисия за защита на личните данни“, Abkürzung „КЗЛД“. In der Erklärung immer die Abkürzung einführen."
+    },
+    {
+      "country": "BG",
+      "termDE": "Beschwerde",
+      "recommended": "жалба (an die КЗЛД)",
+      "avoid": [
+        "сигнал (das ist ein Hinweis, keine Beschwerde)",
+        "оплакване"
+      ],
+      "note": "„Жалба“ ist die förmliche Beschwerde. „Сигнал“ ist ein allgemeiner Hinweis auf einen Verstoß, ohne dass eigene Rechte betroffen sind. Die КЗЛД unterscheidet ausdrücklich zwischen beiden."
+    },
+    {
+      "country": "BG",
+      "termDE": "Werbe-ID / IDFA",
+      "recommended": "рекламен идентификатор на устройството (IDFA)",
+      "avoid": [
+        "рекламно ID",
+        "ID за реклами"
+      ],
+      "note": "„Рекламен идентификатор“ ist die natürliche bulgarische Form. IDFA unverändert lassen und beim ersten Vorkommen erklären."
+    },
+    {
+      "country": "BG",
+      "termDE": "Tracking",
+      "recommended": "проследяване",
+      "avoid": [
+        "тракинг",
+        "следене"
+      ],
+      "note": "„Проследяване“ ist der bulgarische Begriff. „Тракинг“ ist ein Anglizismus; „следене“ ist eher „verfolgen“ im allgemeinen Sinn."
+    },
+    {
+      "country": "BG",
+      "termDE": "Standort",
+      "recommended": "местоположение; точно местоположение / приблизително местоположение",
+      "avoid": [
+        "локация",
+        "позиция"
+      ],
+      "note": "„Местоположение“ ist Standard. „Локация“ ist umgangssprachlich; „позиция“ kann auch Position/Meinung bedeuten."
+    },
+    {
+      "country": "BG",
+      "termDE": "Gesundheitsdaten",
+      "recommended": "данни за здравословното състояние; специална категория лични данни",
+      "avoid": [
+        "медицински данни",
+        "здравни данни"
+      ],
+      "note": "Der DSGVO-Begriff ist „данни за здравословното състояние“. „Медицински данни“ ist umgangssprachlich, aber nicht der Gesetzestext. Für HealthKit beides erklären: Gesundheits- und Fitnessdaten."
+    },
+    {
+      "country": "BG",
+      "termDE": "Kontaktformular",
+      "recommended": "контактна форма",
+      "avoid": [
+        "форма за контакт",
+        "формуляр"
+      ],
+      "note": "„Контактна форма“ ist die übliche Bezeichnung. „Формуляр“ ist eher ein amtliches Formular."
+    },
+    {
+      "country": "BG",
+      "termDE": "Du-Ansprache",
+      "recommended": "Вие / Ви (formell, groß geschrieben)",
+      "avoid": [
+        "ти (es sei denn, die App duzt durchgehend)",
+        "вие (klein geschrieben)"
+      ],
+      "note": "Bulgarische Rechtstexte verwenden das formelle „Вие“, oft großgeschrieben zur Höflichkeit. Wenn die App duzt, kann „ти“ verwendet werden, aber dann konsequent. Nicht zwischen „ти“ und „Вие“ wechseln."
+    },
+    {
+      "country": "BG",
+      "termDE": "Datum",
+      "recommended": "1 декември 2026 г.",
+      "avoid": [
+        "01.12.2026 (nicht falsch, aber im Fließtext unüblich)",
+        "2026, 1 декември"
+      ],
+      "note": "Bulgarische Datumsangaben: Tag. Monat Jahr, Monatsname klein, „г.“ für „година“ (Jahr). Dezimaltrennzeichen ist das Komma."
+    },
+    {
+      "country": "BG",
+      "termDE": "GDPR",
+      "recommended": "ОРЗД (Регламент (ЕС) 2016/679); bei erster Nennung beide Formen",
+      "avoid": [
+        "GDPR (allein, ohne ОРЗД)",
+        "Общ регламент за защита на данни (falscher Titel)"
+      ],
+      "note": "Die bulgarische Abkürzung ist „ОРЗД“ (Общ регламент относно защитата на данните). „GDPR“ ist bekannt, sollte aber bei der ersten Nennung zusammen mit „ОРЗД“ stehen, damit der Text für bulgarische Leser und Behörden eindeutig ist."
+    },
+    {
+      "country": "BG",
+      "termDE": "HealthKit / AdMob / Formspree / SkiExplorer",
+      "recommended": "Markennamen unverändert übernehmen",
+      "avoid": [
+        "Übersetzung der Markennamen",
+        "Transliteration der Markennamen"
+      ],
+      "note": "Marken- und Produktnamen werden nicht übersetzt. „Apple HealthKit“, „Google AdMob“, „Formspree, Inc.“ und „SkiExplorer“ bleiben in beiden Fassungen gleich. Nur die umgebenden beschreibenden Wörter werden übersetzt."
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "si_language_code",
+      "country": "SI",
+      "severity": "hoch",
+      "title": "Sprachcode „si“ statt „sl“",
+      "description": "„si“ ist der Ländercode für Slowenien, nicht der Sprachcode. Der Sprachcode ist „sl“. Ein `?lang=si` oder `<section lang=\"si\">` wird von Browsern und Screenreadern nicht als Slowenisch erkannt.",
+      "whyItMatters": "Die Sprachumschaltung und die Barrierefreiheit funktionieren nicht; außerdem wirkt die Implementierung unprofessionell und kann bei einer Prüfung als Zeichen fehlender Sorgfalt gewertet werden.",
+      "fix": "Überall `sl` verwenden: `supported = ['de','en','fr','es','it','sl','bg']`, `<section lang=\"sl\">`, `?lang=sl`."
+    },
+    {
+      "id": "si_slovak_confusion",
+      "country": "SI",
+      "severity": "hoch",
+      "title": "Slowenisch mit Slowakisch verwechseln",
+      "description": "Slowenisch (sl) und Slowakisch (sk) sind unterschiedliche Sprachen. Maschinenübersetzer und Übersetzungsdienste verwechseln sie gelegentlich, besonders bei kurzen Texten. Auch Serbokroatisch ist keine geeignete Grundlage.",
+      "whyItMatters": "Eine slowakische oder serbokroatische Fassung ist für slowenische Nutzer teilweise verständlich, aber rechtlich und sprachlich falsch. Das kann als irreführende Kommunikation gewertet werden.",
+      "fix": "Die Übersetzung von einem slowenischen Muttersprachler erstellen lassen; im Übersetzungsauftrag ausdrücklich „slovenščina (sl), nicht slovenčina (sk)“ angeben. Stichproben: „upravljavec“, „privolitev“, „zasebnost“, „piškotki“."
+    },
+    {
+      "id": "si_kontrolor",
+      "country": "SI",
+      "severity": "mittel",
+      "title": "„kontrolor“ statt „upravljavec“",
+      "description": "„Kontrolor“ ist ein Anglizismus und im slowenischen Datenschutzrecht nicht der gesetzliche Begriff. Der Verantwortliche heißt „upravljavec osebnih podatkov“.",
+      "whyItMatters": "Der Begriff ist für Juristen und die IP erkennbar falsch; er untergräbt die rechtliche Präzision der Erklärung.",
+      "fix": "Konsequent „upravljavec“ verwenden. Im Glossar der Übersetzung festhalten."
+    },
+    {
+      "id": "si_soglasje",
+      "country": "SI",
+      "severity": "mittel",
+      "title": "„soglasje“ statt „privolitev“",
+      "description": "„Soglasje“ ist kroatisch/serbisch geprägt. Der slowenische DSGVO-Begriff ist „privolitev“.",
+      "whyItMatters": "Die Einwilligung ist der zentrale Rechtsbegriff für Werbe-Tracking; ein falscher Terminus kann die Einwilligung unklar machen.",
+      "fix": "„privolitev“ und „privoliti“ verwenden; „soglasje“ nur für allgemeine Zustimmung, nicht für die DSGVO-Einwilligung."
+    },
+    {
+      "id": "si_15_day_deadline",
+      "country": "SI",
+      "severity": "mittel",
+      "title": "15-Tage-Frist für Rechtsmittel fehlt",
+      "description": "ZVOP-2 Art. 13/14 sieht eine 15-tägige Frist vor, um gegen eine Entscheidung des Verantwortlichen über einen Betroffenenantrag die IP anzurufen. Die Erklärung nennt nur die allgemeine DSGVO-Frist von einem Monat für die Antwort.",
+      "whyItMatters": "Slowenische Nutzer verlieren möglicherweise die kurze Frist, wenn die Erklärung sie nicht erwähnt. Das ist ein nationales Verfahrensdetail, das die IP besonders betont.",
+      "fix": "In der SI-Rechte-Sektion ergänzen: „Če vaši zahtevi ne ugodimo, lahko v 15 dneh od seznanitve z odločitvijo vložite prijavo pri Informacijskem pooblaščencu.“ Nicht mit der Antwortfrist verwechseln."
+    },
+    {
+      "id": "si_age_13",
+      "country": "SI",
+      "severity": "hoch",
+      "title": "Altersgrenze 13 statt 15",
+      "description": "Die aktuelle Erklärung sagt „nicht an Kinder unter 13 Jahren“. In Slowenien ist die Einwilligung in Informationsgesellschafts-Dienste erst ab 15 Jahren wirksam; darunter braucht es die Zustimmung der Eltern oder des Vormunds (ZVOP-2 Art. 8).",
+      "whyItMatters": "Die Aussage ist für slowenische Nutzer falsch und kann dazu führen, dass Daten von 13- bis 14-Jährigen ohne Elternzustimmung verarbeitet werden.",
+      "fix": "In der SI-Fassung 15 Jahre nennen und die Elternzustimmung erklären. Alternativ ganz ohne Zahl formulieren. Die deutsche Fassung sollte ebenfalls überprüft werden (Deutschland: 16)."
+    },
+    {
+      "id": "si_zjrs_overreach",
+      "country": "SI",
+      "severity": "mittel",
+      "title": "ZJRS Art. 11 falsch anwenden – oder ganz ignorieren",
+      "description": "ZJRS Art. 11 Abs. 1 gilt für Anbieter mit Sitz in Slowenien. Der Entwickler sitzt in Deutschland, daher greift die Pflicht nicht unmittelbar. Wer daraus ableitet, Slowenisch sei „nicht nötig“, ignoriert aber Art. 15 und die Verbrauchererwartung.",
+      "whyItMatters": "Einerseits kann eine falsche Behauptung („wir müssen kein Slowenisch anbieten“) die Aufmerksamkeit der Behörde erregen; andererseits ist eine nur englische Fassung für slowenische Verbraucher nicht angemessen.",
+      "fix": "Slowenisch anbieten, aber die rechtliche Begründung differenziert formulieren: Art. 11 Abs. 1 nicht unmittelbar anwendbar, Art. 15 und DSGVO Art. 12 sprechen für eine vollständige slowenische Fassung."
+    },
+    {
+      "id": "si_cookie_rule",
+      "country": "SI",
+      "severity": "hoch",
+      "title": "ZEKom-2 Art. 225 auf die App übersehen",
+      "description": "Die App setzt keine klassischen Cookies, aber das AdMob-SDK greift auf den IDFA und andere Informationen im Endgerät zu. ZEKom-2 Art. 225 ist technologieneutral und erfasst nach den IP-Smernicen auch mobile Apps und SDKs.",
+      "whyItMatters": "Wer nur auf DSGVO Art. 6 schaut, übersieht die ePrivacy-Einwilligung. Die IP kann Verstöße gegen Art. 225 mit Geldbußen nach ZEKom-2 Art. 301 ahnden.",
+      "fix": "In der SI-Fassung die Werbe-Sektion um die ePrivacy-Einwilligung ergänzen und intern sicherstellen, dass die UMP-Abfrage vor dem Ad-Request läuft."
+    },
+    {
+      "id": "si_register_abolished",
+      "country": "SI",
+      "severity": "mittel",
+      "title": "Alte Registrierungs-/Notifizierungspflichten aus ZVOP-1",
+      "description": "Mit ZVOP-2 wurde das Register der Datensammlungen bei der IP abgeschafft. Es gibt keine allgemeine Pflicht, Datensammlungen anzumelden. Geblieben sind die Evidenz der Verarbeitungstätigkeiten (DSGVO Art. 30) und unter Umständen das Protokoll nach ZVOP-2 Art. 22.",
+      "whyItMatters": "Eine Erklärung oder interne Checkliste, die eine „Anmeldung der Datensammlung“ verlangt, ist veraltet und führt zu unnötiger Arbeit oder falschen Aussagen.",
+      "fix": "Nur die aktuellen Pflichten dokumentieren: Verzeichnis nach Art. 30, ggf. Protokoll nach Art. 22, ggf. DPIA, DPO nur bei Erfüllung der Voraussetzungen."
+    },
+    {
+      "id": "si_processing_log",
+      "country": "SI",
+      "severity": "mittel",
+      "title": "Protokoll nach ZVOP-2 Art. 22 übersehen",
+      "description": "ZVOP-2 Art. 22 verlangt ein Protokoll der Verarbeitungsvorgänge, wenn (a) umfangreiche besondere Kategorien verarbeitet werden, (b) eine regelmäßige und systematische Überwachung von Personen erfolgt, (c) eine DPIA das Protokoll als Risikomaßnahme identifiziert oder (d) ein Gesetz es vorschreibt.",
+      "whyItMatters": "Werbe-Tracking kann als regelmäßige und systematische Überwachung einzuordnen sein. Ohne Prüfung fehlt möglicherweise eine Dokumentationspflicht, die die IP bei einer Prüfung verlangt.",
+      "fix": "Intern prüfen, ob die AdMob-/Trackingverarbeitung die Voraussetzungen erfüllt. Wenn ja, ein Protokoll mit Art der Verarbeitung, Datum/Uhrzeit, handelnder Person und Empfängern führen."
+    },
+    {
+      "id": "bg_gdpr_only",
+      "country": "BG",
+      "severity": "mittel",
+      "title": "Nur „GDPR“ statt „ОРЗД“",
+      "description": "Bulgarische Leser und die КЗЛД verwenden die Abkürzung „ОРЗД“. Ein Text, der nur „GDPR“ sagt, ist nicht falsch, aber weniger eindeutig und wirkt weniger lokalisiert.",
+      "whyItMatters": "Die Behördenkommunikation und die bulgarische Rechtsliteratur verwenden „ОРЗД“. Eine durchgehend englische Abkürzung kann den Eindruck erwecken, der Text sei nur oberflächlich übersetzt.",
+      "fix": "Bei der ersten Nennung „ОРЗД (Регламент (ЕС) 2016/679)“ schreiben, danach „ОРЗД“. „GDPR“ kann in Klammern stehen."
+    },
+    {
+      "id": "bg_kontroler",
+      "country": "BG",
+      "severity": "mittel",
+      "title": "„контролер“ / „процесор“ statt „администратор“ / „обработващ“",
+      "description": "Die direkte Übersetzung aus dem Englischen führt zu „контролер“ und „процесор“. Das bulgarische Datenschutzrecht verwendet „администратор на лични данни“ und „обработващ лични данни“.",
+      "whyItMatters": "Die Begriffe sind für Juristen und die КЗЛД falsch; sie können die Rollenverteilung zwischen Verantwortlichem und Auftragsverarbeiter verwischen.",
+      "fix": "Konsequent „администратор“ und „обработващ“ verwenden; im Glossar festhalten."
+    },
+    {
+      "id": "bg_russian",
+      "country": "BG",
+      "severity": "hoch",
+      "title": "Russische Begriffe oder lateinische Umschrift",
+      "description": "Bulgarisch ist eine slawische Sprache, aber nicht Russisch. Wörter wie „конфиденциальность“ (statt „поверителност“) oder „персональные данные“ (statt „лични данни“) sind Russizismen. „Шльокавица“ (bulgarische Wörter in lateinischen Buchstaben) ist für einen Rechtstext ungeeignet.",
+      "whyItMatters": "Der Text wirkt sofort fremd und unglaubwürdig. Die КЗЛД und bulgarische Nutzer erwarten kyrillisches Bulgarisch.",
+      "fix": "Von einem bulgarischen Muttersprachler übersetzen lassen; Stichproben: „поверителност“, „лични данни“, „съгласие“, „обработване“, „местоположение“. Keine maschinelle Übersetzung aus dem Russischen."
+    },
+    {
+      "id": "bg_age_13",
+      "country": "BG",
+      "severity": "hoch",
+      "title": "Altersgrenze 13 statt 14",
+      "description": "Die aktuelle Erklärung sagt „nicht an Kinder unter 13 Jahren“. In Bulgarien ist die Einwilligung in Informationsgesellschafts-Dienste ab 14 Jahren wirksam; darunter braucht es die Zustimmung des Eltern-/Vormundschaftsberechtigten (ЗЗЛД Art. 25в).",
+      "whyItMatters": "Die Aussage ist für bulgarische Nutzer falsch und kann die Verarbeitung von Daten 13-Jähriger ohne Elternzustimmung ermöglichen.",
+      "fix": "In der BG-Fassung 14 Jahre nennen und die Elternzustimmung erklären. Alternativ ganz ohne Zahl formulieren."
+    },
+    {
+      "id": "bg_cookie_law",
+      "country": "BG",
+      "severity": "hoch",
+      "title": "Cookie-Regel im falschen Gesetz verorten",
+      "description": "Die bulgarische Cookie-/Terminalgeräte-Regel steht in ЗЕТ Art. 4a, nicht in ЗЕС Art. 261a. ЗЕС Art. 261a betrifft die Vorratsdatenspeicherung und den Zugang für Sicherheitsbehörden.",
+      "whyItMatters": "Die falsche Rechtsgrundlage führt zur falschen Behörde und zu einer falschen Argumentation gegenüber der КЗЛД/КЗП.",
+      "fix": "In der Erklärung und intern ЗЕТ Art. 4a zitieren. Wenn ЗЕС erwähnt wird, nur zur Abgrenzung."
+    },
+    {
+      "id": "bg_wrong_authority",
+      "country": "BG",
+      "severity": "mittel",
+      "title": "КЗЛД und КЗП verwechseln",
+      "description": "Die КЗЛД ist für die DSGVO zuständig; die КЗП (Комисия за защита на потребителите) für ЗЕТ Art. 4a. In der Praxis beaufsichtigen beide Aspekte desselben Werbe-Trackings.",
+      "whyItMatters": "Eine Beschwerde an die falsche Behörde kann verzögert oder weitergeleitet werden; intern führt die falsche Zuordnung zu falschen Zuständigkeiten.",
+      "fix": "In der Erklärung die КЗЛД als Datenschutzaufsicht nennen; intern die КЗП-Zuständigkeit für ЗЕТ Art. 4a dokumentieren."
+    },
+    {
+      "id": "bg_register",
+      "country": "BG",
+      "severity": "mittel",
+      "title": "Alte Registrierungspflichten nach ЗЗЛД",
+      "description": "Die frühere allgemeine Registrierung von Datensammlungen bei der КЗЛД wurde mit den GDPR-Anpassungen 2019 abgeschafft. Es bleibt die Rechenschaftspflicht nach DSGVO Art. 5 Abs. 2 und Art. 30 (Verzeichnis der Verarbeitungstätigkeiten).",
+      "whyItMatters": "Eine veraltete Checkliste kann zu unnötiger Bürokratie oder zu der falschen Aussage führen, die App sei „registrierungspflichtig“.",
+      "fix": "Nur die aktuellen Pflichten dokumentieren: Art.-30-Verzeichnis, ggf. DPIA, ggf. DPO-Meldung nach Art. 25б ЗЗЛД, Meldung von Datenschutzverletzungen an die КЗЛД."
+    },
+    {
+      "id": "bg_language_law",
+      "country": "BG",
+      "severity": "mittel",
+      "title": "Nicht existierendes „Sprachgesetz“ zitieren",
+      "description": "Ein eigenes „Закон за българския език“ ist nach dem hier vorliegenden Stand nicht in Kraft; es gibt politische Vorschläge. Die belastbare Grundlage für Bulgarisch ist ЗЗП Art. 5 Abs. 1, ЗЕТ Art. 4 und DSGVO Art. 12.",
+      "whyItMatters": "Ein falsches Gesetzeszitat macht die Erklärung angreifbar und führt zu unnötiger Verwirrung.",
+      "fix": "Nur geltende Normen zitieren. Wenn Sie auf die Sprachenfrage eingehen, ЗЗП Art. 5 Abs. 1 und DSGVO Art. 12 nennen."
+    },
+    {
+      "id": "both_att_not_consent",
+      "country": "both",
+      "severity": "hoch",
+      "title": "ATT mit DSGVO-Einwilligung verwechseln",
+      "description": "App Tracking Transparency (ATT) ist eine iOS-Systemberechtigung für den Zugriff auf den IDFA und für app-übergreifendes Tracking. Sie ist keine DSGVO-/ePrivacy-Einwilligung. Auch mit ATT braucht es die UMP-Abfrage und eine gültige Einwilligung nach DSGVO/ZEKom-2/ЗЕТ.",
+      "whyItMatters": "Wenn die App ATT zeigt, aber die UMP-Abfrage überspringt oder umgekehrt, ist die Werbe-Datenverarbeitung nicht rechtmäßig. Die Aufsichtsbehörde prüft die Einwilligung, nicht nur die iOS-Berechtigung.",
+      "fix": "Beide Abfragen getrennt behandeln: ATT für den IDFA-Zugriff, UMP für die Datenschutz-Einwilligung. In der Erklärung beide Mechanismen unterscheiden. Kein Ad-Request mit IDFA vor der UMP-Einwilligung."
+    },
+    {
+      "id": "both_ump_order",
+      "country": "both",
+      "severity": "hoch",
+      "title": "UMP-Abfrage zu spät oder nur für „EWR“ konfiguriert",
+      "description": "Die UMP-Abfrage muss vor der ersten Anzeigenanfrage laufen. Wenn sie nur für bestimmte Länder konfiguriert ist oder erst nach dem ersten Ad-Request erscheint, wird möglicherweise schon vor der Einwilligung auf den IDFA zugegriffen.",
+      "whyItMatters": "Ein einziger Ad-Request vor der Einwilligung kann die gesamte Werbe-Datenverarbeitung unrechtmäßig machen. Slowenien und Bulgarien sind EWR-Mitglieder und müssen von der EWR-Konfiguration erfasst sein.",
+      "fix": "Im Code prüfen: UMP-Consent-Status abfragen, dann AdMob initialisieren/laden. Testen mit einem SI- und einem BG-Gerät bzw. simulierten Standort. Die Länderliste der UMP-Nachricht prüfen."
+    },
+    {
+      "id": "both_no_tracking_claim",
+      "country": "both",
+      "severity": "hoch",
+      "title": "„Keine Tracking-SDKs“ trotz AdMob",
+      "description": "Die Erklärung sagt „keine Analyse-, Crash- oder Tracking-SDKs außer dem genannten Werbe-SDK“. AdMob ist ein Werbe- und Tracking-SDK. Der Zusatz rettet die Aussage, aber in Übersetzungen kann er leicht wegfallen oder abgeschwächt werden.",
+      "whyItMatters": "Eine pauschale „keine Tracking-SDKs“-Aussage ist falsch, sobald AdMob verlinkt ist. Die Aufsichtsbehörde kann das als irreführende Information werten.",
+      "fix": "In allen Sprachen die Qualifizierung beibehalten: „Außer dem genannten Werbe-SDK von Google AdMob gibt es keine Analyse-, Crash- oder Tracking-SDKs.“ Besser: „Das einzige Werbe-/Tracking-SDK ist Google AdMob.“"
+    },
+    {
+      "id": "both_formspree_dropped",
+      "country": "both",
+      "severity": "hoch",
+      "title": "Formspree in der Übersetzung weglassen",
+      "description": "Formspree ist ein US-Dienst und der einzige Empfänger für Kontaktformulardaten. In Übersetzungen wird der Abschnitt 12 leicht gekürzt oder weggelassen, weil er nicht zur App-Funktionalität gehört.",
+      "whyItMatters": "Die Übersetzung wäre dann inhaltlich falsch und würde den Drittlandtransfer verschweigen. Das ist ein Verstoß gegen Art. 13 Abs. 1 lit. e/f DSGVO.",
+      "fix": "Struktur-Check: Alle 12 Abschnitte und alle Empfänger müssen in de/en/sl/bg identisch vorhanden sein. Formspree, Inc. (USA) und die SCC-Grundlage in jeder Fassung nennen."
+    },
+    {
+      "id": "both_version_drift",
+      "country": "both",
+      "severity": "mittel",
+      "title": "Unterschiedliche Versionsdaten in den Sprachfassungen",
+      "description": "Wer eine Sprache später ergänzt, vergisst oft, das Datum in allen Fassungen zu aktualisieren. Dann steht in der slowenischen Fassung ein älteres Datum als in der deutschen.",
+      "whyItMatters": "Das erschwert die Nachweisführung und wirkt wie eine veraltete Fassung. Die Behörde fragt im Zweifel nach der aktuellen Version.",
+      "fix": "Ein zentrales `versionDate` im Code, das in alle Sprachabschnitte gerendert wird. Beim Release prüfen: gleiches Datum in allen Fassungen."
+    },
+    {
+      "id": "both_location_contradiction",
+      "country": "both",
+      "severity": "mittel",
+      "title": "„Ungefährer Standort deaktiviert“ vs. „IP-abgeleitete Region“",
+      "description": "Abschnitt 2 sagt, die Erfassung des ungefähren Standorts durch das Werbe-SDK sei deaktiviert. Abschnitt 5 sagt, Google verarbeite die IP-Adresse und daraus abgeleitete ungefähre Region. Das ist kein Widerspruch, klingt aber wie einer.",
+      "whyItMatters": "Nutzer und Prüfer können den Eindruck gewinnen, die Erklärung widerspreche sich. Das schwächt das Vertrauen in die übrigen Aussagen.",
+      "fix": "Präzisieren: „Das Werbe-SDK erhält keinen Gerätestandort. Google kann aus der IP-Adresse allenfalls eine grobe Region ableiten.“ In SI/BG dieselbe Nuance übersetzen, nicht „Standort“ daraus machen."
+    },
+    {
+      "id": "both_no_profile_claim",
+      "country": "both",
+      "severity": "mittel",
+      "title": "„Kein Profil“ trotz personalisierter Werbung",
+      "description": "Die App legt kein Nutzerkonto und kein eigenes Profil an. Google kann bei personalisierter Werbung dennoch ein Werbeprofil bilden. Die Aussage „kein Profil“ ist ohne diese Unterscheidung irreführend.",
+      "whyItMatters": "Art. 13 Abs. 2 lit. f DSGVO verlangt Informationen über Profiling, wenn es stattfindet. Eine pauschale Verneinung ist angreifbar.",
+      "fix": "Formulieren: „Die App legt kein Nutzerkonto und kein eigenes Nutzerprofil an. Die Personalisierung von Anzeigen erfolgt durch Google nur mit deiner Einwilligung; dabei kann Google ein Werbeprofil bilden.“"
+    },
+    {
+      "id": "both_contact_basis",
+      "country": "both",
+      "severity": "mittel",
+      "title": "Art. 6 Abs. 1 lit. b für das Kontaktformular",
+      "description": "Die Erklärung stützt das Kontaktformular auf „Art. 6 Abs. 1 lit. b (Bearbeitung deiner Anfrage)“. Ein Vertrag liegt bei einer bloßen Kontaktanfrage oft nicht vor; lit. b setzt eine vertragliche oder vorvertragliche Beziehung voraus.",
+      "whyItMatters": "Die Rechtsgrundlage ist angreifbar. Die Aufsichtsbehörde kann die Verarbeitung als nicht ausreichend fundiert bewerten.",
+      "fix": "Lit. f (berechtigtes Interesse an der Beantwortung) als primäre Grundlage prüfen; lit. b nur, wenn die Anfrage auf einen Vertragsschluss gerichtet ist. In allen Sprachfassungen dieselbe Grundlage nennen."
+    },
+    {
+      "id": "both_contact_only",
+      "country": "both",
+      "severity": "mittel",
+      "title": "Nur Kontaktformular, keine direkte E-Mail",
+      "description": "Die Erklärung nennt als Kontakt nur das Formular. Für Aufsichtsbehörden und Betroffene ist eine direkte E-Mail-Adresse einfacher und belastbarer; ein Formular kann technisch ausfallen.",
+      "whyItMatters": "Art. 12 Abs. 2 DSGVO verlangt, die Ausübung der Rechte zu erleichtern. Ein Formular ohne Alternative ist dafür ein schwacher Nachweis.",
+      "fix": "Eine direkte E-Mail-Adresse für Datenschutzanfragen ergänzen. Das Formular bleibt als zweiter Weg. Die Zustellung des Formspree-Formulars testen."
+    },
+    {
+      "id": "both_machine_translation",
+      "country": "both",
+      "severity": "hoch",
+      "title": "Maschinenübersetzung ohne native Prüfung",
+      "description": "SI und BG sind kleine Sprachmärkte; maschinelle Übersetzungen sind oft flüssig, aber bei Rechtsbegriffen unzuverlässig. Besonders häufig falsch: „Verantwortlicher“, „Einwilligung“, „Aufsichtsbehörde“, „Gesundheitsdaten“.",
+      "whyItMatters": "Eine falsch übersetzte Aussage zur Werbe-Datenverarbeitung ist schlechter als eine fehlende Übersetzung. Sie kann Nutzer irreführen und die Aufsichtsbehörde auf den Plan rufen.",
+      "fix": "Native-Speaker-Review mit Datenschutz-Kenntnissen. Glossar verwenden. Stichproben gegen die Tabellen in `wordingNotes` prüfen. Keine Übersetzung aus dem Russischen oder Serbokroatischen."
+    },
+    {
+      "id": "both_html_lang",
+      "country": "both",
+      "severity": "mittel",
+      "title": "Falsches `lang`-Attribut",
+      "description": "Ein `<section lang=\"si\">` oder `<section lang=\"bg\" xml:lang=\"ru\">` ist falsch. Slowenisch ist `sl`, Bulgarisch ist `bg`. Die Umschaltung muss `document.documentElement.lang` mitändern.",
+      "whyItMatters": "Screenreader, Browser-Silbentrennung und Suchmaschinen erkennen die Sprache sonst nicht. Das ist ein Barrierefreiheits- und Qualitätsproblem.",
+      "fix": "`lang=\"sl\"` und `lang=\"bg\"` verwenden; beim Sprachwechsel `document.documentElement.lang = lang` setzen. Die Sprache der Formularlabels über `data-i18n` mitführen."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "SI-1",
+      "country": "SI",
+      "priority": "P1",
+      "title": "Vollständige slowenische Fassung ergänzen",
+      "recommendation": "Eine `<section lang=\"sl\">` mit allen 12 Abschnitten, `?lang=sl` und dem Sprachschalter „Slovenščina“ ergänzen.",
+      "rationale": "Slowenische Nutzer erwarten eine Fassung in ihrer Sprache; ZJRS Art. 15 und DSGVO Art. 12 sprechen dafür. Eine englische Zusammenfassung ist für eine Verbraucher-App nicht angemessen.",
+      "implementation": "`supported` um `sl` erweitern; `?lang=sl` in der Resolution-Reihenfolge vor `localStorage`/`navigator.language`; alle 12 `<h2>`-Abschnitte und alle Empfänger (Apple, Google, Formspree) übernehmen; `versionDate` zentral rendern."
+    },
+    {
+      "id": "SI-2",
+      "country": "SI",
+      "priority": "P1",
+      "title": "Slowenische Terminologie und Tonlage festlegen",
+      "recommendation": "„Upravljavec“, „obdelovalec“, „privolitev“, „posameznik, na katerega se nanašajo osebni podatki“, „Politika zasebnosti“ verwenden; formelles „vi“ (klein) statt „ti“.",
+      "rationale": "Die IP und slowenische Juristen erwarten die gesetzlichen Termini. Falsche Begriffe („kontrolor“, „soglasje“) wirken wie eine maschinelle Übersetzung und schwächen die rechtliche Aussage.",
+      "implementation": "Glossar aus `wordingNotes` anwenden. Im Übersetzungsauftrag „slovenščina (sl), nicht slovenčina (sk)“ und die Terminliste beilegen. Native-Speaker-Review."
+    },
+    {
+      "id": "SI-3",
+      "country": "SI",
+      "priority": "P1",
+      "title": "Informacijski pooblaščenec als Aufsichtsbehörde nennen",
+      "recommendation": "In der SI-Rechte-Sektion die IP mit vollständiger Anschrift, E-Mail und Website nennen und das Beschwerderecht erläutern.",
+      "rationale": "Art. 13 Abs. 2 lit. d DSGVO verlangt die Nennung des Beschwerderechts. Slowenische Nutzer müssen wissen, dass die IP ihre lokale Aufsichtsbehörde ist.",
+      "implementation": "„Informacijski pooblaščenec, Dunajska cesta 22, 1000 Ljubljana, gp.ip@ip-rs.si, www.ip-rs.si.“ Dazu der Satz: „Če menite, da obdelava krši vaše pravice, lahko vložite prijavo pri Informacijskem pooblaščencu.“"
+    },
+    {
+      "id": "SI-4",
+      "country": "SI",
+      "priority": "P1",
+      "title": "Altersgrenze 15 korrigieren",
+      "recommendation": "In der SI-Kinder-Sektion 15 Jahre nennen und die Elternzustimmung für jüngere Kinder erklären.",
+      "rationale": "ZVOP-2 Art. 8 setzt die Einwilligung in Informationsgesellschafts-Dienste bei 15 Jahren an. Die aktuelle 13-Jahres-Angabe ist für Slowenien falsch.",
+      "implementation": "„Aplikacija se ne obrača na otroke, mlajše od 15 let. Za otroke, mlajše od 15 let, je potrebno soglasje staršev ali skrbnika.“ Alternativ ohne Zahl: „Aplikacija se ne obrača na otroke.“"
+    },
+    {
+      "id": "SI-5",
+      "country": "SI",
+      "priority": "P2",
+      "title": "15-Tage-Frist für Rechtsmittel erwähnen",
+      "recommendation": "In der SI-Rechte-Sektion die besondere 15-Tage-Frist nach ZVOP-2 Art. 13/14 nennen.",
+      "rationale": "Die Frist ist ein nationales Verfahrensdetail, das die IP betont. Ohne Hinweis kann ein slowenischer Nutzer sie versäumen.",
+      "implementation": "„Če vaši zahtevi ne ugodimo, lahko v 15 dneh od seznanitve z odločitvijo vložite prijavo pri Informacijskem pooblaščencu.“ Nicht mit der DSGVO-Antwortfrist von einem Monat verwechseln."
+    },
+    {
+      "id": "SI-6",
+      "country": "SI",
+      "priority": "P1",
+      "title": "ZEKom-2 Art. 225 in der Werbe-Sektion adressieren",
+      "recommendation": "Klarstellen, dass der IDFA-Zugriff und die Speicherung/der Zugriff auf Geräteinformationen eine vorherige Einwilligung nach ZEKom-2 Art. 225 und DSGVO erfordern; ATT und UMP getrennt erklären.",
+      "rationale": "Die IP wendet Art. 225 technologieneutral auch auf mobile Apps und SDKs an. Eine reine DSGVO-Argumentation greift zu kurz.",
+      "implementation": "„Za dostop do oglaševalskega identifikatorja in shranjevanje podatkov v napravi je potrebna vaša predhodna privolitev (225. člen ZEKom-2).“ Dazu der Hinweis auf „Nastavitve zasebnosti“ zum Widerruf."
+    },
+    {
+      "id": "SI-7",
+      "country": "SI",
+      "priority": "P2",
+      "title": "App-Store-Texte und Screenshots lokalisieren",
+      "recommendation": "Die slowenische Fassung nicht auf die Datenschutzseite beschränken; auch App-Store-Beschreibung, Untertitel und Screenshots auf Slowenisch anbieten.",
+      "rationale": "ZJRS Art. 15 und die Verbrauchererwartung betreffen die gesamte Außendarstellung. Eine slowenische Datenschutzerklärung bei englischem Store-Text wirkt inkonsistent.",
+      "implementation": "App Store Connect: Slowenisch als Lokalisierung hinzufügen; Datenschutz-URL mit `?lang=sl` verknüpfen; Keyword- und Beschreibungstexte von einem Native Speaker prüfen lassen."
+    },
+    {
+      "id": "SI-8",
+      "country": "SI",
+      "priority": "P2",
+      "title": "Interne Dokumentation nach ZVOP-2 prüfen",
+      "recommendation": "Verzeichnis nach Art. 30 DSGVO, ggf. Protokoll nach ZVOP-2 Art. 22, ggf. DPIA und die 72-Stunden-Meldepflicht an die IP dokumentieren.",
+      "rationale": "Die IP kann bei einer Prüfung nicht nur die Erklärung, sondern auch die interne Rechenschaftspflicht prüfen. Werbe-Tracking und HealthKit sind risikorelevante Verarbeitungen.",
+      "implementation": "Checkliste: Art.-30-Verzeichnis aktualisieren; Art.-22-Protokoll prüfen; DPIA für Werbe-Tracking/HealthKit erwägen; Meldeweg an die IP (gp.ip@ip-rs.si) hinterlegen; keine alten ZVOP-1-Registrierungspflichten übernehmen."
+    },
+    {
+      "id": "BG-1",
+      "country": "BG",
+      "priority": "P1",
+      "title": "Vollständige bulgarische Fassung in Kyrillisch ergänzen",
+      "recommendation": "Eine `<section lang=\"bg\">` mit allen 12 Abschnitten, `?lang=bg` und dem Sprachschalter „Български“ ergänzen.",
+      "rationale": "Bulgarische Verbraucher erwarten eine Fassung in ihrer Sprache; ЗЗП Art. 5 Abs. 1 und DSGVO Art. 12 sprechen dafür. Eine lateinische Umschrift oder russische Übersetzung ist nicht angemessen.",
+      "implementation": "`supported` um `bg` erweitern; `?lang=bg`; alle 12 `<h2>`-Abschnitte und alle Empfänger übernehmen; UTF-8/Kyrillisch prüfen; `versionDate` zentral rendern."
+    },
+    {
+      "id": "BG-2",
+      "country": "BG",
+      "priority": "P1",
+      "title": "Bulgarische Terminologie und Tonlage festlegen",
+      "recommendation": "„Администратор“, „обработващ“, „съгласие“, „субект на данни“, „Политика за поверителност“ verwenden; formelles „Вие/Ви“ statt „ти“.",
+      "rationale": "Die КЗЛД und bulgarische Juristen erwarten die gesetzlichen Termini. Falsche Begriffe („контролер“, „процесор“, „конфиденциалност“) wirken wie eine russische oder maschinelle Übersetzung.",
+      "implementation": "Glossar aus `wordingNotes` anwenden. Im Übersetzungsauftrag „български (bg), Kyrillisch, keine russische Vorlage“ angeben. Native-Speaker-Review."
+    },
+    {
+      "id": "BG-3",
+      "country": "BG",
+      "priority": "P1",
+      "title": "КЗЛД als Aufsichtsbehörde nennen",
+      "recommendation": "In der BG-Rechte-Sektion die КЗЛД mit vollständiger Anschrift, E-Mail und Website nennen und das Beschwerderecht erläutern.",
+      "rationale": "Art. 13 Abs. 2 lit. d DSGVO verlangt die Nennung des Beschwerderechts. Bulgarische Nutzer müssen wissen, dass die КЗЛД ihre lokale Aufsichtsbehörde ist.",
+      "implementation": "„Комисия за защита на личните данни, бул. „Проф. Цветан Лазаров“ № 2, 1592 София, kzld@cpdp.bg, www.cpdp.bg.“ Dazu: „Ако смятате, че обработването нарушава Вашите права, можете да подадете жалба до КЗЛД.“"
+    },
+    {
+      "id": "BG-4",
+      "country": "BG",
+      "priority": "P1",
+      "title": "Altersgrenze 14 korrigieren",
+      "recommendation": "In der BG-Kinder-Sektion 14 Jahre nennen und die Elternzustimmung für jüngere Kinder erklären.",
+      "rationale": "ЗЗЛД Art. 25в setzt die Einwilligung in Informationsgesellschafts-Dienste bei 14 Jahren an. Die aktuelle 13-Jahres-Angabe ist für Bulgarien falsch.",
+      "implementation": "„Приложението не е насочено към деца под 14 години. За деца под 14 години е необходимо съгласие от родител или настойник.“ Alternativ ohne Zahl: „Приложението не е насочено към деца.“"
+    },
+    {
+      "id": "BG-5",
+      "country": "BG",
+      "priority": "P2",
+      "title": "Aufsichtsteilung КЗП/КЗЛД bei Cookie-/Gerätezugriff erklären",
+      "recommendation": "In der BG-Werbe-Sektion einen kurzen Satz zu ЗЕТ Art. 4a und der Zuständigkeit der КЗП ergänzen.",
+      "rationale": "Die Cookie-/Terminalgeräte-Regel steht in ЗЕТ, nicht in ЗЕС; die Durchsetzung liegt bei der КЗП, während die КЗЛД die DSGVO beaufsichtigt. Das ist eine bulgarische Besonderheit.",
+      "implementation": "„За съхраняването на информация в устройството и достъпа до нея се прилага чл. 4а от Закона за електронната търговия; контролът по тази разпоредба се осъществява от Комисията за защита на потребителите.“"
+    },
+    {
+      "id": "BG-6",
+      "country": "BG",
+      "priority": "P2",
+      "title": "App-Store-Texte und Screenshots lokalisieren",
+      "recommendation": "Die bulgarische Fassung nicht auf die Datenschutzseite beschränken; auch App-Store-Beschreibung, Untertitel und Screenshots auf Bulgarisch anbieten.",
+      "rationale": "ЗЗП Art. 5 Abs. 1 und die Verbrauchererwartung betreffen die gesamte Außendarstellung. Eine bulgarische Datenschutzerklärung bei englischem Store-Text wirkt inkonsistent.",
+      "implementation": "App Store Connect: Bulgarisch als Lokalisierung hinzufügen; Datenschutz-URL mit `?lang=bg` verknüpfen; Texte von einem Native Speaker prüfen lassen."
+    },
+    {
+      "id": "BG-7",
+      "country": "BG",
+      "priority": "P2",
+      "title": "Interne Dokumentation nach ЗЗЛД/DSGVO prüfen",
+      "recommendation": "Verzeichnis nach Art. 30 DSGVO, ggf. DPIA, DPO-Meldung nach Art. 25б ЗЗЛД (nur wenn ein DPO benannt ist) und die 72-Stunden-Meldepflicht an die КЗЛД dokumentieren.",
+      "rationale": "Die КЗЛД prüft bei Beschwerden nicht nur die Erklärung, sondern auch die Rechenschaftspflicht. Werbe-Tracking und HealthKit sind risikorelevante Verarbeitungen.",
+      "implementation": "Checkliste: Art.-30-Verzeichnis aktualisieren; DPIA für Werbe-Tracking/HealthKit erwägen; DPO nur benennen, wenn erforderlich, dann Meldung nach Art. 25б; Meldeweg an die КЗЛД (kzld@cpdp.bg) hinterlegen; keine alte Registrierungspflicht annehmen."
+    },
+    {
+      "id": "BOTH-1",
+      "country": "both",
+      "priority": "P0",
+      "title": "Werbe-Consent-Flow technisch verifizieren",
+      "recommendation": "Sicherstellen, dass UMP vor dem ersten Ad-Request läuft, ATT separat bleibt und ohne Einwilligung kein IDFA übermittelt wird.",
+      "rationale": "ATT ist keine DSGVO-Einwilligung. Ein Ad-Request vor der UMP-Abfrage kann die Werbe-Datenverarbeitung in SI und BG unrechtmäßig machen.",
+      "implementation": "Code-Review: Consent-Status abfragen → UMP-Formular anzeigen → erst danach AdMob initialisieren/laden. Test mit SI/BG-Simulator. Länderliste der UMP-Nachricht prüfen. `setTagForUnderAgeOfConsent` nur setzen, wenn die App tatsächlich für Kinder bestimmt ist."
+    },
+    {
+      "id": "BOTH-2",
+      "country": "both",
+      "priority": "P1",
+      "title": "„Keine Tracking-SDKs“-Aussage korrigieren",
+      "recommendation": "AdMob ausdrücklich als Werbe-/Tracking-SDK benennen und die Qualifizierung in alle Sprachfassungen übernehmen.",
+      "rationale": "Die pauschale Aussage „keine Tracking-SDKs“ ist falsch, sobald AdMob verlinkt ist. Eine irreführende Aussage ist ein Transparenzverstoß.",
+      "implementation": "„Das einzige Werbe- und Tracking-SDK ist Google AdMob. Es gibt keine Analyse- oder Crash-SDKs.“ In SI/BG wörtlich gleichbedeutend übersetzen."
+    },
+    {
+      "id": "BOTH-3",
+      "country": "both",
+      "priority": "P1",
+      "title": "Länderangspezifische Altersangaben statt globaler 13",
+      "recommendation": "Die Kinder-Sektion länderspezifisch formulieren: SI 15, BG 14, DE 16; oder ganz ohne Zahl „nicht an Kinder“.",
+      "rationale": "Die aktuelle 13-Jahres-Angabe ist in allen drei Ländern zu niedrig. Das ist ein konkreter, leicht behebbarer Fehler.",
+      "implementation": "Pro Sprachfassung die passende Altersgrenze nennen. Keine globale Zahl, die für alle Märkte gelten soll."
+    },
+    {
+      "id": "BOTH-4",
+      "country": "both",
+      "priority": "P1",
+      "title": "Direkte E-Mail-Adresse für Datenschutzanfragen ergänzen",
+      "recommendation": "Neben dem Formspree-Formular eine direkte E-Mail-Adresse nennen und im App-Store-Eintrag hinterlegen.",
+      "rationale": "Art. 12 Abs. 2 DSGVO verlangt, die Ausübung der Rechte zu erleichtern. Ein Formular ohne Alternative ist ein schwacher Nachweis, besonders gegenüber Aufsichtsbehörden.",
+      "implementation": "Eine Adresse wie `privacy@…` einrichten und in Abschnitt 1 sowie Abschnitt 9 nennen. Zustellung testen. Formspree bleibt als zweiter Weg."
+    },
+    {
+      "id": "BOTH-5",
+      "country": "both",
+      "priority": "P1",
+      "title": "Einheitliches Versionsdatum und maßgebliche Fassung",
+      "recommendation": "Ein zentrales `versionDate` für alle Sprachen und in jeder Fassung den Hinweis auf die maßgebliche deutsche Version.",
+      "rationale": "Unterschiedliche Daten in den Sprachfassungen erschweren die Nachweisführung und wirken wie veraltete Kopien.",
+      "implementation": "`versionDate` im Code zentral definieren und in alle `<section>` rendern. In jeder Fassung: „Maßgeblich ist die deutsche Fassung.“ / „Merodaven je nemški tekst.“ / „Меродавен е немският текст.“"
+    },
+    {
+      "id": "BOTH-6",
+      "country": "both",
+      "priority": "P1",
+      "title": "Native-Speaker-Review der SI/BG-Fassungen",
+      "recommendation": "Die Übersetzungen von slowenischen und bulgarischen Muttersprachlern mit Datenschutz-Kenntnissen prüfen lassen.",
+      "rationale": "Maschinenübersetzungen sind bei Rechtsbegriffen unzuverlässig. Eine falsche Aussage zur Werbe-Datenverarbeitung ist schlechter als eine fehlende Übersetzung.",
+      "implementation": "Glossar und `wordingNotes` als Prüfgrundlage mitgeben. Stichproben: „upravljavec/privolitev/zasebnost“ bzw. „администратор/съгласие/поверителност“. Die Review-Ergebnisse in einer zweiten Runde gegen die deutsche Fassung prüfen."
+    },
+    {
+      "id": "BOTH-7",
+      "country": "both",
+      "priority": "P2",
+      "title": "Rechtsgrundlagen je Abschnitt ergänzen",
+      "recommendation": "Für Standort, Karten, Wetter, Werbung, HealthKit und Kontaktformular jeweils die Rechtsgrundlage nennen.",
+      "rationale": "Art. 13 Abs. 1 lit. c DSGVO verlangt die Rechtsgrundlage. Die aktuelle Erklärung nennt sie nur für das Kontaktformular; das ist eine Lücke, die in SI/BG besonders auffällt.",
+      "implementation": "Tabelle pro Abschnitt: Zweck | Daten | Rechtsgrundlage | Empfänger | Speicherdauer. In alle Sprachfassungen übernehmen."
+    },
+    {
+      "id": "BOTH-8",
+      "country": "both",
+      "priority": "P2",
+      "title": "Drittlandtransfers für Apple und Google ausdrücklich nennen",
+      "recommendation": "Für Apple und Google den Transfer in die USA und die Garantie (SCC/DPF) nennen, nicht nur für Formspree.",
+      "rationale": "Art. 13 Abs. 1 lit. f DSGVO verlangt Informationen über den Transfer und die geeigneten Garantien. Die aktuelle Erklärung deckt nur Formspree ab.",
+      "implementation": "„Apple Distribution International/Apple Inc. und Google Ireland Limited/Google LLC können Daten in die USA übermitteln; die Übermittlung stützt sich auf die Standardvertragsklauseln bzw. das EU-US Data Privacy Framework.“ Aktuelle Anbieter-Dokumentation prüfen."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Ključne novosti ZVOP-2",
+      "url": "https://www.ip-rs.si/zakonodaja/zakon-o-varstvu-osebnih-podatkov/zvop-2",
+      "type": "official guidance",
+      "accessed": "2026-12-02",
+      "supports": "ZVOP-2 in force since 26.01.2023; key innovations (fines, DPO, video surveillance, register abolished, processing log transition); official DPA interpretation."
+    },
+    {
+      "id": "S2",
+      "country": "SI",
+      "publisher": "Pravno-informacijski sistem Republike Slovenije (PISRS)",
+      "title": "Zakon o varstvu osebnih podatkov (ZVOP-2) – neuradno prečiščeno besedilo",
+      "url": "http://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO7959",
+      "type": "law",
+      "accessed": "2026-12-02",
+      "supports": "Art. 8 (15-year digital consent), Art. 9 (deceased persons), Art. 13/14 (15-day appeal), Art. 22 (processing log), Art. 45 (DPO)."
+    },
+    {
+      "id": "S3",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Smernice o uporabi piškotkov in podobnih sledilnih tehnologij, Version 2.0",
+      "url": "https://www.ip-rs.si/fileadmin/user_upload/Pdf/smernice/SMERNICE%20O%20UPORABI%20PI%C5%A0KOTKOV%20IN%20PODOBNIH%20SLEDILNIH%20TEHNOLOGIJ_2023.pdf",
+      "type": "official guidance (PDF)",
+      "accessed": "2026-12-02",
+      "supports": "ZEKom-2 Art. 225; prior consent; analytics cookies never necessary; mobile apps and SDKs as tracking technologies; no opt-out; necessary-cookie exceptions narrowly interpreted."
+    },
+    {
+      "id": "S4",
+      "country": "SI",
+      "publisher": "Pravno-informacijski sistem Republike Slovenije (PISRS)",
+      "title": "Zakon o elektronskih komunikacijah (ZEKom-2)",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO8611",
+      "type": "law",
+      "accessed": "2026-12-02",
+      "supports": "Art. 225 (cookies/terminal equipment), Art. 301 (penalty framework 500–15,000 EUR; 20,000–50,000 EUR for medium/large companies)."
+    },
+    {
+      "id": "S5",
+      "country": "SI",
+      "publisher": "Pravno-informacijski sistem Republike Slovenije (PISRS)",
+      "title": "Zakon o javni rabi slovenščine (ZJRS) – neuradno prečiščeno besedilo št. 2",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO3924",
+      "type": "law",
+      "accessed": "2026-12-02",
+      "supports": "Art. 11 (Slovene in the digital environment; providers seated in RS), Art. 14 (business communication), Art. 15 (product/service information in Slovene or easily understandable language)."
+    },
+    {
+      "id": "S6",
+      "country": "SI",
+      "publisher": "SPOT (Slovenska poslovna točka)",
+      "title": "Raba jezika pri poslovanju",
+      "url": "https://spot.gov.si/sl/teme/raba-jezika-pri-poslovanju",
+      "type": "official business portal",
+      "accessed": "2026-12-02",
+      "supports": "Slovene as the language of business communication with consumers; product/service information in Slovene or a language easily understood by consumers; advertising in Slovene; ZVPot-1 context."
+    },
+    {
+      "id": "S7",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Privolitev",
+      "url": "https://www.ip-rs.si/varstvo-osebnih-podatkov/klju%C4%8Dna-podro%C4%8Dja-uredbe/privolitev",
+      "type": "official guidance",
+      "accessed": "2026-12-02",
+      "supports": "Slovenia sets the digital consent age at 15 (ZVOP-2 Art. 8); parental consent below 15; age verification should be reasonable and proportionate."
+    },
+    {
+      "id": "S8",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Piškotki – odgovori na pogosta vprašanja",
+      "url": "https://www.ip-rs.si/varstvo-osebnih-podatkov/informacijske-tehnologije-in-osebni-podatki/pi%C5%A1kotki-odgovori-na-pogosta-vpra%C5%A1anja",
+      "type": "official FAQ",
+      "accessed": "2026-12-02",
+      "supports": "Device fingerprinting and similar tracking require prior informed consent under ZEKom-2 Art. 225; exceptions narrowly interpreted; mobile apps included."
+    },
+    {
+      "id": "S9",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Osebna izkaznica",
+      "url": "https://ip-rs.si/o-pooblascencu/osebna-izkaznica",
+      "type": "official contact page",
+      "accessed": "2026-12-02",
+      "supports": "IP address (Dunajska cesta 22, 1000 Ljubljana), phone +386 1 230 97 30, email gp.ip@ip-rs.si, complaint route."
+    },
+    {
+      "id": "S10",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Skladnost aplikacije z zakonodajo o varstvu osebnih podatkov (mnenje, 28.04.2025, št. 07121-1/2025/535)",
+      "url": "https://www.ip-rs.si/mnenja-zvop-2/skladnost-aplikacije-z-zakonodajo-o-varstvu-osebnih-podatkov-1746686409",
+      "type": "official opinion",
+      "accessed": "2026-12-02",
+      "supports": "App developers must define a legal basis per purpose and inform users under Art. 13/14; IP does not pre-approve apps; DPIA recommended for high-risk app processing."
+    },
+    {
+      "id": "S11",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Obdelava posebnih kategorij osebnih podatkov pri delovanju aplikacije (mnenje, 16.12.2024, št. 07120-1/2024/442)",
+      "url": "https://www.ip-rs.si/mnenja-zvop-2/obdelava-posebnih-kategorij-osebnih-podatkov-pri-delovanju-aplikacije-1739350891",
+      "type": "official opinion",
+      "accessed": "2026-12-02",
+      "supports": "Health data in apps requires both an Art. 6 legal basis and an Art. 9(2) exception; data minimisation; retention limits; security measures."
+    },
+    {
+      "id": "S12",
+      "country": "BG",
+      "publisher": "Комисия за защита на личните данни (КЗЛД)",
+      "title": "Закон за защита на личните данни (ЗЗЛД)",
+      "url": "https://cpdp.bg/%D0%BF%D1%80%D0%B0%D0%B2%D0%BD%D0%B0-%D1%80%D0%B0%D0%BC%D0%BA%D0%B0-%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%B0/%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD-%D0%B7%D0%B0-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BB%D0%B8%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8/",
+      "type": "law (official DPA publication)",
+      "accessed": "2026-12-02",
+      "supports": "Art. 25а (return/delete unlawfully obtained data within one month), Art. 25б (DPO notification), Art. 25в (14-year digital consent), Art. 45 ff. (security/DPIA)."
+    },
+    {
+      "id": "S13",
+      "country": "BG",
+      "publisher": "Комисия за защита на личните данни (КЗЛД)",
+      "title": "Специфични насоки за различни сектори – Онлайн търговия",
+      "url": "https://cpdp.bg/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D1%87%D0%BD%D0%B8-%D0%BD%D0%B0%D1%81%D0%BE%D0%BA%D0%B8-%D0%B7%D0%B0-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%BD%D0%B8-%D1%81%D0%B5%D0%BA%D1%82%D0%BE%D1%80/",
+      "type": "official guidance",
+      "accessed": "2026-12-02",
+      "supports": "Cookies require prior informed consent; analytics require consent unless anonymised and not shared; marketing/ads require explicit consent; banner must allow free refusal; no pre-ticked boxes; no access blocking; privacy policy must be clear and accessible."
+    },
+    {
+      "id": "S14",
+      "country": "BG",
+      "publisher": "Комисия за защита на личните данни (КЗЛД)",
+      "title": "Правата на децата и младите хора при работа в дигитални платформи (брошура)",
+      "url": "https://cpdp.bg/userfiles/file/Documents_2022/Pravata_na_decata_KZLD_brochure.pdf",
+      "type": "official guidance (PDF)",
+      "accessed": "2026-12-02",
+      "supports": "Bulgaria sets the digital consent age at 14; parental consent below 14; separate consent per purpose; no pre-ticked boxes; data minimisation for children."
+    },
+    {
+      "id": "S15",
+      "country": "BG",
+      "publisher": "Комисия за защита на личните данни (КЗЛД)",
+      "title": "Контакти",
+      "url": "https://cpdp.bg/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B8",
+      "type": "official contact page",
+      "accessed": "2026-12-02",
+      "supports": "CPDP address (2 Prof. Tsvetan Lazarov Blvd., Sofia 1592), email kzld@cpdp.bg, phone +359 2 915 3519, website cpdp.bg."
+    },
+    {
+      "id": "S16",
+      "country": "BG",
+      "publisher": "Ministry of Transport and Communications (MTC)",
+      "title": "Закон за електронната търговия (ЗЕТ) – konsolidierter Text",
+      "url": "https://mtc.government.bg/sites/default/files/documents/2026-01/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%B7%D0%B0%20%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%82%D0%B0%20%D1%82%D1%8A%D1%80%D0%B3%D0%BE%D0%B2%D0%B8%D1%8F.pdf",
+      "type": "law (official PDF)",
+      "accessed": "2026-12-02",
+      "supports": "Art. 4 (provider information), Art. 4а (storage/access in terminal equipment: information + possibility to refuse; exceptions), Art. 24 (sanctions)."
+    },
+    {
+      "id": "S17",
+      "country": "BG",
+      "publisher": "Държавна агенция за метрологичен и технически надзор (ДАМТН)",
+      "title": "Закон за защита на потребителите (ЗЗП) – konsolidierter Text",
+      "url": "https://damtn.government.bg/wp-content/uploads/2019/06/zakon-za-zaschita-na-potrebitelite.pdf",
+      "type": "law (official PDF)",
+      "accessed": "2026-12-02",
+      "supports": "Art. 5(1): written information about goods/services must be in Bulgarian and in SI units."
+    },
+    {
+      "id": "S18",
+      "country": "BG",
+      "publisher": "Комисия за защита на личните данни (КЗЛД)",
+      "title": "Подаване на жалби и сигнали до КЗЛД",
+      "url": "https://cpdp.bg/%D0%BF%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B6%D0%B0%D0%BB%D0%B1%D0%B8-%D0%B8-%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8-%D0%B4%D0%BE-%D0%BA%D0%B7%D0%BB%D0%B4",
+      "type": "official complaint information",
+      "accessed": "2026-12-02",
+      "supports": "Complaint (жалба) vs signal (сигнал); complaint content; e-mail complaints require a qualified electronic signature (КЕП); postal address and fax."
+    },
+    {
+      "id": "S19",
+      "country": "EU",
+      "publisher": "European Data Protection Board (EDPB)",
+      "title": "Guidelines 05/2020 on consent under Regulation 2016/679",
+      "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-according-regulation-eu-2016679_en",
+      "type": "EU guidance",
+      "accessed": "2026-12-02",
+      "supports": "Consent must be freely given, specific, informed and unambiguous; no pre-ticked boxes; withdrawal as easy as giving; cookie walls can invalidate consent."
+    },
+    {
+      "id": "S20",
+      "country": "EU",
+      "publisher": "European Data Protection Board (EDPB)",
+      "title": "Guidelines 2/2023 on the Technical Scope of Art. 5(3) of the ePrivacy Directive, Version 2.0 (7 October 2024)",
+      "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-22023-on-technical-scope-of-art-53-of-eprivacy-directive_en",
+      "type": "EU guidance",
+      "accessed": "2026-12-02",
+      "supports": "Art. 5(3) ePrivacy applies to storage/access of information in terminal equipment, including mobile applications and SDKs; not limited to personal data; unique identifier collection in apps is covered."
+    },
+    {
+      "id": "S21",
+      "country": "EU",
+      "publisher": "Google",
+      "title": "EU user consent policy",
+      "url": "https://www.google.com/about/company/user-consent-policy/",
+      "type": "provider policy",
+      "accessed": "2026-12-02",
+      "supports": "Publishers must obtain legally valid consent for cookies/local storage and for collection/sharing/use of personal data for ad personalisation in the EEA/UK/Switzerland; must identify parties and provide revocation instructions."
+    },
+    {
+      "id": "S22",
+      "country": "EU",
+      "publisher": "Google AdMob Help",
+      "title": "Google consent management requirements for serving ads in the EEA, the UK, and Switzerland (for publishers)",
+      "url": "https://support.google.com/admob/answer/13554116",
+      "type": "provider documentation",
+      "accessed": "2026-12-02",
+      "supports": "Certified CMP integrated with IAB TCF required for personalised ads in the EEA/UK since 16 January 2024; UMP is Google's app consent solution; consent revocation required."
+    },
+    {
+      "id": "S23",
+      "country": "EU",
+      "publisher": "Apple Developer",
+      "title": "User Privacy and Data Use – App Tracking Transparency",
+      "url": "https://developer.apple.com/app-store/user-privacy-and-data-use",
+      "type": "platform documentation",
+      "accessed": "2026-12-02",
+      "supports": "ATT permission required to track users or access the IDFA on iOS 14.5+; without permission, IDFA is all zeros; purpose string required."
+    },
+    {
+      "id": "S24",
+      "country": "SI",
+      "publisher": "Informacijski pooblaščenec (IPRS)",
+      "title": "Varnost osebnih podatkov – 22. člen ZVOP-2 (dnevnik obdelave)",
+      "url": "https://www.ip-rs.si/varstvo-osebnih-podatkov/obveznosti-upravljavcev/zavarovanje-oz-varnost-osebnih-podatkov",
+      "type": "official guidance",
+      "accessed": "2026-12-02",
+      "supports": "Processing log (dnevnik obdelave) required for large-scale special categories, regular and systematic monitoring, DPIA-identified risk, or statutory obligation; log contents and retention."
+    },
+    {
+      "id": "S25",
+      "country": "SI",
+      "publisher": "LegalEn.si",
+      "title": "Vodenje dnevnika obdelave: začetek uporabe januarja 2025",
+      "url": "https://legalen.si/vodenje-dnevnika-obdelave-zacetek-uporabe-januarja-2025",
+      "type": "secondary legal commentary",
+      "accessed": "2026-12-02",
+      "supports": "Practical explanation of ZVOP-2 Art. 22: two-year transitional period, log contents (type of operation, date/time, person, recipients), purposes and retention."
+    },
+    {
+      "id": "S27",
+      "country": "SI",
+      "publisher": "Pravno-informacijski sistem Republike Slovenije (PISRS)",
+      "title": "Zakon o varstvu potrošnikov (ZVPot-1)",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO7054",
+      "type": "law",
+      "accessed": "2026-12-02",
+      "supports": "ZVPot-1 (Uradni list RS, št. 130/22) is the current Slovenian Consumer Protection Act, applicable since 26 January 2023; Arts. 18 and 130 contain pre-contractual information duties; Art. 3(3) refers to data protection law."
+    },
+    {
+      "id": "S26",
+      "country": "BG",
+      "publisher": "Ministry of Economy and Industry",
+      "title": "Лични данни и тяхното обработване – Business Handbook for SMEs",
+      "url": "https://www.mi.government.bg/business-handbook-for-sme/lichni-danni-i-tyahnoto-obrabotvane/",
+      "type": "official business guidance",
+      "accessed": "2026-12-02",
+      "supports": "Bulgarian GDPR basics: legal bases, legitimate interest, consent, data minimisation; useful context for SMEs/app developers."
+    }
+  ]
+}

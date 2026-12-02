@@ -1,0 +1,949 @@
+{
+  "country": "Polen",
+  "countryCode": "PL",
+  "language": {
+    "code": "pl",
+    "name": "Polnisch",
+    "nameLocal": "polski",
+    "script": "Latinisch mit Diakritika ą / ć / ę / ł / ń / ó / ś / ź / ż",
+    "policyTitleLocal": "Polityka prywatności aplikacji SkiExplorer (klauzula informacyjna RODO)",
+    "authoritativeVersionRule": "Für polnische Nutzer ist eine vollständige polnische Fassung erforderlich (Art. 12 Abs. 1 RODO; Art. 7 und 8 ustawy o języku polskim). Art. 8 Abs. 1a des Sprachgesetzes bestimmt, dass bei Dokumenten im Verbraucherverkehr die polnische Fassung Auslegungsgrundlage ist, wenn der Verbraucher polnischer Staatsangehöriger ist. Die Formel „maßgeblich ist die deutsche Fassung“ darf im polnischen Text daher nicht stehen. Besser: beide Fassungen sind gleichwertig; bei Widersprüchen gilt gegenüber polnischen Verbrauchern die polnische Fassung."
+  },
+  "appContext": {
+    "app": "SkiExplorer (iOS)",
+    "processing": [
+      "Standort (lokal auf dem Gerät, keine Übertragung an den Entwickler)",
+      "Apple MapKit (Karten, Suche; iOS-Framework)",
+      "Apple WeatherKit (Wetter; Koordinaten des gewählten Skigebiets an Apple)",
+      "Google AdMob (IDFA nur mit ATT-Freigabe, UMP-Consent-Flow)",
+      "HealthKit (nur Schreiben von Workouts, kein Lesen, keine Übertragung)",
+      "Formspree (Kontaktformular, Verarbeitung in den USA)"
+    ],
+    "noAccount": true,
+    "establishment": "EU (Deutschland). Art. 27 RODO-Vertreter entfällt. Für grenzüberschreitende RODO-Fälle ist die deutsche Aufsicht Lead Authority (Art. 56 RODO), UODO ist betroffene Aufsicht; eine Beschwerde bei UODO bleibt nach Art. 77 RODO möglich. Für Art. 399 PKE (Gerätespeicher, IDFA, SDK) gilt der One-Stop-Shop nicht – hier handelt der Prezes UKE national.",
+    "recommendedSectionOrder": [
+      "1. Administrator danych osobowych",
+      "2. Jakie dane przetwarzamy i skąd pochodzą",
+      "3. Lokalizacja",
+      "4. Mapy i wyszukiwanie (Apple MapKit)",
+      "5. Pogoda (Apple WeatherKit)",
+      "6. Reklamy, identyfikatory urządzenia i zgody",
+      "7. Zdrowie i aktywność (Apple Health / HealthKit)",
+      "8. Brak kont użytkowników i brak profilowania przez administratora",
+      "9. Okres przechowywania danych",
+      "10. Prawa osób, których dane dotyczą",
+      "11. Dzieci i osoby niepełnoletnie",
+      "12. Przekazywanie danych do państw trzecich",
+      "13. Bezpieczeństwo danych",
+      "14. Zmiany polityki prywatności",
+      "15. Kontakt i formularz kontaktowy"
+    ]
+  },
+  "authority": [
+    {
+      "name": "Urząd Ochrony Danych Osobowych",
+      "abbreviation": "UODO",
+      "head": "Prezes Urzędu Ochrony Danych Osobowych (PUODO)",
+      "nameEn": "Personal Data Protection Office",
+      "role": "Unabhängige polnische Datenschutzaufsichtsbehörde (Art. 51 RODO; ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych). Zuständig für die Überwachung und Durchsetzung der RODO, für Beschwerden nach Art. 77 RODO, für die IOD-Meldung, die DPIA-Liste und das Breach-Meldeverfahren.",
+      "address": "ul. Stanisława Moniuszki 1A, 00-014 Warszawa, Polska",
+      "phone": "+48 606 950 000 (Infolinia, Mo–Fr 10:00–14:00)",
+      "email": "kancelaria@uodo.gov.pl",
+      "website": "https://uodo.gov.pl",
+      "complaintUrl": "https://uodo.gov.pl/pl/138/155",
+      "complaintRequirements": [
+        "Vorab das eigene Anliegen an den Administrator richten; erst bei Ignorieren oder unbefriedigender Antwort Beschwerde einlegen.",
+        "Pflichtangaben: Vor- und Nachname sowie Wohnadresse der beschwerdeführenden Person; Bezeichnung und Sitz des beanstandeten Unternehmens; genaue Beschreibung des Verstoßes; konkretes Begehren; eigenhändige Unterschrift (Papierform).",
+        "Beschwerden ohne Namen und Anschrift bleiben ohne Prüfung.",
+        "Der Administrator muss innerhalb eines Monats antworten, bei Komplexität verlängerbar um maximal zwei Monate (Art. 12 Abs. 3 RODO)."
+      ],
+      "competenceNote": "Sitz der Aufsicht in Warschau, keine regionalen Datenschutzbehörden. Das Verwaltungsverfahren vor dem Prezes UODO ist eininstanzlich (Art. 7 Abs. 2 ustawy); gerichtlicher Rechtsschutz über die Woiwodschaftsverwaltungsgerichtsbarkeit (WSA). Bei einem in Deutschland niedergelassenen Verantwortlichen ist UODO nicht Lead Authority, sondern betroffene Aufsicht – der Beschwerdeweg nach Art. 77 RODO bleibt aber offen und sollte in der polnischen Fassung genannt werden.",
+      "notes": [
+        "Aktuelle Anschrift seit dem Umzug: ul. Stanisława Moniuszki 1A, 00-014 Warszawa. Ältere Vorlagen und viele Templates nennen noch „ul. Stawki 2, 00-193 Warszawa“ – diese Angabe ist veraltet.",
+        "Die Behörde veröffentlicht Leitlinien, Musterklauseln und Erläuterungen auf Polnisch; die EDPB-Leitlinien sind auf der UODO-Seite auch in polnischer Übersetzung verfügbar.",
+        "UODO führt ein öffentliches IOD-Register; die Meldung eines bestellten IOD muss innerhalb von 14 Tagen erfolgen (Art. 10 ustawy)."
+      ]
+    },
+    {
+      "name": "Prezes Urzędu Komunikacji Elektronicznej",
+      "abbreviation": "Prezes UKE / UKE",
+      "nameEn": "President of the Office of Electronic Communications",
+      "role": "Nationale Aufsicht für Art. 399 PKE (Speicherung von Informationen im Endgerät und Zugriff darauf – Cookies, Local Storage, IDFA/IDFV, SDK-Speicher). Nicht Datenschutzaufsicht im Sinne der RODO, aber für den Gerätezugriff die zuständige Behörde.",
+      "address": "ul. Giełdowa 7/9, 01-211 Warszawa, Polska",
+      "phone": "+48 22 33 04 000",
+      "website": "https://uke.gov.pl",
+      "competenceNote": "Art. 444 Abs. 1 PKE sanktioniert die nicht konforme Speicherung bzw. den Zugriff, Abs. 2 die Verletzung der Consent-Pflichten. Geldbuße nach Art. 446 PKE: bis 3 % des Umsatzes des Vorjahres; bei Umsatz bis 500.000 PLN bis 15.000 PLN. Widerspruch zur Entscheidung des Prezes UKE geht an das Sąd Ochrony Konkurencji i Konsumentów (SOKiK).",
+      "notes": [
+        "Seit dem 10.11.2024 hat UKE die Cookie-/Gerätespeicher-Aufsicht; UODO bleibt für die RODO-Folgefragen zuständig (Profilbildung, Weitergabe an Werbepartner, Drittlandtransfer).",
+        "Für eine App mit AdMob ist damit eine zweite Aufsichtslogik relevant: UKE prüft, ob vor dem Zugriff auf IDFA/IDFV und lokale Speicher informiert und eingewilligt wurde – unabhängig vom ATT-Prompt.",
+        "Ab November 2026 ist der Prezes UKE zusätzlich Koordinator für digitale Dienste (DSA-Durchsetzung)."
+      ]
+    },
+    {
+      "name": "Urząd Ochrony Konkurencji i Konsumentów",
+      "abbreviation": "UOKiK",
+      "nameEn": "Office of Competition and Consumer Protection",
+      "role": "Wettbewerbs- und Verbraucherschutzbehörde. Keine Datenschutzaufsicht, aber relevant für die Gestaltung von Consent-Screens, ATT-Prompts und Verbraucherinformationen.",
+      "website": "https://uokik.gov.pl",
+      "notes": [
+        "Entscheidung DOK-7/2026 vom 19.10.2026 (veröffentlicht 20.10.2026): Apple wird verpflichtet, die ATT-Prompts in Polen neutral zu gestalten, das Wort „śledzenie“ zu entfernen und Entwicklern einen Link auf eigene Datenschutzinformationen im Prompt zu ermöglichen.",
+        "Kernaussage: Unterschiedliche Consent-Oberflächen für eigene und fremde Apps können eine missbräuchliche Praxis sein; Nutzer müssen klar und neutral über die Datennutzung informiert werden.",
+        "Praktische Folge: Der ATT-Prompt darf nicht als Werbetext oder Nudging gestaltet werden; die vorgelagerte eigene Information (UMP/Policy) muss die tatsächlichen Zwecke erklären, nicht nur „bessere Erlebnisse“ versprechen."
+      ]
+    }
+  ],
+  "nationalLaws": [
+    {
+      "name": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO)",
+      "reference": "Verordnung (EU) 2016/679, polnische Fassung authentisch",
+      "inForce": "unmittelbar anwendbar seit 25.05.2018",
+      "relevance": "Primärer Rechtsrahmen. Art. 12–14 (Transparenz und Informationspflichten), Art. 6/7/9 (Rechtsgrundlagen), Art. 44–49 (Drittlandtransfer), Art. 77–79 (Rechte und Rechtsbehelfe). Die polnische Fassung verwendet „administrator“, „podmiot przetwarzający“, „osoba, której dane dotyczą“ – diese Begriffe sind in der Policy zu verwenden."
+    },
+    {
+      "name": "Ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych",
+      "reference": "Dz.U. 2018 poz. 1000; tekst jednolity Dz.U. 2019 poz. 1781",
+      "inForce": "25.05.2018",
+      "relevance": "Nationales Durchführungsgesetz zur RODO. Es wiederholt die RODO nicht, sondern regelt die nationalen Spezifika. Für die App relevant:",
+      "keyArticles": [
+        {
+          "article": "Art. 2",
+          "content": "Ausnahme für journalistische, literarische und künstlerische Tätigkeit von Teilen der RODO (u. a. Art. 13–16). Für eine Ski-App ohne redaktionelle Inhalte nicht einschlägig, aber ein Beleg dafür, dass die nationalen Ausnahmen eng und branchenspezifisch sind."
+        },
+        {
+          "article": "Art. 3–5",
+          "content": "Informationsbeschränkungen für öffentliche Aufgaben und Verschlusssachen. Für einen privaten App-Anbieter nicht anwendbar; nicht als Rechtfertigung für unvollständige Angaben zitieren."
+        },
+        {
+          "article": "Art. 7",
+          "content": "Verwaltungsverfahren vor dem Prezes UODO: Ergänzung durch die Kodeks postępowania administracyjnego; das Verfahren ist eininstanzlich (Abs. 2); gegen bestimmte Entscheidungen ist die Verwaltungsgerichtsbarkeit zuständig (Abs. 4)."
+        },
+        {
+          "article": "Art. 8–9",
+          "content": "Pflicht zur Bestellung eines IOD nach Art. 37 RODO; Definition der öffentlichen Stellen, die zur Bestellung verpflichtet sind."
+        },
+        {
+          "article": "Art. 10",
+          "content": "Meldung des bestellten IOD an den Prezes UODO innerhalb von 14 Tagen nach Bestellung (Name, E-Mail oder Telefon); Meldung auch bei Abberufung oder Datenänderung. Ein in der Policy genannter, aber nicht gemeldeter IOD ist ein eigener Verstoß."
+        },
+        {
+          "article": "Art. 54",
+          "content": "Der Prezes UODO veröffentlicht im Monitor Polski die Liste der Verarbeitungen, die eine DPIA nach Art. 35 RODO erfordern, sowie optional eine Negativliste."
+        },
+        {
+          "article": "Art. 55",
+          "content": "Der Prezes UODO kann ein IT-System für die Meldung von Datenschutzverletzungen nach Art. 33 RODO betreiben; die 72-Stunden-Frist gilt unabhängig davon."
+        }
+      ]
+    },
+    {
+      "name": "Ustawa z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (PKE)",
+      "reference": "Dz.U. 2024 poz. 1221, in Kraft seit 10.11.2024",
+      "inForce": "10.11.2024 (ersetzt das Prawo telekomunikacyjne)",
+      "relevance": "Polnische Umsetzung der ePrivacy-Richtlinie. Für die App zentral, weil der Zugriff auf IDFA/IDFV, lokale Speicher und SDK-Daten nicht unter die RODO, sondern unter Art. 399 PKE fällt.",
+      "keyArticles": [
+        {
+          "article": "Art. 398",
+          "content": "Verbot der Nutzung automatischer Anrufsysteme und elektronischer Kommunikation für kommerzielle Informationen ohne vorherige Einwilligung; ersetzt Art. 172 Prawo telekomunikacyjne und Art. 10 uśude. Für die App nur relevant, wenn Push-/E-Mail-Marketing betrieben wird."
+        },
+        {
+          "article": "Art. 399 Abs. 1",
+          "content": "Speicherung von Informationen im Telekommunikationsendgerät oder Zugriff auf bereits gespeicherte Informationen nur zulässig, wenn (1) der Nutzer vorher eindeutig, leicht und verständlich über den Zweck und über die Möglichkeit informiert wurde, die Bedingungen über die Geräteeinstellungen zu bestimmen, (2) der Nutzer danach einwilligt und (3) der Vorgang keine Konfigurationsänderung am Gerät oder an der Software bewirkt."
+        },
+        {
+          "article": "Art. 399 Abs. 2",
+          "content": "Die Einwilligung kann über die Softwareeinstellungen des Geräts oder die Dienstkonfiguration erklärt werden. Ein nie geändertes Default-Setting ist jedoch keine bewusste und konkrete Willenserklärung gegenüber dem Anbieter."
+        },
+        {
+          "article": "Art. 399 Abs. 3",
+          "content": "Ausnahme von Information und Einwilligung nur, wenn Speicherung/Zugriff für die Übertragung eines Kommunikationsvorgangs oder für einen vom Nutzer ausdrücklich gewünschten Dienst unbedingt erforderlich sind. Werbung und Reichweitenmessung sind nicht „unbedingt erforderlich“."
+        },
+        {
+          "article": "Art. 399 Abs. 4",
+          "content": "Installation von Software auf dem Endgerät nur nach vorheriger Information über Zweck und Nutzung sowie über die Möglichkeit der Deinstallation und nach Einwilligung."
+        },
+        {
+          "article": "Art. 400",
+          "content": "Für die Einholung der Einwilligung gelten die datenschutzrechtlichen Vorschriften entsprechend – also das RODO-Niveau (freiwillig, konkret, informiert, eindeutig; Nachweisbarkeit; Widerruf so einfach wie Erteilung)."
+        },
+        {
+          "article": "Art. 444, 446",
+          "content": "Sanktionen durch den Prezes UKE: Geldbuße bis 3 % des Vorjahresumsatzes, bei Umsatz bis 500.000 PLN bis 15.000 PLN; Widerspruch zum SOKiK."
+        }
+      ]
+    },
+    {
+      "name": "Ustawa z dnia 7 października 1999 r. o języku polskim",
+      "reference": "Dz.U. 2026 poz. 81 (tekst jednolity)",
+      "inForce": "1999, mehrfach geändert",
+      "relevance": "Sprachgesetz. Art. 7: Im Verkehr mit Verbrauchern auf dem Gebiet Polens wird Polnisch verwendet, wenn der Verbraucher seinen Wohnsitz in Polen hat. Art. 8 Abs. 1: Dokumente im Verbraucherverkehr, insbesondere Verbraucherverträge, werden in polnischer Sprache erstellt; Abs. 1a erlaubt fremdsprachige Fassungen daneben, bestimmt aber, dass die polnische Fassung Auslegungsgrundlage ist, wenn der Verbraucher polnischer Staatsangehöriger ist.",
+      "note": "Ob eine Datenschutzerklärung als „Dokument im Verbraucherverkehr“ im engen Sinne gilt, ist nicht abschließend geklärt. Für eine App mit polnischer UI und polnischen Nutzern ist die vollständige polnische Fassung jedenfalls nach Art. 12 Abs. 1 RODO (klare und einfache Sprache, verständlich für den Adressaten) und nach der Verbraucherrechtspraxis der sichere Weg."
+    },
+    {
+      "name": "Decyzja wykonawcza Komisji (UE) 2023/1795 – EU-US Data Privacy Framework",
+      "reference": "Angemessenheitsbeschluss vom 10.07.2023",
+      "inForce": "10.07.2023",
+      "relevance": "Trägt Übermittlungen an zertifizierte US-Empfänger. Die Zertifizierung ist unternehmensbezogen, nicht länderbezogen: Google LLC ist typischerweise zertifiziert, Formspree muss vor Veröffentlichung geprüft werden. Ohne Zertifizierung sind Standardvertragsklauseln (SKU) plus Transfer Impact Assessment erforderlich."
+    },
+    {
+      "name": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny, Art. 385¹",
+      "reference": "Niedozwolone postanowienia umowne",
+      "inForce": "1964, mehrfach geändert",
+      "relevance": "Klauseln in Verbraucherverträgen, die die Rechte des Verbrauchers erheblich beeinträchtigen und gegen Treu und Glauben verstoßen, sind unwirksam. Relevant für Formeln wie „maßgeblich ist ausschließlich die deutsche Fassung“ oder „Gerichtsstand ist ausschließlich [deutsche Stadt]“ gegenüber polnischen Verbrauchern."
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "M01",
+      "item": "Vollständige Identität und Kontaktdaten des Administrators: Name bzw. Firma, Rechtsform, ladungsfähige Postanschrift, E-Mail-Adresse und Telefonnummer.",
+      "legalBasis": "Art. 13 Abs. 1 lit. a RODO",
+      "polishLabel": "Administrator danych osobowych",
+      "note": "Polnische Praxis erwartet Name, Straße, Postleitzahl/Ort und eine erreichbare E-Mail. Ein bloßes Kontaktformular oder eine App-Store-Seite ersetzt die Anschrift nicht. Die Angabe „Administratorem danych osobowych jest SkiExplorer, [Straße], [PLZ Ort], e-mail: [ ], tel.: [ ]“ ist der Standard."
+    },
+    {
+      "id": "M02",
+      "item": "Kontaktdaten eines bestellten Inspektors für Datenschutz (IOD); falls kein IOD bestellt ist, keine erfundene Angabe.",
+      "legalBasis": "Art. 13 Abs. 1 lit. b RODO; Art. 8–10 ustawy o ochronie danych osobowych",
+      "polishLabel": "Inspektor ochrony danych (IOD)",
+      "note": "Für eine Ski-App ohne systematische umfangreiche Überwachung und ohne umfangreiche Verarbeitung besonderer Kategorien ist ein IOD regelmäßig nicht Pflicht (Art. 37 Abs. 1 RODO). Wird einer bestellt, muss er innerhalb von 14 Tagen an UODO gemeldet und mit Kontaktdaten in der Policy genannt werden. Ein genannter, aber nicht gemeldeter IOD ist ein vermeidbarer Zusatzverstoß."
+    },
+    {
+      "id": "M03",
+      "item": "Zwecke und Rechtsgrundlage jeder einzelnen Verarbeitung – pro Zweck genau eine Grundlage, nicht mehrere alternative Grundlagen für denselben Vorgang.",
+      "legalBasis": "Art. 13 Abs. 1 lit. c RODO",
+      "polishLabel": "Cele i podstawa prawna przetwarzania",
+      "note": "Mindestens zu trennen: (1) Standort lokal (Art. 6 Abs. 1 lit. b oder lit. f), (2) MapKit-Suche (lit. b/lit. f), (3) WeatherKit (lit. b/lit. f), (4) personalisierte Werbung (lit. a), (5) nicht personalisierte Werbung/Messung (lit. a oder lit. f – begründen), (6) HealthKit (Art. 9 Abs. 2 lit. a), (7) Kontaktformular (lit. f oder lit. a). Die polnische Formel lautet „art. 6 ust. 1 lit. f RODO“, nicht „Art. 6(1)(f) GDPR“."
+    },
+    {
+      "id": "M04",
+      "item": "Kategorien der verarbeiteten Daten: Standortkoordinaten, Suchanfragen, Geräte- und Werbe-Identifier, IP-Adresse, Workout-Daten, Name/E-Mail aus dem Kontaktformular.",
+      "legalBasis": "Art. 13 Abs. 1 lit. c, Art. 14 Abs. 1 lit. d RODO",
+      "polishLabel": "Kategorie danych",
+      "note": "„Nie przetwarzamy żadnych danych osobowych“ ist mit AdMob und Formspree unzutreffend. Auch ein IDFA ist personenbezogen bzw. pseudonym und keine anonyme Kennung."
+    },
+    {
+      "id": "M05",
+      "item": "Namentliche Nennung aller Empfänger mit Rolle und Land: Apple (MapKit, WeatherKit, HealthKit), Google Ireland Limited und Google LLC (AdMob), Formspree Inc. (Kontaktformular).",
+      "legalBasis": "Art. 13 Abs. 1 lit. e, Art. 28 RODO",
+      "polishLabel": "Odbiorcy danych",
+      "note": "Pauschale „partnerzy“ oder „dostawcy usług“ genügen nicht. Wichtig für die Rollen: Apple und Google handeln bei Werbe-/Store-Funktionen jedenfalls teilweise als eigenständige Verantwortliche, nicht nur als Auftragsverarbeiter. Formspree ist typischerweise Auftragsverarbeiter."
+    },
+    {
+      "id": "M06",
+      "item": "Drittlandtransfer: USA als Empfängerland, konkreter Mechanismus (EU-US Data Privacy Framework und/oder Standardvertragsklauseln) und Hinweis auf die Möglichkeit, eine Kopie der Garantien zu erhalten.",
+      "legalBasis": "Art. 13 Abs. 1 lit. f, Art. 44–49 RODO",
+      "polishLabel": "Przekazywanie danych do państw trzecich",
+      "note": "Google LLC ist regelmäßig DPF-zertifiziert; Formspree muss vor Veröffentlichung geprüft werden. Die Aussage „dane nie są przekazywane do państw trzecich“ wäre falsch. Polnische Terminologie: „standardowe klauzule umowne (SKU)“ und „decyzja stwierdzająca odpowiedni stopień ochrony“."
+    },
+    {
+      "id": "M07",
+      "item": "Konkrete Speicherdauer je Datenkategorie oder nachprüfbare Kriterien.",
+      "legalBasis": "Art. 13 Abs. 2 lit. a RODO",
+      "polishLabel": "Okres przechowywania danych",
+      "note": "„Tak długo, jak to konieczne“ allein genügt nicht. Für die App: Kontaktanfragen 24 Monate nach Abschluss; Standort nur lokal und nur für die Sitzung; kein eigener Server; Werbe-Identifier nach Google-Vorgaben; lokale Workout-Daten bis zur Löschung durch den Nutzer bzw. Deinstallation."
+    },
+    {
+      "id": "M08",
+      "item": "Alle Betroffenenrechte einzeln benennen und den Ausübungsweg angeben: Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch, keine automatisierte Einzelentscheidung, Widerruf der Einwilligung, Beschwerde bei der Aufsicht.",
+      "legalBasis": "Art. 12–22, Art. 7 Abs. 3, Art. 77 RODO",
+      "polishLabel": "Prawa osób, których dane dotyczą",
+      "note": "Polnische Praxis erwartet die Aufzählung in der Reihenfolge der RODO und einen konkreten Kanal (E-Mail-Adresse), nicht nur die abstrakte Nennung. Antwortfrist: ein Monat, verlängerbar um zwei Monate."
+    },
+    {
+      "id": "M09",
+      "item": "Hinweis, dass die Einwilligung jederzeit ohne Nachteil widerrufen werden kann, dass der Widerruf so einfach wie die Erteilung sein muss und dass er die Rechtmäßigkeit der bisherigen Verarbeitung nicht berührt.",
+      "legalBasis": "Art. 13 Abs. 2 lit. c, Art. 7 Abs. 3 RODO",
+      "polishLabel": "Wycofanie zgody",
+      "note": "Formel: „Zgodę można wycofać w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania, którego dokonano na podstawie zgody przed jej wycofaniem.“ Der Weg muss in der App genauso auffindbar sein wie die Erteilung – bei AdMob über das UMP-Menü und die iOS-Einstellungen."
+    },
+    {
+      "id": "M10",
+      "item": "Beschwerderecht bei der Aufsichtsbehörde mit vollständiger Anschrift und Website; bei Sitz des Verantwortlichen in Deutschland zusätzlich Benennung der Lead Authority.",
+      "legalBasis": "Art. 13 Abs. 2 lit. d, Art. 77 RODO",
+      "polishLabel": "Prawo wniesienia skargi do Prezesa UODO",
+      "note": "Formel: „Przysługuje Państwu prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, ul. Stanisława Moniuszki 1A, 00-014 Warszawa, kancelaria@uodo.gov.pl, uodo.gov.pl.“ Bei deutschem Sitz ergänzen: Lead Authority ist die deutsche Aufsicht; die Beschwerde bei UODO bleibt möglich."
+    },
+    {
+      "id": "M11",
+      "item": "Angabe, ob die Bereitstellung der Daten gesetzlich oder vertraglich vorgeschrieben oder für die Leistung erforderlich ist und welche Folgen die Nichtbereitstellung hat.",
+      "legalBasis": "Art. 13 Abs. 2 lit. e RODO",
+      "polishLabel": "Dobrowolność podania danych",
+      "note": "Für die App: Standortfreigabe ist freiwillig; ohne sie bleiben Karte und Suche nutzbar, nur die Umkreissuche entfällt. Werbe-Consent ist freiwillig; ohne ihn zeigt die App allenfalls nicht personalisierte Werbung. Kontaktformular ist freiwillig, aber ohne E-Mail keine Antwort möglich."
+    },
+    {
+      "id": "M12",
+      "item": "Information über automatisierte Entscheidungsfindung einschließlich Profiling – hilfsweise die ausdrückliche Erklärung, dass keine Entscheidung mit rechtlicher Wirkung durch den Administrator erfolgt.",
+      "legalBasis": "Art. 13 Abs. 2 lit. f, Art. 22 RODO",
+      "polishLabel": "Zautomatyzowane podejmowanie decyzji i profilowanie",
+      "note": "AdMob betreibt Werbeprofilierung; das ist zu beschreiben. Der Administrator selbst trifft keine Entscheidung mit rechtlicher Wirkung. Formel: „Nie podejmujemy decyzji wywołujących skutki prawne wyłącznie w sposób zautomatyzowany.“"
+    },
+    {
+      "id": "M13",
+      "item": "Abschnitt zu Minderjährigen mit der polnischen Altersgrenze 16 und der Klarstellung, dass die App nicht an Kinder gerichtet ist.",
+      "legalBasis": "Art. 8 Abs. 1 RODO",
+      "polishLabel": "Dzieci",
+      "note": "Polen hat die Schwelle nicht auf 13 Jahre abgesenkt; es gilt 16. Formel: „Aplikacja nie jest skierowana do dzieci poniżej 16 roku życia.“ Bei AdMob: nicht als child-directed taggen, solange die App sich nicht an Kinder richtet – und umgekehrt."
+    },
+    {
+      "id": "M14",
+      "item": "Vollständige polnische Fassung der Datenschutzerklärung, nicht nur eine Zusammenfassung oder ein englischer Fallback.",
+      "legalBasis": "Art. 12 Abs. 1 RODO; Art. 7 und 8 ustawy o języku polskim",
+      "polishLabel": "Język polski",
+      "note": "Die polnische Fassung muss inhaltlich deckungsgleich mit der deutschen sein. Für polnische Verbraucher ist die polnische Fassung Auslegungsgrundlage (Art. 8 Abs. 1a Sprachgesetz); die Klausel „maßgeblich ist die deutsche Fassung“ ist im polnischen Text zu streichen."
+    },
+    {
+      "id": "M15",
+      "item": "Dauerhafte Erreichbarkeit in der App und im App-Store-Eintrag, ohne Login, in wenigen Schritten.",
+      "legalBasis": "Art. 12 Abs. 1, Art. 13 RODO",
+      "polishLabel": "Dostępność informacji w aplikacji",
+      "note": "Eigener Menüpunkt „Prywatność“ bzw. „Polityka prywatności“ in den Einstellungen; zusätzlich im App-Store-Eintrag verlinken. Ein Link nur auf der GitHub-Pages-Seite oder nur im Store genügt nicht."
+    },
+    {
+      "id": "M16",
+      "item": "Versionsdatum, Änderungsverfahren und Hinweis, welche Fassung gilt.",
+      "legalBasis": "Art. 12 Abs. 1, Art. 5 Abs. 1 lit. a und Abs. 2 RODO",
+      "polishLabel": "Zmiany polityki prywatności",
+      "note": "„Ostatnia aktualizacja: [Datum]“ plus kurze Änderungshistorie. Bei SDK- oder Feature-Änderungen die Policy im selben Release anpassen, nicht danach."
+    },
+    {
+      "id": "M17",
+      "item": "Gesundheitsdaten-Abschnitt (HealthKit): Zweck, ausdrückliche Einwilligung, ausschließlich Schreiben, kein Zurücklesen, keine Werbung, Widerruf über die iOS-Einstellungen.",
+      "legalBasis": "Art. 9 Abs. 2 lit. a RODO",
+      "polishLabel": "Zdrowie i aktywność",
+      "note": "Workout-Daten (Aktivitätsart, Dauer, Energie, Distanz) sind Gesundheitsdaten nach Art. 4 Nr. 15 RODO. Der HealthKit-Permission-Dialog ist eine Systemfreigabe, keine ausdrückliche RODO-Einwilligung; die Einwilligung erfolgt durch den aktiven Speichervorgang, der Widerruf durch Entzug der Health-Berechtigung bzw. Löschung der Daten."
+    },
+    {
+      "id": "M18",
+      "item": "Abschnitt zu Gerätespeicher und Werbe-Identifier: IDFA/IDFV, lokale Speicher, SDK-Daten; Zweck, Einwilligung, Widerrufsweg.",
+      "legalBasis": "Art. 399 Abs. 1 und 2, Art. 400 PKE; Art. 13 RODO",
+      "polishLabel": "Reklamy i identyfikatory urządzenia",
+      "note": "Art. 399 PKE erfasst ausdrücklich auch App-Identifier und SDK-Speicher, nicht nur Browser-Cookies. Die Information muss vor dem Zugriff erfolgen und den Zweck sowie die Steuerungsmöglichkeit über die Geräteeinstellungen nennen. ATT und UMP sind zwei getrennte Ebenen."
+    },
+    {
+      "id": "M19",
+      "item": "Konsistenz mit den App-Store-Datenschutzangaben (Privacy Nutrition Label) und dem tatsächlichen SDK-Verhalten.",
+      "legalBasis": "Art. 5 Abs. 1 lit. a, Art. 24 RODO",
+      "polishLabel": "Zgodność z etykietą prywatności w App Store",
+      "note": "„Identifiers – Advertising“, „Usage Data“, „Location“ und „Health & Fitness“ müssen im Label genauso erscheinen wie in der Policy. Abweichungen sind ein eigener Transparenzverstoß und ein Ablehnungsgrund im Review."
+    },
+    {
+      "id": "M20",
+      "item": "Kurzer Abschnitt zu Sicherheitsmaßnahmen (Art. 32 RODO) und zum Meldeverfahren bei Datenschutzverletzungen.",
+      "legalBasis": "Art. 32, Art. 33 RODO; Art. 55 ustawy",
+      "polishLabel": "Bezpieczeństwo danych",
+      "note": "Keine technischen Details preisgeben, die Angriffe erleichtern. Aber: Verantwortlicher meldet Verletzungen innerhalb von 72 Stunden an UODO, wenn ein Risiko besteht; betroffene Personen werden bei hohem Risiko unverzüglich informiert."
+    }
+  ],
+  "wordingNotes": [
+    {
+      "term": "Verantwortlicher",
+      "polish": "administrator danych osobowych (kurz: administrator)",
+      "avoid": "„kontroler“, „właściciel danych“, „odpowiedzialny za dane“",
+      "note": "„Kontroler“ ist eine Anglizismus-Fehldeutung von „controller“. Die polnische RODO-Fassung (Art. 4 pkt 7) verwendet ausschließlich „administrator“. Beim ersten Vorkommen vollständig: „administrator danych osobowych“, danach „administrator“."
+    },
+    {
+      "term": "Auftragsverarbeiter",
+      "polish": "podmiot przetwarzający",
+      "avoid": "„procesor“, „przetwarzacz“, „podwykonawca“",
+      "note": "„Procesor“ bedeutet im Polnischen Prozessor (CPU) und ist eine klassische Maschinenübersetzungs-Falle. Die RODO-Fassung sagt „podmiot przetwarzający“ (Art. 4 pkt 8)."
+    },
+    {
+      "term": "betroffene Person",
+      "polish": "osoba, której dane dotyczą",
+      "avoid": "„podmiot danych“, „subiekt danych“, „użytkownik“ als Rechtsbegriff",
+      "note": "„Użytkownik“ ist die technische Rolle, „osoba, której dane dotyczą“ die datenschutzrechtliche. In der Policy beide sauber trennen."
+    },
+    {
+      "term": "Verarbeitung / verarbeiten",
+      "polish": "przetwarzanie / przetwarzać",
+      "avoid": "„procesowanie“, „obróbka danych“",
+      "note": "„Procesowanie“ ist IT-Jargon. Konsistent „przetwarzanie danych osobowych“ verwenden."
+    },
+    {
+      "term": "Rechtsgrundlage",
+      "polish": "podstawa prawna przetwarzania",
+      "avoid": "„podstawa legislacyjna“, „uzasadnienie prawne“",
+      "note": "Feste Abschnittsüberschrift: „Podstawa prawna“. Zitierweise: „art. 6 ust. 1 lit. f RODO“ – mit „ust.“ und „lit.“, nicht „Art. 6(1)(f) GDPR“."
+    },
+    {
+      "term": "Einwilligung",
+      "polish": "zgoda (zgoda osoby, której dane dotyczą)",
+      "avoid": "„pozwolenie“, „akceptacja“, „zgoda domyślna“",
+      "note": "Die RODO-Definition (Art. 4 pkt 11) lautet: „dobrowolne, konkretne, świadome i jednoznaczne okazanie woli“. Diese vier Adjektive sind in der polnischen Praxis die Prüfformel. „Zgoda domyślna“ (implied consent) existiert nicht."
+    },
+    {
+      "term": "Widerruf der Einwilligung",
+      "polish": "wycofanie zgody",
+      "avoid": "„cofnięcie zgody“ (umgangssprachlich), „odwołanie zgody“ (Rechtssprache, aber nicht RODO-Terminus)",
+      "note": "UODO und die Gerichte verwenden „wycofanie zgody“. Die Formel „wycofanie zgody jest równie łatwe jak jej udzielenie“ ist der Maßstab aus Art. 7 Abs. 3 RODO."
+    },
+    {
+      "term": "berechtigtes Interesse",
+      "polish": "prawnie uzasadniony interes administratora",
+      "avoid": "„interes prawny“, „uzasadniony interes“ (ohne „prawnie“)",
+      "note": "Vollformel aus Art. 6 Abs. 1 lit. f RODO. „Interes prawny“ bezeichnet ein gesetzlich garantiertes Interesse und ist etwas anderes."
+    },
+    {
+      "term": "besondere Kategorien personenbezogener Daten",
+      "polish": "szczególne kategorie danych osobowych",
+      "avoid": "„dane wrażliwe“",
+      "note": "„Dane wrażliwe“ ist der alte, umgangssprachliche Begriff. Die RODO spricht von „szczególne kategorie danych“ (Art. 9). Für HealthKit: „dane dotyczące zdrowia należące do szczególnych kategorii danych“."
+    },
+    {
+      "term": "Empfänger",
+      "polish": "odbiorcy danych / kategorie odbiorców",
+      "avoid": "„recejenci“, „strony trzecie“ als Sammelbegriff",
+      "note": "„Odbiorca“ ist der RODO-Begriff (Art. 4 pkt 9). Dienstleister namentlich nennen, nicht nur „zaufani partnerzy“."
+    },
+    {
+      "term": "Speicherdauer",
+      "polish": "okres przechowywania danych / okres retencji",
+      "avoid": "„czas przechowywania“ (allein), „tak długo, jak to konieczne“",
+      "note": "UODO und die polnische Praxis verlangen konkrete Fristen oder benannte Kriterien. Die pauschale Erforderlichkeitsformel ist ein Standardbefund."
+    },
+    {
+      "term": "Drittlandtransfer",
+      "polish": "przekazywanie danych do państw trzecich",
+      "avoid": "„transfer międzynarodowy“, „eksport danych“",
+      "note": "Mechanismen: „decyzja stwierdzająca odpowiedni stopień ochrony“ (Angemessenheitsbeschluss), „standardowe klauzule umowne (SKU)“ (SCC), „wiążące reguły korporacyjne (BCR)“."
+    },
+    {
+      "term": "Aufsichtsbehörde",
+      "polish": "organ nadzorczy",
+      "avoid": "„organ nadzoru“, „regulator“, „urząd kontroli“",
+      "note": "Vollformel beim ersten Vorkommen: „Prezes Urzędu Ochrony Danych Osobowych (Prezes UODO)“. Die Behörde ist das „Urząd Ochrony Danych Osobowych (UODO)“, die handelnde Person ist der „Prezes UODO“. Beschwerden gehen an den Prezes, nicht an „UODO“ als Institution."
+    },
+    {
+      "term": "Beschwerde",
+      "polish": "skarga do Prezesa UODO",
+      "avoid": "„reklamacja“, „pozew“ (das wäre Klage), „odwołanie“ (das wäre Rechtsmittel)",
+      "note": "„Skarga“ ist die Beschwerde nach Art. 77 RODO; „powództwo“ ist die Zivilklage nach Art. 79 RODO. Nicht verwechseln."
+    },
+    {
+      "term": "GDPR vs. RODO",
+      "polish": "RODO (Rozporządzenie o Ochronie Danych Osobowych)",
+      "avoid": "„GDPR“ ohne Erklärung, „RODO 2016/679“ als Kurzform",
+      "note": "Polnische Nutzer und Behörden kennen ausschließlich „RODO“. Beim ersten Vorkommen ausschreiben: „rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)“."
+    },
+    {
+      "term": "Datenschutzerklärung / Informationspflicht",
+      "polish": "polityka prywatności / klauzula informacyjna",
+      "avoid": "„nota prawna“, „oświadczenie o ochronie danych“",
+      "note": "Der Begriff „polityka prywatności“ kommt in der RODO nicht vor; die RODO spricht von „informacje“ nach Art. 13/14. Polnische Praxis betitelt das Dokument „Polityka prywatności“ und nennt im Untertitel „klauzula informacyjna zgodnie z art. 13 RODO“. Beides zusammen ist üblich und erwartbar."
+    },
+    {
+      "term": "Anrede",
+      "polish": "konsistent „Państwo“ (formell plural) oder „Użytkownik“ (unpersönlich)",
+      "avoid": "Mischung aus „Ty“, „Państwo“ und „użytkownik“ innerhalb eines Dokuments",
+      "note": "Die Mischung ist das häufigste Erkennungsmerkmal maschinell übersetzter Texte. Für eine Rechtstextseite ist „Państwo“ die sichere Wahl; für eine App mit Du-Ansprache muss die Policy dieselbe Anrede durchhalten."
+    },
+    {
+      "term": "Diakritika",
+      "polish": "ą ć ę ł ń ó ś ź ż",
+      "avoid": "a c e l n o s z ohne Diakritika",
+      "note": "Fehlende Diakritika sind ein sicheres Zeichen für eine lieblose Übersetzung und ändern teils die Bedeutung („łączyć“ vs. „laczyc“). Polnische Anführungszeichen: „…“ (unten-offen, oben-geschlossen)."
+    },
+    {
+      "term": "Zahlen, Daten, Adressen",
+      "polish": "1 000,00 zł (Komma als Dezimaltrenner, Leerzeichen als Tausendertrenner), Datum dd.mm.rrrr, „ul.“ vor Straßennamen, „00-014 Warszawa“",
+      "avoid": "deutsche Schreibweise 1.000,00 / 2. Dezember 2026 im polnischen Text",
+      "note": "Polnisch verwendet Dezimalkomma und Leerzeichen (auch geschütztes Leerzeichen) als Tausendertrenner. Postleitzahlformat „XX-XXX“. Bei Adressen: „ul. Stanisława Moniuszki 1A, 00-014 Warszawa“."
+    },
+    {
+      "term": "App und Gerät",
+      "polish": "aplikacja, urządzenie, identyfikator reklamowy (IDFA), system iOS",
+      "avoid": "„appka“ (umgangssprachlich), „telefon“ statt „urządzenie“, „IDFA“ ohne Erklärung",
+      "note": "„Aplikacja“ großgeschrieben nur, wenn sie als definierter Begriff eingeführt wurde. „Identyfikator reklamowy“ ist die polnische Entsprechung von Advertising Identifier; IDFA beim ersten Vorkommen erklären."
+    },
+    {
+      "term": "Tracking / śledzenie",
+      "polish": "śledzenie (mit Erklärung), „profilowanie“ für die Werbeprofilierung",
+      "avoid": "„tracking“ ohne Erklärung, „śledzenie“ als Sammelbegriff für jede Datenverarbeitung",
+      "note": "Der UOKiK hat Apple 2026 verpflichtet, das Wort „śledzenie“ aus den ATT-Prompts zu entfernen, weil es irreführend wirkte. In der Policy den Begriff technisch erklären: „śledzenie między aplikacjami różnych firm“ vs. „profilowanie reklamowe“."
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "P01",
+      "pitfall": "Nur deutsche oder englische Fassung für polnische Nutzer veröffentlichen.",
+      "consequence": "Verstoß gegen Art. 12 Abs. 1 RODO (klare und einfache Sprache, verständlich für den Adressaten) und gegen die Verbrauchersprachenregel des Art. 7/8 ustawy o języku polskim. In der polnischen Praxis ist eine fremdsprachige Policy für eine polnisch lokalisierte App ein offensichtlicher Transparenzmangel.",
+      "fix": "Vollständige polnische `<section lang=\"pl\">` mit derselben Abschnittszahl wie die deutsche Fassung; Polish als Auslegungsgrundlage für polnische Verbraucher kennzeichnen."
+    },
+    {
+      "id": "P02",
+      "pitfall": "Maschinenübersetzung ohne Native-Speaker-Review, insbesondere „kontroler“ statt „administrator“ und „procesor“ statt „podmiot przetwarzający“.",
+      "consequence": "Die Begriffe sind falsch oder bedeuten etwas anderes. Ein falsch übersetzter Satz über Werbedaten ist rechtlich schlechter als eine fehlende Übersetzung. UODO und Gerichte bewerten die Verständlichkeit, nicht die Wortzahl.",
+      "fix": "Übersetzung durch polnischen Muttersprachler mit Datenschutz-Kontext; Glossar (administrator, podmiot przetwarzający, osoba której dane dotyczą, zgoda, wycofanie zgody, organ nadzorczy) verbindlich vorgeben."
+    },
+    {
+      "id": "P03",
+      "pitfall": "„GDPR“ statt „RODO“ schreiben oder die Verordnung nur als „RODO 2016/679“ zitieren.",
+      "consequence": "Polnische Leser und Behörden suchen und zitieren „RODO“. Eine englische Abkürzung wirkt wie ein nicht angepasstes Template und erschwert die Prüfung.",
+      "fix": "Beim ersten Vorkommen ausschreiben, danach konsequent „RODO“."
+    },
+    {
+      "id": "P04",
+      "pitfall": "Veraltete Behördenangaben übernehmen: „GIODO“ oder „ul. Stawki 2, 00-193 Warszawa“.",
+      "consequence": "GIODO wurde 2018 durch UODO/Prezes UODO ersetzt; die aktuelle Anschrift ist ul. Stanisława Moniuszki 1A, 00-014 Warszawa. Eine falsche Beschwerdeanschrift ist eine falsche Information nach Art. 13 Abs. 2 lit. d RODO.",
+      "fix": "Nur die aktuelle Anschrift und Bezeichnung verwenden: „Prezes Urzędu Ochrony Danych Osobowych, ul. Stanisława Moniuszki 1A, 00-014 Warszawa“."
+    },
+    {
+      "id": "P05",
+      "pitfall": "Administrator ohne ladungsfähige Postanschrift nennen, nur mit E-Mail oder Kontaktformular.",
+      "consequence": "Art. 13 Abs. 1 lit. a RODO verlangt Identität und Kontaktdaten. Ein Formular ohne funktionierende Zustellung ist schlechter als eine Adresse, weil es den Anschein der Erreichbarkeit erzeugt.",
+      "fix": "Name, Straße, PLZ/Ort, E-Mail und Telefon in den Kopf der Policy; Formspree-Endpoint vor Veröffentlichung real testen."
+    },
+    {
+      "id": "P06",
+      "pitfall": "„Wir tracken nicht“ oder „keine Werbe-SDKs“ behaupten, obwohl AdMob eingebunden ist.",
+      "consequence": "Sobald AdMob IDFA oder Nutzungsdaten für Werbung verarbeitet, ist die Aussage falsch. Das ist ein Transparenzverstoß und beschädigt die Glaubwürdigkeit der gesamten Policy.",
+      "fix": "Ehrlich formulieren: „Aplikacja wyświetla reklamy za pośrednictwem Google AdMob. Bez zgody nie są wyświetlane reklamy personalizowane.“"
+    },
+    {
+      "id": "P07",
+      "pitfall": "ATT-Prompt als RODO-Einwilligung behandeln oder UMP-Consent als ausreichend für alles ansehen.",
+      "consequence": "ATT ist eine iOS-Systemfreigabe für app-übergreifendes Tracking, keine RODO-Einwilligung. UMP deckt Google-Werbezwecke ab, aber nicht die Informationspflichten nach Art. 13/14 RODO und nicht den Gerätezugriff nach Art. 399 PKE. Der UOKiK hat 2026 zudem die Gestaltung der ATT-Prompts als wettbewerbsrechtlich relevant eingestuft.",
+      "fix": "Dreistufig: (1) Datenschutzinformation/Policy, (2) UMP-Consent mit granulareren Zwecken, (3) ATT-Prompt. AdMob-SDK erst nach Vorliegen der Einwilligung initialisieren."
+    },
+    {
+      "id": "P08",
+      "pitfall": "Personalisierte Werbung auf „prawnie uzasadniony interes“ stützen.",
+      "consequence": "Art. 399 PKE verlangt für den Gerätezugriff eine Einwilligung; Art. 400 PKE hebt das Zustimmungsniveau auf RODO-Standard. Berechtigtes Interesse ist für Werbe-Tracking keine belastbare Grundlage, auch wenn die RODO es theoretisch nennt.",
+      "fix": "Personalisierte Werbung ausschließlich auf Einwilligung (Art. 6 Abs. 1 lit. a RODO + Art. 399/400 PKE) stützen. Berechtigtes Interesse nur für technische Sicherheit und Missbrauchsabwehr."
+    },
+    {
+      "id": "P09",
+      "pitfall": "„Tak długo, jak to konieczne“ als einzige Speicherdauer-Angabe.",
+      "consequence": "Art. 13 Abs. 2 lit. a RODO verlangt eine konkrete Frist oder nachprüfbare Kriterien. Die pauschale Formel ist ein wiederkehrender Prüfpunkt und wird in der polnischen Praxis als unzureichend bewertet.",
+      "fix": "Pro Datenkategorie eine Frist: Kontakt 24 Monate, Standort nur lokal/Sitzung, Werbe-Identifier nach Google-Vorgabe, Workout-Daten bis zur Löschung durch den Nutzer."
+    },
+    {
+      "id": "P10",
+      "pitfall": "„Keine Übermittlung in Drittländer“ behaupten, obwohl Formspree und Google in den USA verarbeiten.",
+      "consequence": "Falsche Information nach Art. 13 Abs. 1 lit. f RODO. Bei Formspree kommt hinzu, dass die DPF-Zertifizierung nicht selbstverständlich ist; ohne Prüfung ist die Angabe „DPF“ ebenfalls falsch.",
+      "fix": "USA nennen, Empfänger nennen, Mechanismus nennen (DPF für zertifizierte Empfänger, sonst SKU + TIA) und Kopie-Anspruch einräumen."
+    },
+    {
+      "id": "P11",
+      "pitfall": "HealthKit als „keine Gesundheitsdaten“ darstellen, weil die App nur schreibt.",
+      "consequence": "Workout-Daten sind Gesundheitsdaten nach Art. 4 Nr. 15 und Art. 9 RODO. Fehlt der Abschnitt, ist die Policy unvollständig; eine Werbenutzung wäre nach Art. 9 RODO und Apples HealthKit-Regeln unzulässig.",
+      "fix": "Eigener Abschnitt: Zweck, ausdrückliche Einwilligung, ausschließlich Schreiben, kein Zurücklesen, keine Übermittlung an den Administrator, keine Werbung, Widerruf über iOS-Einstellungen."
+    },
+    {
+      "id": "P12",
+      "pitfall": "Generisches Template verwenden, das MapKit, WeatherKit, AdMob und Formspree nicht konkret beschreibt.",
+      "consequence": "Die Policy beschreibt dann eine andere App. UODO prüft die Übereinstimmung zwischen Erklärung und tatsächlicher Verarbeitung; das ist ein Standardbefund bei App-Kontrollen.",
+      "fix": "Jeden Abschnitt an einer tatsächlichen Funktion festmachen: „Koordynaty wybranego ośrodka są przekazywane do Apple WeatherKit“ statt „dane pogodowe mogą być przetwarzane“."
+    },
+    {
+      "id": "P13",
+      "pitfall": "Altersgrenze 13 aus internationalen Templates übernehmen.",
+      "consequence": "Polen hat die RODO-Öffnung nicht genutzt; die Einwilligung in Dienste der Informationsgesellschaft ist erst ab 16 Jahren wirksam. Eine 13-Jahre-Aussage ist rechtlich falsch.",
+      "fix": "Abschnitt „Dzieci“ mit 16 Jahren; App nicht an Kinder gerichtet; AdMob-Tagging entsprechend setzen."
+    },
+    {
+      "id": "P14",
+      "pitfall": "Beschwerdeweg ohne konkrete UODO-Anschrift oder nur mit „der zuständigen Aufsichtsbehörde“ angeben.",
+      "consequence": "Art. 13 Abs. 2 lit. d RODO verlangt den Hinweis auf das Beschwerderecht. In Polen wird erwartet, dass die Behörde mit Anschrift und Website genannt wird; die bloße Kategorie genügt nicht.",
+      "fix": "Vollständiger Block mit „Prezes Urzędu Ochrony Danych Osobowych“, Anschrift, E-Mail und Website; bei deutschem Sitz zusätzlich die Lead Authority nennen."
+    },
+    {
+      "id": "P15",
+      "pitfall": "Im polnischen Text „maßgeblich ist die deutsche Fassung“ oder einen ausschließlichen deutschen Gerichtsstand schreiben.",
+      "consequence": "Art. 8 Abs. 1a ustawy o języku polskim bestimmt für Verbraucherdokumente die polnische Fassung als Auslegungsgrundlage, wenn der Verbraucher polnischer Staatsangehöriger ist. Eine abweichende Klausel kann zudem nach Art. 385¹ k.c. unwirksam sein.",
+      "fix": "Gleichwertigkeit der Fassungen erklären; für polnische Verbraucher die polnische Fassung als maßgeblich bezeichnen. Gerichtsstand nicht ausschließlich nach Deutschland verlegen."
+    },
+    {
+      "id": "P16",
+      "pitfall": "Widerruf der Einwilligung komplizierter gestalten als die Erteilung (z. B. nur per E-Mail an den Support, mit Begründungspflicht).",
+      "consequence": "Der NSA hat am 12.11.2024 die UODO-Geldbuße von 201.559,50 PLN gegen ClickQuickNow bestätigt: Ein Link, der zur Angabe von Gründen zwang und bei fehlender Begründung den Widerruf abbrach, verstößt gegen Art. 7 Abs. 3 RODO.",
+      "fix": "Widerruf in der App mit einem Klick, ohne Begründung, ohne Nachfrage; Bestätigung und Zeitstempel dokumentieren."
+    },
+    {
+      "id": "P17",
+      "pitfall": "Policy nur im App-Store-Eintrag oder nur auf der GitHub-Pages-Seite verlinken.",
+      "consequence": "Art. 12 Abs. 1 RODO verlangt leichte Zugänglichkeit. Ein Link, der nur außerhalb der App existiert, ist in der App nicht auffindbar und wird bei Kontrollen als Transparenzmangel bewertet.",
+      "fix": "Eigener Menüpunkt in den App-Einstellungen, ohne Login, plus Store-Link."
+    },
+    {
+      "id": "P18",
+      "pitfall": "AdMob/UMP-SDK vor der Einwilligung initialisieren oder Daten senden, bevor der Consent-Flow abgeschlossen ist.",
+      "consequence": "Dann wurde bereits auf IDFA/lokale Speicher zugegriffen, bevor die Information und Einwilligung nach Art. 399 PKE vorlagen. Die Policy beschreibt einen Zustand, der technisch nicht eingehalten wird.",
+      "fix": "SDK-Initialisierung an den Consent-Status koppeln; im Release-Test prüfen, dass ohne Einwilligung keine Werbe-Identifier fließen."
+    },
+    {
+      "id": "P19",
+      "pitfall": "Einen IOD in der Policy nennen, ohne ihn bei UODO gemeldet zu haben.",
+      "consequence": "Art. 10 ustawy verlangt die Meldung innerhalb von 14 Tagen. Die Nennung eines nicht gemeldeten IOD ist eine falsche Information und ein eigener Verstoß.",
+      "fix": "Entweder keinen IOD nennen (für SkiExplorer regelmäßig nicht erforderlich) oder melden und Kontaktdaten veröffentlichen."
+    },
+    {
+      "id": "P20",
+      "pitfall": "IDFA/IDFV als „dane anonimowe“ bezeichnen.",
+      "consequence": "Werbe-Identifier sind pseudonyme personenbezogene Daten, solange eine Zuordnung möglich ist. Die Aussage ist falsch und untergräbt die Einwilligungslogik nach Art. 399 PKE.",
+      "fix": "„Identyfikator reklamowy urządzenia (IDFA)“ nennen und als personenbezogenes Datum behandeln."
+    },
+    {
+      "id": "P21",
+      "pitfall": "Profilierung durch Google nicht erwähnen, obwohl AdMob personalisierte Werbung ausliefert.",
+      "consequence": "Art. 13 Abs. 2 lit. f RODO verlangt Informationen über Profiling. Die pauschale Aussage „nie profilujemy“ ist nur für den Administrator selbst richtig, nicht für Google.",
+      "fix": "Getrennt formulieren: keine eigene Profilbildung; Google kann als eigenständiger Verantwortlicher Werbeprofilierung betreiben."
+    },
+    {
+      "id": "P22",
+      "pitfall": "Formspree-Formular mit Platzhalter-Endpoint veröffentlichen.",
+      "consequence": "Das Formular sieht compliant aus, liefert aber keine Nachricht. Damit ist die in der Policy genannte Kontaktmöglichkeit faktisch nicht vorhanden – schlechter als eine reine E-Mail-Adresse.",
+      "fix": "Endpoint `https://formspree.io/f/<id>` vor Veröffentlichung durch eine Testnachricht prüfen; Zustellung und Spam-Ordner kontrollieren."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "R01",
+      "priority": "hoch",
+      "action": "Vollständige polnische Fassung als eigene Sprachsektion aufnehmen und von einem polnischen Muttersprachler mit Datenschutz-Kontext gegenlesen lassen.",
+      "detail": "`supported = ['de','en','fr','es','it','pl']`; `<section lang=\"pl\">` mit derselben Abschnittszahl und `<h2>`-Struktur wie die deutsche Fassung. Danach strukturell prüfen: gleiche Abschnittszahl, keine fehlende Überschrift, Sprachumschalter setzt `document.documentElement.lang='pl'`."
+    },
+    {
+      "id": "R02",
+      "priority": "hoch",
+      "action": "Administrator-Abschnitt mit vollständiger Anschrift, E-Mail und Telefon; keine reine Formular-Verweisung.",
+      "detail": "„Administratorem danych osobowych jest [Name/Firma], [Straße], [PLZ Ort], e-mail: [ ], tel.: [ ].“ Formspree-Zustellung vor Veröffentlichung real testen."
+    },
+    {
+      "id": "R03",
+      "priority": "hoch",
+      "action": "Policy als Tabelle aufbauen: Cel | Kategorie danych | Podstawa prawna | Odbiorcy | Okres przechowywania.",
+      "detail": "Sieben Zeilen: Standort lokal, MapKit, WeatherKit, Werbung personalisiert, Werbung nicht personalisiert/Messung, HealthKit, Kontaktformular. Eine Tabelle macht Lücken sichtbar und erfüllt Art. 13 Abs. 1 lit. c und Abs. 2 lit. a in einem Schritt."
+    },
+    {
+      "id": "R04",
+      "priority": "hoch",
+      "action": "Alle Empfänger namentlich nennen: Apple (MapKit, WeatherKit, HealthKit), Google Ireland Limited und Google LLC (AdMob), Formspree Inc. (Kontaktformular).",
+      "detail": "Jeweils Rolle und Land ergänzen. Bei Apple prüfen, ob für MapKit/WeatherKit die aktuelle Apple-DPA als Auftragsverarbeitung oder eigenständige Verantwortlichkeit einzuordnen ist."
+    },
+    {
+      "id": "R05",
+      "priority": "hoch",
+      "action": "Consent-Stack dreistufig absichern: UMP mit granulareren Zwecken, ATT-Prompt danach, SDK-Initialisierung erst nach Einwilligung.",
+      "detail": "Im UMP „Zgadzam się“ und „Nie zgadzam się“ gleichwertig darstellen, nicht nur „Zarządzaj opcjami“. ATT-Text neutral halten – der UOKiK hat Apple 2026 gerade wegen unterschiedlicher, beeinflussender Consent-Oberflächen verpflichtet."
+    },
+    {
+      "id": "R06",
+      "priority": "hoch",
+      "action": "Personalisierte Werbung ausschließlich auf Einwilligung stützen, nicht auf berechtigtes Interesse.",
+      "detail": "Art. 399/400 PKE verlangt für den Zugriff auf IDFA und lokale Speicher eine informierte Einwilligung nach RODO-Standard. Berechtigtes Interesse nur für technische Sicherheit und Betrugsabwehr verwenden und konkret begründen."
+    },
+    {
+      "id": "R07",
+      "priority": "hoch",
+      "action": "Drittlandtransfer-Matrix anlegen: Empfänger | Land | Mechanismus | Prüfdatum.",
+      "detail": "Google LLC: DPF-Zertifizierung prüfen. Formspree: DPF-Status prüfen, sonst SKU + TIA. Apple: DPF-Status prüfen. Die Matrix als interne Dokumentation ablegen und in der Policy nur das Ergebnis nennen."
+    },
+    {
+      "id": "R08",
+      "priority": "hoch",
+      "action": "Beschwerdeblock mit aktueller UODO-Anschrift und Hinweis auf die Lead Authority.",
+      "detail": "„Prezes Urzędu Ochrony Danych Osobowych, ul. Stanisława Moniuszki 1A, 00-014 Warszawa, kancelaria@uodo.gov.pl, uodo.gov.pl.“ Bei deutschem Sitz ergänzen, dass die Lead Authority die deutsche Aufsicht ist und eine Beschwerde bei UODO unabhängig davon möglich bleibt."
+    },
+    {
+      "id": "R09",
+      "priority": "hoch",
+      "action": "Klausel „maßgeblich ist die deutsche Fassung“ im polnischen Text streichen und durch eine verbraucherfreundliche Gleichwertigkeitsklausel ersetzen.",
+      "detail": "„Obie wersje językowe są równorzędne. W przypadku rozbieżności wobec konsumentów mających miejsce zamieszkania w Polsce rozstrzygająca jest wersja polska.“ Das entspricht Art. 8 Abs. 1a ustawy o języku polskim und vermeidet das Risiko nach Art. 385¹ k.c."
+    },
+    {
+      "id": "R10",
+      "priority": "hoch",
+      "action": "HealthKit-Abschnitt mit vier klaren Sätzen formulieren.",
+      "detail": "(1) Schreiben nur auf ausdrückliche Anweisung, (2) kein Auslesen durch die App, (3) keine Übermittlung an den Administrator oder Dritte, (4) keine Nutzung für Werbung oder Profilbildung. Rechtsgrundlage: Art. 9 Abs. 2 lit. a RODO; Widerruf über iOS-Einstellungen."
+    },
+    {
+      "id": "R11",
+      "priority": "mittel",
+      "action": "Konkrete Speicherfristen je Datenkategorie nennen.",
+      "detail": "Kontaktanfragen 24 Monate nach Abschluss; Standort nur lokal und nur für die Sitzung; Werbe-Identifier nach Google-Vorgabe; lokale Workout-Daten bis zur Löschung durch den Nutzer bzw. Deinstallation; Server-Logs (falls vorhanden) 30 Tage."
+    },
+    {
+      "id": "R12",
+      "priority": "mittel",
+      "action": "Minderjährigen-Abschnitt auf 16 Jahre stellen und AdMob-Konfiguration abgleichen.",
+      "detail": "„Aplikacja nie jest skierowana do dzieci poniżej 16 roku życia.“ AdMob nicht als child-directed taggen, wenn die App sich nicht an Kinder richtet – und umgekehrt. Bei Hinweisen auf Minderjährige personalisierte Werbung sperren."
+    },
+    {
+      "id": "R13",
+      "priority": "mittel",
+      "action": "Policy in der App erreichbar machen: eigener Menüpunkt „Prywatność“ ohne Login, maximal zwei Taps.",
+      "detail": "Zusätzlich im App-Store-Eintrag verlinken. Bei Änderungen an SDKs oder Werbepartnern die Policy vor dem Update veröffentlichen, nicht danach."
+    },
+    {
+      "id": "R14",
+      "priority": "mittel",
+      "action": "App-Store-Privacy-Label und Policy synchronisieren.",
+      "detail": "„Identifiers – Advertising“, „Usage Data“, „Location“ und „Health & Fitness“ müssen deckungsgleich sein. Abweichungen sind ein Transparenzverstoß und ein Review-Risiko."
+    },
+    {
+      "id": "R15",
+      "priority": "mittel",
+      "action": "DPIA-Vorprüfung dokumentieren (Art. 35 RODO; Art. 54 ustawy).",
+      "detail": "Standort + Werbe-Profilierung + Gesundheitsdaten sind drei Kriterien der WP248-Liste. Wenn zwei oder mehr einschlägig sind, DPIA durchführen und Ergebnis ablegen – auch ohne Veröffentlichungspflicht. Die UODO-Liste nach Art. 54 ustawy vorher prüfen."
+    },
+    {
+      "id": "R16",
+      "priority": "mittel",
+      "action": "Breach-Prozess mit 72-Stunden-Frist und UODO-Meldeweg dokumentieren.",
+      "detail": "Art. 33 RODO; Art. 55 ustawy erlaubt ein elektronisches Meldesystem. Internen Ablauf mit Verantwortlichkeit, Fristenkalender und Vorlage für die Benachrichtigung Betroffener festlegen."
+    },
+    {
+      "id": "R17",
+      "priority": "niedrig",
+      "action": "Versionsdatum und kurze Änderungshistorie einführen.",
+      "detail": "„Ostatnia aktualizacja: 02.12.2026“ plus kurze Historie. Bei künftigen SDK-Updates (z. B. neues AdMob-Modul) die Policy im selben Commit anpassen."
+    },
+    {
+      "id": "R18",
+      "priority": "niedrig",
+      "action": "Polnische Terminologie gegen ein Glossar prüfen, nicht gegen Maschinenausgabe.",
+      "detail": "Pflichtbegriffe: administrator danych osobowych, podmiot przetwarzający, osoba której dane dotyczą, przetwarzanie, podstawa prawna, zgoda, wycofanie zgody, prawnie uzasadniony interes, szczególne kategorie danych, organ nadzorczy, skarga. Diakritika ą/ć/ę/ł/ń/ó/ś/ź/ż verwenden."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Urząd Ochrony Danych Osobowych (UODO)",
+      "title": "Ustawa z 10 maja 2018 o ochronie danych osobowych – Text und Download",
+      "url": "https://uodo.gov.pl/pl/128/1192",
+      "type": "Aufsichtsbehörde / Gesetzestext",
+      "date": "2019-09-20",
+      "language": "pl",
+      "supports": "Nationales Durchführungsgesetz, amtliche Fundstelle, IOD-Meldung, DPIA-Liste, Breach-System."
+    },
+    {
+      "id": "S02",
+      "publisher": "Dziennik Ustaw Rzeczypospolitej Polskiej",
+      "title": "Ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz.U. 2018 poz. 1000)",
+      "url": "https://www.dziennikustaw.gov.pl/D2018000100001.pdf",
+      "type": "Gesetzestext (Primärquelle)",
+      "date": "2018-05-24",
+      "language": "pl",
+      "supports": "Volltext: Art. 2 (Medien-/Kunstausnahme), Art. 3–5 (öffentliche Aufgaben), Art. 7 (eininstanzliches Verfahren), Art. 8–10 (IOD, 14-Tage-Meldung), Art. 54 (DPIA-Liste), Art. 55 (Breach-System)."
+    },
+    {
+      "id": "S03",
+      "publisher": "UODO",
+      "title": "Obowiązki administratora wobec osób, których dane przetwarza",
+      "url": "https://uodo.gov.pl/pl/645/4097",
+      "type": "Aufsichtsbehörde / Leitfaden",
+      "date": "2026-03-10",
+      "language": "pl",
+      "supports": "Informationspflicht, Übersicht der Betroffenenrechte, Widerruf der Einwilligung (so einfach wie Erteilung), Widerspruch gegen Marketing, Benachrichtigung bei Datenschutzverletzungen."
+    },
+    {
+      "id": "S04",
+      "publisher": "UODO",
+      "title": "Masz prawo złożyć skargę do Prezesa UODO",
+      "url": "https://uodo.gov.pl/pl/138/155",
+      "type": "Aufsichtsbehörde / Verfahrensinformation",
+      "language": "pl",
+      "supports": "Beschwerdeweg, Vorab-Kontakt zum Administrator, Antwortfrist ein Monat (+ zwei Monate), Rechteaufzählung."
+    },
+    {
+      "id": "S05",
+      "publisher": "UODO",
+      "title": "Składanie skargi w formie tradycyjnej, w tym do protokołu w siedzibie Prezesa Urzędu",
+      "url": "https://uodo.gov.pl/pl/504/2247",
+      "type": "Aufsichtsbehörde / Verfahrensinformation",
+      "date": "2022-03-15",
+      "language": "pl",
+      "supports": "Pflichtangaben einer Beschwerde: Name und Anschrift, Bezeichnung des beanstandeten Unternehmens, genaue Beschreibung, Begehren, Unterschrift."
+    },
+    {
+      "id": "S06",
+      "publisher": "UODO",
+      "title": "Zgłoszenie IOD – Informacje ogólne dotyczące obowiązku zgłaszania IOD",
+      "url": "https://uodo.gov.pl/604",
+      "type": "Aufsichtsbehörde / Verfahrensinformation",
+      "language": "pl",
+      "supports": "Pflicht zur Meldung des IOD, Formulare, Meldung von Abberufung und Datenänderungen."
+    },
+    {
+      "id": "S07",
+      "publisher": "UODO",
+      "title": "Przekazywanie danych do Stanów Zjednoczonych",
+      "url": "https://uodo.gov.pl/pl/634/4011",
+      "type": "Aufsichtsbehörde / Leitfaden",
+      "language": "pl",
+      "supports": "EU-US Data Privacy Framework, Unternehmensbezogenheit der Zertifizierung, SCC und Schrems II als Fallback."
+    },
+    {
+      "id": "S08",
+      "publisher": "UODO",
+      "title": "Plan kontroli sektorowych UODO na rok 2026",
+      "url": "https://uodo.gov.pl/pl/138/4029",
+      "type": "Aufsichtsbehörde / Ankündigung",
+      "date": "2026-01-08",
+      "language": "pl",
+      "supports": "Kontrollschwerpunkt 2026: Marketingunternehmen, insbesondere Rechtsgrundlagen der Verarbeitung zu Marketingzwecken."
+    },
+    {
+      "id": "S09",
+      "publisher": "UODO",
+      "title": "NSA potwierdził, że nie można utrudniać wycofywania zgody",
+      "url": "https://uodo.gov.pl/pl/138/3417",
+      "type": "Aufsichtsbehörde / Pressemitteilung",
+      "date": "2024-11-15",
+      "language": "pl",
+      "supports": "ClickQuickNow, 201.559,50 PLN; NSA-Urteil vom 12.11.2024: Widerruf muss so einfach wie die Erteilung sein, keine Begründungspflicht, keine irreführenden Zwischenschritte."
+    },
+    {
+      "id": "S10",
+      "publisher": "UODO",
+      "title": "Nie można kopiować dokumentów bez podstawy prawnej – kara dla Glovo",
+      "url": "https://uodo.gov.pl/pl/138/4092",
+      "type": "Aufsichtsbehörde / Entscheidung (Pressemitteilung)",
+      "language": "pl",
+      "supports": "5.898.064 PLN gegen den Betreiber einer Bestell-App; keine Rechtsgrundlage für Identitätskopien, Verstoß gegen Art. 5 Abs. 1 lit. a und c, Art. 6 Abs. 1 RODO; Minimierung und Zweckbindung in Apps."
+    },
+    {
+      "id": "S11",
+      "publisher": "UODO",
+      "title": "Wytyczne 05/2020 dotyczące zgody na mocy rozporządzenia 2016/679 (polnische Fassung)",
+      "url": "https://www.uodo.gov.pl/file/3714",
+      "type": "Aufsichtsbehörde / Leitlinie (EDPB-Übersetzung)",
+      "date": "2020",
+      "language": "pl",
+      "supports": "Qualitätsanforderungen an die Einwilligung: dobrowolna, konkretna, świadoma, jednoznaczna; keine vorausgewählten Kästchen; Widerruf so einfach wie Erteilung."
+    },
+    {
+      "id": "S12",
+      "publisher": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK)",
+      "title": "Apple zmienia praktyki po interwencji Prezesa UOKiK – decyzja DOK-7/2026",
+      "url": "https://uokik.gov.pl/apple-zmienia-praktyki-po-interwencji-prezesa-uokik",
+      "type": "Wettbewerbsbehörde / Entscheidung",
+      "date": "2026-10-20",
+      "language": "pl",
+      "supports": "ATT-Prompts müssen neutral sein; „śledzenie“ wird entfernt; Entwickler dürfen im Prompt auf eigene Datenschutzinformationen verlinken; unterschiedliche Consent-Oberflächen waren Gegenstand des Verfahrens."
+    },
+    {
+      "id": "S13",
+      "publisher": "Dziennik Ustaw / ELI",
+      "title": "Ustawa z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221)",
+      "url": "https://eli.gov.pl/eli/DU/2024/1221/ogl",
+      "type": "Gesetzestext (Primärquelle)",
+      "date": "2024-07-12",
+      "language": "pl",
+      "supports": "Art. 398 (Marketing-Einwilligung), Art. 399 (Gerätespeicher inkl. App-Identifier und SDK), Art. 400 (RODO-Standard für die Einwilligung), Art. 444/446 (UKE-Sanktionen)."
+    },
+    {
+      "id": "S14",
+      "publisher": "Kancelarium",
+      "title": "Art. 399 PKE – Przechowywanie informacji w urządzeniu końcowym (Volltext und Erläuterung)",
+      "url": "https://kancelarium.pl/prawo-komunikacji-elektronicznej/art-399-przechowywanie-informacji-w-urzadzeniu-koncowym",
+      "type": "Fachportal / Gesetzeskommentierung",
+      "date": "2024",
+      "language": "pl",
+      "supports": "Wortlaut Art. 399 Abs. 1–4 PKE: vorherige Information, Einwilligung, keine Konfigurationsänderung, Ausnahmen, Softwareinstallation."
+    },
+    {
+      "id": "S15",
+      "publisher": "techlaw.pl",
+      "title": "Zgoda na cookies i baner na stronie internetowej. Co mówi PKE, RODO i urzędy",
+      "url": "https://techlaw.pl/zgoda-na-cookies-baner-pke-rodo",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2026",
+      "language": "pl",
+      "supports": "Art. 399 PKE gilt für Local Storage und App-Identifier; Aufsichtsteilung UKE (Gerätezugriff, bis 3 % Umsatz) vs. UODO (RODO-Folgen); Art. 400 PKE."
+    },
+    {
+      "id": "S16",
+      "publisher": "Lexlege",
+      "title": "Ustawa o języku polskim – Art. 8: Język w dokumentach z zakresu obrotu z udziałem konsumentów",
+      "url": "https://lexlege.pl/ustawa-o-jezyku-polskim/art-8",
+      "type": "Gesetzestext / Portal",
+      "date": "2026",
+      "language": "pl",
+      "supports": "Art. 8 Abs. 1 und 1a: Dokumente im Verbraucherverkehr in polnischer Sprache; polnische Fassung als Auslegungsgrundlage für polnische Staatsangehörige."
+    },
+    {
+      "id": "S17",
+      "publisher": "Sawaryn (Kanzlei)",
+      "title": "Polityka prywatności aplikacji mobilnej. Pięć decyzji, które musisz podjąć przed pierwszym akapitem",
+      "url": "https://sawaryn.com/publikacje/polityka-prywatnosci-aplikacji-mobilnej",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2026-10-07",
+      "language": "pl",
+      "supports": "Art. 399 PKE erfasst SDKs in Apps; App Store und Login-Provider sind eigenständige Verantwortliche, nicht Auftragsverarbeiter; Art. 14 RODO für Daten von Dritten; Systemfreigabe ≠ Marketing-Einwilligung."
+    },
+    {
+      "id": "S18",
+      "publisher": "Silesia Legal House",
+      "title": "Jak zaprojektować aplikację mobilną zgodnie z RODO?",
+      "url": "https://silesialegalhouse.pl/jak-zaprojektowac-aplikacje-mobilna-zgodnie-z-rodo",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2026-09-28",
+      "language": "pl",
+      "supports": "Privacy by design Art. 25 RODO, Datenfluss-Mapping, SDK-Risiken, Gesundheitsdaten in Apps, Policy als Ergebnis der Architekturentscheidungen."
+    },
+    {
+      "id": "S19",
+      "publisher": "blog-daneosobowe.pl",
+      "title": "Obowiązek informacyjny RODO – w jakim języku? 10 błędów",
+      "url": "https://blog-daneosobowe.pl/obowiazek-informacyjny-rodo-jezyk-klauzuli",
+      "type": "Fachanalyse",
+      "date": "2026-04-01",
+      "language": "pl",
+      "supports": "Eine englische Klausel in einem polnischen Angebot ist ein Verstoß gegen die Transparenzgrundsätze aus Art. 5 und 12 RODO; Sprache muss zum Adressaten passen."
+    },
+    {
+      "id": "S20",
+      "publisher": "Polska Agencja Rozwoju Przedsiębiorczości (PARP)",
+      "title": "Polityka prywatności na stronach internetowych. Jak właściwie spełnić obowiązek informacyjny?",
+      "url": "https://www.parp.gov.pl/component/content/article/71109:polityka-prywatnosci-na-stronach-internetowych-jak-wlasciwie-spelnic-obowiazek-informacyjny",
+      "type": "Staatliche Agentur / Leitfaden",
+      "date": "2021-05-27",
+      "language": "pl",
+      "supports": "„Polityka prywatności“ ist kein Begriff der RODO; RODO gilt unmittelbar; Administrator-Definition und praktische Informationspflichten."
+    },
+    {
+      "id": "S21",
+      "publisher": "Legiscope",
+      "title": "Zgoda na przetwarzanie danych osobowych: wzór 2026",
+      "url": "https://legiscope.com/blog/zgoda-na-przetwarzanie-danych-wzor.html",
+      "type": "Fachanalyse",
+      "date": "2026",
+      "language": "pl",
+      "supports": "Polen hat die RODO-Öffnung nicht genutzt; Altersgrenze für Dienste der Informationsgesellschaft bleibt 16 Jahre."
+    },
+    {
+      "id": "S22",
+      "publisher": "Formspree, Inc.",
+      "title": "Security – Hosting, GDPR, Standard Contractual Clauses",
+      "url": "https://formspree.io/security",
+      "type": "Anbieterdokumentation",
+      "language": "en",
+      "supports": "Hosting in den USA und Berufung auf Standardvertragsklauseln nach Anbieterangabe; DPF-Status vor Veröffentlichung gesondert prüfen."
+    },
+    {
+      "id": "S23",
+      "publisher": "Europäische Union (EUR-Lex)",
+      "title": "Rozporządzenie (UE) 2016/679 – polnische Fassung",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "type": "Gesetzestext (Primärquelle)",
+      "date": "2016-04-27",
+      "language": "pl",
+      "supports": "Verbindliche polnische Terminologie: administrator, podmiot przetwarzający, osoba której dane dotyczą, zgoda, szczególne kategorie danych; Art. 8 (16 Jahre), Art. 13, Art. 77."
+    }
+  ],
+  "meta": {
+    "researchedAt": "2026-12-02",
+    "researcher": "Hermes Agent (Subagent)",
+    "sourceCount": 23,
+    "officialSourceCount": 14,
+    "verification": "Alle Quellen am 02.12.2026 abgerufen. Primärquellen (Dz.U.-PDF, ELI/PKE, UODO, UKE, EUR-Lex) tragen die Kernaussagen; Sekundärquellen (Kanzleien, Fachportale) sind als solche gekennzeichnet und dienen der Einordnung. Die UODO-Anschrift, die Beschwerdeanforderungen und die 14-Tage-IOD-Meldung wurden direkt auf uodo.gov.pl verifiziert. Die UKE-Anschrift und die Sanktionsnormen (Art. 444/446 PKE) wurden über die UKE-Kontaktseite bzw. eine Fachanalyse verifiziert.",
+    "openQuestions": [
+      "Ob eine Datenschutzerklärung unter den Begriff „Dokumenty w obrocie z udziałem konsumentów“ des Art. 8 ustawy o języku polskim fällt, ist nicht höchstrichterlich geklärt; die vollständige polnische Fassung ist jedenfalls nach Art. 12 RODO erforderlich.",
+      "Rollenverteilung Apple (MapKit/WeatherKit) als Verantwortlicher oder Auftragsverarbeiter sollte anhand der aktuellen Apple-DPA und der App-Store-Verträge geprüft und in der Policy entsprechend formuliert werden.",
+      "Formspree-Transfergrundlage (DPF-Zertifizierung oder SCC) muss beim Anbieter aktuell verifiziert werden; die Anbieterangabe nennt SCC und US-Hosting.",
+      "Die UODO-Liste der DPIA-pflichtigen Verarbeitungen nach Art. 54 ustawy sollte vor der DPIA-Vorprüfung im aktuellen Monitor Polski nachgelesen werden.",
+      "Ob der UOKiK nach der Apple-Entscheidung 2026 weitere Vorgaben zu Consent-Screens macht, ist offen; die Umsetzungsfrist für Apple beträgt zwei Monate ab Rechtskraft."
+    ]
+  }
+}

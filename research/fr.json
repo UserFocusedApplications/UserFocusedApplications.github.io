@@ -1,0 +1,207 @@
+{
+ "country": "France",
+ "countryCode": "FR",
+ "language": "fr",
+ "authority": [
+  {
+   "name": "Commission nationale de l'informatique et des libertés (CNIL)",
+   "address": "3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07",
+   "phone": "+33 1 53 73 22 22",
+   "web": "https://www.cnil.fr",
+   "complaint": "Beschwerde online über cnil.fr; kein Publikumsverkehr"
+  },
+  {
+   "name": "CNIL – Recommandation applications mobiles",
+   "ref": "Délibération n° 2025-024 vom 27.03.2025, publiziert 08.04.2025",
+   "note": "Ersetzt 2024-061; Adressaten: Éditeurs, Entwickler, SDK-Anbieter, OS- und Store-Betreiber"
+  }
+ ],
+ "nationalLaws": [
+  {
+   "act": "Loi Informatique et Libertés (LIL, Loi n° 78-17)",
+   "provisions": [
+    "Art. 82: Lesen/Schreiben auf dem Endgerät (Cookies, IDFA/IDFV, Fingerprinting) nur mit vorheriger Einwilligung",
+    "Art. 45: Einwilligungsalter 15 Jahre bei Diensten der Informationsgesellschaft",
+    "Art. 51: verstärktes Löschrecht Minderjähriger",
+    "Art. 85: directives post mortem (Weisungen zur Aufbewahrung/Löschung nach dem Tod)",
+    "Art. 3 II: französische Regeln gelten für Betroffene in Frankreich"
+   ]
+  },
+  {
+   "act": "Loi Toubon (Loi n° 94-665)",
+   "provisions": [
+    "Art. 2 und 4: Französisch zwingend für Bezeichnung, Angebot, Präsentation, Gebrauchsanweisung, Garantien und Werbung gegenüber Verbrauchern",
+    "Fremdsprachige Fassung nur zulässig, wenn die französische ebenso lesbar und verständlich ist",
+    "Sanktion: contravention de 4e classe, 750 € (natürliche Person) / 3.750 € (juristische Person)"
+   ]
+  },
+  {
+   "act": "LCEN (Loi pour la confiance dans l'économie numérique)",
+   "provisions": [
+    "Art. 1-1 (seit Loi SREN 2024, früher Art. 6 III): Mentions légales mit Herausgeber und Hoster; GitHub Inc. als Hoster nennen"
+   ]
+  },
+  {
+   "act": "Code de la santé publique",
+   "provisions": [
+    "Art. L1111-8: HDS-Zertifizierung nur bei Server-/Cloud-Speicherung von Gesundheitsdaten; rein lokale HealthKit-Speicherung fällt nicht darunter"
+   ]
+  }
+ ],
+ "mandatoryItems": [
+  {
+   "item": "Identität und Kontakt des Verantwortlichen",
+   "basis": "Art. 13 Abs. 1 lit. a DSGVO",
+   "appStatus": "vorhanden (über Formular, keine Adresse im Text)"
+  },
+  {
+   "item": "Zwecke und Rechtsgrundlage je Verarbeitung",
+   "basis": "Art. 13 Abs. 1 lit. c DSGVO; CNIL-Empfehlung 2025-024",
+   "appStatus": "fehlt"
+  },
+  {
+   "item": "Liste der Berechtigungen mit Art (obligatorisch/fakultativ) und Zweck",
+   "basis": "CNIL-Empfehlung apps mobiles 2025-024",
+   "appStatus": "fehlt"
+  },
+  {
+   "item": "Folgen einer Ablehnung je Verarbeitung",
+   "basis": "CNIL-Empfehlung 2025-024",
+   "appStatus": "fehlt"
+  },
+  {
+   "item": "Anzahl und Branche der Werbepartner",
+   "basis": "CNIL-Empfehlung 2025-024",
+   "appStatus": "fehlt (nur 'Google AdMob' genannt)"
+  },
+  {
+   "item": "Empfänger: Apple, Google, Formspree, GitHub",
+   "basis": "Art. 13 Abs. 1 lit. e DSGVO",
+   "appStatus": "teilweise"
+  },
+  {
+   "item": "Drittlandtransfer USA mit Garantien",
+   "basis": "Art. 44 ff. DSGVO",
+   "appStatus": "fehlt"
+  },
+  {
+   "item": "Speicherdauer oder Kriterien",
+   "basis": "Art. 13 Abs. 2 lit. a DSGVO",
+   "appStatus": "teilweise"
+  },
+  {
+   "item": "Betroffenenrechte inkl. Beschwerde bei der CNIL",
+   "basis": "Art. 13 Abs. 2 lit. b-d DSGVO; CNIL",
+   "appStatus": "teilweise (CNIL fehlt)"
+  },
+  {
+   "item": "Widerruf der Einwilligung, so einfach wie die Erteilung",
+   "basis": "Art. 7 Abs. 3 DSGVO",
+   "appStatus": "fehlt"
+  },
+  {
+   "item": "HealthKit: lokale Speicherung, kein HDS, keine Werbenutzung",
+   "basis": "CNIL-Position 17.08.2018; Art. 9 DSGVO",
+   "appStatus": "teilweise"
+  },
+  {
+   "item": "Einwilligungsalter 15 Jahre",
+   "basis": "Art. 45 LIL",
+   "appStatus": "falsch (nennt 13)"
+  },
+  {
+   "item": "Post-mortem-Weisungsrecht",
+   "basis": "Art. 85 LIL",
+   "appStatus": "fehlt"
+  },
+  {
+   "item": "Französische Fassung als gleichwertige Version",
+   "basis": "Loi Toubon Art. 2/4",
+   "appStatus": "vorhanden (neu)"
+  },
+  {
+   "item": "Policy vor dem Download und in der App zugänglich",
+   "basis": "CNIL-Empfehlung 2025-024",
+   "appStatus": "App Store + Website vorhanden"
+  }
+ ],
+ "wordingNotes": [
+  "responsable du traitement (nicht 'contrôleur')",
+  "base légale (nicht 'fondement juridique')",
+  "personne concernée",
+  "finalité",
+  "durée de conservation",
+  "sous-traitant",
+  "RGPD (nicht GDPR)",
+  "AIPD (nicht DPIA)",
+  "réclamation auprès de la CNIL",
+  "retrait du consentement",
+  "traceurs / identifiants publicitaires (IDFA)",
+  "données de santé",
+  "traitement ultérieur"
+ ],
+ "pitfalls": [
+  "ATT allein ist keine gültige Einwilligung: CNIL-Avis 2022-060 und Voodoo-Entscheidung (29.12.2022, 3 Mio. €) — IDFV nach ATT-Ablehnung gelesen = Art.-82-Verstoß",
+  "Fehlende französische Fassung: Loi Toubon, Bußgeld möglich",
+  "Altersgrenze 13 statt 15 (Art. 45 LIL)",
+  "Veraltete LCEN-Zitate (Art. 6 III statt Art. 1-1)",
+  "'Keine Daten an Server' widerspricht Apple/Google/Formspree",
+  "HealthKit-Daten dürfen nicht für Werbung genutzt werden",
+  "One-Stop-Shop greift bei Art. 82 LIL nicht — CNIL kann direkt sanktionieren"
+ ],
+ "recommendations": [
+  "Vollständige französische Fassung mit Loi-Toubon-konformer Gleichwertigkeit",
+  "Permission-Tabelle mit Zweck und Folgen der Ablehnung ergänzen",
+  "Werbepartner nach Anzahl und Branche nennen",
+  "CNIL als Beschwerdestelle mit Adresse nennen",
+  "Alter 15 statt 13",
+  "Post-mortem-Abschnitt ergänzen",
+  "UMP und ATT getrennt erklären, ATT nicht als Einwilligung darstellen"
+ ],
+ "sources": [
+  {
+   "title": "CNIL – Recommandation applications mobiles 2025-024",
+   "url": "https://www.cnil.fr/sites/default/files/2025-04/recommandation-applications-mobiles-modifiee.pdf"
+  },
+  {
+   "title": "CNIL – Recommandations applications mobiles",
+   "url": "https://cnil.fr/fr/recommandations-applications-mobiles"
+  },
+  {
+   "title": "CNIL – Permissions",
+   "url": "https://www.cnil.fr/fr/permissions-applications-mobiles-recommandations-de-la-cnil-pour-respecter-la-vie-privee"
+  },
+  {
+   "title": "CNIL – SDK-Integration",
+   "url": "https://www.cnil.fr/fr/applications-mobiles-comment-integrer-des-sdk-et-respecter-la-vie-privee-des-utilisateurs"
+  },
+  {
+   "title": "CNIL – Cookies et traceurs",
+   "url": "https://cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi"
+  },
+  {
+   "title": "CNIL – Voodoo 3 Mio. €",
+   "url": "https://www.cnil.fr/fr/mobile-games-cnil-fined-voodoo-3-million-euros"
+  },
+  {
+   "title": "CNIL – Fnac 7 Mio. €",
+   "url": "https://cnil.fr/fr/sanction-cookies-app-fnac"
+  },
+  {
+   "title": "Légifrance – Loi Toubon Art. 2",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006421210"
+  },
+  {
+   "title": "Légifrance – LIL Art. 82",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037813978"
+  },
+  {
+   "title": "Légifrance – LIL Art. 45",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037823135"
+  },
+  {
+   "title": "CNIL – Applications mobiles en santé",
+   "url": "https://cnil.fr/fr/applications-mobiles-en-sante-et-protection-des-donnees-personnelles-les-questions-poser"
+  }
+ ]
+}

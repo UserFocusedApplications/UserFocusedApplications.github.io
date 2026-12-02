@@ -1,0 +1,983 @@
+{
+ "meta": {
+  "topic": "Länderspezifische Anforderungen an eine App-Datenschutzerklärung: Tschechien und Slowakei",
+  "app": "SkiExplorer (iOS): Standort lokal, Apple MapKit, Apple WeatherKit, Google AdMob (IDFA nur mit ATT, UMP), HealthKit nur Schreiben, kein Konto, Kontaktformular via Formspree (USA)",
+  "generatedAt": "2026-12-02",
+  "scope": "CZ + SK, GDPR plus nationale Umsetzung, ePrivacy/Cookie-Regeln, App-Tracking, Sprache und Formulierung",
+  "disclaimer": "Keine Rechtsberatung. Nationale Rechtslage und Behördenangaben vor Veröffentlichung prüfen; insbesondere die slowakische Neuregelung ab 2027 beobachten."
+ },
+ "countries": [
+  {
+   "code": "CZ",
+   "name": "Tschechien",
+   "authority": "Úřad pro ochranu osobních údajů (ÚOOÚ)",
+   "authorityShort": "ÚOOÚ",
+   "language": "cs",
+   "primaryAct": "zákon č. 110/2019 Sb., o zpracování osobních údajů",
+   "cookieAct": "zákon č. 127/2005 Sb., o elektronických komunikacích, § 89 odst. 3",
+   "ageISS": 15,
+   "currency": "CZK",
+   "note": "Das tschechische Datenschutzgesetz heißt seit 2019 'o zpracování osobních údajů' (über die Verarbeitung), nicht mehr 'o ochraně osobních údajů' (über den Schutz). Der alte Titel gehört zu zákon č. 101/2000 Sb."
+  },
+  {
+   "code": "SK",
+   "name": "Slowakei",
+   "authority": "Úrad na ochranu osobných údajov Slovenskej republiky",
+   "authorityShort": "Úrad",
+   "language": "sk",
+   "primaryAct": "zákon č. 18/2018 Z. z., o ochrane osobných údajov",
+   "cookieAct": "zákon č. 452/2021 Z. z., o elektronických komunikáciách, § 109 ods. 8",
+   "ageISS": 16,
+   "currency": "EUR",
+   "note": "Die Slowakei hat das digitale Einwilligungsalter nicht auf 15 abgesenkt; § 15 Abs. 1 zákon č. 18/2018 Z. z. verlangt 16 Jahre. 2026/2027 steht eine Neukodifikation an (Regierungsentwurf Nr. 1451, geplante Wirkung 1.1.2027)."
+  }
+ ],
+ "language": {
+  "policyLanguages": [
+   "cs",
+   "sk",
+   "de",
+   "en"
+  ],
+  "minimumForCzSk": [
+   "cs",
+   "sk"
+  ],
+  "authoritativeVersion": "Deutsch, wenn die App primär deutschem Recht/deutscher Sprache folgt; diese Festlegung muss in jeder Sprachfassung ausdrücklich stehen.",
+  "requirement": "Art. 12 Abs. 1 GDPR verlangt eine knappe, transparente, verständliche und leicht zugängliche Form in klarer und einfacher Sprache. Eine ausdrückliche gesetzliche Pflicht, die Art.-13/14-Information speziell in Tschechisch oder Slowakisch zu veröffentlichen, enthält weder das tschechische noch das slowakische Datenschutzgesetz. Für den jeweiligen Markt ist die Landessprache dennoch praktisch zwingend: Die Aufsichtsbehörden verlangen verständliche Informationen für die lokalen Nutzer, und das Verbraucherrecht verlangt bestimmte Informationen in der Staatssprache.",
+  "czech": "Zákon č. 634/1992 Sb., o ochraně spotřebitele, § 11 odst. 1: Schriftliche Informationen nach §§ 9, 10, 12, 13, § 16 Abs. 1 und 3 sowie § 19 sind in tschechischer Sprache bereitzustellen. Die Datenschutzerklärung als solche ist dort nicht ausdrücklich genannt, aber ÚOOÚ verlangt in seiner Cookie-Praxis Informationen in verständlicher Sprache — für den tschechischen Markt Tschechisch, für Auslandsmärkte die jeweilige Landessprache.",
+  "slovak": "Zákon č. 270/1995 Z. z., o štátnom jazyku, § 8 Abs. 1: Verbraucherinformationen (Warenkennzeichnung, Gebrauchsanleitungen, Garantiebedingungen und sonstige Informationen für Verbraucher) sind im Rahmen der Sondervorschriften in slowakischer Sprache zu erteilen. § 8 Abs. 6: Alle für die Öffentlichkeit bestimmten Aufschriften, Werbungen und Mitteilungen sind in slowakischer Sprache zu verfassen; fremdsprachige Texte folgen nach dem slowakischen Text und müssen inhaltlich identisch sein. § 8 Abs. 5: Verträge können auch in einer anderen EU-Amtssprache abgefasst werden; bei Unklarheiten gilt die slowakische Fassung.",
+  "recommendation": "Für CZ und SK jeweils eine vollständige, muttersprachlich geprüfte Fassung veröffentlichen. Keine maschinelle Übersetzung der Rechtsterminologie. In jeder Fassung angeben, welche Sprachversion rechtlich maßgeblich ist. Bei der App-Store-Policy-URL beide Sprachfassungen direkt verlinken (z. B. ?lang=cs / ?lang=sk)."
+ },
+ "authority": [
+  {
+   "country": "CZ",
+   "name": "Úřad pro ochranu osobních údajů",
+   "abbreviation": "ÚOOÚ",
+   "address": "Pplk. Sochora 727/27, 170 00 Praha 7, Tschechien",
+   "ico": "70837627",
+   "phone": "+420 234 665 111",
+   "email": "posta@uoou.gov.cz",
+   "web": "https://uoou.gov.cz",
+   "dataBox": "qkbaa2n",
+   "legalBasis": "§ 50 odst. 1 zákona č. 110/2019 Sb.; Art. 51 ff. GDPR",
+   "status": "Zentrales Verwaltungsorgan, unabhängige Aufsichtsbehörde; seit 2.1.2020 auch für Informationsfreiheit zuständig; errichtet durch zákon č. 101/2000 Sb., zum 24.4.2019 in zákon č. 110/2019 Sb. überführt.",
+   "competence": "Überwachung und Durchsetzung des Datenschutzes, Beschwerden nach Art. 77 GDPR, Geldbußen nach Art. 58 Abs. 2 lit. i) und Art. 83 GDPR sowie nach § 62 zákon č. 110/2019 Sb.; Cookie-Kontrolle nach § 89 odst. 3 zákon č. 127/2005 Sb.",
+   "complaintHint": "In der Datenschutzerklärung als Beschwerdestelle nennen: Úřad pro ochranu osobních údajů, Pplk. Sochora 27, 170 00 Praha 7, https://uoou.gov.cz, posta@uoou.gov.cz. Tschechische Beschwerden können in Tschechisch eingereicht werden; für deutschsprachige Nutzer empfiehlt sich ein Hinweis auf die englische Website."
+  },
+  {
+   "country": "SK",
+   "name": "Úrad na ochranu osobných údajov Slovenskej republiky",
+   "abbreviation": "Úrad",
+   "address": "Galvaniho Business Centrum II, Galvaniho 7/B, 821 04 Bratislava, Slowakei",
+   "ico": "36064220",
+   "phone": "+421 2 32 31 32 14; +421 2 32 31 32 49",
+   "email": "statny.dozor@pdp.gov.sk",
+   "web": "https://dataprotection.gov.sk",
+   "legalBasis": "§ 2 a § 100 zákona č. 18/2018 Z. z.; Art. 51 ff. GDPR",
+   "status": "Unabhängige Datenschutzaufsichtsbehörde der Slowakischen Republik. Sitzwechsel zum 1.6.2026: neue Adresse Galvaniho Business Centrum II, Galvaniho 7/B, 821 04 Bratislava. Ältere Quellen und viele Vorlagen nennen noch 'Hraničná 12, 820 07 Bratislava' — diese Adresse nicht mehr verwenden.",
+   "competence": "Überwachung und Durchsetzung des Datenschutzes, Beschwerden nach § 100 zákon č. 18/2018 Z. z. und Art. 77 GDPR, Geldbußen nach § 104 zákon č. 18/2018 Z. z.; bis zur geplanten Neuregelung außerdem Zusammenarbeit mit ÚRSO bei Cookie-Einwilligungen nach § 109 ods. 8 zákon č. 452/2021 Z. z.",
+   "complaintHint": "In der slowakischen Datenschutzerklärung als Beschwerdestelle nennen: Úrad na ochranu osobných údajov Slovenskej republiky, Galvaniho Business Centrum II, Galvaniho 7/B, 821 04 Bratislava, https://dataprotection.gov.sk, statny.dozor@pdp.gov.sk. Beschwerdeverfahren nach § 100 zákon č. 18/2018 Z. z.; das Formular 'Návrh na začatie konania o ochrane osobných údajov' ist auf der Behördenwebsite verfügbar."
+  }
+ ],
+ "nationalLaws": [
+  {
+   "country": "CZ",
+   "act": "zákon č. 110/2019 Sb., o zpracování osobních údajů",
+   "status": "in force",
+   "keyProvisions": [
+    "§ 7: Einwilligungsfähigkeit bei Diensten der Informationsgesellschaft ab 15 Jahren.",
+    "§ 8: Informationspflicht nach Art. 13/14 GDPR kann bei gesetzlicher Verarbeitung durch Online-Veröffentlichung erfüllt werden.",
+    "§ 14: Pověřenec (DPO) nur in den Fällen des Art. 37 Abs. 1 lit. a GDPR plus gesetzlich errichtete öffentliche Stellen.",
+    "§ 62 Abs. 1: Přestupky bei Verstößen gegen Art. 5–7, 9, 12–22, 25–39, 42–49 GDPR oder gegen Hauptteil II des Gesetzes.",
+    "§ 62 Abs. 4: Geldbuße bis 10.000.000 CZK für die in § 62 Abs. 1–3 genannten Přestupky; daneben gelten die GDPR-Obergrenzen nach Art. 83 (20 Mio. EUR bzw. 4 %).",
+    "§ 63: Separate Přestupky für den Bereich Strafverfolgung/Sicherheit (nicht App-relevant)."
+   ],
+   "relevance": "Zentrales nationales Datenschutzgesetz. Wichtig für korrekte Zitate, das Alter 15 und die Behördengrundlage. Die häufig zitierte Bezeichnung 'zákon o ochraně osobních údajů' ist falsch und bezieht sich auf das alte Gesetz 101/2000 Sb."
+  },
+  {
+   "country": "CZ",
+   "act": "zákon č. 127/2005 Sb., o elektronických komunikacích",
+   "status": "in force",
+   "keyProvisions": [
+    "§ 89 odst. 3: Wer Netze für das Speichern von oder den Zugriff auf Informationen in Endgeräten nutzt, muss vorher eine nachweisbare Einwilligung über Umfang und Zweck einholen. Ausnahme: technisch notwendige Speicherung/Zugriffe für die Übertragung oder für einen vom Nutzer ausdrücklich gewünschten Dienst.",
+    "Seit 1.1.2022 gilt in Tschechien eindeutig Opt-in; die frühere Opt-out-Auslegung ist beendet.",
+    "§ 89 odst. 3 erfasst nicht nur Cookies, sondern auch Local Storage, Session Storage, Pixel, SDK-Identifier und vergleichbare Technologien."
+   ],
+   "relevance": "Rechtsgrundlage für Cookie-/SDK-Einwilligungen im Web und für die Einwilligung in die Speicherung/den Zugriff auf dem Gerät. Für Apps gilt die Norm über Art. 5 Abs. 3 ePrivacy-Richtlinie entsprechend; die praktische Umsetzung erfolgt über das UMP-SDK."
+  },
+  {
+   "country": "CZ",
+   "act": "zákon č. 480/2004 Sb., o některých službách informační společnosti",
+   "status": "in force",
+   "keyProvisions": [
+    "§ 2 písm. f): Definition der 'obchodní sdělení' (kommerzielle Mitteilung).",
+    "§ 7 odst. 2: Elektronische kommerzielle Mitteilungen an Nutzer nur mit vorheriger Einwilligung; Ausnahme für eigene ähnliche Produkte/Dienstleistungen (Soft-Opt-in) nach § 7 odst. 3.",
+    "§ 7 odst. 4: Kennzeichnungspflicht, gültige Abmeldeadresse.",
+    "§ 11: Přestupky und Geldbußen."
+   ],
+   "relevance": "Wichtig für Push-Marketing und In-App-Kommunikation. ÚOOÚ hat mit Entscheidung vom 15.11.2024 (UOOU-05106/23-18) klargestellt, dass Push-Marketingmeldungen 'obchodní sdělení' sind und der vorherigen Einwilligung nach § 7 odst. 2 bedürfen; Geldbuße 50.000 CZK."
+  },
+  {
+   "country": "CZ",
+   "act": "zákon č. 634/1992 Sb., o ochraně spotřebitele",
+   "status": "in force",
+   "keyProvisions": [
+    "§ 11 odst. 1: Schriftliche Informationen nach §§ 9, 10, 12, 13, § 16 Abs. 1 und 3 und § 19 sind in tschechischer Sprache zu erteilen.",
+    "§ 11 odst. 2: Informationen nach §§ 9 und 10 können als Symbole/Piktogramme erfolgen, wenn sie verständlich, lesbar und vollständig sind."
+   ],
+   "relevance": "Keine unmittelbare Pflicht für die Datenschutzerklärung, aber starkes Indiz dafür, dass verbrauchergerichtete Informationen für den tschechischen Markt in Tschechisch vorliegen müssen. Zusammen mit Art. 12 GDPR und der ÚOOÚ-Praxis ist eine tschechische Fassung Standard."
+  },
+  {
+   "country": "SK",
+   "act": "zákon č. 18/2018 Z. z., o ochrane osobných údajov",
+   "status": "in force (version effective 18.8.2026)",
+   "keyProvisions": [
+    "§ 15 Abs. 1: Einwilligung bei Diensten der Informationsgesellschaft ab 16 Jahren; bei jüngeren Personen nur durch bzw. mit Zustimmung des gesetzlichen Vertreters.",
+    "§ 19: Informationspflicht bei Erhebung beim Betroffenen (entspricht Art. 13 GDPR) — Identität/Kontakt des Verantwortlichen, DPO, Zwecke und Rechtsgrundlagen, berechtigte Interessen, Empfänger, Drittlandtransfer, Speicherdauer, Rechte, Widerruf, Beschwerde nach § 100, gesetzliche/vertragliche Erforderlichkeit, automatisierte Entscheidungen.",
+    "§ 20: Informationspflicht bei nicht beim Betroffenen erhobenen Daten (entspricht Art. 14 GDPR).",
+    "§ 44 Abs. 8: Kontaktdaten der zodpovedná osoba (DPO) sind zu veröffentlichen und dem Úrad zu melden — nationales Spezifikum gegenüber Tschechien.",
+    "§ 100: Návrh na začatie konania o ochrane osobných údajov (Beschwerdeverfahren).",
+    "§ 104 Abs. 1: Geldbuße bis 10.000.000 EUR oder 2 % des weltweiten Jahresumsatzes.",
+    "§ 104 Abs. 2: Geldbuße bis 20.000.000 EUR oder 4 % des weltweiten Jahresumsatzes, u. a. bei Verstößen gegen Grundsätze und Betroffenenrechte (§§ 19–29).",
+    "§ 78 Abs. 4: Nutzung eines 'všeobecne použiteľný identifikátor' (z. B. Geburtsnummer) nur bei Erforderlichkeit und ausdrücklicher Einwilligung; Veröffentlichung verboten."
+   ],
+   "relevance": "Zentrales nationales Datenschutzgesetz. Wichtig für korrekte Zitate (§ 15, § 19, § 20, § 44 Abs. 8, § 100, § 104), das Alter 16 und die DPO-Meldepflicht. Die slowakische Fassung ist nicht einfach eine Übersetzung des tschechischen Gesetzes."
+  },
+  {
+   "country": "SK",
+   "act": "zákon č. 452/2021 Z. z., o elektronických komunikáciách",
+   "status": "in force (Amendment 2025, version effective 12.11.2025; § 109 Abs. 8 wording effective 18.8.2026)",
+   "keyProvisions": [
+    "§ 109 ods. 8: Wer Informationen im Endgerät des Nutzers speichert oder darauf zugreift, darf dies nur mit nachweisbarer Einwilligung des Nutzers, die den Anforderungen des GDPR entspricht. Ausnahme: technisch notwendige Speicherung/Zugriffe für die Übertragung oder für einen vom Nutzer ausdrücklich gewünschten Dienst der Informationsgesellschaft.",
+    "§ 116 ods. 2: Direktmarketing umfasst jede Präsentation von Waren/Dienstleistungen, auch Informationsgewinnung über Waren/Dienstleistungen, per Internet, SMS oder Benachrichtigung in einer App.",
+    "§ 116 ods. 4: Vorherige nachweisbare Einwilligung für automatisierte Anrufsysteme, Telefax, E-Mail, SMS/MMS; Ausnahmen und Sonderregeln für Anrufe.",
+    "§ 116 ods. 16: Soft-Opt-in für eigene ähnliche Waren/Dienstleistungen auf Kontaktdaten aus einem Verkauf; Nutzung bis 1 Jahr nach Ende des Vertragsverhältnisses, danach neue Einwilligung."
+   ],
+   "relevance": "Rechtsgrundlage für Cookie-/SDK-Einwilligungen und für Direktmarketing/Push. Die Novelle 2025 hat die Einwilligung an das GDPR-Niveau angehoben und den Begriff des Direktmarketings auf In-App-Benachrichtigungen erweitert."
+  },
+  {
+   "country": "SK",
+   "act": "zákon č. 270/1995 Z. z., o štátnom jazyku Slovenskej republiky",
+   "status": "in force",
+   "keyProvisions": [
+    "§ 8 Abs. 1: Verbraucherinformationen (Kennzeichnung, Gebrauchsanleitungen, Garantiebedingungen, sonstige Informationen für Verbraucher) sind nach Maßgabe der Sondervorschriften in slowakischer Sprache zu erteilen.",
+    "§ 8 Abs. 5: Verträge können zusätzlich in einer anderen EU-Amtssprache abgefasst werden; bei Unklarheiten/Widersprüchen gilt die slowakische Fassung.",
+    "§ 8 Abs. 6: Alle für die Öffentlichkeit bestimmten Aufschriften, Werbungen und Mitteilungen sind in slowakischer Sprache zu verfassen; fremdsprachige Texte folgen nach dem slowakischen Text, müssen inhaltlich identisch und gleich oder kleiner gesetzt sein."
+   ],
+   "relevance": "Keine unmittelbare Pflicht für die Datenschutzerklärung, aber für verbrauchergerichtete Informationen und Werbung. Für eine slowakische App ist eine slowakische Datenschutzerklärung praktisch erforderlich; eine reine tschechische Fassung genügt nicht."
+  },
+  {
+   "country": "SK",
+   "act": "Regierungsentwurf Nr. 1451 (NRSR, 9. Wahlperiode), neues Gesetz 'o zabezpečení ochrany fyzických osôb pri spracúvaní osobných údajov'",
+   "status": "pending — bill, first reading as of 19.10.2026, planned effective 1.1.2027",
+   "keyProvisions": [
+    "Soll zákon č. 18/2018 Z. z. und die Verordnung č. 158/2018 Z. z. aufheben.",
+    "Soll die Cookie-Regel aus § 109 ods. 8 zákon č. 452/2021 Z. z. in § 15 des neuen Gesetzes überführen und die Zuständigkeit von der Verkehrsbehörde auf den Úrad verlagern.",
+    "Soll Geldbußen von 200 EUR bis 5 % des weltweiten Jahresumsatzes für Cookie-Verstöße vorsehen.",
+    "Soll die Meldung der zodpovedná osoba (DPO) und deren Evidenz beim Úrad neu regeln."
+   ],
+   "relevance": "Noch kein geltendes Recht. Nicht in der Datenschutzerklärung zitieren, aber als Watch-Item führen: Bei Inkrafttreten ändern sich die Fundstellen (18/2018 Z. z. und § 109 ods. 8 ZEK) sowie die DPO-Meldepflicht."
+  }
+ ],
+ "mandatoryItems": [
+  {
+   "id": "M-01",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Identität und Kontaktdaten des Verantwortlichen",
+   "legalBasis": "Art. 13 Abs. 1 lit. a GDPR; CZ § 19/20 (nationale Spiegelung fehlt, Art. 13 gilt direkt); SK § 19 Abs. 1 lit. a)",
+   "appSpecific": "Vollständiger Name, Rechtsform, Anschrift und E-Mail des App-Anbieters. Bei einer Gesellschaft: Firma, Sitz, IČO/Handelsregister, Vertretungsberechtigter. Keine reine Postfach- oder Formularangabe ohne ladungsfähige Anschrift."
+  },
+  {
+   "id": "M-02",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Kontaktdaten des Datenschutzbeauftragten (falls benannt)",
+   "legalBasis": "Art. 13 Abs. 1 lit. b GDPR; SK § 19 Abs. 1 lit. b) und § 44 Abs. 8",
+   "appSpecific": "Wenn ein DPO benannt ist, Name/E-Mail/Anschrift angeben. In der Slowakei zusätzlich: DPO-Kontakt veröffentlichen und dem Úrad melden (§ 44 Abs. 8). In Tschechien gibt es keine allgemeine Registrierungspflicht für DPOs."
+  },
+  {
+   "id": "M-03",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Zwecke und Rechtsgrundlagen jeder Verarbeitung",
+   "legalBasis": "Art. 13 Abs. 1 lit. c) GDPR; SK § 19 Abs. 1 lit. c)",
+   "appSpecific": "Pro Funktion getrennt: Standort (Art. 6 Abs. 1 lit. a oder b), Karten/ Suche (lit. b/f), Wetter (lit. b/f), Werbung/Personalisierung (lit. a), HealthKit-Schreiben (lit. a), Kontaktformular (lit. b/a), technische Sicherheit (lit. f). Keine Sammelformulierung 'zur Verbesserung der Dienste' ohne Zuordnung."
+  },
+  {
+   "id": "M-04",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Kategorien der verarbeiteten personenbezogenen Daten",
+   "legalBasis": "Art. 14 Abs. 1 lit. d GDPR (bei nicht beim Betroffenen erhobenen Daten); Art. 13 verlangt keine Kategorien, aber Transparenz und Kongruenz mit den App-Privacy-Labels",
+   "appSpecific": "Konkret: Standortkoordinaten, ausgewählter Skigebiet-/Suchbegriff, Geräte- und Werbe-ID (IDFA nur mit ATT), IP-Adresse, App-Interaktionen, HealthKit-Daten (nur Schreiben), Name/E-Mail/Nachricht im Kontaktformular. Keine pauschale 'Nutzungsdaten'-Formel."
+  },
+  {
+   "id": "M-05",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Empfänger und Auftragsverarbeiter",
+   "legalBasis": "Art. 13 Abs. 1 lit. e) GDPR; SK § 19 Abs. 1 lit. e)",
+   "appSpecific": "Namentlich: Apple (MapKit, WeatherKit, HealthKit/Health-App, App Store), Google AdMob (Werbe-SDK), Formspree (Kontaktformular). Jeweils Rolle (Verantwortlicher/Auftragsverarbeiter), Datenkategorien und Zweck nennen. 'Partner/Anbieter' ohne Namen genügt nicht."
+  },
+  {
+   "id": "M-06",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Drittlandtransfers und Garantien",
+   "legalBasis": "Art. 13 Abs. 1 lit. f), Art. 44 ff. GDPR; SK § 19 Abs. 1 lit. f)",
+   "appSpecific": "USA-Transfers zu Formspree, Apple und Google ausdrücklich nennen. Grundlage: EU-US Data Privacy Framework (nur wenn der Empfänger aktuell zertifiziert ist) oder Standardvertragsklauseln (SCCs) plus Transfer Impact Assessment. Nicht pauschal 'angemessenes Schutzniveau' behaupten."
+  },
+  {
+   "id": "M-07",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Speicherdauer oder Kriterien",
+   "legalBasis": "Art. 13 Abs. 2 lit. a) GDPR; SK § 19 Abs. 2 lit. a)",
+   "appSpecific": "Pro Datenkategorie: Standort nur lokal/Flüchtig, keine Serverkopie; Werbe-IDs nach UMP/ATT-Widerruf; Kontaktanfragen z. B. 6–12 Monate; Server-Logs 7–30 Tage; HealthKit-Daten nur in der Apple Health-Datenbank, nicht beim Anbieter. 'So lange wie nötig' allein ist zu unbestimmt."
+  },
+  {
+   "id": "M-08",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Betroffenenrechte",
+   "legalBasis": "Art. 12–22 GDPR; SK § 19 Abs. 2 lit. b)–d)",
+   "appSpecific": "Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit, Widerruf der Einwilligung, Beschwerde bei der Aufsichtsbehörde. Jeweils mit praktischem Ausübungsweg (E-Mail, In-App-Link, ggf. Formular)."
+  },
+  {
+   "id": "M-09",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Beschwerderecht bei der zuständigen Aufsichtsbehörde",
+   "legalBasis": "Art. 13 Abs. 2 lit. d), Art. 77 GDPR; CZ § 62; SK § 19 Abs. 2 lit. d) und § 100",
+   "appSpecific": "CZ: ÚOOÚ, Pplk. Sochora 27, 170 00 Praha 7, https://uoou.gov.cz. SK: Úrad, Galvaniho 7/B, 821 04 Bratislava, https://dataprotection.gov.sk. Keine falsche Adresse (SK: nicht mehr Hraničná 12)."
+  },
+  {
+   "id": "M-10",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Gesetzliche/vertragliche Erforderlichkeit und Folgen der Nichtbereitstellung",
+   "legalBasis": "Art. 13 Abs. 2 lit. e) GDPR; SK § 19 Abs. 2 lit. e)",
+   "appSpecific": "Klarstellen: Standort ist für Karten/Weather optional; ohne Standort manuelle Suche möglich. HealthKit-Schreiben ist freiwillig. Werbe-Tracking ist nicht Vertragsbedingung. Kontaktformular: E-Mail/Name erforderlich, sonst keine Antwort möglich."
+  },
+  {
+   "id": "M-11",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Automatisierte Entscheidungen und Profiling",
+   "legalBasis": "Art. 13 Abs. 2 lit. f), Art. 22 GDPR; SK § 19 Abs. 2 lit. f)",
+   "appSpecific": "Wenn keine automatisierte Entscheidung mit Rechtswirkung erfolgt: ausdrücklich 'keine'. Werbe-Personalisierung ist Profiling i. S. d. Art. 4 Nr. 4; dann Zwecke, Logik, Bedeutung und Folgen beschreiben — oder klarstellen, dass nur kontextuelle/nicht personalisierte Werbung erfolgt."
+  },
+  {
+   "id": "M-12",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Kinder und Alter der Einwilligungsfähigkeit",
+   "legalBasis": "Art. 8 GDPR; CZ § 7 (15 Jahre); SK § 15 (16 Jahre)",
+   "appSpecific": "App nicht an Kinder richten. Wenn doch: CZ 15, SK 16; darunter Einwilligung des gesetzlichen Vertreters. Keine personalisierte Werbung an Kinder; Google sperrt personalisierte Anzeigen bei Child-Directed-Apps/TFUA."
+  },
+  {
+   "id": "M-13",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "HealthKit: Zweck, Schreib-only, keine Werbung, keine Weitergabe",
+   "legalBasis": "Apple HealthKit Guidelines / App Store Review Guideline 5.1.3; Art. 9 GDPR bei Verarbeitung von Gesundheitsdaten; SK § 16",
+   "appSpecific": "Ausdrücklich: Die App schreibt Workouts/aktivitätsbezogene Daten in Apple Health, liest sie nicht aus, nutzt sie nicht für Werbung, verkauft sie nicht und gibt sie nicht an Dritte weiter. Apple Health ist die Plattform, nicht der Werbepartner. Privacy Policy ist für HealthKit-Apps verpflichtend."
+  },
+  {
+   "id": "M-14",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "ATT/IDFA und Werbe-Tracking",
+   "legalBasis": "Apple ATT (iOS 14.5+); Art. 6 Abs. 1 lit. a GDPR; Art. 5 Abs. 3 ePrivacy-Richtlinie i. V. m. CZ § 89 odst. 3 / SK § 109 ods. 8",
+   "appSpecific": "Zwei getrennte Ebenen: (1) iOS-ATT-Systemdialog für IDFA/Tracking; (2) GDPR/ePrivacy-Einwilligung über UMP/CMP für personalisierte Werbung. ATT-Allein ist keine GDPR-Einwilligung. Bei ATT-Ablehnung: IDFA = Null, keine personalisierte Werbung. Widerruf in den iOS-Einstellungen und im UMP-Formular ermöglichen."
+  },
+  {
+   "id": "M-15",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "SDK-/Cookie-/Gerätespeicher-Einwilligung",
+   "legalBasis": "Art. 5 Abs. 3 ePrivacy-Richtlinie; CZ § 89 odst. 3; SK § 109 ods. 8; EDPB Guidelines 2/2023",
+   "appSpecific": "Liste aller SDKs und Speichertechnologien (AdMob, ggf. Analytics, Crashlytics), Zweck, Speicherdauer, Empfänger. Nicht technisch notwendige Speicherung/Zugriffe nur nach Einwilligung. 'Reject all' gleichwertig zu 'Accept all', gleiche Ebene, keine Vorauswahl, kein Cookie-Wall."
+  },
+  {
+   "id": "M-16",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Kontaktformular/Formspree und US-Transfer",
+   "legalBasis": "Art. 13, Art. 28, Art. 44 ff. GDPR",
+   "appSpecific": "Formspree als Empfänger/Auftragsverarbeiter nennen, Zweck (Bearbeitung der Anfrage), Daten (Name, E-Mail, Nachricht, IP), Speicherdauer, US-Transfer und Grundlage. Formular-Endpunkt muss tatsächlich funktionieren; ein Platzhalter-Endpunkt ist ein Compliance-Risiko."
+  },
+  {
+   "id": "M-17",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Kein Konto, kein Verkauf, keine Werbe-Profile",
+   "legalBasis": "Art. 5 Abs. 1 lit. a), b), c) GDPR; Transparenzgebot",
+   "appSpecific": "Klarstellen: keine Registrierung, kein Nutzerkonto, kein serverseitiges Profil. Standort lokal. Keine Weitergabe oder Verkauf von Daten an Datenhändler. AdMob erhält nur die für Werbung erforderlichen Daten; keine HealthKit-Daten."
+  },
+  {
+   "id": "M-18",
+   "appliesTo": [
+    "CZ",
+    "SK"
+   ],
+   "item": "Version, Datum, Änderungen und maßgebliche Sprachfassung",
+   "legalBasis": "Art. 12 Abs. 1, Art. 13 GDPR",
+   "appSpecific": "Versionsnummer und Inkrafttretensdatum. Änderungshinweis bei neuen SDKs/Funktionen. In jeder Sprachfassung angeben, welche Fassung rechtlich maßgeblich ist. Alte Fassungen archivieren."
+  }
+ ],
+ "wordingNotes": [
+  {
+   "term": "Verantwortlicher (controller)",
+   "czech": "správce",
+   "slovak": "prevádzkovateľ",
+   "note": "Nicht 'správca' im Slowakischen: 'správca' bedeutet Verwalter/Hausverwalter, nicht Datenschutz-Verantwortlicher. Häufigster CZ→SK-Übersetzungsfehler."
+  },
+  {
+   "term": "Auftragsverarbeiter (processor)",
+   "czech": "zpracovatel",
+   "slovak": "sprostredkovateľ",
+   "note": "Nicht 'spracovateľ': Das ist allgemein 'Bearbeiter/Verarbeiter', aber nicht der GDPR-Terminus. Slovakisch 'sprostredkovateľ' ist der Auftragsverarbeiter."
+  },
+  {
+   "term": "Betroffene Person (data subject)",
+   "czech": "subjekt údajů",
+   "slovak": "dotknutá osoba",
+   "note": "Nicht 'subjekt údajov' im Slowakischen. Das slowakische Gesetz verwendet durchgängig 'dotknutá osoba'."
+  },
+  {
+   "term": "Datenschutzbeauftragter (DPO)",
+   "czech": "pověřenec pro ochranu osobních údajů",
+   "slovak": "zodpovedná osoba",
+   "note": "Nicht 'poverenec' im Slowakischen. Slowakisch 'zodpovedná osoba' (wörtlich 'verantwortliche Person') ist der DPO; nicht mit dem Verantwortlichen 'prevádzkovateľ' verwechseln."
+  },
+  {
+   "term": "Aufsichtsbehörde (supervisory authority)",
+   "czech": "dozorový úřad",
+   "slovak": "dozorný orgán",
+   "note": "Slowakisch 'orgán', nicht 'úrad'. Die Behörde selbst heißt 'Úrad na ochranu osobných údajov Slovenskej republiky'; 'dozorný orgán' ist die Funktion."
+  },
+  {
+   "term": "Personenbezogene Daten",
+   "czech": "osobní údaje",
+   "slovak": "osobné údaje",
+   "note": "Standardübersetzung. Nicht 'personálne údaje' oder 'osobné dáta'."
+  },
+  {
+   "term": "Verarbeitung",
+   "czech": "zpracování",
+   "slovak": "spracúvanie / spracovanie",
+   "note": "Slowakisch unterscheidet: 'spracúvanie' = die Tätigkeit des Verarbeitens (Prozess), 'spracovanie' = das Verarbeiten/Ergebnis. Das Gesetz verwendet überwiegend 'spracúvanie'. Nicht pauschal jedes 'zpracování' durch 'spracovanie' ersetzen."
+  },
+  {
+   "term": "Einwilligung",
+   "czech": "souhlas",
+   "slovak": "súhlas",
+   "note": "Kein falscher Freund: 'souhlas' ≠ 'súhlas' in der Schreibweise, aber gleiche Bedeutung. Im Slowakischen immer 'súhlas'."
+  },
+  {
+   "term": "Berechtigtes Interesse",
+   "czech": "oprávněný zájem",
+   "slovak": "oprávnený záujem",
+   "note": "Standard. Nicht 'legitímny záujem' in einer deutschen/slowakischen Mischfassung."
+  },
+  {
+   "term": "Empfänger",
+   "czech": "příjemce",
+   "slovak": "príjemca",
+   "note": "Standard. 'Príjemca' ist die Person/Stelle, nicht 'prijímateľ' (allgemeiner Empfänger)."
+  },
+  {
+   "term": "Drittland",
+   "czech": "třetí země",
+   "slovak": "tretia krajina",
+   "note": "Slowakisch 'krajina', nicht 'zem'. Für die USA: 'Spojené štáty americké' / 'USA'."
+  },
+  {
+   "term": "Verletzung des Schutzes personenbezogener Daten (data breach)",
+   "czech": "porušení zabezpečení osobních údajů",
+   "slovak": "porušenie ochrany osobných údajov",
+   "note": "Wichtiger Unterschied: Tschechisch 'porušení zabezpečení' (Sicherheitsverletzung), slowakisch 'porušenie ochrany' (Schutzverletzung). Nicht wörtlich gleichsetzen."
+  },
+  {
+   "term": "Löschung / Übertragbarkeit / Widerspruch",
+   "czech": "výmaz / přenositelnost / námitka",
+   "slovak": "vymazanie / prenosnosť / námietka",
+   "note": "Slovakisch 'vymazanie' (nicht 'výmaz'), 'prenosnosť' (nicht 'přenositelnost'), 'námietka' (nicht 'námitka')."
+  },
+  {
+   "term": "Unverzüglich",
+   "czech": "bez zbytečného odkladu",
+   "slovak": "bez zbytočného odkladu",
+   "note": "Standardformel. Slowakisch 'zbytočného', nicht 'zbytečného'."
+  },
+  {
+   "term": "Gesetzeszitat",
+   "czech": "§ 7 zákona č. 110/2019 Sb., o zpracování osobních údajů; čl. 13 odst. 1 písm. a) nařízení (EU) 2016/679",
+   "slovak": "§ 15 zákona č. 18/2018 Z. z., o ochrane osobných údajov; čl. 13 ods. 1 písm. a) nariadenia (EÚ) 2016/679",
+   "note": "Tschechisch 'odst.' (odstavec), slowakisch 'ods.' (odsek). Tschechisch 'Sb.', slowakisch 'Z. z.'. Tschechisch 'nařízení (EU)', slowakisch 'nariadenie (EÚ)'. Diese Abkürzungen nicht mischen."
+  },
+  {
+   "term": "Gesetzesüberschrift",
+   "czech": "zákon č. 110/2019 Sb., o zpracování osobních údajů",
+   "slovak": "zákon č. 18/2018 Z. z., o ochrane osobných údajov",
+   "note": "Nicht 'zákon o ochraně osobních údajů' für das tschechische Gesetz 110/2019 — das ist die Überschrift des alten Gesetzes 101/2000 Sb. Und nicht 'o zpracování' für das slowakische Gesetz."
+  },
+  {
+   "term": "Firmen- und Adressformat",
+   "czech": "s.r.o.; IČO; DIČ; 170 00 Praha 7",
+   "slovak": "s. r. o.; IČO; IČ DPH; 821 04 Bratislava",
+   "note": "Tschechisch 's.r.o.' ohne Leerzeichen, slowakisch 's. r. o.' mit Leerzeichen. Postleitzahl steht in beiden Sprachen vor der Stadt. 'DIČ' (CZ) vs. 'IČ DPH' (SK)."
+  },
+  {
+   "term": "Behördenname",
+   "czech": "Úřad pro ochranu osobních údajů (ÚOOÚ)",
+   "slovak": "Úrad na ochranu osobných údajov Slovenskej republiky (Úrad)",
+   "note": "Die Abkürzung 'ÚOOÚ' ist tschechisch; in slowakischen Texten die Behörde ausschreiben oder 'Úrad' verwenden. Nicht 'ÚOOÚ' nach Slowakei kopieren."
+  }
+ ],
+ "pitfalls": [
+  {
+   "id": "P-01",
+   "country": "CZ",
+   "pitfall": "Die Datenschutzerklärung nennt 'zákon o ochraně osobních údajů' statt 'zákon o zpracování osobních údajů'.",
+   "why": "Das aktuelle tschechische Gesetz 110/2019 Sb. heißt 'o zpracování osobních údajů'. Der alte Name gehört zu 101/2000 Sb. und ist seit 2019 überholt.",
+   "fix": "Korrekt zitieren: 'zákon č. 110/2019 Sb., o zpracování osobních údajů'. Bei nationalen Ergänzungen nur §§ 7, 8, 14, 62 nennen, nicht das ganze Gesetz nacherzählen."
+  },
+  {
+   "id": "P-02",
+   "country": "SK",
+   "pitfall": "Die slowakische Fassung ist eine maschinelle Übersetzung der tschechischen oder deutschen Fassung.",
+   "why": "Dabei entstehen 'správca', 'spracovateľ', 'poverenec', 'subjekt údajov' — alles falsche GDPR-Termini. Die slowakische Rechtsterminologie weicht systematisch ab.",
+   "fix": "Native slowakische Fassung erstellen oder von einem slowakischen Juristen prüfen lassen. Terminologie-Tabelle (siehe wordingNotes) als Glossar verwenden."
+  },
+  {
+   "id": "P-03",
+   "country": "CZ",
+   "pitfall": "ATT 'Allow' wird als GDPR-Einwilligung für Werbe-Tracking behandelt.",
+   "why": "ATT ist eine iOS-Systemberechtigung, keine GDPR/ePrivacy-Einwilligung. Sie ist weder granular noch widerrufbar im Sinne des Art. 7 GDPR und deckt die UMP/CMP-Ebene nicht ab.",
+   "fix": "Zwei Ebenen getrennt umsetzen: ATT für IDFA und UMP/CMP für personalisierte Werbung. In der Policy beide Mechanismen und den Widerruf erklären."
+  },
+  {
+   "id": "P-04",
+   "country": "CZ",
+   "pitfall": "Vorausgewählte Häkchen, 'Accept all' viel prominenter als 'Reject', oder Consent im Kleingedruckten der AGB.",
+   "why": "ÚOOÚ verlangt seit 2022 Opt-in und in seiner Cookie-Praxis, dass Ablehnen genauso einfach ist wie Zustimmen, auf derselben Ebene und ohne Vorauswahl. Ein Cookie-Wall ist unzulässig.",
+   "fix": "UMP-Formular mit gleichwertigen Buttons 'Alle akzeptieren' / 'Alle ablehnen' / 'Einstellungen'; keine Vorauswahl; Widerruf über einen dauerhaft sichtbaren Link."
+  },
+  {
+   "id": "P-05",
+   "country": "SK",
+   "pitfall": "Die Policy behauptet 'kein Tracking', obwohl AdMob/IDFA eingebunden ist.",
+   "why": "Sobald ein Werbe-SDK Daten mit anderen Apps/Websites verknüpft oder IDFA liest, liegt Tracking vor. Die Aussage ist dann falsch und widerspricht den App-Privacy-Labels.",
+   "fix": "Tracking offen beschreiben: AdMob, IDFA, ATT, UMP, Zwecke, Empfänger, US-Transfer. App-Store-Privacy-Labels und Privacy Manifest synchron halten."
+  },
+  {
+   "id": "P-06",
+   "country": "CZ",
+   "pitfall": "Formspree, Apple oder Google werden als Empfänger genannt, aber der USA-Transfer und die Garantien fehlen.",
+   "why": "Art. 13 Abs. 1 lit. f) GDPR verlangt die Information über Drittlandtransfers und die Grundlage. Die USA sind kein EU-Angemessenheitsland; es braucht DPF-Zertifizierung oder SCCs plus TIA.",
+   "fix": "Für jeden US-Empfänger prüfen: aktuelle DPF-Listung? Sonst SCCs und Transfer Impact Assessment dokumentieren. In der Policy die konkrete Grundlage nennen."
+  },
+  {
+   "id": "P-07",
+   "country": "CZ",
+   "pitfall": "HealthKit wird nur als 'Gesundheitsdaten' erwähnt, ohne Schreib-only und ohne Werbeausschluss.",
+   "why": "Apple verlangt für HealthKit-Apps eine Privacy Policy und verbietet die Nutzung von HealthKit-Daten für Werbung, den Verkauf an Datenhändler und die Weitergabe an Dritte ohne ausdrückliche Zustimmung.",
+   "fix": "Eigenen Abschnitt 'HealthKit' mit: nur Schreiben, lokal in Apple Health, kein Lesen, keine Werbung, kein Verkauf, keine Weitergabe, Zweck der Workout-Erfassung."
+  },
+  {
+   "id": "P-08",
+   "country": "SK",
+   "pitfall": "Die slowakische Aufsichtsbehörde wird mit der alten Adresse 'Hraničná 12, 820 07 Bratislava' genannt.",
+   "why": "Der Úrad ist zum 1.6.2026 in das Galvaniho Business Centrum II, Galvaniho 7/B, 821 04 Bratislava, umgezogen. Alte Vorlagen und viele Webseiten sind veraltet.",
+   "fix": "Neue Adresse und Website verwenden: Galvaniho 7/B, 821 04 Bratislava, https://dataprotection.gov.sk, statny.dozor@pdp.gov.sk."
+  },
+  {
+   "id": "P-09",
+   "country": "CZ",
+   "pitfall": "Altersgrenze 16 wird für Tschechien verwendet (oder 15 für die Slowakei).",
+   "why": "Tschechien hat das digitale Einwilligungsalter auf 15 gesenkt (§ 7 zákon č. 110/2019 Sb.); die Slowakei bleibt bei 16 (§ 15 zákon č. 18/2018 Z. z.).",
+   "fix": "Pro Land getrennt formulieren: CZ '15 Jahre', SK '16 Jahre'. Bei einer gemeinsamen App beide Werte nennen oder die strengere Grenze 16 verwenden und die CZ-Abweichung erläutern."
+  },
+  {
+   "id": "P-10",
+   "country": "CZ",
+   "pitfall": "Werbe-Tracking wird auf 'berechtigtes Interesse' gestützt.",
+   "why": "Die Speicherung/der Zugriff auf nicht technisch notwendige Informationen im Endgerät braucht nach § 89 odst. 3 zákon č. 127/2005 Sb. bzw. § 109 ods. 8 ZEK eine Einwilligung. Berechtigtes Interesse rechtfertigt nur die nachgelagerte Verarbeitung, nicht das Setzen/Lesen der Kennung.",
+   "fix": "Für AdMob/IDFA Einwilligung nach ePrivacy + GDPR einholen; berechtigtes Interesse höchstens für eng begrenzte, nicht werbliche Analytik prüfen und dokumentieren."
+  },
+  {
+   "id": "P-11",
+   "country": "SK",
+   "pitfall": "Es gibt eine Cookie-Lösung auf der Website, aber keine Einwilligung im App-Code.",
+   "why": "§ 109 ods. 8 ZEK gilt für jede Speicherung/ jeden Zugriff auf dem Endgerät, nicht nur für Browser-Cookies. AdMob-SDKs, Local Storage und Geräte-IDs fallen ebenfalls darunter (EDPB Guidelines 2/2023).",
+   "fix": "UMP/CMP im App-Start integrieren, bevor das Werbe-SDK initialisiert wird. Consent-Status an AdMob übergeben; bei Ablehnung nur nicht personalisierte/limited Ads."
+  },
+  {
+   "id": "P-12",
+   "country": "CZ",
+   "pitfall": "Die Speicherdauer wird nur mit 'so lange wie notwendig' angegeben.",
+   "why": "Art. 13 Abs. 2 lit. a) GDPR verlangt die Dauer oder, wenn das nicht möglich ist, die Kriterien ihrer Bestimmung. Eine Leerformel erfüllt das nicht.",
+   "fix": "Für jede Datenkategorie eine konkrete Frist oder ein nachvollziehbares Kriterium nennen (z. B. 'Kontaktanfragen: 12 Monate nach Abschluss der Anfrage')."
+  },
+  {
+   "id": "P-13",
+   "country": "SK",
+   "pitfall": "Das Beschwerderecht wird nur allgemein erwähnt, ohne Behörde und Verfahren.",
+   "why": "§ 19 Abs. 2 lit. d) zákon č. 18/2018 Z. z. verlangt die Information über das Recht, nach § 100 ein Verfahren einzuleiten. Art. 13 Abs. 2 lit. d) GDPR verlangt die zuständige Aufsichtsbehörde.",
+   "fix": "Úrad mit neuer Adresse, Website und E-Mail nennen; auf das Formular 'Návrh na začatie konania o ochrane osobných údajov' verlinken."
+  },
+  {
+   "id": "P-14",
+   "country": "CZ",
+   "pitfall": "Push-Marketing wird für bestehende App-Nutzer ohne gesonderte Einwilligung versendet.",
+   "why": "ÚOOÚ hat Push-Marketingmeldungen als 'obchodní sdělení' nach § 2 písm. f) zákon č. 480/2004 Sb. eingeordnet; § 7 odst. 2 verlangt vorherige Einwilligung. Die Datenschutzerklärung ersetzt diese Einwilligung nicht.",
+   "fix": "Push-Marketing separat opt-in einholen, klar von Service-Mitteilungen trennen und jederzeit abmeldbar machen. Service-Meldungen (z. B. 'Wetterwarnung') nicht als Marketing tarnen."
+  },
+  {
+   "id": "P-15",
+   "country": "SK",
+   "pitfall": "Das Kontaktformular nutzt einen Platzhalter-Endpunkt oder der Formspree-Endpunkt ist nicht erreichbar.",
+   "why": "Ein Formular, das keine Nachricht zustellt, ist keine Kontaktmöglichkeit. Die Policy behauptet dann eine Funktion, die nicht existiert — und der Verantwortliche ist über den angegebenen Weg nicht erreichbar.",
+   "fix": "Formspree-Endpunkt vor Veröffentlichung testen; Fallback-E-Mail-Adresse angeben; in der Policy Formspree als Empfänger und US-Transfer nennen."
+  },
+  {
+   "id": "P-16",
+   "country": "CZ",
+   "pitfall": "Die Policy existiert nur auf Englisch oder nur auf Deutsch.",
+   "why": "Art. 12 Abs. 1 GDPR verlangt klare und einfache Sprache für die betroffenen Personen. ÚOOÚ verlangt in seiner Cookie-Praxis für den tschechischen Markt Tschechisch; für den slowakischen Markt gilt dasselbe mit Slowakisch.",
+   "fix": "Mindestens cs und sk vollständig anbieten; de/en als zusätzliche Fassungen. In jeder Fassung die maßgebliche Version benennen."
+  },
+  {
+   "id": "P-17",
+   "country": "SK",
+   "pitfall": "Die slowakische Neukodifikation wird bereits als geltendes Recht zitiert.",
+   "why": "Der Regierungsentwurf Nr. 1451 ist (Stand 19.10.2026) erst im ersten Lesen; die geplante Wirkung ist 1.1.2027. Er ist noch nicht verkündet.",
+   "fix": "Weiter 18/2018 Z. z. und § 109 ods. 8 ZEK zitieren; die Reform als Watch-Item in der Änderungshistorie führen und die Policy nach Inkrafttreten aktualisieren."
+  },
+  {
+   "id": "P-18",
+   "country": "CZ",
+   "pitfall": "Die Policy beruft sich auf 'GDPR-zertifiziert' oder ein Siegel, ohne dass eine Zertifizierung nach Art. 42 GDPR vorliegt.",
+   "why": "Solche Angaben sind irreführend und können als unlautere Geschäftspraxis oder Verstoß gegen das Transparenzgebot gewertet werden.",
+   "fix": "Nur belegbare Aussagen verwenden. Wenn keine Zertifizierung vorliegt: 'Wir orientieren uns an den Anforderungen der GDPR' statt 'zertifiziert'."
+  }
+ ],
+ "recommendations": [
+  {
+   "country": "CZ",
+   "priority": "high",
+   "recommendation": "Eine vollständige tschechische Fassung der Datenschutzerklärung veröffentlichen und als Standardsprache für CZ verlinken.",
+   "rationale": "ÚOOÚ verlangt verständliche Informationen für den tschechischen Markt; Art. 12 GDPR und die Verbrauchersprachenregel des § 11 zákon č. 634/1992 Sb. sprechen dafür. Eine englische Fassung allein ist für tschechische Nutzer nicht angemessen."
+  },
+  {
+   "country": "CZ",
+   "priority": "high",
+   "recommendation": "ÚOOÚ mit vollständiger Adresse, Website und E-Mail als Beschwerdestelle nennen; keine erfundene 'Datenschutzbehörde'.",
+   "rationale": "Art. 13 Abs. 2 lit. d) GDPR verlangt die zuständige Aufsichtsbehörde. ÚOOÚ ist zentral und unabhängig; die Adresse Pplk. Sochora 27, 170 00 Praha 7 ist aktuell."
+  },
+  {
+   "country": "CZ",
+   "priority": "high",
+   "recommendation": "AdMob/IDFA/UMP in einem eigenen Abschnitt 'Werbung und Tracking' beschreiben: ATT, UMP, IDFA, personalisierte vs. nicht personalisierte Anzeigen, Widerruf, US-Transfer.",
+   "rationale": "Die App nutzt AdMob; ohne diesen Abschnitt ist die Policy unvollständig und die App-Store-Privacy-Labels weichen ab. ATT allein erfüllt die GDPR/ePrivacy-Anforderungen nicht."
+  },
+  {
+   "country": "CZ",
+   "priority": "high",
+   "recommendation": "HealthKit als 'nur Schreiben' beschreiben und ausdrücklich sagen, dass HealthKit-Daten nicht für Werbung, nicht für Datenhändler und nicht für Dritte verwendet werden.",
+   "rationale": "Apple verlangt eine Privacy Policy für HealthKit-Apps und verbietet die Werbenutzung. Die App schreibt Workouts; das ist ein separater Zweck mit eigenen Garantien."
+  },
+  {
+   "country": "CZ",
+   "priority": "medium",
+   "recommendation": "Formspree namentlich als Empfänger und US-Transfer nennen; Formular-Endpunkt testen.",
+   "rationale": "Art. 13 Abs. 1 lit. e) und f) GDPR; ein nicht funktionierendes Formular ist ein zusätzliches Risiko. Formspree ist ein US-Dienst, daher SCCs/TIA oder DPF-Listung prüfen."
+  },
+  {
+   "country": "CZ",
+   "priority": "medium",
+   "recommendation": "Speicherdauer pro Datenkategorie konkretisieren (Standort, Werbe-ID, Kontaktanfrage, Server-Logs, HealthKit).",
+   "rationale": "Art. 13 Abs. 2 lit. a) GDPR; vermeidet die typische 'so lange wie nötig'-Rüge und erleichtert die Löschroutine."
+  },
+  {
+   "country": "CZ",
+   "priority": "medium",
+   "recommendation": "Die tschechische Fassung nicht aus dem Slowakischen oder Deutschen maschinell übersetzen; native Terminologie verwenden (správce, zpracovatel, subjekt údajů, pověřenec).",
+   "rationale": "Die falschen Termini sind der häufigste Qualitätsmangel und können die rechtliche Einordnung verwässern. Ein muttersprachlicher Review ist günstiger als eine Nachbesserung."
+  },
+  {
+   "country": "CZ",
+   "priority": "low",
+   "recommendation": "Bei künftigem Push-Marketing eine separate Opt-in-Einwilligung nach § 7 odst. 2 zákon č. 480/2004 Sb. einführen.",
+   "rationale": "ÚOOÚ hat Push-Marketing als kommerzielle Mitteilung eingeordnet (Entscheidung 15.11.2024). Die Datenschutzerklärung allein genügt nicht."
+  },
+  {
+   "country": "SK",
+   "priority": "high",
+   "recommendation": "Eine vollständige slowakische Fassung veröffentlichen und die neue Behördenadresse Galvaniho 7/B, 821 04 Bratislava verwenden.",
+   "rationale": "Der Úrad ist zum 1.6.2026 umgezogen; alte Vorlagen mit Hraničná 12 sind falsch. Slowakisch ist für den Markt erforderlich (Art. 12 GDPR, § 8 zákon č. 270/1995 Z. z.)."
+  },
+  {
+   "country": "SK",
+   "priority": "high",
+   "recommendation": "§ 15 zákon č. 18/2018 Z. z. (16 Jahre) und § 109 ods. 8 ZEK (Cookie-/SDK-Einwilligung) korrekt zitieren; nicht die tschechischen Paragraphen übernehmen.",
+   "rationale": "Die Altersgrenze und die Cookie-Fundstelle unterscheiden sich. Falsche Zitate sind ein häufiger Formfehler und untergraben die Glaubwürdigkeit der Policy."
+  },
+  {
+   "country": "SK",
+   "priority": "high",
+   "recommendation": "UMP/CMP mit gleichwertigem 'Reject all' einsetzen; Einwilligung nach § 109 ods. 8 ZEK vor Initialisierung des Werbe-SDK einholen.",
+   "rationale": "Die ÚRSO/Úrad-Stellungnahme vom 12.11.2025 verlangt GDPR-konforme, nachweisbare Einwilligung, Ablehnung auf gleicher Ebene, keinen Cookie-Wall und Widerruf so einfach wie die Erteilung. 12 Monate sind als übliche Gültigkeitsdauer genannt."
+  },
+  {
+   "country": "SK",
+   "priority": "high",
+   "recommendation": "HealthKit-Daten als besondere Kategorie (§ 16 zákon č. 18/2018 Z. z.) behandeln und in der Policy klarstellen, dass die App sie nur schreibt und nicht für Werbung nutzt.",
+   "rationale": "Gesundheitsdaten sind besonders geschützt; Apple verbietet die Werbenutzung. Wenn die App HealthKit nur schreibt, sollte sie das ausdrücklich sagen, um Missverständnisse zu vermeiden."
+  },
+  {
+   "country": "SK",
+   "priority": "medium",
+   "recommendation": "Bei einem benannten DPO dessen Kontakt veröffentlichen und dem Úrad melden (§ 44 Abs. 8).",
+   "rationale": "Das ist ein slowakisches Spezifikum gegenüber Tschechien. Die Meldung ist gesetzlich vorgeschrieben, nicht nur eine interne Dokumentation."
+  },
+  {
+   "country": "SK",
+   "priority": "medium",
+   "recommendation": "Push-Marketing nur mit vorheriger Einwilligung nach § 116 ods. 4 ZEK; Soft-Opt-in nach § 116 ods. 16 nur für eigene ähnliche Produkte und maximal 1 Jahr nach Vertragsende.",
+   "rationale": "Die ZEK-Novelle 2025 hat den Begriff des Direktmarketings auf In-App-Benachrichtigungen erweitert. Die Datenschutzerklärung ersetzt die Einwilligung nicht."
+  },
+  {
+   "country": "SK",
+   "priority": "medium",
+   "recommendation": "Die slowakische Neukodifikation (Entwurf Nr. 1451, geplante Wirkung 1.1.2027) als Watch-Item führen und die Policy modular halten.",
+   "rationale": "Bei Inkrafttreten ändern sich die Fundstellen (18/2018 Z. z., § 109 ods. 8 ZEK) und die DPO-Meldepflicht. Eine modulare Policy lässt sich schneller aktualisieren."
+  },
+  {
+   "country": "SK",
+   "priority": "low",
+   "recommendation": "Slowakische Firmen- und Adressformate verwenden: 's. r. o.' mit Leerzeichen, 'IČ DPH', Postleitzahl vor der Stadt.",
+   "rationale": "Formfehler wirken unsauber und können bei Behördenkorrespondenz zu Rückfragen führen. Die Unterschiede zum tschechischen Format sind klein, aber sichtbar."
+  }
+ ],
+ "sources": [
+  {
+   "id": "CZ-01",
+   "country": "CZ",
+   "title": "Postavení Úřadu",
+   "publisher": "Úřad pro ochranu osobních údajů",
+   "url": "https://uoou.gov.cz/urad/postaveni-uradu",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Behördenstatus, Adresse, IČO, Unabhängigkeit, Rechtsgrundlage"
+  },
+  {
+   "id": "CZ-02",
+   "country": "CZ",
+   "title": "Zákon č. 110/2019 Sb., o zpracování osobních údajů",
+   "publisher": "e-Sbírka",
+   "url": "https://e-sbirka.gov.cz/sb/2019/110/2025-08-01?zalozka=text",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "§ 7 (Alter 15), § 62 (Přestupky, Geldbuße 10 Mio. CZK), Gesetzesüberschrift"
+  },
+  {
+   "id": "CZ-03",
+   "country": "CZ",
+   "title": "Cookies — otázky a odpovědi",
+   "publisher": "Úřad pro ochranu osobních údajů",
+   "url": "https://uoou.gov.cz/verejnost/qa-otazky-a-odpovedi/cookies",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Cookie-Einwilligung, Informationspflicht, technische vs. nicht technische Cookies"
+  },
+  {
+   "id": "CZ-04",
+   "country": "CZ",
+   "title": "Metodika k plnění informační povinnosti a k souvisejícím ujednáním vůči zákazníkům",
+   "publisher": "Úřad pro ochranu osobních údajů",
+   "url": "https://uoou.gov.cz/profesional/metodiky-a-doporuceni-pro-spravce/metodika-k-plneni-informacni-povinnosti-a-k-souvisejicim-ujednanim-vuci-zakaznikum",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Informationspflicht, Trennung von AGB und Datenschutzhinweisen, Einwilligung"
+  },
+  {
+   "id": "CZ-05",
+   "country": "CZ",
+   "title": "Praxe ÚOOÚ v oblasti cookies (Seminar 12.6.2024)",
+   "publisher": "Úřad pro ochranu osobních údajů",
+   "url": "https://uoou.gov.cz/media/seminare-uoou/prezentace/2024-06-12-p04-praxe-uoou-v-oblasti-cookies.pdf",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Opt-in seit 2022, häufige Fehler, Sprache (Tschechisch/lokale Sprache), Cookie-Banner-Anforderungen"
+  },
+  {
+   "id": "CZ-06",
+   "country": "CZ",
+   "title": "Společné prohlášení ÚOOÚ a NÚKIB k e-shopovým aplikacím",
+   "publisher": "Úřad pro ochranu osobních údajů / NÚKIB",
+   "url": "https://uoou.gov.cz/novinky/vse/spolecne-prohlaseni-uoou-a-nukib",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "App-Berechtigungen, übermäßige Datenerhebung, EU-Vertreter, Vertrauenswürdigkeit von App-Policies"
+  },
+  {
+   "id": "CZ-07",
+   "country": "CZ",
+   "title": "Příkaz UOOU-05106/23-18 (Push-Marketing)",
+   "publisher": "Úřad pro ochranu osobních údajů",
+   "url": "https://uoou.gov.cz/media/poskytnute-informace/2025/1732025-ii/cj-uoou-0510623-18.pdf",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Push-Nachrichten als 'obchodní sdělení', § 7 odst. 2 zákon č. 480/2004 Sb., Geldbuße"
+  },
+  {
+   "id": "CZ-08",
+   "country": "CZ",
+   "title": "ÚOOÚ uložil pokutu 351 mil. Kč za porušení GDPR",
+   "publisher": "Úřad pro ochranu osobních údajů",
+   "url": "https://uoou.gov.cz/novinky/vse/uoou-ulozil-pokutu-351-mil-kc-za-poruseni-gdpr",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Durchsetzungspraxis bei Tracking/Browser-Extension, Höhe der Geldbußen"
+  },
+  {
+   "id": "CZ-09",
+   "country": "CZ",
+   "title": "Zákon č. 127/2005 Sb., o elektronických komunikacích",
+   "publisher": "Zákony pro lidi",
+   "url": "https://www.zakonyprolidi.cz/cs/2005-127",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "§ 89 odst. 3 Cookie-Einwilligung, Opt-in"
+  },
+  {
+   "id": "CZ-10",
+   "country": "CZ",
+   "title": "Zákon č. 480/2004 Sb., o některých službách informační společnosti",
+   "publisher": "Zákony pro lidi",
+   "url": "https://www.zakonyprolidi.cz/cs/2004-480",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "§ 2 písm. f), § 7 odst. 2 und 4, § 11 — kommerzielle elektronische Mitteilungen"
+  },
+  {
+   "id": "CZ-11",
+   "country": "CZ",
+   "title": "Zákon č. 634/1992 Sb., o ochraně spotřebitele, § 11",
+   "publisher": "e-Sbírka",
+   "url": "https://e-sbirka.gov.cz/sb/1992/634/2019-07-16",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Tschechische Sprache für schriftliche Verbraucherinformationen"
+  },
+  {
+   "id": "CZ-12",
+   "country": "CZ",
+   "title": "Informace o zpracování osobních údajů — kontakt",
+   "publisher": "Úřad pro ochranu osobních údajů",
+   "url": "https://uoou.gov.cz/informace-o-zpracovani-osobnich-udaju",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Aktuelle Adresse, Telefon, E-Mail, Datenschutzbeauftragte"
+  },
+  {
+   "id": "SK-01",
+   "country": "SK",
+   "title": "Úrad na ochranu osobných údajov Slovenskej republiky",
+   "publisher": "Úrad na ochranu osobných údajov SR",
+   "url": "https://dataprotection.gov.sk/sk/urad",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Behördenstatus, Aufgaben, Kontakt"
+  },
+  {
+   "id": "SK-02",
+   "country": "SK",
+   "title": "Úrad na ochranu osobných údajov SR mení sídlo",
+   "publisher": "Úrad na ochranu osobných údajov SR",
+   "url": "https://dataprotection.gov.sk/sk/aktuality/urad-ochranu-osobnych-udajov-sr-meni-sidlo.html",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Neue Adresse Galvaniho 7/B, 821 04 Bratislava, IČO, Telefon"
+  },
+  {
+   "id": "SK-03",
+   "country": "SK",
+   "title": "Zákon č. 18/2018 Z. z., o ochrane osobných údajov",
+   "publisher": "Slov-Lex",
+   "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/20260818.html",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "§ 15 (Alter 16), §§ 19–20 (Informationspflicht), § 44 Abs. 8 (DPO), § 100 (Beschwerde), § 104 (Geldbußen)"
+  },
+  {
+   "id": "SK-04",
+   "country": "SK",
+   "title": "Zákon č. 452/2021 Z. z., o elektronických komunikáciách (novelizované znenie)",
+   "publisher": "Slov-Lex",
+   "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2021/452/20251112.html",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "§ 109 ods. 8 Cookie-Einwilligung, § 116 Direktmarketing, Novelle 2025"
+  },
+  {
+   "id": "SK-05",
+   "country": "SK",
+   "title": "Stanovisko k získavaniu súhlasu podľa § 109 ods. 8 ZEK (12.11.2025)",
+   "publisher": "Úrad pre reguláciu elektronických komunikácií a poštových služieb SR / Úrad na ochranu osobných údajov SR",
+   "url": "https://www.teleoff.gov.sk/files/urad/odbory-oddelenia/odbor-statneho-dohladu-elektronickych-komunikacii/problematika-cookies/stanovisko-uradu-k-ziskavaniu-suhlasu/cookies-stanovisko_12-11-2025.pdf",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Cookie-Einwilligung, Reject gleichwertig, Cookie-Wall unzulässig, 12 Monate, Widerruf"
+  },
+  {
+   "id": "SK-06",
+   "country": "SK",
+   "title": "GDPR slovník — mobilná aplikácia",
+   "publisher": "Úrad na ochranu osobných údajov SR",
+   "url": "https://dataprotection.gov.sk/sk/legislativa-metodiky/slovnik-gdpr/m/mobilna-aplikacia/",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Begriffe und App-spezifische Einordnung"
+  },
+  {
+   "id": "SK-07",
+   "country": "SK",
+   "title": "Frequently Asked Questions (FAQ) — child's consent",
+   "publisher": "Úrad na ochranu osobných údajov SR",
+   "url": "https://dataprotection.gov.sk/en/legislation/guidelines-faq/frequently-asked-questions-faq",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Alter 16 bei Diensten der Informationsgesellschaft"
+  },
+  {
+   "id": "SK-08",
+   "country": "SK",
+   "title": "Informačná povinnosť — vzory a formuláre",
+   "publisher": "Úrad na ochranu osobných údajov SR",
+   "url": "https://dataprotection.gov.sk/sk/urad/informacna-povinnost",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Aufbau und Umfang der Informationspflicht, Muster"
+  },
+  {
+   "id": "SK-09",
+   "country": "SK",
+   "title": "Zákon č. 270/1995 Z. z., o štátnom jazyku Slovenskej republiky",
+   "publisher": "Slov-Lex",
+   "url": "https://static.slov-lex.sk/pdf/SK/ZZ/1995/270/ZZ_1995_270_20220801.pdf",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "§ 8 Abs. 1, 5, 6 — slowakische Sprache für Verbraucherinformationen und Werbung"
+  },
+  {
+   "id": "SK-10",
+   "country": "SK",
+   "title": "Nový zákon o ochrane osobných údajov je v parlamente",
+   "publisher": "IOSEC Slovakia",
+   "url": "https://iosec.eu/sk/znalosti/blog/novy-zakon-o-ochrane-osobnych-udajov-v-parlamente",
+   "type": "secondary",
+   "accessed": "2026-12-02",
+   "usedFor": "Entwurf Nr. 1451, Stand 19.10.2026, geplante Wirkung 1.1.2027, Cookie-Überführung"
+  },
+  {
+   "id": "SK-11",
+   "country": "SK",
+   "title": "Novela zákona o elektronických komunikáciách a novinky pre rok 2026",
+   "publisher": "Legalion",
+   "url": "https://www.legalion.sk/2026/01/22/novela-zakona-o-elektronickych-komunikaciach-a-novinky-pre-rok-2026",
+   "type": "secondary",
+   "accessed": "2026-12-02",
+   "usedFor": "ZEK-Novelle 2025: § 109 ods. 8, § 116 ods. 2, 4, 16, Soft-Opt-in 1 Jahr"
+  },
+  {
+   "id": "EU-01",
+   "country": "EU",
+   "title": "EDPB Guidelines 2/2023 on Technical Scope of Art. 5(3) ePrivacy Directive",
+   "publisher": "European Data Protection Board",
+   "url": "https://edpb.europa.eu/system/files/2023-11/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_en.pdf",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Art. 5 Abs. 3 gilt für Cookies, Local Storage, SDK-Identifier, Fingerprinting, Pixel"
+  },
+  {
+   "id": "EU-02",
+   "country": "EU",
+   "title": "User Privacy and Data Use — App Tracking Transparency",
+   "publisher": "Apple Developer",
+   "url": "https://developer.apple.com/app-store/user-privacy-and-data-use",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "ATT ab iOS 14.5, IDFA ohne ATT = Null, Purpose String, keine Gating/Incentivierung, EU-Regeln"
+  },
+  {
+   "id": "EU-03",
+   "country": "EU",
+   "title": "HealthKit — Protecting user privacy",
+   "publisher": "Apple Developer",
+   "url": "https://developer.apple.com/documentation/healthkit/protecting-user-privacy",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Privacy Policy für HealthKit-Apps, Werbeverbot, Weitergabeverbot, Verkaufsverbot"
+  },
+  {
+   "id": "EU-04",
+   "country": "EU",
+   "title": "Google consent management requirements for serving ads in the EEA, the UK, and Switzerland",
+   "publisher": "Google AdMob Help",
+   "url": "https://support.google.com/admob/answer/13554116?hl=en",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "Zertifizierte CMP/TCF-Pflicht für personalisierte Anzeigen, UMP SDK, Child-Directed/TFUA"
+  },
+  {
+   "id": "EU-05",
+   "country": "EU",
+   "title": "Create a European regulations message for apps",
+   "publisher": "Google AdMob Help",
+   "url": "https://support.google.com/admob/answer/10113207?hl=en",
+   "type": "official",
+   "accessed": "2026-12-02",
+   "usedFor": "UMP-Einrichtung, Consent-Nachricht, Nutzerentscheidungen"
+  }
+ ]
+}

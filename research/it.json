@@ -1,0 +1,886 @@
+{
+  "country": "Italia",
+  "language": "it",
+  "authority": [
+    {
+      "name": "Garante per la protezione dei dati personali",
+      "shortName": "Garante Privacy / GPDP",
+      "role": "Unabhängige Aufsichtsbehörde (Art. 51 GDPR; Art. 2-bis und Artt. 153 ff. D.Lgs. 196/2003)",
+      "address": "Piazza Venezia 11, 00187 Roma, Italia",
+      "phone": "+39 06 696771",
+      "email": "protocollo@gpdp.it",
+      "pec": "protocollo@pec.gpdp.it",
+      "website": "https://www.garanteprivacy.it",
+      "complaintPage": "https://garanteprivacy.it/diritti/come-agire-per-tutelare-i-tuoi-dati-personali/reclamo",
+      "notes": [
+        "Einzige Datenschutzaufsichtsbehörde Italiens mit Sitz in Rom; es gibt keine regionalen Datenschutzbehörden.",
+        "Beschwerde (reclamo) nach Art. 77 GDPR und Artt. 140-bis bis 143 Codice: per PEC an protocollo@pec.gpdp.it, per Einschreiben an Piazza Venezia 11, 00187 Roma, oder persönlich.",
+        "Zuständig auch für Anbieter ohne EU-Niederlassung, die italienische Nutzer adressieren (Art. 3 Abs. 2 GDPR). In diesem Fall greift kein One-Stop-Shop (Art. 56 GDPR) - der Garante handelt eigenständig (so ausdrücklich im Character.AI-Fall, Provv. 3.7.2026).",
+        "Durchsetzung auch über den Nucleo speciale tutela privacy e frodi tecnologiche der Guardia di Finanza (Memorandum vom 30.03.2021); Untersuchungen umfassen Dekompilierung von Apps und Netzwerkverkehr.",
+        "Der Garante veröffentlicht Faustregeln und Vademecum speziell zu Apps und Fitness-Trackern (gpdp.it/temi/app, gpdp.it/fitness-tracker)."
+      ]
+    },
+    {
+      "name": "Autorità Garante della Concorrenza e del Mercato",
+      "shortName": "AGCM",
+      "role": "Wettbewerbs- und Verbraucherschutzbehörde; überschneidende Zuständigkeit bei Werbe-Tracking, ATT-Prompt und irreführender Werbung",
+      "address": "Piazza Giuseppe Verdi 6/A, 00198 Roma, Italia",
+      "website": "https://www.agcm.it",
+      "notes": [
+        "Hat am 22.12.2025 Apple wegen der App Tracking Transparency (ATT) mit 98.635.416,67 EUR wegen Missbrauchs einer marktbeherrschenden Stellung (Art. 102 TFUE) sanktioniert.",
+        "Kernaussage der AGCM: Der ATT-Prompt allein erfüllt die Datenschutzanforderungen nicht; Entwickler müssten den Konsens doppelt einholen (ATT + eigenes CMP).",
+        "Das steht in Spannung zur Position des Garante (Provv. 4.8.2025, n. 456), der den ATT-Prompt für sich genommen als gültigen Konsensmechanismus nach Art. 5 Abs. 3 ePrivacy-RL / Art. 122 Codice ansieht.",
+        "Praktische Folge für die App: ATT und UMP/CMP parallel betreiben, nicht auf einen der beiden Mechanismus vertrauen."
+      ]
+    },
+    {
+      "name": "Nucleo speciale tutela privacy e frodi tecnologiche - Guardia di Finanza",
+      "shortName": "GdF Nucleo privacy",
+      "role": "Ermittlungsorgan des Garante für technische Inspektionen, Cookie- und App-Prüfungen",
+      "website": "https://www.gdf.gov.it",
+      "notes": [
+        "Wird vom Garante mit Online-Accertamenti beauftragt, insbesondere zur Prüfung von Cookie-Bannern und App-Verhalten (z. B. Provv. Milia 13.11.2024, Provv. Foodinho 2024).",
+        "Prüft auch, ob das tatsächliche SDK-Verhalten mit der Datenschutzerklärung übereinstimmt."
+      ]
+    }
+  ],
+  "nationalLaws": [
+    {
+      "id": "gdpr",
+      "name": "Regolamento (UE) 2016/679 (GDPR)",
+      "type": "EU-Verordnung, unmittelbar anwendbar",
+      "relevance": "Primäre Rechtsgrundlage. Art. 12-14 (Transparenz), Art. 6/7/9 (Rechtsgrundlagen), Art. 44-49 (Drittlandstransfer), Art. 77-79 (Rechte und Rechtsbehelfe)."
+    },
+    {
+      "id": "codice-privacy",
+      "name": "D.Lgs. 30 giugno 2003, n. 196 - Codice in materia di protezione dei dati personali",
+      "type": "Nationales Gesetz, angepasst durch D.Lgs. 10 agosto 2018, n. 101",
+      "relevance": "Ergänzt das GDPR um nationale Spezifika. Für die App relevant:",
+      "keyArticles": [
+        {
+          "article": "Art. 2-ter",
+          "content": "Base giuridica und Prinzipien; Grenzen für die Nutzung von Daten zu Werbezwecken."
+        },
+        {
+          "article": "Art. 2-quinquies",
+          "content": "Digitale Einwilligungsfähigkeit ab 14 Jahren für Dienste der Informationsgesellschaft; darunter Einwilligung des/der Erziehungsberechtigten. Abs. 2 verlangt eine besonders klare, einfache und für Minderjährige verständliche Informativa."
+        },
+        {
+          "article": "Art. 2-septies",
+          "content": "Garantiemaßnahmen für genetische, biometrische und Gesundheitsdaten; Daten dürfen nicht verbreitet (diffusi) werden. Verstöße fallen in die höchste Sanktionsstufe (Art. 83 Abs. 5 GDPR, Art. 166 Abs. 2 Codice)."
+        },
+        {
+          "article": "Art. 122",
+          "content": "Umsetzung der ePrivacy-Richtlinie: Speichern von Informationen im Endgerät oder Zugriff darauf nur mit vorheriger informierter Einwilligung. Gilt für Cookies UND für andere Tracking-Instrumente einschließlich App-SDKs und Werbe-IDs."
+        },
+        {
+          "article": "Art. 130",
+          "content": "Elektronische Werbung: Opt-in; eng begrenzte Ausnahme für Soft-Spam bei bestehender Kundenbeziehung."
+        },
+        {
+          "article": "Art. 140-bis bis 143",
+          "content": "Reclamo-Verfahren vor dem Garante."
+        },
+        {
+          "article": "Art. 166",
+          "content": "Sanktionsrahmen des Codice; verweist auf die Bußgeldobergrenzen des Art. 83 GDPR (20 Mio. EUR bzw. 4 % des weltweiten Jahresumsatzes)."
+        },
+        {
+          "article": "Art. 167",
+          "content": "Straftatbestand der rechtswidrigen Datenverarbeitung, u. a. bei Verstoß gegen die Garantiemaßnahmen nach Art. 2-septies."
+        }
+      ]
+    },
+    {
+      "id": "eprivacy",
+      "name": "Direttiva 2002/58/CE (ePrivacy-Richtlinie), umgesetzt durch Art. 122 Codice",
+      "type": "EU-Richtlinie / nationale Umsetzung",
+      "relevance": "Art. 5 Abs. 3 verlangt Einwilligung für jeden Zugriff auf das Endgerät (IDFA, Advertising ID, SDK-Speicher). Nach EDPB-Leitlinie 2/2023 gilt die Ausnahme, wenn ein Sensor ausschließlich lokal auf dem Gerät ausgewertet wird und keine Übermittlung erfolgt."
+    },
+    {
+      "id": "codice-consumo",
+      "name": "D.Lgs. 6 settembre 2005, n. 206 - Codice del Consumo",
+      "type": "Verbraucherschutzgesetz",
+      "relevance": "Artt. 33-35: Klauseln müssen klar und verständlich abgefasst sein. Stützt zusammen mit Art. 12 GDPR die Pflicht, die Informativa in verständlichem Italienisch bereitzustellen."
+    },
+    {
+      "id": "dpr-101-2018",
+      "name": "D.Lgs. 10 agosto 2018, n. 101",
+      "type": "Anpassungsgesetz",
+      "relevance": "Hat das Codice privacy an das GDPR angepasst; eingeführt wurden u. a. Art. 2-quinquies (14 Jahre) und Art. 2-septies."
+    },
+    {
+      "id": "dpa-usa",
+      "name": "Decisione di adeguatezza UE-USA (EU-US Data Privacy Framework) vom 10.07.2023",
+      "type": "Angemessenheitsbeschluss",
+      "relevance": "Gültiger Transfermechanismus nur für zertifizierte US-Empfänger. Zertifizierungsstatus jedes Empfängers (Google LLC, Formspree Inc., Apple Inc.) muss vor Veröffentlichung geprüft und in der Informativa benannt werden."
+    },
+    {
+      "id": "linee-guida-cookie",
+      "name": "Linee guida cookie e altri strumenti di tracciamento, Provv. n. 231 vom 10.06.2021 (G.U. n. 163 vom 09.07.2021)",
+      "type": "Verwaltungsakt / Soft Law mit Bindungswirkung in der Praxis",
+      "relevance": "Gelten ausdrücklich für alle Endgeräte (PC, Tablet, Smartphone, IoT) und für aktive wie passive Identifikatoren. Damit auch für App-SDKs und Werbe-IDs. Kernpunkte: Granularität, kein Scrollen als Konsens, kein Cookie-Wall, Nachweisbarkeit, 6-Monats-Frist für erneute Abfrage, Widerruf so einfach wie Erteilung."
+    },
+    {
+      "id": "linee-guida-profilazione",
+      "name": "Linee guida in materia di trattamento di dati personali per profilazione on line, Provv. 19.03.2015 (doc. web 3881513)",
+      "type": "Soft Law",
+      "relevance": "Ältere, aber weiter zitierte Leitlinie zur Online-Profilierung und zu Werbe-Tracking."
+    },
+    {
+      "id": "edpb-2-2023",
+      "name": "EDPB Guidelines 2/2023 on the Technical Scope of Art. 5(3) ePrivacy Directive",
+      "type": "EU-Leitlinie",
+      "relevance": "Wichtig für die Standortfunktion: Zugriff auf Gerätesensoren ohne Übermittlung nach außen fällt nicht unter Art. 5 Abs. 3 ePrivacy; die GDPR-Transparenzpflichten bleiben."
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "controller-identity",
+      "title": "Identität und Kontaktdaten des Titolare del trattamento",
+      "requirement": "Vollständiger Name/Firmenname, Rechtsform, Sitz, E-Mail; bei juristischen Personen auch P. IVA. Eine reine Webseiten-Angabe genügt nicht.",
+      "legalBasis": "Art. 13 Abs. 1 lit. a GDPR",
+      "italianSpecific": "Der Garante prüft die Angabe in jedem Verfahren zuerst. Fehlt sie oder ist sie unklar, wird die gesamte Informativa als untauglich bewertet.",
+      "appSpecific": "SkiExplorer betreibt kein Konto; die Kontaktaufnahme läuft über Formspree. Der Titolare muss also mit einer real erreichbaren Adresse genannt werden, nicht nur mit dem Formular."
+    },
+    {
+      "id": "eu-representative",
+      "title": "EU-Vertreter nach Art. 27 GDPR, falls der Titolare außerhalb der EU sitzt",
+      "requirement": "Name und Anschrift des Vertreters in der Union sind in der Informativa zu nennen.",
+      "legalBasis": "Art. 13 Abs. 1 lit. a, Art. 27 GDPR",
+      "italianSpecific": "Der Garante hat im Character.AI-Verfahren (Provv. 3.7.2026) die fehlende bzw. verspätete Benennung des EU-Vertreters ausdrücklich gerügt.",
+      "appSpecific": "Nur relevant, wenn der Herausgeber nicht in der EU sitzt. Sitzt er in Deutschland, entfällt dies."
+    },
+    {
+      "id": "dpo",
+      "title": "Kontaktdaten des RPD/DPO, sofern benannt",
+      "requirement": "Ist ein Responsabile della protezione dei dati (RPD) benannt, sind dessen Kontaktdaten anzugeben. Ist keiner benannt, ist das nicht zu erwähnen - aber auch nicht zu behaupten, es gäbe einen.",
+      "legalBasis": "Art. 13 Abs. 1 lit. b GDPR",
+      "italianSpecific": "Der Garante formuliert in seiner Guida: Kontaktdaten des RPD, 'ove esistente'.",
+      "appSpecific": "Bei einer App ohne Profilbildung, ohne systematische Überwachung und ohne umfangreiche besondere Daten ist ein DPO regelmäßig nicht Pflicht (Art. 37 GDPR)."
+    },
+    {
+      "id": "purposes-legal-basis",
+      "title": "Finalità und Base giuridica - pro Verarbeitung, nicht als Sammelliste",
+      "requirement": "Zu jeder Finalità ist genau eine Rechtsgrundlage nach Art. 6 Abs. 1 GDPR anzugeben (ggf. Art. 9 Abs. 2 für Gesundheitsdaten). Keine alternativen 'oder'-Basisangaben für denselben Vorgang.",
+      "legalBasis": "Art. 13 Abs. 1 lit. c GDPR",
+      "italianSpecific": "Der Garante hat im Character.AI-Verfahren (2026) ausdrücklich beanstandet, dass für dieselben Verarbeitungen mehrere alternative Rechtsgrundlagen genannt wurden - das sei für die Interessierten irreführend. Im Replika-Verfahren (2025) war das vollständige Fehlen der Base giuridica zentraler Vorwurf.",
+      "appSpecific": "Mindestens zu trennen: (1) Standort lokal, (2) Kartensuche/MapKit, (3) Wetter/WeatherKit, (4) Werbung personalisiert, (5) Werbung nicht personalisiert/Messung, (6) HealthKit-Schreiben, (7) Kontaktformular."
+    },
+    {
+      "id": "legitimate-interest",
+      "title": "Beschreibung des berechtigten Interesses",
+      "requirement": "Wird Art. 6 Abs. 1 lit. f GDPR als Grundlage herangezogen, ist das konkrete Interesse zu benennen und eine Interessenabwägung nachvollziehbar zu machen.",
+      "legalBasis": "Art. 13 Abs. 1 lit. d GDPR",
+      "italianSpecific": "Der Garante akzeptiert berechtigtes Interesse nicht für personalisierte Werbung, die auf Geräteinformationen zugreift (TikTok-Provv. 7.7.2022)."
+    },
+    {
+      "id": "recipients",
+      "title": "Empfänger bzw. Empfängerkategorien",
+      "requirement": "Konkrete Benennung der Dienstleister, nicht nur 'Dritte'. Bei Auftragsverarbeitern genügt die Kategorie, sofern die Informativa klarstellt, dass es sich um Responsabili del trattamento nach Art. 28 handelt.",
+      "legalBasis": "Art. 13 Abs. 1 lit. e GDPR",
+      "italianSpecific": "Der Garante verlangt in der Praxis die namentliche Nennung der eingesetzten Dienste (so geschehen im Poste/ThreatMetrix-Verfahren: die pauschale Erwähnung 'Sistema antifrode' genügte nicht).",
+      "appSpecific": "Namentlich zu nennen: Apple Inc. (MapKit, WeatherKit, HealthKit), Google Ireland Ltd./Google LLC (AdMob), Formspree Inc. (Kontaktformular)."
+    },
+    {
+      "id": "third-country-transfer",
+      "title": "Drittlandstransfer und Garantien",
+      "requirement": "Angabe, ob Daten in Drittländer übermittelt werden, in welche Länder und auf welcher Grundlage (Angemessenheitsbeschluss, SCC, Ausnahmen nach Art. 49).",
+      "legalBasis": "Art. 13 Abs. 1 lit. f, Artt. 44-49 GDPR",
+      "italianSpecific": "Provv. 9.6.2022, n. 224 (Google Analytics/Caffeina Media): Übermittlung in die USA ohne tragfähige Zusatzgarantien ist rechtswidrig; selbst gekürzte IP-Adressen gelten als personenbezogen. Der Garante kündigte Folgeverfahren und Inspektionen an.",
+      "appSpecific": "Drei US-Bezüge: AdMob (Google LLC), Formspree (AWS in den USA, SCC), Apple (MapKit/WeatherKit - Apple ist DPF-zertifiziert; Status prüfen)."
+    },
+    {
+      "id": "retention",
+      "title": "Speicherdauer oder konkrete Kriterien",
+      "requirement": "Pro Datenkategorie eine konkrete Frist oder zumindest nachprüfbare Kriterien. Die Formel 'per il tempo necessario' allein genügt nicht.",
+      "legalBasis": "Art. 13 Abs. 2 lit. a GDPR",
+      "italianSpecific": "Foodinho (Provv. 10.6.2021, n. 234): Verstoß gegen Art. 13 Abs. 2 lit. a, weil die Speicherfristen nur pauschal und ungenau angegeben waren. Poste/PostePay (Provv. n. 237/2026): fehlende Angabe von Aufbewahrungsfristen ausdrücklich gerügt."
+    },
+    {
+      "id": "rights",
+      "title": "Rechte der Interessierten",
+      "requirement": "Aufzählung von Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch; Hinweis auf Art. 22 bei automatisierter Entscheidungsfindung.",
+      "legalBasis": "Art. 13 Abs. 2 lit. b und c GDPR",
+      "italianSpecific": "Der Garante verlangt die Angabe des konkreten Ausübungswegs (E-Mail-Adresse oder Formular), nicht nur die abstrakte Nennung der Rechte."
+    },
+    {
+      "id": "withdraw-consent",
+      "title": "Widerruf der Einwilligung",
+      "requirement": "Hinweis, dass die Einwilligung jederzeit ohne Nachteil widerrufen werden kann und der Widerruf die Rechtmäßigkeit der bisherigen Verarbeitung nicht berührt.",
+      "legalBasis": "Art. 13 Abs. 2 lit. c, Art. 7 Abs. 3 GDPR",
+      "italianSpecific": "Standardformel: 'Può revocare il consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento basata sul consenso prestato prima della revoca.'"
+    },
+    {
+      "id": "complaint-garante",
+      "title": "Beschwerderecht beim Garante - mit Adresse",
+      "requirement": "Ausdrücklicher Hinweis auf das Recht, Beschwerde beim Garante per la protezione dei dati personali einzulegen, inklusive Sitz und Website.",
+      "legalBasis": "Art. 13 Abs. 2 lit. d GDPR, Art. 77 GDPR, Artt. 140-bis ff. Codice",
+      "italianSpecific": "Der Garante gilt als die in der Informativa zu nennende Aufsichtsbehörde. Formulierung: 'Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma - www.garanteprivacy.it'.",
+      "appSpecific": "Zusätzlich auf das Klagerecht nach Art. 79 GDPR hinweisen."
+    },
+    {
+      "id": "necessity",
+      "title": "Freiwilligkeit/Zwang der Datenbereitstellung und Folgen der Verweigerung",
+      "requirement": "Angabe, ob die Bereitstellung gesetzlich, vertraglich oder für die Leistung erforderlich ist und welche Folgen die Nichtbereitstellung hat.",
+      "legalBasis": "Art. 13 Abs. 2 lit. e GDPR",
+      "italianSpecific": "Bei einer App ohne Konto besonders relevant: Die Standortfreigabe ist optional, die App muss ohne sie nutzbar bleiben (Kartenansicht ohne Ortung)."
+    },
+    {
+      "id": "automated-decisions",
+      "title": "Automatisierte Entscheidungsfindung und Profilierung",
+      "requirement": "Information über Logik, Bedeutung und Folgen, wenn Profiling stattfindet. Bei reiner Werbe-Profilierung durch AdMob ist zumindest darauf hinzuweisen.",
+      "legalBasis": "Art. 13 Abs. 2 lit. f, Art. 22 GDPR",
+      "italianSpecific": "Foodinho (2021 und 2024): fehlende Information über algorithmische Bewertung und fehlende Widerspruchsmöglichkeit wurden sanktioniert. Der Maßstab ist streng."
+    },
+    {
+      "id": "minors",
+      "title": "Minderjährige - 14-Jahres-Schwelle",
+      "requirement": "Klarstellung, ob sich das Angebot an Minderjährige richtet; bei direkter Adressierung unter 14 Jahren Einwilligung des/der Erziehungsberechtigten; Sprache besonders klar und einfach.",
+      "legalBasis": "Art. 8 GDPR, Art. 2-quinquies Codice",
+      "italianSpecific": "Italien senkt die Schwelle von 16 auf 14 Jahre. Der Garante hat in Replika (2025) und Character.AI (2026) fehlende oder umgehbare Alterssperren massiv gerügt.",
+      "appSpecific": "SkiExplorer ist kein Kinderspiel, aber eine kostenlose Freizeit-App mit Werbung. Empfehlung: 'non destinata a minori di 14 anni' plus wirksame Altersabfrage bei Werbe-Konsens."
+    },
+    {
+      "id": "tracking-disclosure",
+      "title": "Tracking- und Werbe-Abschnitt nach den Cookie-Leitlinien 2021",
+      "requirement": "Kategorien der Tracker (technisch/nicht technisch), Zwecke, Speicherdauer, Drittanbieter, Rechtsgrundlage, Widerrufsweg, Hinweis auf die Nicht-Notwendigkeit der Einwilligung für technisch notwendige Instrumente.",
+      "legalBasis": "Art. 122 Codice, Art. 13 GDPR, Linee guida cookie n. 231/2021",
+      "italianSpecific": "Die Leitlinien gelten für 'aktive' und 'passive' Identifikatoren und für alle Endgeräte - damit auch für App-SDKs und IDFA. Der Garante verlangt, dass die Einwilligung dokumentiert wird und nicht öfter als alle sechs Monate erneut abgefragt wird.",
+      "appSpecific": "IDFA-Zugriff durch AdMob ist ein nicht-technischer Tracker: Einwilligung nach Art. 122 Codice ist zwingend, unabhängig vom ATT-Prompt."
+    },
+    {
+      "id": "health-data",
+      "title": "Gesundheitsdaten (HealthKit)",
+      "requirement": "Gesundheitsdaten sind besondere Kategorien nach Art. 9 GDPR; sie dürfen nicht verbreitet werden und unterliegen den Garantiemaßnahmen nach Art. 2-septies Codice. Werbezwecke sind ausgeschlossen.",
+      "legalBasis": "Art. 9 GDPR, Art. 2-septies Codice",
+      "italianSpecific": "Verstöße gegen Art. 2-septies fallen in die höchste Sanktionsstufe. Der Garante hat mehrfach betont, dass Fitness- und Gesundheits-Apps besonders intensiv geprüft werden (Vademecum Fitness Tracker, 2024).",
+      "appSpecific": "SkiExplorer schreibt Trainingsdaten nur in Apple Health. Die Informativa muss klarstellen: Schreiben nur auf Anweisung der Nutzerin/des Nutzers, kein Auslesen, keine Übermittlung an den Titolare, keine Nutzung für Werbung."
+    },
+    {
+      "id": "italian-language",
+      "title": "Informativa in italienischer Sprache",
+      "requirement": "Die Informativa muss in der Sprache des Zielmarkts vorliegen. Für einen in Italien angebotenen Dienst ist eine rein englische Fassung nicht ausreichend.",
+      "legalBasis": "Art. 12 Abs. 1 GDPR (linguaggio semplice e chiaro), Art. 13 GDPR; Art. 33 Codice del Consumo",
+      "italianSpecific": "Ständige Praxis des Garante: Replika/Luka (Provv. 10.4.2025) - Policy nur in Englisch; Character.AI (Provv. 3.7.2026) - erste Fassung nur in Englisch, spätere Übersetzung mit Ungenauigkeiten; Milia (Provv. 13.11.2024) - Cookie-Informativa nicht auf Italienisch; GoPillar (Provv. 23.9.2026) - englisches Template; DeepSeek-Blockierung (30.1.2025) - u. a. wegen englischer Policy.",
+      "appSpecific": "Die App liefert bereits Italienisch als UI-Sprache. Die Informativa muss zwingend mitgeliefert werden - nicht nur als englischer Fallback."
+    },
+    {
+      "id": "accessibility-in-app",
+      "title": "Erreichbarkeit in der App (maximal zwei Taps)",
+      "requirement": "Die Informativa muss vor der Datenerhebung verfügbar sein und in der App dauerhaft leicht zugänglich bleiben; zusätzlich im App-Store-Eintrag.",
+      "legalBasis": "Art. 12 Abs. 1, Art. 13 GDPR",
+      "italianSpecific": "Der Garante verweist auf die EDPB-Transparenzleitlinien: Informationen sollten nicht mehr als zwei Taps entfernt sein, z. B. über einen Menüpunkt 'Privacy'.",
+      "appSpecific": "Eigener Menüpunkt 'Informativa privacy' in den Einstellungen, ohne Login."
+    },
+    {
+      "id": "version-date",
+      "title": "Versionsdatum und Änderungshistorie",
+      "requirement": "Datum der letzten Aktualisierung, idealerweise mit Hinweis auf wesentliche Änderungen und deren Inkrafttreten.",
+      "legalBasis": "Art. 12 Abs. 1, Art. 5 Abs. 1 lit. a GDPR (Transparenz, Rechenschaft)",
+      "italianSpecific": "Der Garante bewertet eine veraltete oder nicht nachvollziehbare Informativa als Indiz für mangelnde Rechenschaftspflicht.",
+      "appSpecific": "Bei Änderungen an SDKs oder Werbepartnern die Informativa vor dem Update veröffentlichen, nicht danach."
+    },
+    {
+      "id": "store-consistency",
+      "title": "Konsistenz mit App-Store-Datenschutzangaben",
+      "requirement": "Die Angaben im App-Store-Datenschutzlabel (Apple) und im Google-Play-Data-Safety-Formular müssen der Informativa und dem tatsächlichen SDK-Verhalten entsprechen.",
+      "legalBasis": "Art. 5 Abs. 1 lit. a, Art. 24 GDPR",
+      "italianSpecific": "Der Garante prüft zunehmend technisch (Dekompilierung, Netzwerkverkehr); Abweichungen zwischen Erklärung und Laufzeitverhalten sind ein eigenständiger Vorwurf.",
+      "appSpecific": "Bei AdMob: 'Identifiers - Advertising' und 'Usage Data' im Apple-Label müssen mit dem Werbeabschnitt der Informativa deckungsgleich sein."
+    }
+  ],
+  "wordingNotes": [
+    {
+      "term": "Sprache der Informativa",
+      "guidance": "Italienisch ist Pflicht, nicht Option. Wenn mehrere Sprachfassungen existieren, muss klar benannt werden, welche Fassung im Konfliktfall maßgeblich ist - und die italienische Fassung darf nicht schlechter sein als die englische.",
+      "example": "Il presente documento è disponibile in italiano. In caso di discrepanze tra le versioni linguistiche, prevale la versione italiana."
+    },
+    {
+      "term": "Titolare del trattamento",
+      "guidance": "Standardbegriff für den Verantwortlichen. Nicht 'proprietario', nicht 'gestore', nicht 'società titolare'. Immer mit vollständiger Anschrift und Kontakt.",
+      "example": "Titolare del trattamento è SkiExplorer, con sede legale in [indirizzo], e-mail [indirizzo]."
+    },
+    {
+      "term": "Responsabile del trattamento",
+      "guidance": "Begriff für den Auftragsverarbeiter (Art. 28 GDPR). Nicht mit 'responsabile della protezione dei dati' verwechseln - das ist der DPO.",
+      "example": "I dati possono essere trattati, per conto del Titolare, da soggetti designati come Responsabili del trattamento ai sensi dell'art. 28 del Regolamento."
+    },
+    {
+      "term": "Responsabile della protezione dei dati (RPD) / Data Protection Officer (DPO)",
+      "guidance": "Immer die italienische Abkürzung RPD mitführen, in Klammern DPO. Nur nennen, wenn tatsächlich benannt.",
+      "example": "Responsabile della protezione dei dati (RPD/DPO): [nome], e-mail [indirizzo]."
+    },
+    {
+      "term": "Interessato",
+      "guidance": "Begriff für die betroffene Person. Nicht 'utente' als Rechtsbegriff - 'utente' ist die technische Rolle, 'interessato' die datenschutzrechtliche.",
+      "example": "L'interessato ha il diritto di ottenere dal Titolare la conferma che sia o meno in corso un trattamento di dati personali che lo riguardano."
+    },
+    {
+      "term": "Base giuridica del trattamento",
+      "guidance": "Feste Abschnittsüberschrift. Pro Finalità eine Basis, mit Artikel und Buchstabe zitiert.",
+      "example": "Base giuridica: art. 6, par. 1, lett. a) del Regolamento (consenso dell'interessato)."
+    },
+    {
+      "term": "Finalità del trattamento",
+      "guidance": "Konkret und mechanisch beschreiben, nicht abstrakt. 'Die Koordinaten des gewählten Skigebiets werden an Apple WeatherKit übermittelt', nicht 'Wetterdaten können verarbeitet werden'.",
+      "example": "Finalità: visualizzazione della mappa e ricerca delle località sciistiche tramite Apple MapKit."
+    },
+    {
+      "term": "Periodo di conservazione dei dati",
+      "guidance": "Standardüberschrift. Fristen pro Kategorie oder nachprüfbare Kriterien. Die Formel 'per il tempo necessario' ist allein unzureichend.",
+      "example": "I dati trasmessi tramite il modulo di contatto sono conservati per 24 mesi dalla ricezione della richiesta."
+    },
+    {
+      "term": "Destinatari / categorie di destinatari",
+      "guidance": "Standardüberschrift. Dienstleister namentlich nennen, mit Rolle (Titolare autonomo oder Responsabile).",
+      "example": "Destinatari: Apple Inc. (mappe e meteo), Google Ireland Limited e Google LLC (pubblicità), Formspree Inc. (modulo di contatto)."
+    },
+    {
+      "term": "Trasferimento verso Paesi terzi / al di fuori dello SEE",
+      "guidance": "Nicht nur 'internationale Übermittlung' schreiben. Land, Empfänger und Mechanismus nennen.",
+      "example": "I dati sono trasferiti negli Stati Uniti sulla base della decisione di adeguatezza UE-USA (Data Privacy Framework) ovvero, in mancanza, delle Clausole contrattuali standard approvate dalla Commissione europea."
+    },
+    {
+      "term": "Diritti dell'interessato",
+      "guidance": "Feste Überschrift. Die sechs Rechte einzeln benennen und den Ausübungsweg angeben.",
+      "example": "Diritti dell'interessato: accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei dati e opposizione (artt. 15-22 del Regolamento). Le richieste possono essere inviate a [e-mail]."
+    },
+    {
+      "term": "Diritto di proporre reclamo al Garante",
+      "guidance": "Immer mit Behördennamen, Adresse und Website. Nicht nur 'bei der Aufsichtsbehörde'.",
+      "example": "L'interessato ha inoltre il diritto di proporre reclamo al Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma (www.garanteprivacy.it)."
+    },
+    {
+      "term": "Revoca del consenso",
+      "guidance": "Standardformel mit dem Zusatz, dass die Rechtmäßigkeit der bisherigen Verarbeitung unberührt bleibt.",
+      "example": "Può revocare il consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento basata sul consenso prestato prima della revoca."
+    },
+    {
+      "term": "Consenso - Qualitätsanforderungen",
+      "guidance": "Immer als 'libero, specifico, informato e inequivocabile' beschreiben und als positiven Akt. Keine vorausgewählten Kästchen, kein Scrollen als Zustimmung.",
+      "example": "Il consenso è prestato mediante un'azione positiva inequivocabile e può essere revocato con la stessa facilità con cui è stato fornito."
+    },
+    {
+      "term": "Categorie particolari di dati personali",
+      "guidance": "Aktueller GDPR-Begriff. 'Dati sensibili' ist der alte Begriff des Codice (Art. 22 verweist zwar gleich, der Garante rügt aber ungenaue Verwendung). In der Character.AI-Entscheidung wurde die pauschale Rede von 'dati sensibili' ausdrücklich als zu unbestimmt kritisiert.",
+      "example": "dati relativi alla salute, appartenenti alle categorie particolari di cui all'art. 9 del Regolamento"
+    },
+    {
+      "term": "Pubblicità personalizzata / profilazione",
+      "guidance": "Technisch benennen: Werbe-ID, Profilbildung, Cross-App-Tracking. Nicht als 'miglioramento del servizio' verschleiern.",
+      "example": "Per la pubblicità personalizzata, Google AdMob può accedere all'identificativo pubblicitario del dispositivo (IDFA) e trattare dati di utilizzo per finalità di profilazione."
+    },
+    {
+      "term": "Tempo verbale - keine Konjunktive",
+      "guidance": "Der Garante hat in Character.AI (2026) den übermäßigen Gebrauch von 'potrebbe/potrebbero' beanstandet: Wer tatsächlich verarbeitet, schreibt im Indikativ. Konjunktiv nur bei echten Möglichkeiten.",
+      "example": "Falso: 'I dati potrebbero essere condivisi con terzi.' Richtig: 'I dati sono comunicati a Google Ireland Limited.'"
+    },
+    {
+      "term": "Anrede",
+      "guidance": "Formelles 'Lei' mit großgeschriebenen Possessiva ('i Suoi dati') ist in italienischen Informativa üblich und wird vom Garante in Mustern verwendet.",
+      "example": "La informiamo che i Suoi dati personali saranno trattati..."
+    },
+    {
+      "term": "Eröffnungsformel",
+      "guidance": "Herkommlich und erwartbar: Verweis auf Art. 13/14 GDPR und auf das Codice privacy.",
+      "example": "Informativa sul trattamento dei dati personali ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 e del D.Lgs. 196/2003 e s.m.i."
+    },
+    {
+      "term": "Keine Verbreitung",
+      "guidance": "Wo zutreffend, ausdrücklich festhalten, dass keine Diffusione erfolgt - das ist ein eigener Begriff (Weitergabe an unbestimmte Personen) und wird vom Garante geprüft.",
+      "example": "I dati personali non sono diffusi."
+    },
+    {
+      "term": "App und dispositivo",
+      "guidance": "Im Italienischen unveränderlich: 'l'app', 'le app'; 'dispositivo' für Gerät; 'identificativo pubblicitario' für Advertising ID.",
+      "example": "L'app non richiede la creazione di un account."
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "english-only",
+      "title": "Informativa nur auf Englisch",
+      "detail": "Der häufigste und teuerste Fehler in Italien. Der Garante hat wiederholt entschieden, dass eine rein englische Informativa für einen in Italien angebotenen Dienst die Transparenzpflicht verletzt.",
+      "evidence": "Luka/Replika, Provv. 10.4.2025 (5 Mio. EUR); Character.AI, Provv. 3.7.2026; Milia, Provv. 13.11.2024; GoPillar, Provv. 23.9.2026; DeepSeek-Blockierung 30.1.2025."
+    },
+    {
+      "id": "att-only",
+      "title": "ATT-Prompt als einzigen Werbe-Konsens behandeln",
+      "detail": "Die AGCM hat am 22.12.2025 Apple mit 98,6 Mio. EUR sanktioniert und dabei festgehalten, dass der ATT-Prompt die Datenschutzanforderungen nicht erfüllt und Entwickler zur doppelten Konsensabfrage zwingt. Der Garante hält den ATT-Prompt für sich genommen für zulässig (Provv. 4.8.2025), verlangt aber eine eigene, personalisierbare Informativa. Wer nur ATT zeigt und kein CMP/UMP betreibt, riskiert beide Vorwürfe.",
+      "evidence": "AGCM A561, 22.12.2025; Garante Provv. n. 456, 4.8.2025."
+    },
+    {
+      "id": "legitimate-interest-ads",
+      "title": "Personalisierte Werbung auf berechtigtes Interesse stützen",
+      "detail": "Art. 122 Codice lässt für den Zugriff auf Geräteinformationen nur die Einwilligung zu. Der Garante hat TikTok 2022 ausdrücklich untersagt, personalisierte Werbung auf Art. 6 Abs. 1 lit. f GDPR zu stützen.",
+      "evidence": "Provv. 7.7.2022, n. 248 (TikTok)."
+    },
+    {
+      "id": "vague-retention",
+      "title": "Unbestimmte Aufbewahrungsfristen",
+      "detail": "'Per il tempo necessario' ohne Kriterien ist ein Standardvorwurf. Der Garante verlangt Fristen pro Datenkategorie.",
+      "evidence": "Foodinho Provv. n. 234/2021 (Art. 13 Abs. 2 lit. a); Poste/PostePay Provv. n. 237/2026."
+    },
+    {
+      "id": "multiple-legal-bases",
+      "title": "Mehrere alternative Rechtsgrundlagen für denselben Vorgang",
+      "detail": "Formulierungen wie 'contratto o consenso o interesse legittimo' sind irreführend. Der Garante hat dies 2026 ausdrücklich gerügt.",
+      "evidence": "Character.AI, Provv. 3.7.2026."
+    },
+    {
+      "id": "generic-template",
+      "title": "Nicht individualisiertes Template",
+      "detail": "Ein unausgefülltes oder von einem anderen Dienst übernommenes Muster erfüllt die Pflicht nicht, weil es die tatsächlichen Verarbeitungen nicht beschreibt.",
+      "evidence": "GoPillar, Provv. 23.9.2026 ('template generico fornito da terzi, non personalizzato')."
+    },
+    {
+      "id": "sdk-not-named",
+      "title": "SDK und Drittanbieter nicht namentlich offengelegt",
+      "detail": "Die pauschale Rede von 'Partner' oder 'antifrode-Systemen' genügt nicht. Der Garante verlangt die konkrete Benennung von Datenarten, Zweck und Empfänger.",
+      "evidence": "Poste/PostePay, Provv. n. 237/2026 (ThreatMetrix); Foodinho 2024 (Datenweitergabe an Dritte ohne Information)."
+    },
+    {
+      "id": "cookie-banner",
+      "title": "Nicht konformer Cookie-/Tracking-Banner",
+      "detail": "Vorausgewählte Kästchen, fehlender Ablehnungsbutton, Cookie-Wall, Scrollen als Einwilligung oder fehlende Granularität verletzen die Leitlinien n. 231/2021.",
+      "evidence": "Milia, Provv. 13.11.2024 (Ammonimento); Leitlinien cookie 10.6.2021."
+    },
+    {
+      "id": "no-italian-banner",
+      "title": "Cookie-Hinweis nur in fremder Sprache",
+      "detail": "Auch der Banner und die Cookie-Informativa müssen italienisch sein, nicht nur die Hauptinformativa.",
+      "evidence": "Milia, Provv. 13.11.2024."
+    },
+    {
+      "id": "age-gate",
+      "title": "Fehlende oder umgehbare Alterssperre",
+      "detail": "Ein bloßes Geburtsdatumfeld ohne Sperrwirkung genügt nicht. Der Garante hat in zwei Verfahren beanstandet, dass Minderjährige sich trotz Angabe eines zu niedrigen Alters registrieren konnten.",
+      "evidence": "Luka/Replika 2025; Character.AI 2026 (15-Jähriger konnte sich registrieren, Profil öffentlich)."
+    },
+    {
+      "id": "health-in-ads",
+      "title": "Gesundheitsdaten im Werbekontext",
+      "detail": "HealthKit-Daten dürfen nach Apples Regeln nicht für Werbung genutzt werden; nach Art. 9 GDPR und Art. 2-septies Codice ist die Verarbeitung zudem streng begrenzt und darf nicht verbreitet werden. Eine unklare Formulierung, die Werbenutzung auch nur impliziert, ist ein schwerer Fehler.",
+      "evidence": "Art. 9 GDPR; Art. 2-septies Codice; Apple HealthKit Guidelines; Garante-Vademecum Fitness Tracker 2024."
+    },
+    {
+      "id": "us-transfer-unclear",
+      "title": "USA-Transfer ohne benannten Mechanismus",
+      "detail": "Die bloße Behauptung 'wir nutzen Standardvertragsklauseln' genügt nicht, wenn der Empfänger nicht benannt ist oder die DPF-Zertifizierung fehlt bzw. abgelaufen ist. Der Garante hat 2022 den Google-Analytics-Einsatz als rechtswidrig bewertet.",
+      "evidence": "Provv. 9.6.2022, n. 224."
+    },
+    {
+      "id": "no-complaint-info",
+      "title": "Fehlender Hinweis auf das Beschwerderecht beim Garante",
+      "detail": "Art. 13 Abs. 2 lit. d GDPR verlangt den Hinweis. In der italienischen Praxis wird erwartet, dass die Behörde mit Adresse und Website genannt wird.",
+      "evidence": "Art. 13 Abs. 2 lit. d GDPR; Garante Guida all'informativa."
+    },
+    {
+      "id": "hidden-policy",
+      "title": "In der App nicht auffindbare Informativa",
+      "detail": "Ein Link nur im App-Store-Eintrag oder nur auf der Website genügt nicht. Die Informativa muss in der App ohne Login und in wenigen Taps erreichbar sein.",
+      "evidence": "Art. 12 Abs. 1 GDPR; EDPB-Transparenzleitlinien; Garante-Praxis."
+    },
+    {
+      "id": "policy-vs-runtime",
+      "title": "Abweichung zwischen Erklärung und tatsächlichem SDK-Verhalten",
+      "detail": "Der Garante und die GdF prüfen Apps technisch. Ein SDK, das vor dem Konsens initialisiert wird oder mehr Daten sendet als beschrieben, widerlegt die Informativa.",
+      "evidence": "Nucleo speciale GdF; Foodinho 2024 (GPS auch im Hintergrund und bei inaktiver App)."
+    },
+    {
+      "id": "background-location",
+      "title": "Standortzugriff ohne sachlichen Grund oder im Hintergrund",
+      "detail": "Der Garante hat GPS-Datenerhebung bei inaktiver App und ohne hinreichende Information als rechtswidrig bewertet. Für eine Ski-App ist dauerhafte Ortung nicht erforderlich.",
+      "evidence": "Foodinho, Provv. n. 675/2024; ARSAC, Provv. n. 135/2025 (Geolocalizzazione)."
+    },
+    {
+      "id": "old-terminology",
+      "title": "Veraltete oder ungenaue Terminologie",
+      "detail": "'Dati sensibili' statt 'categorie particolari', 'inferenze' statt 'profilazione', 'lamentela' statt 'reclamo' - der Garante hat solche Ungenauigkeiten 2026 ausdrücklich als Grund für die Unverständlichkeit der Informativa genannt.",
+      "evidence": "Character.AI, Provv. 3.7.2026."
+    },
+    {
+      "id": "no-tracking-claim",
+      "title": "Behauptung 'kein Tracking' trotz Werbe-SDK",
+      "detail": "Sobald AdMob eingebunden ist und IDFA oder Nutzungsdaten für Werbung verarbeitet werden, ist die Aussage 'wir tracken nicht' falsch - und damit ein Transparenzverstoß.",
+      "evidence": "Art. 5 Abs. 1 lit. a GDPR; allgemeine Garante-Praxis."
+    },
+    {
+      "id": "translation-quality",
+      "title": "Maschinell übersetzte Rechtsbegriffe",
+      "detail": "Der Garante hat 2026 eine formal korrekte, aber inhaltlich ungenaue italienische Übersetzung beanstandet. Eine maschinelle Übersetzung ohne fachliche Prüfung ist ein Risiko, kein Compliance-Nachweis.",
+      "evidence": "Character.AI, Provv. 3.7.2026."
+    },
+    {
+      "id": "one-stop-shop",
+      "title": "Irrtum über den One-Stop-Shop",
+      "detail": "Ein Anbieter ohne EU-Niederlassung kann sich nicht auf den One-Stop-Shop berufen; der Garante handelt direkt. Auch bei EU-Niederlassung in einem anderen Mitgliedstaat bleibt der Garante für Beschwerden zuständig und kann national tätig werden, wenn der Sachverhalt Italien betrifft.",
+      "evidence": "Art. 56 GDPR; Character.AI, Provv. 3.7.2026 (Art. 3 Abs. 2, kein OSS)."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "italian-authoritative",
+      "priority": "hoch",
+      "recommendation": "Vollständige italienische Fassung der Informativa erstellen und als gleichwertig (idealerweise als maßgeblich) kennzeichnen. Die vorhandene App-Lokalisierung liefert die Terminologie; die Rechtstexte separat von einer italienischen Muttersprachlerin mit Datenschutzhintergrund prüfen lassen.",
+      "rationale": "Rein englische oder maschinell übersetzte Informativen sind in Italien der am häufigsten sanktionierte Transparenzverstoß."
+    },
+    {
+      "id": "purpose-table",
+      "priority": "hoch",
+      "recommendation": "Informativa als Tabelle aufbauen: Finalità | Datenkategorien | Base giuridica | Destinatari | Conservazione. Sieben Zeilen: Standort lokal, Karten/MapKit, Wetter/WeatherKit, Werbung personalisiert, Werbung nicht personalisiert/Messung, HealthKit, Kontaktformular.",
+      "rationale": "Der Garante prüft die Zuordnung Datenart - Zweck - Rechtsgrundlage. Eine Tabelle macht Lücken sofort sichtbar und erfüllt Art. 13 Abs. 1 lit. c und Abs. 2 lit. a in einem Schritt."
+    },
+    {
+      "id": "name-all-recipients",
+      "priority": "hoch",
+      "recommendation": "Apple Inc. (MapKit, WeatherKit, HealthKit), Google Ireland Limited und Google LLC (AdMob), Formspree Inc. (Kontaktformular) namentlich nennen, jeweils mit Rolle und Land.",
+      "rationale": "Pauschale 'Partner'-Angaben wurden im Poste-Verfahren als unzureichend bewertet."
+    },
+    {
+      "id": "ads-consent-stack",
+      "priority": "hoch",
+      "recommendation": "Dreistufig absichern: (a) Google UMP mit EEA-Nachricht und granularen Zwecken, (b) ATT-Prompt erst danach, (c) im UMP eine echte Ablehnungsoption gleichwertig neben 'Accetta'. AdMob-SDK erst nach Konsens initialisieren.",
+      "rationale": "Der ATT-Prompt allein genügt der AGCM nicht; das UMP allein genügt dem Garante für die IDFA-Frage nur, wenn es informiert und granular ist. Beide zusammen decken beide Aufsichtslogiken ab."
+    },
+    {
+      "id": "no-li-for-ads",
+      "priority": "hoch",
+      "recommendation": "Personalisierte Werbung ausschließlich auf Einwilligung (Art. 6 Abs. 1 lit. a GDPR + Art. 122 Codice) stützen. Berechtigtes Interesse nur für technisch notwendige Sicherheits- und Missbrauchsabwehr verwenden - und dann konkret begründen.",
+      "rationale": "TikTok-Entscheidung 2022: berechtigtes Interesse ist für Gerätezugriff zu Werbezwecken keine taugliche Grundlage."
+    },
+    {
+      "id": "location-local",
+      "priority": "hoch",
+      "recommendation": "Ausdrücklich festhalten, dass die Standortdaten ausschließlich lokal auf dem Gerät verarbeitet werden (Pisten-Zuordnung, Kartenzentrierung), keine Übermittlung an den Titolare oder Dritte erfolgt und keine Hintergrundortung stattfindet.",
+      "rationale": "Nach EDPB-Leitlinie 2/2023 entfällt bei rein lokaler Verarbeitung die ePrivacy-Konsenspflicht; die Offenlegung ist dennoch erforderlich und entlastet bei der Bewertung durch den Garante."
+    },
+    {
+      "id": "healthkit-wording",
+      "priority": "hoch",
+      "recommendation": "HealthKit-Abschnitt mit vier Sätzen: (1) Schreiben nur auf ausdrückliche Anweisung, (2) kein Auslesen durch die App, (3) keine Übermittlung an den Titolare oder Dritte, (4) keine Nutzung für Werbung oder Profilbildung. Rechtsgrundlage: Einwilligung bzw. Vertragserfüllung; Art. 9 Abs. 2 lit. a GDPR.",
+      "rationale": "Gesundheitsdaten sind besondere Kategorien; Art. 2-septies Codice und Apples HealthKit-Regeln verbieten die Werbenutzung ausdrücklich."
+    },
+    {
+      "id": "us-transfer-matrix",
+      "priority": "hoch",
+      "recommendation": "Für jeden US-Empfänger eine Zeile: Empfänger | Land | Mechanismus (DPF-Zertifizierung oder SCC) | Datum der Prüfung. Formspree stützt sich nach eigener Angabe auf SCC (Hosting bei AWS USA); DPF-Status vor Veröffentlichung prüfen.",
+      "rationale": "Art. 13 Abs. 1 lit. f GDPR und die Google-Analytics-Entscheidung verlangen einen benannten, belastbaren Mechanismus."
+    },
+    {
+      "id": "retention-table",
+      "priority": "hoch",
+      "recommendation": "Konkrete Fristen nennen, z. B. Kontaktanfragen 24 Monate, Werbe-Identifier nach Google-Vorgabe, lokale Trainingsdaten bis zur Löschung durch die Nutzerin/den Nutzer bzw. Deinstallation, Server-Logs 30 Tage.",
+      "rationale": "Unbestimmte Fristen sind ein wiederkehrender Sanktionsgrund."
+    },
+    {
+      "id": "rights-channel",
+      "priority": "hoch",
+      "recommendation": "Eine dedizierte E-Mail-Adresse für Datenschutzanfragen nennen, Antwortfrist von einem Monat (Art. 12 Abs. 3 GDPR) zusagen und den Beschwerdeweg zum Garante mit Adresse, PEC und Website angeben.",
+      "rationale": "Der Garante verlangt einen konkreten Ausübungsweg, nicht nur die abstrakte Aufzählung der Rechte."
+    },
+    {
+      "id": "age-statement",
+      "priority": "mittel",
+      "recommendation": "Klarstellen, dass die App sich nicht an Kinder unter 14 Jahren richtet. Wenn Werbung ausgeliefert wird, eine wirksame Altersabfrage vor der Werbe-Einwilligung vorsehen und bei Angabe unter 14 Jahren die personalisierte Werbung sperren.",
+      "rationale": "14-Jahres-Schwelle nach Art. 2-quinquies Codice; Replika und Character.AI zeigen, wie streng der Garante Alterssperren prüft."
+    },
+    {
+      "id": "automated-decision-statement",
+      "priority": "mittel",
+      "recommendation": "Für die eigene App eine klare Aussage treffen: 'Non e previsto alcun processo decisionale automatizzato che produca effetti giuridici o incida in modo analogo significativamente sull'interessato.' Für AdMob die Profilierung durch Google separat beschreiben.",
+      "rationale": "Art. 13 Abs. 2 lit. f GDPR; die klare Verneinung ist besser als Schweigen."
+    },
+    {
+      "id": "no-dark-patterns",
+      "priority": "mittel",
+      "recommendation": "Ablehnung im UMP gleichwertig gestalten (gleiche Größe, gleiche Farbe, kein Nudging). Zustimmung dokumentieren (Zeitstempel, Banner-Version, gewählte Zwecke). Nicht öfter als alle sechs Monate erneut abfragen.",
+      "rationale": "Leitlinien n. 231/2021; der Garante prüft Bannerkonfigurationen systematisch."
+    },
+    {
+      "id": "in-app-access",
+      "priority": "mittel",
+      "recommendation": "Eigenen Menüpunkt 'Privacy' bzw. 'Informativa privacy' in den App-Einstellungen, ohne Login, maximal zwei Taps entfernt. Zusätzlich im App-Store-Eintrag verlinken.",
+      "rationale": "Art. 12 Abs. 1 GDPR und EDPB-Transparenzleitlinien; in Italien in der Praxis täglich geprüft."
+    },
+    {
+      "id": "store-label-sync",
+      "priority": "mittel",
+      "recommendation": "Apple-Privacy-Label und Google-Play-Data-Safety mit der Informativa abgleichen: 'Identifiers - Advertising', 'Usage Data', 'Location' müssen deckungsgleich sein.",
+      "rationale": "Abweichungen sind für den Garante ein eigenständiger Transparenzverstoß und für die Stores ein Ablehnungsgrund."
+    },
+    {
+      "id": "dpia-screening",
+      "priority": "mittel",
+      "recommendation": "Kurze DPIA-Vorprüfung dokumentieren (Art. 35 GDPR): Standort + Werbe-Profilierung + Gesundheitsdaten sind drei Kriterien der WP248-Liste. Wenn zwei oder mehr einschlägig sind, DPIA durchführen und Ergebnis ablegen - auch wenn keine Veröffentlichungspflicht besteht.",
+      "rationale": "Der Garante hat 2026 eine verspätete DPIA im Character.AI-Verfahren gerügt; die Dokumentation ist Teil der Rechenschaftspflicht."
+    },
+    {
+      "id": "dpa-inventory",
+      "priority": "mittel",
+      "recommendation": "SDK-Inventar mit Version, Zweck, Datenarten, DPA und Privacy-Manifest pflegen. Vor jedem Release prüfen, ob ein neues SDK die Informativa verändert.",
+      "rationale": "Art. 28 und 30 GDPR; der Garante prüft technisch und vergleicht mit der Erklärung."
+    },
+    {
+      "id": "no-tracking-claim-removal",
+      "priority": "mittel",
+      "recommendation": "Sätze wie 'wir tracken Sie nicht' oder 'keine Werbe-SDKs' entfernen, solange AdMob verlinkt ist. Stattdessen: 'Die App zeigt Werbung über Google AdMob; ohne Ihre Einwilligung wird keine personalisierte Werbung ausgeliefert.'",
+      "rationale": "Eine falsche Aussage ist schlechter als eine unangenehme wahre."
+    },
+    {
+      "id": "translation-review",
+      "priority": "hoch",
+      "recommendation": "Italienische Fassung von einer Muttersprachlerin mit juristischem Hintergrund gegenlesen lassen; Glossar der Rechtsbegriffe (titolare, interessato, base giuridica, reclamo) verbindlich für alle Sprachfassungen festlegen.",
+      "rationale": "Der Garante hat 2026 eine formal korrekte, aber inhaltlich ungenaue Übersetzung als Mangel gewertet."
+    },
+    {
+      "id": "version-and-changelog",
+      "priority": "niedrig",
+      "recommendation": "Versionsdatum im Kopf der Informativa, kurze Änderungshistorie am Ende, Hinweis auf das Inkrafttreten. Bei Änderungen die Nutzer in der App informieren, bevor die neue Fassung greift.",
+      "rationale": "Art. 12 Abs. 1 GDPR; erleichtert im Streitfall den Nachweis, welche Fassung galt."
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Linee guida cookie e altri strumenti di tracciamento - 10 giugno 2021 (Provv. n. 231)",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9677876",
+      "type": "Aufsichtsbehörde / Leitlinie",
+      "date": "2021-06-10",
+      "language": "it",
+      "relevance": "Zentrale Quelle für Tracking-Consent, Granularität, Banner-Gestaltung, Nachweispflicht und die Anwendbarkeit auf App-SDKs."
+    },
+    {
+      "id": 2,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Provvedimento del 9 giugno 2022, n. 224 - Google Analytics / Caffeina Media S.r.l.",
+      "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9782890",
+      "type": "Aufsichtsbehörde / Entscheidung",
+      "date": "2022-06-09",
+      "language": "it",
+      "relevance": "Maßstab für USA-Transfers, IP-Adressen als personenbezogene Daten und die Anforderungen an Zusatzgarantien (Art. 44, 46 GDPR)."
+    },
+    {
+      "id": 3,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Provvedimento del 7 luglio 2022, n. 248 - TikTok: pubblicità personalizzata e interesse legittimo",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9788429",
+      "type": "Aufsichtsbehörde / Eilentscheidung",
+      "date": "2022-07-07",
+      "language": "it",
+      "relevance": "Klarstellung, dass Art. 122 Codice für personalisierte Werbung ausschließlich die Einwilligung zulässt - berechtigtes Interesse scheidet aus."
+    },
+    {
+      "id": 4,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Provvedimento del 4 agosto 2025, n. 456 - Chiarimenti all'AGCM sulla policy ATT di Apple",
+      "url": "https://garanteprivacy.it/home/docweb/-/docweb-display/docweb/10223356",
+      "type": "Aufsichtsbehörde / Stellungnahme",
+      "date": "2025-08-04",
+      "language": "it",
+      "relevance": "Position des Garante: ATT-Prompt ist ein zulässiger Konsensmechanismus nach Art. 5 Abs. 3 ePrivacy / Art. 122 Codice; Entwickler dürfen ihn mit einer eigenen Erstinformation ergänzen."
+    },
+    {
+      "id": 5,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Provvedimento del 13 novembre 2024, n. 668 - Milia S.r.l. (cookie banner e lingua italiana)",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10093443",
+      "type": "Aufsichtsbehörde / Ammonimento",
+      "date": "2024-11-13",
+      "language": "it",
+      "relevance": "Belegt, dass fehlende italienische Informativa und ein nicht granularer Banner eigenständig gerügt werden."
+    },
+    {
+      "id": 6,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Provvedimento del 10 aprile 2025, n. 232 - Luka Inc. / Replika",
+      "url": "https://garanteprivacy.it/home/docweb/-/docweb-display/docweb/10130115",
+      "type": "Aufsichtsbehörde / Entscheidung",
+      "date": "2025-04-10",
+      "language": "it",
+      "relevance": "5 Mio. EUR: Policy nur in Englisch, fehlende Base giuridica pro Verarbeitung, fehlende Aufbewahrungsfristen, fehlende Alterssperre."
+    },
+    {
+      "id": 7,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Provvedimento del 3 luglio 2026, n. 487 - Character Technologies Inc. (Character.AI)",
+      "url": "https://garanteprivacy.it/home/docweb/-/docweb-display/docweb/10269571",
+      "type": "Aufsichtsbehörde / Entscheidung",
+      "date": "2026-07-03",
+      "language": "it",
+      "relevance": "Aktuellster Maßstab: Sprache, ungenaue Übersetzung, alternative Rechtsgrundlagen, Konjunktive, Alterssperre, DPIA-Zeitpunkt."
+    },
+    {
+      "id": 8,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Ordinanza-ingiunzione nei confronti di Foodinho s.r.l. - 10 giugno 2021, n. 234",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9675440",
+      "type": "Aufsichtsbehörde / Entscheidung",
+      "date": "2021-06-10",
+      "language": "it",
+      "relevance": "2,6 Mio. EUR: generische Informativa, ungenaue Speicherfristen, nicht beschriebene Geodatenverarbeitung und algorithmische Bewertung."
+    },
+    {
+      "id": 9,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Rider, Garante privacy: no all'algoritmo incontestabile dai lavoratori - 5 Mio. EUR gegen Foodinho",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10074840",
+      "type": "Aufsichtsbehörde / Pressemitteilung",
+      "date": "2024-11-22",
+      "language": "it",
+      "relevance": "GPS-Daten bei inaktiver App, Weitergabe an Dritte ohne Information, fehlende Widerspruchsmöglichkeit."
+    },
+    {
+      "id": 10,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Guida all'applicazione del Regolamento europeo - Informativa",
+      "url": "https://garanteprivacy.it/regolamentoue/informativa",
+      "type": "Aufsichtsbehörde / Leitfaden",
+      "date": "2018-05-25",
+      "language": "it",
+      "relevance": "Offizielle Zusammenfassung der Pflichtinhalte nach Art. 13/14 GDPR aus italienischer Sicht."
+    },
+    {
+      "id": 11,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "FAQ - Cookie",
+      "url": "https://www.garanteprivacy.it/faq/cookie",
+      "type": "Aufsichtsbehörde / FAQ",
+      "date": "2021-07-09",
+      "language": "it",
+      "relevance": "Technische versus analytische versus Profiling-Cookies; Notwendigkeit der Informativa auch ohne Konsens."
+    },
+    {
+      "id": 12,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Dispositivi e app fitness tracker - I suggerimenti del Garante",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9968193",
+      "type": "Aufsichtsbehörde / Vademecum",
+      "date": "2024-01-08",
+      "language": "it",
+      "relevance": "Sportspezifisch: Fitness-Apps verarbeiten Gesundheits- und Geolokalisierungsdaten; Minimierung und Zweckbindung sind zentral."
+    },
+    {
+      "id": 13,
+      "publisher": "Garante per la protezione dei dati personali",
+      "title": "Esercizio dei diritti - Reclamo al Garante",
+      "url": "https://garanteprivacy.it/diritti/come-agire-per-tutelare-i-tuoi-dati-personali/reclamo",
+      "type": "Aufsichtsbehörde / Verfahrensinformation",
+      "date": "2026-12-02",
+      "language": "it",
+      "relevance": "Offizielle Kontaktdaten und Verfahrensweg für den in der Informativa zu nennenden Beschwerdeweg."
+    },
+    {
+      "id": 14,
+      "publisher": "Autorità Garante della Concorrenza e del Mercato (AGCM)",
+      "title": "Provvedimento A561 - Apple / App Tracking Transparency, 22 dicembre 2025",
+      "url": "https://www.agcm.it/dotcmsdoc/allegati-news/A561_chiusura.pdf",
+      "type": "Wettbewerbsbehörde / Entscheidung",
+      "date": "2025-12-22",
+      "language": "it",
+      "relevance": "98.635.416,67 EUR: ATT-Prompt allein erfüllt die Datenschutzanforderungen nicht; Entwickler müssen den Konsens doppelt einholen."
+    },
+    {
+      "id": 15,
+      "publisher": "Normattiva (Presidenza del Consiglio dei Ministri)",
+      "title": "D.Lgs. 30 giugno 2003, n. 196 - Codice in materia di protezione dei dati personali (testo vigente)",
+      "url": "https://www.normattiva.it/eli/stato/DECRETO_LEGISLATIVO/2003/06/30/196/CONSOLIDATED",
+      "type": "Gesetzestext",
+      "date": "2003-06-30",
+      "language": "it",
+      "relevance": "Volltext der nationalen Spezifika: Art. 2-quinquies (14 Jahre), 2-septies (Gesundheitsdaten), 122 (Tracking), 130 (Werbung), 166 (Sanktionen)."
+    },
+    {
+      "id": 16,
+      "publisher": "Provvedimenti Garante Privacy (Fachportal)",
+      "title": "Art. 2-quinquies Codice privacy: consenso dei minori online",
+      "url": "https://provvedimentigaranteprivacy.it/codice-privacy/art-2-quinquies/",
+      "type": "Fachportal / Kommentierung",
+      "date": "2026-10-28",
+      "language": "it",
+      "relevance": "Praxiserläuterung zur 14-Jahres-Schwelle und zur Pflicht einer besonders klaren Sprache gegenüber Minderjährigen."
+    },
+    {
+      "id": 17,
+      "publisher": "Provvedimenti Garante Privacy (Fachportal)",
+      "title": "Art. 2-septies Codice privacy: misure di garanzia per dati genetici, biometrici e sanitari",
+      "url": "https://provvedimentigaranteprivacy.it/codice-privacy/art-2-septies",
+      "type": "Fachportal / Kommentierung",
+      "date": "2026-10-28",
+      "language": "it",
+      "relevance": "Erläutert die Garantiemaßnahmen und das Verbreitungsverbot für Gesundheitsdaten sowie die Sanktionsstufe."
+    },
+    {
+      "id": 18,
+      "publisher": "iusprivacy.eu",
+      "title": "Il Garante sanziona Poste Italiane e PostePay per il monitoraggio delle app - Provvedimento n. 237 del 17 aprile 2026",
+      "url": "https://iusprivacy.eu/normativa/il-garante-sanziona-poste-italiane-e-postepay-monitoraggio-app-dispositivi-Android-Provvedimento-237-17-aprile-2026",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2026-05-01",
+      "language": "it",
+      "relevance": "App-SDK-Fall: Monitoring installierter Apps, unzureichende Art.-13-Angaben (Datenarten, Zweck, Rechtsgrundlage, Fristen, Empfänger, Rechte)."
+    },
+    {
+      "id": 19,
+      "publisher": "privacy-legale.it",
+      "title": "GDPR App Mobile: obblighi delle startup",
+      "url": "https://privacy-legale.it/risorse/gdpr-app-mobile-startup",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2025-01-01",
+      "language": "it",
+      "relevance": "Praxisleitfaden zu App-Pflichten: DPA mit jedem SDK, Store-Veröffentlichung, granulare Konsens, ATT/IDFA, 14-Jahres-Schwelle."
+    },
+    {
+      "id": 20,
+      "publisher": "Legalblink (Studio Legale Grassano)",
+      "title": "Privacy policy per App: caratteristiche dell'informativa",
+      "url": "https://legalblink.it/post/privacy-policy-per-app.html",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2025-01-01",
+      "language": "it",
+      "relevance": "Anwaltliche Darstellung der Pflichtinhalte einer App-Informativa und der Trennung zwischen Installations- und Funktionskonsens."
+    },
+    {
+      "id": 21,
+      "publisher": "Studio Baldari",
+      "title": "Privacy by design nelle app e nei servizi digitali: obblighi e sanzioni",
+      "url": "https://studiobaldari.it/privacy-by-design-nelle-app-e-nei-servizi-digitali-obblighi-e-sanzioni",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2025-01-01",
+      "language": "it",
+      "relevance": "Beschreibt die Garante-Untersuchungswelle zu Apps 2022-2024: unnötige Berechtigungen, Werbe-SDKs ohne Konsens, unbegrenzte Aufbewahrung."
+    },
+    {
+      "id": 22,
+      "publisher": "Altalex",
+      "title": "I chatbot alla prova del GDPR: la sanzione del Garante Privacy a Character.AI",
+      "url": "https://www.altalex.com/documents/news/2026/07/21/chatbot-prova-gdpr-come-sanzione-garante-privacy-characterai",
+      "type": "Kanzlei-/Fachanalyse",
+      "date": "2026-07-21",
+      "language": "it",
+      "relevance": "Detaillierte Aufarbeitung der Transparenz- und Sprachmangel im Character.AI-Verfahren."
+    },
+    {
+      "id": 23,
+      "publisher": "Formspree, Inc.",
+      "title": "Security - Hosting, GDPR, Standard Contractual Clauses",
+      "url": "https://formspree.io/security",
+      "type": "Anbieterdokumentation",
+      "date": "2026-12-02",
+      "language": "en",
+      "relevance": "Primärquelle für den USA-Transfer beim Kontaktformular: Hosting bei AWS in den USA, Berufung auf SCC; DPF-Status gesondert zu prüfen."
+    },
+    {
+      "id": 24,
+      "publisher": "European Data Protection Board",
+      "title": "Guidelines 2/2023 on the Technical Scope of Art. 5(3) of the ePrivacy Directive",
+      "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-22023-on-technical-scope-of-art-53-of-eprivacy-directive_en",
+      "type": "EU-Leitlinie",
+      "date": "2023-11-14",
+      "language": "en",
+      "relevance": "Grundlage für die Behandlung rein lokaler Sensorverarbeitung (Standort) außerhalb der ePrivacy-Konsenspflicht."
+    }
+  ]
+}

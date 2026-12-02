@@ -1,0 +1,679 @@
+{
+  "country": "Rumänien",
+  "countryCode": "RO",
+  "language": {
+    "code": "ro",
+    "name": "Rumänisch",
+    "nameLocal": "română",
+    "script": "Latinisch, mit Diakritika ș / ț / ă / â / î",
+    "policyTitleLocal": "Politica de confidențialitate (Notă de informare)",
+    "authoritativeVersionRule": "ANSPDCP verlangt in ihrer Praxis, dass die Information der betroffenen Personen „în principal, în limba română“ erfolgt (Synobis-Medical-Entscheidung, Dez. 2024). Eine rein englische oder deutsche Fassung für rumänische Nutzer ist damit nicht ausreichend. Die deutsche Fassung kann als verbindliche Originalfassung benannt werden, die rumänische muss aber vollständig – nicht als Zusammenfassung – und inhaltlich deckungsgleich sein."
+  },
+  "appContext": {
+    "app": "SkiExplorer (iOS)",
+    "processing": [
+      "Standort (lokal auf dem Gerät, keine Übertragung an den Entwickler)",
+      "Apple MapKit (Karten, Suche; iOS-Framework)",
+      "Apple WeatherKit (Wetter)",
+      "Google AdMob (IDFA nur mit ATT-Freigabe, UMP-Consent-Flow)",
+      "HealthKit (nur Schreiben von Workouts, kein Lesen, keine Übertragung)",
+      "Formspree (Kontaktformular, Server in den USA)"
+    ],
+    "noAccount": true,
+    "establishment": "EU (Deutschland) – Art. 27 GDPR-Vertreter entfällt; für grenzüberschreitende GDPR-Fälle ist die deutsche Aufsicht Lead Authority, ANSPDCP ist betroffene Aufsicht. Für Legea 506/2004 (ePrivacy) gilt der One-Stop-Shop nicht.",
+    "recommendedSectionOrder": [
+      "1. Operatorul de date cu caracter personal",
+      "2. Localizarea",
+      "3. Hărți și căutare",
+      "4. Meteo",
+      "5. Publicitate și stocarea informațiilor pe dispozitiv",
+      "6. Sănătate și fitness",
+      "7. Fără conturi, fără profil",
+      "8. Perioada de stocare",
+      "9. Drepturile dumneavoastră",
+      "10. Minori",
+      "11. Modificări",
+      "12. Formular de contact"
+    ]
+  },
+  "authority": [
+    {
+      "name": "Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal",
+      "abbreviation": "ANSPDCP",
+      "nameEn": "National Supervisory Authority for Personal Data Processing",
+      "role": "Unabhängige rumänische Datenschutzaufsicht; zuständig für die Überwachung und Durchsetzung von GDPR, Legea nr. 190/2018 und Legea nr. 506/2004 (ePrivacy: Cookies, Gerätespeicher, elektronische Werbung).",
+      "legalBasis": "Legea nr. 102/2005 (in der Fassung von Legea nr. 129/2018), ergänzt durch Legea nr. 190/2018",
+      "address": "B-dul G-ral. Gheorghe Magheru nr. 28–30, Sector 1, cod poștal 010336, București, România",
+      "phone": "+40 318 059 211",
+      "fax": "+40 318 059 602",
+      "email": "anspdcp@dataprotection.ro",
+      "dpoEmail": "dpo@dataprotection.ro",
+      "website": "https://www.dataprotection.ro",
+      "complaintUrl": "https://www.dataprotection.ro/?page=Plangeri_pagina_principala",
+      "breachNotificationUrl": "https://www.dataprotection.ro/?page=pagina_formular_679",
+      "workingLanguage": "Rumänisch; Beschwerden werden auch auf Englisch angenommen (Decizia nr. 133/2018, Art. 3 Abs. 1). Korrespondenz mit der Behörde ist realistisch nur auf Rumänisch oder Englisch möglich.",
+      "competenceNote": "Bei grenzüberschreitender Verarbeitung mit Hauptniederlassung in einem anderen EU-Staat ist ANSPDCP für GDPR-Fragen „betroffene Aufsicht“ (Art. 55/56, Art. 77 GDPR); rumänische Nutzer können sich aber an sie wenden. Für Legea nr. 506/2004 greift der GDPR-Konsistenzmechanismus nicht – ANSPDCP kann unmittelbar gegen Angebote vorgehen, die sich an rumänische Nutzer richten, auch wenn die Lead Authority in einem anderen Mitgliedstaat sitzt.",
+      "enforcementFacts": "2025: 12.297 Beschwerden/Eingaben/Breach-Meldungen, 488 abgeschlossene Untersuchungen, 105 Bußgelder über insgesamt 2.565.020 RON (ca. 511.400 EUR), 145 Verwarnungen, 182 korrektive Maßnahmen; 96 Bußgelder nach GDPR, 9 nach Legea 506/2004 (187.000 RON). Durchschnittsbuße ca. 24.400 RON (ca. 4.870 EUR)."
+    }
+  ],
+  "nationalLaws": [
+    {
+      "name": "Regulamentul (UE) 2016/679 (RGPD / GDPR)",
+      "reference": "Verordnung (EU) 2016/679",
+      "inForce": "unmittelbar anwendbar seit 25.05.2018",
+      "relevance": "Primärer Rechtsrahmen. Art. 12–14 (Transparenz und Informationspflichten), Art. 6/9 (Rechtsgrundlagen), Art. 7 (Consent), Art. 44–49 (Drittlandtransfer). Rumänische Fassung ist authentisch; die rumänische Terminologie weicht von der deutschen ab (siehe wordingNotes)."
+    },
+    {
+      "name": "Legea nr. 190/2018 privind măsuri de punere în aplicare a Regulamentului (UE) 2016/679",
+      "reference": "Gesetz Nr. 190 vom 18.07.2018, M.Of. nr. 651/26.07.2018",
+      "inForce": "31.07.2018",
+      "relevance": "Nationales Durchführungsgesetz. Wichtig: Art. 3 (genetische, biometrische und Gesundheitsdaten für automatisierte Entscheidungen/Profiling nur mit ausdrücklicher Einwilligung oder ausdrücklicher gesetzlicher Grundlage), Art. 4 (nationale Identifikationsnummer/CNP nur mit vier Garantien, u. a. DPO), Art. 5 (Beschäftigtenüberwachung, max. 30 Tage), Art. 10 (DPO), Art. 12–15 (Sanktionsregime, Verwarnung + Bußgeld)."
+    },
+    {
+      "name": "Legea nr. 506/2004 privind prelucrarea datelor cu caracter personal și protecția vieții private în sectorul comunicațiilor electronice",
+      "reference": "Gesetz Nr. 506 vom 17.11.2004, M.Of. nr. 1101/25.11.2004, konsolidiert",
+      "inForce": "seit 2004, zuletzt geändert durch Legea nr. 219/2026",
+      "relevance": "Rumänische ePrivacy-Umsetzung. Art. 4 Abs. 5: Speichern von Informationen oder Zugriff auf bereits gespeicherte Informationen im Endgerät (Cookies, Local Storage, IDFA/IDFV, Pixel, SDK-Identifier) nur mit vorheriger Einwilligung UND vorheriger klarer, vollständiger Information. Art. 12: elektronische Werbung nur mit vorheriger ausdrücklicher Einwilligung (Opt-in), eng begrenzte Bestandskunden-Ausnahme. Art. 13: Bußgeld 5.000–100.000 RON, bei Umsatz > 5.000.000 RON bis 2 % des Umsatzes."
+    },
+    {
+      "name": "Legea nr. 219/2026 pentru modificarea și completarea Legii nr. 506/2004",
+      "reference": "Gesetz Nr. 219 vom 19.11.2026, M.Of. nr. 964/19.11.2026",
+      "inForce": "22.11.2026; Konformitätsfrist 120 Tage (= 22.03.2027)",
+      "relevance": "Verschärft den Consent-Flow: (a) Art. 4 Abs. 5 lit. b) – die Vorabinformation muss nun auch die Modalität des Widerrufs der Einwilligung nennen; (b) Art. 4 Abs. 5²–5⁴ – bietet ein Banner/Panel auf der ersten Ebene „Alles akzeptieren“ an, muss auf derselben Ebene eine direkt zugängliche Ablehnungsoption stehen, die nicht unangemessen schwerer auffindbar ist; keine vorangekreuzten Optionen, keine irreführenden Formulierungen; (c) Art. 4 Abs. 5⁵–5⁶ – Widerruf so einfach wie die Erteilung, Nachweispflicht inkl. Zeitpunkt. Gilt für Websites, Online-Shops, digitale Plattformen und „andere Dienste“, die Cookies oder vergleichbare Technologien einsetzen – also auch für Apps. Sanktion: 5.000–100.000 RON bzw. bis 2 % Umsatz."
+    },
+    {
+      "name": "Legea nr. 102/2005 privind înființarea, organizarea și funcționarea ANSPDCP",
+      "reference": "Gesetz Nr. 102 vom 03.05.2005, geändert durch Legea nr. 129/2018",
+      "inForce": "2005 / 24.06.2018",
+      "relevance": "Errichtet ANSPDCP, regelt Organisation, Befugnisse und das Beschwerdeverfahren. Ersetzt die alte Legea nr. 677/2001, die aufgehoben ist."
+    },
+    {
+      "name": "Decizia ANSPDCP nr. 133/2018 – Procedura de primire și soluționare a plângerilor",
+      "reference": "M.Of. nr. 600/13.07.2018",
+      "inForce": "2018",
+      "relevance": "Beschwerdeverfahren: Beschwerde schriftlich in rumänischer oder englischer Sprache; Angabe der beim Verantwortlichen unternommenen Schritte ist Pflicht; Zulässigkeitsprüfung innerhalb 45 Tage; Information über das Ergebnis innerhalb 3 Monate."
+    },
+    {
+      "name": "Decizia ANSPDCP nr. 174/2018 – Lista operațiunilor pentru care este obligatorie DPIA",
+      "reference": "M.Of. nr. 919/31.10.2018",
+      "inForce": "2018",
+      "relevance": "Nationale DPIA-Liste. Relevant u. a. für: umfangreiche Verarbeitung von Standort-/Verkehrsdaten, die für den vom Nutzer gewünschten Dienst nicht erforderlich ist; umfangreiche Verarbeitung von Sensordaten vernetzter Geräte; umfangreiche Überwachung schutzbedürftiger Personen einschließlich Minderjähriger; großflächiger Einsatz neuer Technologien. Für SkiExplorer derzeit voraussichtlich keine DPIA-Pflicht, da Standort lokal bleibt – bei künftiger serverseitiger Standortauswertung oder Profilbildung neu prüfen."
+    },
+    {
+      "name": "Decizia ANSPDCP nr. 128/2018 – Notificarea încălcărilor de securitate",
+      "reference": "Verfahren zur Breach-Notification",
+      "inForce": "2018",
+      "relevance": "Meldung von Datenschutzverletzungen an ANSPDCP innerhalb von 72 Stunden über das Online-Formular „Notificare Breșă RGPD“; separates Formular für Breaches nach Legea 506/2004."
+    },
+    {
+      "name": "OUG nr. 34/2014 privind drepturile consumatorilor",
+      "reference": "Regierungsverordnung Nr. 34/2014, Art. 6 Abs. 7",
+      "inForce": "2014",
+      "relevance": "Vertragsinformationen gegenüber Verbrauchern sind „în limba română“, in verständlicher Form, bereitzustellen – andere Sprachen dürfen zusätzlich angeboten werden. Für eine kostenlose App ohne In-App-Käufe nur mittelbar einschlägig, aber ein von rumänischen Aufsichtspraxen und Anwälten regelmäßig zitierter Maßstab für Verbraucherinformation."
+    },
+    {
+      "name": "Legea nr. 365/2002 privind comerțul electronic",
+      "reference": "Gesetz Nr. 365/2002, Art. 5 und Art. 8",
+      "inForce": "2002, zuletzt geändert 2024",
+      "relevance": "Anbieter von Diensten der Informationsgesellschaft müssen Name, Sitz, Telefon, E-Mail, Handelsregisternummer und Steuernummer leicht, direkt, dauerhaft und kostenlos zugänglich machen. Für eine App mit kostenlosem, nicht vertraglichem Angebot nur eingeschränkt einschlägig, aber gute Referenz für die Vollständigkeit der Anbieterangaben im Impressum/Policy-Kopf."
+    },
+    {
+      "name": "Legea nr. 272/2004 privind protecția și promovarea drepturilor copilului",
+      "reference": "Kinderschutzgesetz",
+      "inForce": "2004",
+      "relevance": "Kinderschutzgesetz; ergänzt den Minderjährigenschutz im weiteren Sinne. Datenschutzrechtlich entscheidend ist, dass Rumänien die Altersgrenze nach Art. 8 GDPR nicht auf 13 herabgesetzt hat – die digitale Einwilligung liegt daher erst ab 16 Jahren vor."
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "M01",
+      "item": "Vollständige Identität und Kontaktdaten des Verantwortlichen: Name/Firma, ladungsfähige Postanschrift, E-Mail-Adresse; bei juristischer Person zusätzlich Handelsregister-/Steuernummer, wenn vorhanden.",
+      "legalBasis": "Art. 13 Abs. 1 lit. a GDPR; Art. 5 Legea 365/2002 (Informationszugang)",
+      "romanianLabel": "Operatorul de date cu caracter personal",
+      "note": "ANSPDCP hat fehlende Verantwortlichen-Angaben mehrfach sanktioniert (z. B. evita-teparii.ro, 10.000 EUR). Ein Kontaktformular ohne funktionierende Zustellung ersetzt keine Adresse."
+    },
+    {
+      "id": "M02",
+      "item": "Zwecke und Rechtsgrundlage jeder einzelnen Verarbeitung – getrennt pro Datenkategorie und pro Empfänger, nicht als Sammelabsatz.",
+      "legalBasis": "Art. 13 Abs. 1 lit. c GDPR",
+      "romanianLabel": "Scopurile și temeiul legal al prelucrării",
+      "note": "ANSPDCP verlangt die Zuordnung Zweck → Rechtsgrundlage. Für Standort, Karten, Wetter, Werbung, HealthKit und Kontaktformular jeweils separat ausweisen."
+    },
+    {
+      "id": "M03",
+      "item": "Kategorien personenbezogener Daten, die verarbeitet werden (Standortkoordinaten, Suchanfragen, Geräte-/Werbe-Identifier, IP, Workout-Daten, Name/E-Mail aus dem Kontaktformular).",
+      "legalBasis": "Art. 13 Abs. 1 lit. c, Art. 14 Abs. 1 lit. d GDPR",
+      "romanianLabel": "Categoriile de date cu caracter personal",
+      "note": "„Wir erheben keine personenbezogenen Daten“ ist bei AdMob und Formspree unzutreffend und wird als Verstoß gegen Art. 12–14 gewertet."
+    },
+    {
+      "id": "M04",
+      "item": "Namentliche Nennung aller Empfänger und Auftragsverarbeiter mit Rolle: Apple (MapKit, WeatherKit, HealthKit), Google Ireland/Google LLC (AdMob), Formspree (USA).",
+      "legalBasis": "Art. 13 Abs. 1 lit. e, Art. 28 GDPR",
+      "romanianLabel": "Destinatarii sau categoriile de destinatari",
+      "note": "„Kategorien von Empfängern“ genügt nur, wenn die Kategorien aussagekräftig sind. Da nur drei Anbieter betroffen sind, ist die namentliche Nennung zumutbar und im Streitfall die sicherere Variante."
+    },
+    {
+      "id": "M05",
+      "item": "Drittlandtransfer: USA als Empfängerland, Angabe des Transferinstruments (EU-US Data Privacy Framework und/oder Standardvertragsklauseln) sowie der Möglichkeit, eine Kopie zu erhalten.",
+      "legalBasis": "Art. 13 Abs. 1 lit. f, Art. 44–49 GDPR",
+      "romanianLabel": "Transferuri către țări terțe",
+      "note": "Formspree und Google können Daten in den USA verarbeiten. Die Aussage „keine Datenübermittlung in Drittländer“ wäre falsch."
+    },
+    {
+      "id": "M06",
+      "item": "Konkrete Speicherdauer je Verarbeitung oder, wenn keine feste Dauer möglich ist, die Kriterien ihrer Bestimmung.",
+      "legalBasis": "Art. 13 Abs. 2 lit. a GDPR; Legea 190/2018 Art. 4 Abs. 2 lit. c und Art. 6 lit. c (Festlegung von Löschfristen)",
+      "romanianLabel": "Perioada de stocare",
+      "note": "Rumänisches Recht akzentuiert Löschfristen stärker als die deutsche Praxis. „So lange wie nötig“ allein genügt nicht; für das Kontaktformular z. B. „6 Monate nach Abschluss der Anfrage“."
+    },
+    {
+      "id": "M07",
+      "item": "Alle Betroffenenrechte einzeln benannt: Auskunft, Berichtigung, Löschung („Recht auf Vergessenwerden“), Einschränkung, Datenübertragbarkeit, Widerspruch, keine automatisierte Einzelentscheidung/Profiling, Widerruf der Einwilligung, Beschwerde bei der Aufsicht.",
+      "legalBasis": "Art. 12–22, Art. 7 Abs. 3, Art. 77 GDPR",
+      "romanianLabel": "Drepturile dumneavoastră",
+      "note": "Rumänische Praxis listet die Rechte fast immer vollständig auf, oft in der Reihenfolge der ANSPDCP-Musterbelehrung."
+    },
+    {
+      "id": "M08",
+      "item": "Beschwerderecht bei ANSPDCP mit vollständiger Anschrift, E-Mail und Website – und dem Hinweis, dass Betroffene sich zunächst an den Verantwortlichen wenden sollen.",
+      "legalBasis": "Art. 13 Abs. 2 lit. d, Art. 77 GDPR; Decizia ANSPDCP nr. 133/2018 Art. 5",
+      "romanianLabel": "Dreptul de a depune plângere la ANSPDCP",
+      "note": "ANSPDCP verlangt in der Beschwerde die Darstellung der vorherigen Schritte gegenüber dem Operator. Wer diesen Weg in der Policy nicht anbietet, produziert vermeidbare Beschwerden."
+    },
+    {
+      "id": "M09",
+      "item": "Information über automatisierte Entscheidungsfindung einschließlich Profiling – hilfsweise die ausdrückliche Erklärung, dass keine stattfindet.",
+      "legalBasis": "Art. 13 Abs. 2 lit. f, Art. 22 GDPR",
+      "romanianLabel": "Decizii automatizate și crearea de profiluri",
+      "note": "Bei SkiExplorer: keine eigene Profilbildung; AdMob betreibt Werbeprofilierung jedoch als eigener Verantwortlicher – das muss getrennt und ehrlich beschrieben werden."
+    },
+    {
+      "id": "M10",
+      "item": "Angabe, ob die Bereitstellung der Daten gesetzlich oder vertraglich vorgeschrieben ist und welche Folgen die Nichtbereitstellung hat (z. B. Standortverweigerung → keine Resort-Suche in der Nähe).",
+      "legalBasis": "Art. 13 Abs. 2 lit. e GDPR",
+      "romanianLabel": "Caracterul obligatoriu al furnizării datelor",
+      "note": "Wird in deutschen Policies oft weggelassen, in rumänischen Mustertexten regelmäßig erwartet."
+    },
+    {
+      "id": "M11",
+      "item": "Information über Speicherung/Zugriff auf Informationen im Endgerät (IDFA, IDFV, Local Storage, Cache) nach Legea 506/2004: Zweck, allgemeiner Zweck der Drittanbieter, Widerspruchs-/Löschmöglichkeit – und seit 22.11.2026 zusätzlich die Modalität des Widerrufs.",
+      "legalBasis": "Legea 506/2004 Art. 4 Abs. 5 lit. b, Abs. 5²–5⁶ (Fassung Legea 219/2026)",
+      "romanianLabel": "Stocarea informațiilor pe dispozitiv și consimțământ",
+      "note": "Gilt ausdrücklich auch für App-Identifier, nicht nur für Browser-Cookies."
+    },
+    {
+      "id": "M12",
+      "item": "Minderjährigen-Abschnitt mit der rumänischen Altersgrenze 16 und dem Hinweis, dass die App nicht an Kinder gerichtet ist.",
+      "legalBasis": "Art. 8 GDPR; Art. 8 Abs. 1 GDPR i. V. m. fehlender Absenkung durch Rumänien",
+      "romanianLabel": "Minori",
+      "note": "Rumänien hat von der Öffnungsklausel (Herabsetzung auf 13) keinen Gebrauch gemacht."
+    },
+    {
+      "id": "M13",
+      "item": "HealthKit-Abschnitt: Zweck (Workouts), Rechtsgrundlage (Einwilligung), keine Weitergabe, kein Zurücklesen, keine Profilbildung, Widerruf über iOS-Einstellungen.",
+      "legalBasis": "Art. 9 Abs. 2 lit. a GDPR; Legea 190/2018 Art. 3",
+      "romanianLabel": "Sănătate și fitness",
+      "note": "Gesundheitsdaten sind besondere Kategorie. Legea 190/2018 Art. 3 verlangt ausdrückliche Einwilligung, sobald Gesundheitsdaten für automatisierte Entscheidungen oder Profiling genutzt werden – bei reiner Speicherung im HealthKit-Speicher greift Art. 9 Abs. 2 lit. a."
+    },
+    {
+      "id": "M14",
+      "item": "Versionsdatum, Änderungsverfahren und Sprachhinweis (welche Fassung verbindlich ist).",
+      "legalBasis": "Art. 12 Abs. 1, Art. 13 GDPR (Transparenz); Accountability Art. 5 Abs. 2",
+      "romanianLabel": "Modificări și versiunea aplicabilă",
+      "note": "ANSPDCP prüft bei Kontrollen, ob die veröffentlichte Fassung mit der tatsächlich eingesetzten Technik übereinstimmt."
+    }
+  ],
+  "wordingNotes": [
+    {
+      "term": "Verantwortlicher",
+      "romanian": "operator de date cu caracter personal (kurz: operator)",
+      "avoid": "„controlor“, „deținător de date“, „operator de prelucrare“",
+      "note": "„Operator“ ist der gesetzliche Begriff (Art. 4 Nr. 7 GDPR, rumänische Fassung). „Controlor“ ist eine Anglizismus-Fehldeutung. Wichtig: Im Rumänischen bezeichnet „operator“ umgangssprachlich auch einen Telekommunikationsanbieter – deshalb beim ersten Vorkommen die Definition aus Art. 4 Nr. 7 zitieren."
+    },
+    {
+      "term": "Auftragsverarbeiter",
+      "romanian": "persoană împuternicită de operator",
+      "avoid": "„procesor“, „prelucrător de date“, „subcontractant“",
+      "note": "„Procesor“ bedeutet im Rumänischen Prozessor (CPU) und ist eine klassische Maschinenübersetzungs-Falle. Die von ANSPDCP verwendete Formel lautet „persoană împuternicită de operator“."
+    },
+    {
+      "term": "betroffene Person",
+      "romanian": "persoana vizată",
+      "avoid": "„subiect de date“, „utilizatorul“ (allein)",
+      "note": "„Persoana vizată“ ist der gesetzliche Begriff. „Utilizator“ ist enger und erfasst z. B. Kontaktformular-Absender nicht."
+    },
+    {
+      "term": "Verarbeitung / verarbeiten",
+      "romanian": "prelucrare / a prelucra",
+      "avoid": "„procesare“",
+      "note": "„Procesare“ ist technisch (Datenverarbeitung im IT-Sinn) und nicht der Rechtsbegriff. Konsistent „prelucrarea datelor cu caracter personal“ verwenden."
+    },
+    {
+      "term": "Rechtsgrundlage",
+      "romanian": "temei legal / bază legală / bază juridică",
+      "avoid": "„motiv legal“, „justificare legală“",
+      "note": "ANSPDCP verwendet beide Varianten, teils im selben Dokument („Scopurile și baza legală a prelucrărilor“ und „Temeiul legal al prelucrării datelor“). Empfehlung: Überschrift „Temeiul legal (baza juridică) al prelucrării“."
+    },
+    {
+      "term": "Einwilligung",
+      "romanian": "consimțământ (consimțământul persoanei vizate)",
+      "avoid": "„acord“ (allein), „permisiune“",
+      "note": "„Acord“ wird umgangssprachlich und in Legea 506/2004 verwendet, ist aber im GDPR-Kontext unpräzise. Für die Policy „consimțământ“ verwenden; „retragerea consimțământului“ für den Widerruf."
+    },
+    {
+      "term": "berechtigtes Interesse",
+      "romanian": "interesul legitim al operatorului",
+      "avoid": "„interes legal“, „interes justificat“",
+      "note": "Feste Formel in Art. 6 Abs. 1 lit. f. „Interes legal“ würde ein gesetzlich garantiertes Interesse bezeichnen und ist etwas anderes."
+    },
+    {
+      "term": "Datenschutzverletzung",
+      "romanian": "încălcarea securității datelor cu caracter personal",
+      "avoid": "„breșă de date“ (informell), „scurgere de date“",
+      "note": "„Breșă” ist umgangssprachlich und in Medien üblich, aber nicht der Gesetzesbegriff. In der Policy die vollständige Formel verwenden."
+    },
+    {
+      "term": "Aufsichtsbehörde",
+      "romanian": "autoritatea de supraveghere",
+      "avoid": "„autoritatea de control“, „regulatorul“",
+      "note": "Vollformel: „Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP)“. Beim ersten Vorkommen immer ausschreiben, danach „ANSPDCP“."
+    },
+    {
+      "term": "Recht auf Löschung",
+      "romanian": "dreptul la ștergerea datelor („dreptul de a fi uitat”)",
+      "avoid": "„dreptul de ștergere“, „dreptul la uitare“",
+      "note": "Die Klammerformel ist die offizielle rumänische Fassung von Art. 17. Rumänische Anführungszeichen sind „…“ (unten-offen, oben-geschlossen)."
+    },
+    {
+      "term": "Automatisierte Einzelentscheidung",
+      "romanian": "dreptul de a nu fi supus unei decizii individuale automatizate, inclusiv creării de profiluri",
+      "avoid": "„decizie automată“, „profilare automată“",
+      "note": "ANSPDCP verwendet in ihrer Musterbelehrung die verkürzte Form „procesul decizional individual automatizat“. Für die Policy die vollständige Art.-22-Formel wählen."
+    },
+    {
+      "term": "Speicherdauer",
+      "romanian": "perioada de stocare / durata de păstrare",
+      "avoid": "„termen de păstrare“ (allein), „cât timp este necesar“",
+      "note": "ANSPDCP überschreibt ihre eigenen Abschnitte mit „Perioada de stocare a datelor personale“. Konkrete Fristen nennen, nicht nur das Erforderlichkeitsprinzip."
+    },
+    {
+      "term": "Anrede",
+      "romanian": "konsistent „dumneavoastră“ (formell) oder „tu“ (informell)",
+      "avoid": "Mischung beider Formen innerhalb eines Dokuments",
+      "note": "Ein Wechsel zwischen „dumneavoastră“ und „tu“ ist das häufigste Erkennungsmerkmal maschinell übersetzter Texte. Für eine App ist „tu“ zulässig, wenn die gesamte App so spricht; für eine Rechtstextseite ist „dumneavoastră“ die sichere Wahl."
+    },
+    {
+      "term": "Diakritika",
+      "romanian": "ș (U+0219), ț (U+021B), ă, â, î",
+      "avoid": "ş (U+015F), ţ (U+0163) – türkische Cedilla-Varianten",
+      "note": "Die Cedilla-Varianten sind falsch, entstehen beim Kopieren aus türkischen oder alten Fonts und brechen die Suche. Ebenso: „SkiExplorer“ nicht eindeutschen, Eigennamen unverändert lassen."
+    },
+    {
+      "term": "GDPR vs. RGPD",
+      "romanian": "Regulamentul (UE) 2016/679 (RGPD) – „GDPR“ ist im Alltag verbreitet",
+      "avoid": "nur „GDPR“ ohne Verordnungstitel",
+      "note": "ANSPDCP verwendet überwiegend „RGPD“, die EU-Fassung spricht von „Regulamentul general privind protecția datelor“. Empfehlung beim ersten Vorkommen: „Regulamentul (UE) 2016/679 (RGPD/GDPR)“."
+    },
+    {
+      "term": "Zahlen, Daten, Adressen",
+      "romanian": "1.000 lei (Punkt als Tausendertrenner), 22.03.2027, „Sector 1“ in Bukarest, „județul“ außerhalb",
+      "avoid": "deutsche Schreibweise 1.000,00 / 22. März 2027 in rumänischen Texten",
+      "note": "Rumänisch verwendet Dezimalkomma und Punkt als Tausendertrenner. Datum dd.mm.yyyy. Bei Bukarest immer „sector“ angeben, bei Kreisen „județul“."
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "P01",
+      "pitfall": "Nur englische oder deutsche Policy für rumänische Nutzer veröffentlichen.",
+      "consequence": "ANSPDCP hat in der Synobis-Medical-Entscheidung (Dez. 2024) ausdrücklich verlangt, die Information „în principal, în limba română“ bereitzustellen; Verstoß gegen Art. 12–14 GDPR wurde mit Verwarnung und Korrekturmaßnahme geahndet. Zusätzlich Art. 6 Abs. 7 OUG 34/2014 für Verbraucherinformation.",
+      "fix": "Vollständige rumänische Fassung als eigene `<section lang=\"ro\">`; Deutsch bleibt als verbindliche Originalfassung gekennzeichnet."
+    },
+    {
+      "id": "P02",
+      "pitfall": "Maschinenübersetzung aus dem Deutschen ohne Native-Speaker-Review.",
+      "consequence": "Typische Fehler: „controlor“ statt „operator“, „procesor“ statt „persoană împuternicită“, gemischte Anrede, cedilla-Diakritika. Ein falsch übersetzter Satz über Werbedaten ist rechtlich schlechter als eine fehlende Übersetzung.",
+      "fix": "Übersetzung durch rumänischen Muttersprachler mit Datenschutz-Kontext; mindestens Terminologie-Glossar vorgeben und gegenprüfen."
+    },
+    {
+      "id": "P03",
+      "pitfall": "Alte rumänische Template-Texte übernehmen, die noch Legea nr. 677/2001 zitieren.",
+      "consequence": "Legea 677/2001 ist durch Legea 129/2018 aufgehoben. Ein Verweis darauf signalisiert veraltete Compliance und kann als falsche Information nach Art. 12–14 gewertet werden.",
+      "fix": "Nur auf GDPR, Legea 190/2018, Legea 506/2004 (i. d. F. Legea 219/2026) und Legea 102/2005 verweisen."
+    },
+    {
+      "id": "P04",
+      "pitfall": "Annehmen, der GDPR-One-Stop-Shop schütze vor ANSPDCP.",
+      "consequence": "Legea 506/2004 ist nationales ePrivacy-Recht und fällt nicht unter den GDPR-Konsistenzmechanismus. ANSPDCP kann unmittelbar gegen Angebote für rumänische Nutzer vorgehen, auch bei Lead Authority in Deutschland.",
+      "fix": "Consent-Flow und Gerätespeicher-Information nach Legea 506/2004 separat absichern, nicht nur nach GDPR."
+    },
+    {
+      "id": "P05",
+      "pitfall": "„Wir verwenden keine Cookies“ in einer App schreiben, während AdMob IDFA/IDFV und lokale Speicher nutzt.",
+      "consequence": "Art. 4 Abs. 5 Legea 506/2004 erfasst jede Speicherung von Informationen im Endgerät und jeden Zugriff darauf – nicht nur HTTP-Cookies. Die Aussage ist damit falsch und angreifbar.",
+      "fix": "Abschnitt „Stocarea informațiilor pe dispozitiv“ mit IDFA/IDFV, Local Storage, Cache und SDK-Identifiern; Cookie-Begriff nur ergänzend verwenden."
+    },
+    {
+      "id": "P06",
+      "pitfall": "ATT-Prompt mit GDPR-Einwilligung verwechseln oder UMP-Consent als ausreichend für alles ansehen.",
+      "consequence": "ATT ist eine iOS-Systemfreigabe, keine GDPR-Einwilligung; UMP deckt Google-Werbezwecke ab, aber nicht die Informationspflichten nach Art. 13/14 oder die Widerrufsmodalität nach Legea 219/2026.",
+      "fix": "Dreistufig denken: (1) Datenschutzinformation, (2) UMP-Consent für Werbezwecke, (3) ATT für IDFA-Zugriff. Jede Stufe separat dokumentieren."
+    },
+    {
+      "id": "P07",
+      "pitfall": "Consent-Banner oder Consent-Screen ohne gleichwertige Ablehnung auf der ersten Ebene.",
+      "consequence": "Seit 22.11.2026 verlangt Art. 4 Abs. 5² Legea 506/2004 eine direkt zugängliche Ablehnungsoption auf derselben Ebene wie „Alles akzeptieren“, die nicht unangemessen schwerer auffindbar ist. Bußgeld 5.000–100.000 RON bzw. bis 2 % Umsatz; Konformität bis 22.03.2027.",
+      "fix": "Im UMP-Formular „Alle ablehnen“ gleichwertig darstellen; Nachweis von Einwilligung und Zeitpunkt sicherstellen (Art. 4 Abs. 5⁶)."
+    },
+    {
+      "id": "P08",
+      "pitfall": "„Keine Übermittlung in Drittländer“ behaupten, obwohl Formspree (USA) und Google (USA) beteiligt sind.",
+      "consequence": "Falsche Information nach Art. 13 Abs. 1 lit. f; ANSPDCP sanktioniert unvollständige bzw. unrichtige Information nach Art. 12–14 regelmäßig.",
+      "fix": "USA nennen, Anbieter nennen, Transferinstrument nennen (EU-US DPF und/oder SCC) und Kopie-Anspruch einräumen."
+    },
+    {
+      "id": "P09",
+      "pitfall": "HealthKit als „keine Gesundheitsdaten“ darstellen, weil die App nur schreibt.",
+      "consequence": "Workout-Daten (Aktivitätsart, Dauer, Energie, Distanz) sind Gesundheitsdaten im Sinne von Art. 4 Nr. 15, Art. 9 GDPR. Fehlt der Abschnitt, ist die Policy unvollständig; bei Profilbildung greift zusätzlich Legea 190/2018 Art. 3 (ausdrückliche Einwilligung).",
+      "fix": "Eigener Abschnitt: Zweck, Einwilligung, ausschließlich Schreiben, kein Zurücklesen, keine Übermittlung, Widerruf über iOS-Einstellungen."
+    },
+    {
+      "id": "P10",
+      "pitfall": "Betroffenenanfragen nicht oder nur über eine nicht funktionierende Adresse beantworten.",
+      "consequence": "ANSPDCP hat wiederholt wegen unbeantworteter Lösch-/Auskunftsersuchen sanktioniert (z. B. La Santrade: Korrekturmaßnahme, funktionierende Kontaktdaten zu veröffentlichen). Frist: ein Monat, verlängerbar um zwei.",
+      "fix": "Funktionierende, überwachte E-Mail-Adresse in der Policy; interner Ablauf mit Eingangsbestätigung und Fristenkalender."
+    },
+    {
+      "id": "P11",
+      "pitfall": "Altersgrenze 13 aus deutschen oder internationalen Templates übernehmen.",
+      "consequence": "Rumänien hat die Altersgrenze nicht abgesenkt; digitale Einwilligung ist erst ab 16 Jahren wirksam. Eine 13-Jahre-Aussage ist rechtlich falsch.",
+      "fix": "Abschnitt „Minori“ mit 16 Jahren; App nicht an Kinder gerichtet; AdMob-Tagging entsprechend setzen."
+    },
+    {
+      "id": "P12",
+      "pitfall": "„So lange wie erforderlich“ als einzige Speicherdauer-Angabe.",
+      "consequence": "Legea 190/2018 akzentuiert die Festlegung konkreter Löschfristen (Art. 4 Abs. 2 lit. c, Art. 6 lit. c). Pauschale Formeln werden bei Kontrollen als unzureichende Information bewertet.",
+      "fix": "Pro Verarbeitung konkrete Frist oder benannte Kriterien; Kontaktformular z. B. 6 Monate, AdMob-Daten nach Google-Vorgaben."
+    },
+    {
+      "id": "P13",
+      "pitfall": "Einen „DPO“ benennen, ohne ihn bei ANSPDCP zu deklarieren und seine Kontaktdaten zu veröffentlichen.",
+      "consequence": "Art. 37 Abs. 7 GDPR verlangt Veröffentlichung und Mitteilung an die Aufsicht; in Rumänien erfolgt die Deklaration über das Online-Formular auf dataprotection.ro. Die Angabe eines DPO in der Policy ohne Deklaration ist ein eigener Verstoß.",
+      "fix": "Entweder keinen DPO ausweisen (für SkiExplorer nicht erforderlich) oder deklarieren und Kontaktdaten in die Policy aufnehmen."
+    },
+    {
+      "id": "P14",
+      "pitfall": "Policy einmalig veröffentlichen und bei SDK-/Feature-Änderungen nicht nachziehen.",
+      "consequence": "Die Policy beschreibt dann eine Technik, die nicht mehr existiert (oder umgekehrt). ANSPDCP prüft bei Untersuchungen die Übereinstimmung von Erklärung und tatsächlicher Verarbeitung; das ist ein Standardbefund.",
+      "fix": "Policy-Änderung als Teil desselben Changes wie SDK-/Feature-Änderung; Versionsdatum und kurzes Changelog pflegen."
+    },
+    {
+      "id": "P15",
+      "pitfall": "Rumänische Nutzer auf ein deutsches Impressum ohne klare Verantwortlichenangabe verweisen.",
+      "consequence": "Fehlende Identifikation des Operators wurde von ANSPDCP mehrfach mit Bußgeld belegt (z. B. evita-teparii.ro, 10.000 EUR). Ein Impressum ersetzt keine Datenschutzinformation, und eine Policy ohne Adresse ersetzt kein Impressum.",
+      "fix": "Im Policy-Kopf Name, Postanschrift, E-Mail; Impressum separat und verlinkt."
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "hoch",
+      "action": "Rumänische Fassung als vollständige sechste Sprachsektion in datenschutz.html aufnehmen, nicht als separate Seite.",
+      "detail": "`supported = ['de','en','fr','es','it','ro']`; `<section lang=\"ro\">` mit derselben Zwölferstruktur und identischer `<h2>`-Zahl wie die anderen Sprachen. Danach strukturell prüfen: gleiche Abschnittszahl, keine fehlende Überschrift, Sprachumschalter setzt `document.documentElement.lang='ro'`."
+    },
+    {
+      "priority": "hoch",
+      "action": "Verantwortlichen-Abschnitt rumänisch mit vollständiger Anschrift und überwachter E-Mail-Adresse.",
+      "detail": "„Operatorul de date cu caracter personal“: Name, Straße, PLZ/Ort, Land, E-Mail. Keine Postfach- oder Platzhalteradresse. Formspree-Zustellung vor Veröffentlichung real testen."
+    },
+    {
+      "priority": "hoch",
+      "action": "Eigenen Abschnitt „Stocarea informațiilor pe dispozitiv și publicitate“ ergänzen.",
+      "detail": "IDFA/IDFV, Local Storage, Cache; ATT-Hinweis; UMP-Consent; Google als (eigener) Verantwortlicher für Werbeprofilierung; Widerrufsweg (iOS-Einstellungen → Datenschutz & Sicherheit → Tracking; UMP „Opțiuni de confidențialitate“). Seit Legea 219/2026 muss die Vorabinformation auch die Modalität des Widerrufs nennen."
+    },
+    {
+      "priority": "hoch",
+      "action": "Consent-/ATT-Flow gegen Art. 4 Abs. 5²–5⁶ Legea 506/2004 prüfen und bis 22.03.2027 anpassen.",
+      "detail": "Ablehnung auf derselben Ebene wie Zustimmung, keine vorausgewählten Optionen, keine irreführenden Formulierungen, Widerruf so einfach wie Erteilung, Nachweis von Einwilligung und Zeitpunkt. Bei UMP: „Consent“ und „Do not consent“ gleichwertig gestalten, nicht nur „Manage options“."
+    },
+    {
+      "priority": "hoch",
+      "action": "Drittlandtransfer ausdrücklich und korrekt benennen.",
+      "detail": "USA; Google Ireland Limited / Google LLC (AdMob), Formspree Inc. (Kontaktformular), Apple Inc. (MapKit, WeatherKit) – jeweils mit Transfergrundlage (EU-US Data Privacy Framework und/oder Standardvertragsklauseln) und Hinweis auf Kopie-Anspruch."
+    },
+    {
+      "priority": "hoch",
+      "action": "Beschwerdeweg mit ANSPDCP-Kontaktdaten und Vorab-Kontakt-Hinweis aufnehmen.",
+      "detail": "Anschrift B-dul G-ral. Gheorghe Magheru nr. 28–30, Sector 1, 010336 București; anspdcp@dataprotection.ro; www.dataprotection.ro. Formulierung: Betroffene sollen sich zuerst an den Operator wenden; Beschwerde ist in rumänischer oder englischer Sprache möglich."
+    },
+    {
+      "priority": "mittel",
+      "action": "HealthKit-Abschnitt präzisieren statt zu verkürzen.",
+      "detail": "„Sănătate și fitness“: Workout-Daten werden ausschließlich auf ausdrückliche Einwilligung in Apple Health geschrieben, nicht zurückgelesen, nicht an den Entwickler übertragen, nicht für Profilbildung genutzt; Widerruf durch Entzug der Health-Berechtigung."
+    },
+    {
+      "priority": "mittel",
+      "action": "Konkrete Speicherfristen je Verarbeitung benennen.",
+      "detail": "Kontaktformular: 6 Monate nach Abschluss; Standort: nur lokal, keine Speicherung über die Sitzung hinaus; AdMob: nach Google-Vorgaben; Apple-Dienste: keine eigene Speicherung durch den Entwickler. Wo keine Frist möglich ist, Kriterien benennen."
+    },
+    {
+      "priority": "mittel",
+      "action": "Minderjährigen-Abschnitt auf 16 Jahre umstellen und AdMob-Konfiguration abgleichen.",
+      "detail": "Rumänien senkt die Altersgrenze nicht auf 13. Wenn die App nicht an Kinder gerichtet ist: „Aplicația nu se adresează copiilor sub 16 ani.“ AdMob darf nicht als child-directed getaggt sein, wenn die App es nicht ist – und umgekehrt."
+    },
+    {
+      "priority": "mittel",
+      "action": "Rumänische Terminologie gegen ein Glossar prüfen, nicht gegen Maschinenausgabe.",
+      "detail": "Pflichtbegriffe: operator de date cu caracter personal, persoană împuternicită de operator, persoana vizată, prelucrare, temei legal, consimțământ, interes legitim, încălcarea securității datelor, autoritatea de supraveghere. Diakritika ș/ț (nicht ş/ţ) verwenden."
+    },
+    {
+      "priority": "mittel",
+      "action": "Rumänische Fassung von einem Native Speaker fachlich gegenlesen lassen und als „traducere“ kennzeichnen.",
+      "detail": "Im Zweifel den Hinweis aufnehmen, welche Fassung verbindlich ist. Ein Profi-Review kostet wenig im Vergleich zu einer falsch übersetzten Aussage über Werbe-Tracking."
+    },
+    {
+      "priority": "mittel",
+      "action": "App-Store-Datenschutzangaben (Privacy Nutrition Label) mit der rumänischen Policy synchronisieren.",
+      "detail": "Identifier, Nutzungsdaten, Standort, Health & Fitness müssen im Label genauso erscheinen wie im Text. Abweichungen zwischen Label und Policy sind ein häufiger Prüfpunkt."
+    },
+    {
+      "priority": "niedrig",
+      "action": "Impressum und Policy sprachlich verknüpfen.",
+      "detail": "Rumänische Nutzer erwarten Anbieterangaben nach Legea 365/2002 (Name, Sitz, E-Mail) gut erreichbar. Ein Link „Date de contact“ im Footer, der auf dieselbe Seite mit Anker verweist, genügt."
+    },
+    {
+      "priority": "niedrig",
+      "action": "Änderungsprotokoll und Versionsdatum einführen.",
+      "detail": "„Ultima actualizare: 02.12.2026“ plus kurze Versionshistorie. Bei künftigen SDK-Updates (z. B. neues AdMob-Modul) Policy im selben Commit anpassen."
+    },
+    {
+      "priority": "niedrig",
+      "action": "Prüfen, ob eine DPIA erforderlich wird, sobald Standort oder Werbe-Identifier serverseitig ausgewertet werden.",
+      "detail": "Decizia ANSPDCP nr. 174/2018 nennt u. a. umfangreiche systematische Verarbeitung von Standort-/Verkehrsdaten, die für den Dienst nicht erforderlich ist, und umfangreiche Sensordatenverarbeitung. Derzeit bleibt der Standort lokal – bei Änderung neu bewerten."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "ANSPDCP – Contacte (Anschrift, Telefon, E-Mail)",
+      "publisher": "Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal",
+      "url": "https://dataprotection.ro/?page=contact",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Anschrift, Telefon, Fax, E-Mail-Adressen der Aufsichtsbehörde"
+    },
+    {
+      "id": "S02",
+      "title": "ANSPDCP – Notă de informare privind prelucrarea datelor (eigene Datenschutzerklärung der Behörde)",
+      "publisher": "ANSPDCP",
+      "url": "https://www.dataprotection.ro/?page=Informare_protectia_datelor_conf_GDPR",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Rumänische Standardterminologie und Abschnittsstruktur: „Scopurile și baza legală“, „Temeiul legal“, „Perioada de stocare“, „Drepturile dumneavoastră“, Rechteaufzählung"
+    },
+    {
+      "id": "S03",
+      "title": "ANSPDCP – Procedura de soluționare a plângerilor (Decizia nr. 133/2018)",
+      "publisher": "ANSPDCP",
+      "url": "https://dataprotection.ro/?page=procedura_plangerilor",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Beschwerde in rumänischer oder englischer Sprache; Pflicht zur Darstellung vorheriger Schritte beim Operator; 45-Tage-Zulässigkeit; 3-Monats-Information"
+    },
+    {
+      "id": "S04",
+      "title": "ANSPDCP – Comunicat de presă 10.12.2024: Sancțiune SYNOBIS MEDICAL S.R.L.",
+      "publisher": "ANSPDCP",
+      "url": "https://www.dataprotection.ro/?page=Comunicat_Presa_10_12_2024",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Kernbeleg für die Sprach-Anforderung: Information „în principal, în limba română“; Bußgeld 10.000 RON nach Legea 506/2004 plus Verwarnung nach Art. 12–14 GDPR"
+    },
+    {
+      "id": "S05",
+      "title": "ANSPDCP – Raport de activitate 2025 (Comunicat 14.09.2026)",
+      "publisher": "ANSPDCP",
+      "url": "https://www.dataprotection.ro/?lang=ro&page=Comunicat_Presa_14_09_2026",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Durchsetzungsstatistik 2025: 12.297 Eingaben, 488 Untersuchungen, 105 Bußgelder über 2.565.020 RON, 145 Verwarnungen, 182 Korrekturmaßnahmen"
+    },
+    {
+      "id": "S06",
+      "title": "ANSPDCP – Decizia nr. 174/2018: lista operațiunilor pentru care este obligatorie DPIA",
+      "publisher": "ANSPDCP",
+      "url": "https://www.dataprotection.ro/servlet/ViewDocument?id=1556",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Nationale DPIA-Liste (Standort-/Verkehrsdaten, Sensordaten, schutzbedürftige Personen, neue Technologien)"
+    },
+    {
+      "id": "S07",
+      "title": "ANSPDCP – Responsabilul cu protecția datelor (DPO: Pflichten, Deklaration)",
+      "publisher": "ANSPDCP",
+      "url": "https://dataprotection.ro/?page=Responsabilul_cu_protectia_datelor",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "DPO-Pflichten nach Art. 37–39; Deklarationsformular auf dataprotection.ro"
+    },
+    {
+      "id": "S08",
+      "title": "Legea nr. 190/2018 privind măsuri de punere în aplicare a Regulamentului (UE) 2016/679",
+      "publisher": "Portal Legislativ (legislatie.just.ro)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/203151",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Art. 3 (Gesundheitsdaten/Profiling), Art. 4 (CNP + DPO), Art. 5 (Beschäftigtenüberwachung), Art. 10 (DPO), Art. 12–15 (Sanktionen)"
+    },
+    {
+      "id": "S09",
+      "title": "Legea nr. 506/2004 (konsolidierte Fassung, inkl. Änderungen durch Legea 219/2026)",
+      "publisher": "Portal Legislativ (legislatie.just.ro)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/315560",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Art. 4 Abs. 5 (Gerätespeicher, Einwilligung, Vorabinformation), Art. 12 (E-Mail-Werbung), Art. 13 (Sanktionen 5.000–100.000 RON bzw. 2 % Umsatz)"
+    },
+    {
+      "id": "S10",
+      "title": "Legea nr. 219/2026 – Analyse der Neuerungen zum Cookie-Consent",
+      "publisher": "Leroy Law",
+      "url": "https://leroylaw.ro/en/featured-news/cookie-banners-are-changing-new-requirements-under-law-219-2026",
+      "type": "sekundär (Anwaltskanzlei)",
+      "accessed": "2026-12-02",
+      "supports": "Inkrafttreten 22.11.2026, Ablehnungsoption auf erster Ebene, Widerruf, Nachweispflicht, Bußgeldrahmen"
+    },
+    {
+      "id": "S11",
+      "title": "Cookie consent in Romania 2026: reject button, proof, fines (Law 219/2026)",
+      "publisher": "Piroi (Dr. Bogdan Năstase)",
+      "url": "https://www.piroi.com/post/romania-cookie-consent-law-219-2026",
+      "type": "sekundär (Fachanalyse mit Primärquellenverweisen)",
+      "accessed": "2026-12-02",
+      "supports": "Detaillierte Artikel-für-Artikel-Auswertung, 120-Tage-Frist, Anwendbarkeit auf Apps, Nachweis- und Widerrufsanforderungen"
+    },
+    {
+      "id": "S12",
+      "title": "Legislație: Legea nr. 219/2026 pentru modificarea Legii nr. 506/2004 (Text und Fundstelle)",
+      "publisher": "Pop & Asociații",
+      "url": "https://www.popsiasociatii.ro/articole/noutati-legislative-pentru-companii-modificari-privind-sediul-permanent-cookie-urile",
+      "type": "sekundär (Anwaltskanzlei)",
+      "accessed": "2026-12-02",
+      "supports": "M.Of. nr. 964/19.11.2026; Konformitätsfrist 22.03.2027; Verbot vorausgewählter Optionen und irreführender Gestaltung"
+    },
+    {
+      "id": "S13",
+      "title": "OUG nr. 34/2014 privind drepturile consumatorilor – Art. 6 Abs. 7",
+      "publisher": "Portal Legislativ (legislatie.just.ro)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/214214",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Vertragsinformationen „în limba română“, andere Sprachen nur zusätzlich"
+    },
+    {
+      "id": "S14",
+      "title": "Legea nr. 365/2002 privind comerțul electronic – Art. 5, Art. 8",
+      "publisher": "Portal Legislativ (legislatie.just.ro)",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/77218",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Leicht, direkt, dauerhaft und kostenlos zugängliche Anbieterinformationen"
+    },
+    {
+      "id": "S15",
+      "title": "Regulamentul (UE) 2016/679 – rumänische Fassung (EUR-Lex)",
+      "publisher": "Europäische Union",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02016R0679-20160504",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Verbindliche rumänische Terminologie (operator, persoana vizată, prelucrare, temei legal, consimțământ)"
+    },
+    {
+      "id": "S16",
+      "title": "Data Protection Laws and Regulations 2026 – Romania",
+      "publisher": "ICLG / Global Legal Group",
+      "url": "https://iclg.com/practice-areas/data-protection-laws-and-regulations/romania",
+      "type": "sekundär (Fachpublikation)",
+      "accessed": "2026-12-02",
+      "supports": "Altersgrenze 16, ANSPDCP als Aufsicht, Breach-Notification nach Decizia 128/2018"
+    },
+    {
+      "id": "S17",
+      "title": "Data protection in Romania: the laws, the authority and the rules that apply",
+      "publisher": "DataConsulting.ro",
+      "url": "https://dataconsulting.ro/en/data-protection-romania",
+      "type": "sekundär (Beratungspraxis)",
+      "accessed": "2026-12-02",
+      "supports": "Überblick Legea 190/2018, Legea 506/2004, Altersgrenze 16, DPIA-Liste Decizia 174/2018, Durchsetzungspraxis"
+    },
+    {
+      "id": "S18",
+      "title": "ANSPDCP – Comunicat privind sancționarea Orange România (100.000 EUR, App-Breach)",
+      "publisher": "ANSPDCP / Presseberichterstattung",
+      "url": "https://news.ro/economic/amenda-de-100-000-euro-pentru-orange-romania-din-cauza-unui-incident-de-securitate-aparut-in-aplicatia-mobila-a-companiei-un-client-a-descarcat-facturile-de-echipamente-apartinand-altor-persoane-1922403017522026071822520389",
+      "type": "sekundär (Presse, mit Behördenzitat)",
+      "accessed": "2026-12-02",
+      "supports": "Beleg, dass ANSPDCP mobile Apps unmittelbar prüft und sanktioniert (Art. 25 Abs. 1, Art. 32 GDPR)"
+    },
+    {
+      "id": "S19",
+      "title": "ANSPDCP – Comunicat 16.06.2021: La Santrade S.R.L. (unbeantwortetes Löschersuchen)",
+      "publisher": "ANSPDCP",
+      "url": "https://dataprotection.ro/index.jsp?lang=en&page=Comunicat_Presa_16_06_2021",
+      "type": "offiziell",
+      "accessed": "2026-12-02",
+      "supports": "Sanktion und Korrekturmaßnahme bei nicht beantworteten Betroffenenrechten bzw. fehlenden gültigen Kontaktdaten"
+    }
+  ],
+  "meta": {
+    "researchedAt": "2026-12-02",
+    "researcher": "Hermes Agent (Subagent)",
+    "sourceCount": 19,
+    "officialSourceCount": 13,
+    "verification": "Alle Quellen am 02.12.2026 abgerufen; Primärquellen (ANSPDCP, legislatie.just.ro, EUR-Lex) stützen die Kernaussagen. Sekundärquellen sind als solche gekennzeichnet und dienen der Einordnung, nicht als alleinige Grundlage.",
+    "openQuestions": [
+      "Ob ANSPDCP die neuen Pflichten aus Legea 219/2026 vor Ablauf der 120-Tage-Frist (22.03.2027) sanktioniert, ist gesetzlich nicht ausdrücklich geregelt.",
+      "Rollenverteilung Apple (MapKit/WeatherKit) als Verantwortlicher oder Auftragsverarbeiter sollte anhand der aktuellen Apple-DPA geprüft und in der Policy entsprechend formuliert werden.",
+      "Formspree-Transfergrundlage (DPF-Zertifizierung oder SCC) muss beim Anbieter aktuell verifiziert werden."
+    ]
+  }
+}

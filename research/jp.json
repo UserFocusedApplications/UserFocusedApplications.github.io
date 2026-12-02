@@ -1,0 +1,881 @@
+{
+  "country": "Japan",
+  "countryCode": "JP",
+  "language": "ja",
+  "languageRequirements": {
+    "policyLanguage": "Japanisch (日本語) erforderlich",
+    "statutoryBasis": "Kein ausdrückliches Sprachgebot im APPI; das APPI verlangt 通知 (Mitteilung) bzw. 公表 (Veröffentlichung) in einer für die betroffene Person verständlichen Form. Die PPC hat in Antworten auf öffentliche Konsultationen klargestellt, dass die Sprache im Einzelfall nach Art und Umfang der Datenverarbeitung zu beurteilen ist und bei Mitteilungen an Betroffene (z. B. Datenpanne) Japanisch oder eine für die Person vernünftigerweise verständliche Sprache zu verwenden ist.",
+    "explicitJapaneseMandate": "Ausdrücklich gesetzlich vorgeschrieben ist Japanisch dagegen im Recht der externen Übermittlung (電気通信事業法 外部送信規律): 施行規則 22条の2の28 verlangt 日本語を用い, 専門用語を避け, 平易な表現 — also Japanisch, Fachbegriffe vermeiden, einfache Sprache.",
+    "practicalConclusion": "Für eine App mit japanischen Nutzern ist eine japanische Fassung der Datenschutzerklärung praktisch zwingend. Eine rein englische Fassung erfüllt die Offenlegungspflichten gegenüber japanischen Nutzern nicht und ist ein von Beratern und Aufsicht regelmäßig benannter Compliance-Gap.",
+    "englishVersion": "Englische Fassung als Höflichkeits-/Zusatzfassung zulässig und üblich; dann Klarstellung aufnehmen, dass im Konfliktfall die japanische Fassung maßgeblich ist (「日本語版を正文とし、英語版は参考訳とします」)."
+  },
+  "authority": [
+    {
+      "name": "個人情報保護委員会",
+      "nameEn": "Personal Information Protection Commission",
+      "abbreviation": "PPC / PIPC",
+      "role": "Zentrale, unabhängige Datenschutzaufsicht Japans (seit 2016 als Kommission, davor Aufsicht über mehrere Ministerien verteilt). Zuständig für das APPI, für Anordnungen, Empfehlungen, Berichtspflichten, Vor-Ort-Prüfungen und seit der Reform 2022 auch für Maßnahmen gegen ausländische Anbieter.",
+      "address": "Toranomon Alcea Tower 12F, 2-2-3 Toranomon, Minato-ku, Tokyo 105-0001, Japan",
+      "url": "https://www.ppc.go.jp/",
+      "englishUrl": "https://www.ppc.go.jp/en/",
+      "competence": [
+        "Auslegung und Durchsetzung des APPI (個人情報保護法)",
+        "Erlass von ガイドライン (Guidelines) und Q&A mit faktischer Bindungswirkung",
+        "Entgegennahme von Meldungen bei Datenpannen (法26条)",
+        "Annahme von オプトアウト-Anzeigen für die Drittweitergabe (法27条2項)",
+        "Anerkennung von 認定個人情報保護団体 (zertifizierte Branchenverbände mit eigenem Beschwerdeweg)",
+        "Seit 2022: Berichtspflichten und Anordnungen auch gegenüber im Ausland ansässigen Unternehmen (法171条)"
+      ]
+    },
+    {
+      "name": "総務省",
+      "nameEn": "Ministry of Internal Affairs and Communications",
+      "abbreviation": "MIC / 総務省",
+      "role": "Zweite, parallele Aufsicht für Telekommunikationsrecht. Zuständig für die 外部送信規律 (Regeln zur externen Übermittlung) nach 電気通信事業法 27条の12, die seit 16.06.2023 auch Apps und Websites mit SDKs/Tags erfasst. Für eine werbefinanzierte App mit AdMob ist dies neben dem APPI die zweite tragende Rechtsgrundlage.",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html"
+    }
+  ],
+  "nationalLaws": [
+    {
+      "id": "APPI",
+      "name": "個人情報の保護に関する法律",
+      "nameEn": "Act on the Protection of Personal Information",
+      "citation": "平成15年法律第57号 (Gesetz Nr. 57 von 2003)",
+      "status": "In Kraft; konsolidierte Fassung, zuletzt geändert mit Wirkung zum 02.11.2026",
+      "url": "https://laws.e-gov.go.jp/law/415AC0000000057",
+      "englishText": "https://www.ppc.go.jp/en/legal/",
+      "keyArticles": {
+        "2条": "Definitionen: 個人情報, 個人識別符号, 要配慮個人情報, 個人データ, 保有個人データ, 個人関連情報, 仮名加工情報, 匿名加工情報",
+        "17条": "利用目的の特定 — Zweckbindung, so konkret wie möglich",
+        "18条": "利用目的による制限 — Verbot der Zwecküberschreitung ohne Einwilligung",
+        "19条": "不適正利用の禁止 — Verbot unrechtmäßiger Nutzung",
+        "20条": "適正取得 / 要配慮個人情報の取得には vorherige Einwilligung",
+        "21条": "利用目的の通知又は公表; bei direkter Erhebung in Schrift/elektronisch: vorherige ausdrückliche Mitteilung (明示)",
+        "23条": "安全管理措置 — Pflicht zu notwendigen und angemessenen Sicherheitsmaßnahmen",
+        "25条": "委託先の監督 — Aufsicht über Auftragsverarbeiter",
+        "26条": "漏えい等の報告等 — Meldepflicht an PPC und Benachrichtigung der Betroffenen",
+        "27条": "第三者提供の制限 — Drittweitergabe grundsätzlich nur mit Einwilligung; 5項: 委託, 事業承継, 共同利用 sind keine Drittweitergabe",
+        "28条": "外国にある第三者への提供の制限 — Übermittlung ins Ausland",
+        "31条": "個人関連情報の第三者提供の制限 — Bestätigungs- und Dokumentationspflicht bei Cookie-/Ad-IDs",
+        "32条": "保有個人データに関する事項の公表等 — zentrale Offenlegungsnorm für die Datenschutzerklärung",
+        "33条-35条": "開示, 訂正等, 利用停止等 — Betroffenenrechte",
+        "37条": "開示等の請求等に応じる手続",
+        "38条": "手数料",
+        "40条": "苦情処理",
+        "171条": "域外適用 — Anwendbarkeit auf ausländische Anbieter"
+      }
+    },
+    {
+      "id": "APPI-2022",
+      "name": "令和2年改正個人情報保護法 (Reform 2020, vollständig in Kraft seit 01.04.2022)",
+      "citation": "令和2年法律第44号, ergänzt durch 令和3年法律第37号",
+      "status": "Vollständig in Kraft seit 01.04.2022 — dies ist der aktuelle Regelungsstand",
+      "keyChanges": [
+        "域外適用 erweitert: ausländische Anbieter, die Personen in Japan Waren/Dienstleistungen anbieten und dabei personenbezogene Daten verarbeiten, unterliegen dem APPI — auch bei indirekter Erhebung über Dritte (法171条)",
+        "PPC darf von ausländischen Unternehmen Berichte verlangen und Anordnungen erlassen",
+        "Neue Kategorie 個人関連情報 (法2条7項): Cookie-IDs, Ad-IDs, Standortdaten, Kaufhistorie, die für sich genommen keine 個人情報 sind",
+        "法31条: Bestätigungs- und Aufzeichnungspflicht, wenn 個人関連情報 an Dritte geliefert werden, die sie als 個人データ verarbeiten werden",
+        "Neue Kategorie 仮名加工情報 (pseudonymisierte Information) mit eigenen Pflichten",
+        "Pflicht zur Meldung von Datenpannen an PPC und zur Benachrichtigung Betroffener (法26条), vorher nur Bemühenspflicht",
+        "Betroffenenrechte auf 利用停止・消去 erweitert (unbefugte Nutzung, Datenpanne, Rechtsverletzung)",
+        "公表事項 erweitert: 住所 und 代表者名 des Unternehmens, 安全管理措置, Aufzeichnungspflichten bei 共同利用",
+        "Offenlegung in elektronischer Form auf Wunsch des Betroffenen (法33条)"
+      ],
+      "url": "https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/"
+    },
+    {
+      "id": "APPI-2026",
+      "name": "令和8年改正個人情報保護法",
+      "citation": "令和8年法律第56号 (Gesetz Nr. 56 von 2026)",
+      "status": "Verkündet am 17.07.2026 — NICHT in Kraft. Hauptteile treten bis spätestens 16.07.2028 in Kraft (Verordnung steht noch aus); Strafrechtsänderungen bereits zum 17.01.2027",
+      "relevance": "Noch kein Handlungsbedarf für den Wortlaut, aber für die Roadmap: Die Reform bringt erstmals ein 課徴金 (Bußgeld-/Abschöpfungssystem), die neue Kategorie 連絡可能個人関連情報 (kontaktierbare personenbezogene Information: E-Mail, Telefonnummer, Cookie-ID, Werbe-IDs), verschärfte Pflichten bei オプトアウト-Drittweitergabe (Identität und Zweck des Empfängers müssen bestätigt werden), Regelungen zu Daten Minderjähriger (unter 16 Jahren) und zu Gesichtsmerkmalsdaten.",
+      "keyChanges": [
+        "課徴金 (administrative Abschöpfung) bei unrechtmäßiger Nutzung, unbefugter Erhebung, rechtswidriger Drittweitergabe und Verstößen gegen die Statistik-Ausnahme",
+        "連絡可能個人関連情報 (法2条8項, 法31条の2): Verbot unrechtmäßiger Nutzung und unbefugter Erhebung auch außerhalb der Drittweitergabe",
+        "オプトアウト提供: Pflicht zur Bestätigung von Identität und Nutzungszweck des Empfängers (法27条7項・8項)",
+        "Ausnahme von der Einwilligung für Statistik-/KI-Entwicklungszwecke (法31条の3)",
+        "Schutz personenbezogener Daten von Kindern unter 16 Jahren",
+        "Pflichten für Auftragsverarbeiter bei unbefugter Nutzung"
+      ],
+      "url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
+      "transitionNote": "Für die Datenschutzerklärung 2026 gilt weiterhin der Stand der 2022er-Reform. Die 2026er-Themen sollten als 'in Vorbereitung' intern eingeplant, aber noch nicht als geltende Pflicht zugesagt werden."
+    },
+    {
+      "id": "APPI-ENFORCEMENT",
+      "name": "個人情報の保護に関する法律施行令 / 施行規則",
+      "citation": "政令第507号 (2003) / 個人情報保護委員会規則第3号 (2016)",
+      "status": "In Kraft",
+      "relevance": "施行令 10条 konkretisiert die Offenlegungspflichten nach 法32条1項4号: (1) ergriffene 安全管理措置, (2) 苦情の申出先 (Beschwerdeweg), (3) bei 認定個人情報保護団体-Mitgliedschaft: Name des Verbands und Beschwerdestelle. 施行規則 7条 definiert die vier meldepflichtigen Datenpannen-Typen, 規則28条 die Aufzeichnungspflichten bei 個人関連情報.",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/"
+    },
+    {
+      "id": "GL-TSUSOKU",
+      "name": "個人情報の保護に関する法律についてのガイドライン（通則編）",
+      "nameEn": "Guidelines (General Rules)",
+      "citation": "平成28年11月, zuletzt geändert 令和8年6月 (Stand der Paragraphen: 14.06.2026)",
+      "status": "In Kraft, faktisch bindend. Die Guidelines unterscheiden sprachlich zwischen 「しなければならない」 (Verstoß = möglicher Rechtsverstoß) und 「努めなければならない」/「望ましい」 (Empfehlung).",
+      "keySections": {
+        "2-8": "個人関連情報 — Definition und Abgrenzung",
+        "3-1-1": "利用目的の特定 — Zweck muss so bestimmt sein, dass der Betroffene die Verarbeitung vorhersehen kann",
+        "3-3-3": "利用目的の通知又は公表",
+        "3-6-1": "第三者提供の制限の原則",
+        "3-6-2": "オプトアウトによる第三者提供",
+        "3-6-3": "第三者に該当しない場合 (委託・事業承継・共同利用)",
+        "3-6-4": "外国にある第三者への提供の制限",
+        "3-7": "個人関連情報の第三者提供の制限等",
+        "3-8-1": "保有個人データに関する事項の公表等",
+        "8": "域外適用 (法171条)",
+        "10": "(別添) 講ずべき安全管理措置の内容 — 基本方針, 組織的/人的/物理的/技術的安全管理措置, 外的環境の把握"
+      },
+      "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/"
+    },
+    {
+      "id": "GL-FOREIGN",
+      "name": "個人情報の保護に関する法律についてのガイドライン（外国にある第三者への提供編）",
+      "citation": "平成28年個人情報保護委員会告示第7号",
+      "status": "In Kraft",
+      "relevance": "Konkretisiert 法28条: Pflicht zur Information über (1) 外国の名称 (Staat), (2) 当該外国の個人情報の保護に関する制度 (Datenschutzregime), (3) 当該第三者が講ずる個人情報の保護のための措置 (Maßnahmen des Empfängers). Alternativ: 基準適合体制 (Standard-Vertragsklauseln der PPC) oder Anerkennung als angemessenes Land (EU/UK).",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/"
+    },
+    {
+      "id": "GL-CONFIRM",
+      "name": "個人情報の保護に関する法律についてのガイドライン（第三者提供時の確認・記録義務編）",
+      "citation": "平成28年個人情報保護委員会告示第8号",
+      "status": "In Kraft",
+      "relevance": "Dokumentationspflichten bei Drittweitergabe und bei Erhalt von Daten Dritter (法29条・30条). Praktisch relevant für AdMob/Google: Google stellt Bestätigungsunterlagen bereit.",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/"
+    },
+    {
+      "id": "TBA",
+      "name": "電気通信事業法 第27条の12 (外部送信規律)",
+      "nameEn": "Telecommunications Business Act — External Transmission Rule",
+      "citation": "平成36年... 改正法, in Kraft seit 16.06.2023; 施行規則 22条の2の27〜31",
+      "status": "In Kraft",
+      "scope": "Erfasst Anbieter von 対象役務: Messaging, SNS/Marktplätze, Suchdienste und 各種情報のオンライン提供サービス (Nachrichten-, Wetter-, Karten-, Video-Apps). Eine Ski-/Wetter-/Karten-App fällt typischerweise unter die vierte Kategorie. Reine Unternehmens-Websites und eigener Online-Verkauf sind ausgenommen.",
+      "obligation": "Vor der externen Übermittlung muss der Anbieter entweder (a) 通知・公表, (b) Einwilligung oder (c) eine Opt-out-Maßnahme vorsehen. In der Praxis wird (a) gewählt: Veröffentlichung in der Datenschutzerklärung/Cookie-Policy.",
+      "disclosureItems": [
+        "送信される利用者に関する情報の内容 — welche Daten übermittelt werden (z. B. Werbe-ID, Geräte-ID, IP, Nutzungsverhalten)",
+        "送信先の氏名又は名称 — Firmenname des Empfängers, nicht nur der Produktname (bei AdMob: Google LLC, zusätzlich 'Google AdMob')",
+        "利用目的 — Zweck sowohl beim Anbieter als auch beim Empfänger"
+      ],
+      "formRequirements": "日本語, keine Fachbegriffe, einfache Sprache, lesbare Schriftgröße ohne Zoom, gut sichtbar; Angaben pro SDK/Tag (情報送信指令通信ごと); bei Apps auf dem ersten angezeigten Bildschirm oder einem von dort mit etwa einem Schritt erreichbaren Bildschirm.",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html"
+    },
+    {
+      "id": "MIC-GL",
+      "name": "電気通信事業における個人情報等の保護に関するガイドライン",
+      "citation": "総務省告示, mit Erläuterung",
+      "status": "In Kraft",
+      "relevance": "Enthält in der Erläuterung einen Katalog von 10 Punkten, die eine App-Datenschutzerklärung enthalten sollte: Anbietername, erhobene Daten, Erhebungsmethode, Zweckbestimmung, Mitteilungs-/Einwilligungsweg und Mitwirkungsmöglichkeiten, externe Übermittlung/Drittweitergabe/Information-Collection-Module, Kontakt- und Beschwerdestelle, Änderungsverfahren, Wahlmöglichkeiten und Datenportabilität, Auftragsverarbeitung. Wichtig: OS-Berechtigungen (ATT-Dialog, Standortfreigabe) allein gelten ausdrücklich NICHT als ausreichende Information/Einwilligung.",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html"
+    },
+    {
+      "id": "JISQ15001",
+      "name": "JIS Q 15001:2023 / プライバシーマーク 構築・運用指針2023",
+      "nameEn": "Japanese Industrial Standard for Privacy Management Systems / PrivacyMark",
+      "citation": "JIS Q 15001:2023 (20.09.2023); 構築・運用指針2023 in Kraft seit 01.10.2024",
+      "status": "Freiwillig (kein Gesetz). Nur relevant, wenn ein プライバシーマーク (P-Mark) angestrebt wird oder der Begriff 個人情報保護管理者 verwendet werden soll.",
+      "relevance": "Die P-Mark-Richtlinie J.10.3 verlangt zusätzlich zu den APPI-Pflichtangaben die Offenlegung von 氏名又は職名、所属及び連絡先 des 個人情報保護管理者. Dies ist eine Aufsatzpflicht des Zertifizierungssystems, keine APPI-Pflicht.",
+      "url": "https://www.jipdec.or.jp/"
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "M01",
+      "item_ja": "事業者の氏名又は名称及び住所並びに法人にあっては代表者の氏名",
+      "item_de": "Name/Firma, Anschrift und — bei juristischen Personen — Name des Vertreters",
+      "legalBasis": "法32条1項1号",
+      "requirement": "Vollständige Identifikation des Verantwortlichen. Bei Einzelentwicklern/Personengesellschaften: bürgerlicher Name und ladungsfähige Anschrift. Bei Kapitalgesellschaften zusätzlich der Name des Repräsentanten (z. B. CEO).",
+      "appSpecific": "SkiExplorer muss eine echte Postanschrift nennen. Eine reine E-Mail-Adresse oder ein Kontaktformular genügt nicht. Bei einem im Ausland ansässigen Entwickler ist die ausländische Anschrift zulässig, sollte aber durch einen japanischsprachigen Kontaktweg ergänzt werden.",
+      "severity": "zwingend"
+    },
+    {
+      "id": "M02",
+      "item_ja": "利用目的の特定・通知又は公表",
+      "item_de": "Bestimmung des Nutzungszwecks; Mitteilung oder Veröffentlichung",
+      "legalBasis": "法17条1項, 法21条1項",
+      "requirement": "Der Zweck muss „so weit wie möglich bestimmt“ sein (できる限り特定). Die Formel muss so konkret sein, dass der Betroffene vorhersehen kann, welche Verarbeitung stattfindet. Bei Analyse von Verhalten und Interessen muss der Zweck ausdrücklich die Analyse und die werbliche Nutzung nennen.",
+      "appSpecific": "Getrennte Zwecke für: Bereitstellung der Ski-/Wetter-/Kartenfunktionen; standortbezogene Anzeige; Werbung und Personalisierung; Reichweitenmessung; Fehleranalyse; Beantwortung von Kontaktanfragen.",
+      "severity": "zwingend"
+    },
+    {
+      "id": "M03",
+      "item_ja": "利用目的の明示 bei direkter Erhebung (問い合わせフォーム)",
+      "item_de": "Vorherige ausdrückliche Angabe des Zwecks bei direkter Erhebung über Formulare",
+      "legalBasis": "法21条2項",
+      "requirement": "Wird das Datum direkt aus einem Dokument oder elektronischen Record (Formular) erhoben, muss der Zweck VOR der Erhebung ausdrücklich angegeben werden — die bloße Veröffentlichung in der Datenschutzerklärung genügt hier nicht.",
+      "appSpecific": "Beim Kontaktformular (Formspree) muss der Zweck am Formular selbst sichtbar sein, nicht nur über einen Link in den Einstellungen.",
+      "severity": "zwingend"
+    },
+    {
+      "id": "M04",
+      "item_ja": "保有個人データに関する事項の公表",
+      "item_de": "Veröffentlichung der Angaben zu 保有個人データ",
+      "legalBasis": "法32条1項; 施行令10条",
+      "requirement": "Vier Blöcke: (1) Name/Anschrift/Vertreter; (2) alle Nutzungszwecke; (3) Verfahren für 利用目的の通知, 開示, 訂正等, 利用停止等 (inkl. Gebühren, falls erhoben); (4) die in der Verordnung bestimmten Punkte: ergriffene 安全管理措置, 苦情の申出先, ggf. 認定個人情報保護団体.",
+      "appSpecific": "Der Kern der japanischen Datenschutzerklärung. Ohne diesen Block ist die Erklärung rechtlich unvollständig, auch wenn sie inhaltlich „alles Wichtige“ enthält.",
+      "severity": "zwingend"
+    },
+    {
+      "id": "M05",
+      "item_ja": "安全管理措置の内容",
+      "item_de": "Konkrete Beschreibung der Sicherheitsmaßnahmen",
+      "legalBasis": "法32条1項4号, 施行令10条1号, 法23条",
+      "requirement": "Die tatsächlich ergriffenen Maßnahmen sind zu beschreiben (organisatorisch, personell, physisch, technisch). Ausnahme: soweit die Offenlegung die Sicherheit beeinträchtigen würde. Pauschale Formeln wie 「適切に管理します」 genügen nicht.",
+      "appSpecific": "Für eine App: Verschlüsselung bei Übertragung (TLS), lokale Speicherung von Standortdaten ohne Serverübertragung, Zugriffsbeschränkung, kein Verkauf von Daten, Schreibrhetorie bei HealthKit.",
+      "severity": "zwingend"
+    },
+    {
+      "id": "M06",
+      "item_ja": "開示等の請求に応じる手続",
+      "item_de": "Verfahren für Auskunfts-, Berichtigungs-, Löschungs- und Sperrersuchen",
+      "legalBasis": "法32条1項3号, 法33条〜35条, 法37条, 法38条",
+      "requirement": "Anzugeben sind: Antragsweg (Adresse, Formular, E-Mail), Verfahren zur Identitätsprüfung, Behandlung von Vertretern, ggf. Gebühr und deren Höhe. Auf Wunsch des Betroffenen ist die Auskunft in elektronischer Form zu erteilen, sofern dies nicht unverhältnismäßig schwierig ist.",
+      "appSpecific": "Praktikabel: E-Mail-Kontakt + klare Identitätsprüfung (bei kontoloser App: Zuordnung über Gerätekennung oder Beschreibung des Datensatzes). Gebührenfreiheit ist empfehlenswert.",
+      "severity": "zwingend"
+    },
+    {
+      "id": "M07",
+      "item_ja": "苦情の申出先",
+      "item_de": "Beschwerdestelle",
+      "legalBasis": "施行令10条2号, 法40条",
+      "requirement": "Eine Beschwerdestelle muss ausdrücklich als solche benannt werden — nicht nur ein allgemeiner „Kontakt“.",
+      "appSpecific": "Separater Abschnitt 「苦情のお申出先」 mit E-Mail und, falls vorhanden, Postanschrift.",
+      "severity": "zwingend"
+    },
+    {
+      "id": "M08",
+      "item_ja": "第三者提供の有無・項目・手段",
+      "item_de": "Drittweitergabe: Ob, welche Daten, auf welchem Weg",
+      "legalBasis": "法27条1項",
+      "requirement": "Grundsätzlich Einwilligung erforderlich. Die Erklärung muss klarstellen, ob eine Drittweitergabe stattfindet, welche Datenkategorien betroffen sind und über welchen Weg sie erfolgt. Ausnahmen (法令に基づく場合 etc.) sind zu benennen.",
+      "appSpecific": "Bei SkiExplorer: keine Weitergabe personenbezogener Daten an Dritte zu eigenen Zwecken. AdMob ist gesondert als 個人関連情報/外部送信 zu behandeln.",
+      "severity": "zwingend, soweit einschlägig"
+    },
+    {
+      "id": "M09",
+      "item_ja": "委託に関する事項",
+      "item_de": "Auftragsverarbeitung",
+      "legalBasis": "法25条, 法27条5項1号",
+      "requirement": "Auftragsverarbeitung ist KEINE Drittweitergabe, begründet aber Aufsichtspflichten (委託先の監督) und gehört transparent in die Erklärung. Bei Auslandsbezug zusätzlich 外的環境の把握.",
+      "appSpecific": "Formspree (USA) für das Kontaktformular, Apple (MapKit/WeatherKit) für Karten und Wetter, ggf. Hosting. Diese sind als 委託 zu qualifizieren, nicht als Drittweitergabe — sofern sie die Daten nicht für eigene Zwecke nutzen.",
+      "severity": "zwingend, soweit einschlägig"
+    },
+    {
+      "id": "M10",
+      "item_ja": "外国にある第三者への提供",
+      "item_de": "Übermittlung an Dritte in Drittstaaten",
+      "legalBasis": "法28条1項, ガイドライン（外国にある第三者への提供編）",
+      "requirement": "Vor Einwilligung sind mitzuteilen: (1) 外国の名称 (Staat), (2) Informationen über das Datenschutzsystem dieses Staates, die auf geeignete und angemessene Weise beschafft wurden, (3) Maßnahmen des Empfängers zum Schutz personenbezogener Daten. Alternativ: 基準適合体制 (PPC-Standardklauseln) oder Land mit Angemessenheitsanerkennung (EU, UK).",
+      "appSpecific": "Nur einschlägig, wenn eine echte Drittweitergabe (nicht 委託) ins Ausland erfolgt. Pauschalformeln wie 「海外のサーバーに保存することがあります」 sind unzureichend.",
+      "severity": "zwingend, soweit einschlägig"
+    },
+    {
+      "id": "M11",
+      "item_ja": "個人関連情報（Cookie・広告ID・位置情報）の取扱い",
+      "item_de": "Behandlung personenbezogener Informationen (Cookie-, Werbe-IDs, Standort)",
+      "legalBasis": "法2条7項, 法31条",
+      "requirement": "Werden 個人関連情報 an Dritte geliefert, die sie als 個人データ verarbeiten werden, muss der Lieferant vorher bestätigen, dass der Empfänger die Einwilligung des Betroffenen eingeholt hat, und dies aufzeichnen (Datum, Empfänger mit Anschrift und Vertreter, Datenkategorien). Bei Auslandsempfängern zusätzlich Bestätigung der Information nach 法28条2項.",
+      "appSpecific": "IDFA über AdMob ist der klassische Fall. Google erklärt, die Einwilligung selbst über seine Privacy Policy und das Japan Privacy Policy Addendum einzuholen; SkiExplorer muss die Bestätigung von Google einholen und dokumentieren.",
+      "severity": "zwingend, soweit einschlägig"
+    },
+    {
+      "id": "M12",
+      "item_ja": "外部送信に関する公表（情報収集モジュールごと）",
+      "item_de": "Offenlegung externer Übermittlungen — pro SDK",
+      "legalBasis": "電気通信事業法27条の12, 施行規則22条の2の29",
+      "requirement": "Pro SDK/Tag: (1) übermittelte Daten, (2) Name des Empfängers, (3) Nutzungszweck — auf Japanisch, in einfacher Sprache, ohne Zoom lesbar, erreichbar vom ersten App-Bildschirm oder einem Bildschirm, der von dort mit etwa einem Schritt erreichbar ist.",
+      "appSpecific": "AdMob (Google LLC) ist namentlich zu nennen, mit Datenkategorien (Werbe-ID/IDFA, Geräte-ID, IP, ungefährer Standort, Interaktionen) und Zweck (personalisierte Werbung, Erfolgsmessung, Betrugsprävention).",
+      "severity": "zwingend (bei entsprechender SDK-Nutzung)"
+    },
+    {
+      "id": "M13",
+      "item_ja": "要配慮個人情報の取得に関する同意",
+      "item_de": "Einwilligung bei sensiblen Daten",
+      "legalBasis": "法2条3項, 法20条2項",
+      "requirement": "Vorherige ausdrückliche Einwilligung; Opt-out ist ausgeschlossen. Sensible Daten: 人種, 信条, 社会的身分, 病歴, 犯罪歴, 犯罪被害, 身体障害・知的障害・精神障害等.",
+      "appSpecific": "HealthKit-Schreibvorgänge (Workouts) können Gesundheitszustand offenlegen und damit 要配慮個人情報 berühren. Da SkiExplorer nur schreibt und nichts liest oder überträgt, liegt regelmäßig keine Erhebung vor — dies sollte die Erklärung ausdrücklich klarstellen.",
+      "severity": "zwingend, soweit einschlägig"
+    },
+    {
+      "id": "M14",
+      "item_ja": "共同利用に関する事項",
+      "item_de": "Gemeinsame Nutzung",
+      "legalBasis": "法27条5項3号",
+      "requirement": "Vorab mitzuteilen oder leicht erkennbar zu machen: (1) Tatsache der gemeinsamen Nutzung, (2) Datenkategorien, (3) Kreis der gemeinsam Nutzenden, (4) deren Nutzungszwecke, (5) Name/Anschrift/Vertreter der für die Verwaltung verantwortlichen Person. Seit 2022 sind Anschrift und Vertretername ausdrücklich Pflicht.",
+      "appSpecific": "Bei SkiExplorer nicht einschlägig (kein Konto, keine Konzernstruktur) — sollte aber nicht aus einer Vorlage übernommen werden.",
+      "severity": "nur falls einschlägig"
+    },
+    {
+      "id": "M15",
+      "item_ja": "オプトアウトによる第三者提供の公表事項",
+      "item_de": "Offenlegung bei Opt-out-Drittweitergabe",
+      "legalBasis": "法27条2項・3項",
+      "requirement": "Nur bei Nutzung des Opt-out-Verfahrens: Anzeige bei der PPC plus Veröffentlichung von (1) Aufnahme der Drittweitergabe in den Nutzungszweck, (2) Datenkategorien, (3) Art und Weise der Weitergabe, (4) Aussetzung auf Verlangen, (5) Annahmestelle für das Verlangen.",
+      "appSpecific": "Für SkiExplorer nicht empfehlenswert und nicht erforderlich — das Opt-out-Verfahren erzeugt laufende Melde- und Dokumentationspflichten.",
+      "severity": "nur falls einschlägig"
+    },
+    {
+      "id": "M16",
+      "item_ja": "制定日・最終改定日・改定手続",
+      "item_de": "Datum des Erlasses, der letzten Änderung und Änderungsverfahren",
+      "legalBasis": "Keine ausdrückliche Norm; Industriestandard und für Nachweiszwecke erforderlich",
+      "requirement": "Japanische Datenschutzerklärungen enthalten regelmäßig 制定日 und 最終改定日 sowie einen Abschnitt zur Änderung (Benachrichtigung über die App oder Website).",
+      "appSpecific": "Bei jeder SDK-Änderung oder neuen Datenkategorie mitführen.",
+      "severity": "empfohlen / faktisch Standard"
+    },
+    {
+      "id": "M17",
+      "item_ja": "情報収集モジュール（SDK）の一覧とリンク",
+      "item_de": "Liste der eingesetzten SDKs mit Anbieter-Links",
+      "legalBasis": "MIC-Guideline zur App-Datenschutzerklärung; 外部送信規律",
+      "requirement": "Pro Modul: Name des Moduls, Anbieter, erhobene Daten, Zweck, Link zur Datenschutzerklärung des Anbieters, Hinweis, dass Daten das Gerät verlassen.",
+      "appSpecific": "AdMob/Google Mobile Ads, MapKit, WeatherKit. Jeweils mit Link auf die Google- bzw. Apple-Datenschutzerklärung.",
+      "severity": "zwingend nach MIC-Guideline / 外部送信規律"
+    }
+  ],
+  "wordingNotes": [
+    {
+      "term": "個人情報保護管理者",
+      "issue": "KEIN Begriff des APPI.",
+      "explanation": "Das APPI und die PPC-Guidelines kennen diesen Titel nicht. Die Guidelines (通則編, 別添 10-3(1) 組織的安全管理措置) sprechen von 「個人データの取扱いに関する責任者の設置及び責任の明確化」 — also einem internen Verantwortlichen, nicht einem öffentlich zu benennenden 'Datenschutzbeauftragten'. Der Begriff 個人情報保護管理者 stammt aus JIS Q 15001 und der プライバシーマーク-Richtlinie; dort ist in J.10.3 zusätzlich die Offenlegung von 氏名又は職名、所属及び連絡先 vorgeschrieben.",
+      "recommendation": "Wenn kein P-Mark vorliegt: nicht verwenden. Stattdessen 「個人情報保護責任者」 oder 「個人情報取扱責任者」 (intern) bzw. schlicht einen Funktionskontakt angeben. Wird 個人情報保護管理者 genannt, ohne dass die Rolle tatsächlich besetzt und erreichbar ist, entsteht eine Selbstbindung, die im Beschwerdefall geprüft wird.",
+      "sourceIds": ["S13", "S14"]
+    },
+    {
+      "term": "利用目的",
+      "issue": "Der häufigste Kündigungsgrund in der Aufsichtspraxis ist ein zu unbestimmter Zweck.",
+      "explanation": "法17条1項 verlangt できる限り特定. Formeln wie 「サービスの向上のため」「その他当社の事業のため」「必要に応じて」 sind unzureichend. Die Guidelines verlangen bei Verhaltensanalyse, dass der Betroffene vorhersehen kann, welche Verarbeitung stattfindet, und geben als Muster: 「取得した閲覧・購買履歴等の情報を分析し、利用者の興味・関心に応じた広告配信を行うため」.",
+      "recommendation": "Numerierte, tatbestandsnahe Zwecke. Keine Auffangklausel am Ende. Jeder Zweck muss durch die tatsächliche Verarbeitung gedeckt sein — umgekehrt darf keine tatsächliche Verarbeitung fehlen.",
+      "sourceIds": ["S01", "S05", "S09"]
+    },
+    {
+      "term": "第三者提供 / 委託 / 共同利用",
+      "issue": "Die drei Begriffe sind rechtlich scharf zu trennen und werden in Übersetzungen regelmäßig vermischt.",
+      "explanation": "法27条1項 verbietet die Drittweitergabe ohne Einwilligung. 法27条5項 nimmt drei Konstellationen aus: 委託 (Auftragsverarbeitung im Rahmen des Nutzungszwecks), 事業承継 (Unternehmensübergang) und 共同利用 (gemeinsame Nutzung mit vorheriger Information). 委託 ist also KEINE Drittweitergabe — aber 法25条 verlangt Aufsicht über den Auftragnehmer. Wer umgekehrt eine echte Drittweitergabe als 「委託」 etikettiert, um die Einwilligung zu vermeiden, verstößt gegen das APPI.",
+      "recommendation": "Drei getrennte Abschnitte: 「第三者提供」, 「業務委託」, 「共同利用」. Im Abschnitt 委託 die Kategorien und typischen Empfänger nennen und die Aufsicht (監督) zusagen. Im Abschnitt 第三者提供 klar sagen, dass keine Weitergabe zu fremden Zwecken erfolgt.",
+      "sourceIds": ["S01", "S05", "S15"]
+    },
+    {
+      "term": "個人情報取扱事業者",
+      "issue": "Die korrekte Selbstbezeichnung.",
+      "explanation": "Das APPI bezeichnet den Verantwortlichen als 個人情報取扱事業者 (法2条9項, 法16条2項). Begriffe wie 「データ管理者」 (wörtliche GDPR-Übertragung) oder 「個人情報保護管理者」 sind falsch. 「当社」 ist als Kurzform üblich, muss aber zuvor definiert werden: 「○○（以下「当社」といいます。）」.",
+      "recommendation": "Im Vorspann: 「当社は、個人情報の保護に関する法律（以下「個人情報保護法」といいます。）に基づき、以下のとおりプライバシーポリシーを定めます。」 — damit ist die Rechtsgrundlage ausdrücklich benannt.",
+      "sourceIds": ["S01", "S05"]
+    },
+    {
+      "term": "保有個人データ",
+      "issue": "Technischer Begriff mit engerem Umfang als 個人データ.",
+      "explanation": "保有個人データ sind 個人データ, die der Verantwortliche befugt offenlegen, korrigieren, löschen oder sperren kann (法16条4項), mit einer Sechsmonatsregel für kurzfristig gespeicherte Daten. Die Offenlegungspflichten nach 法32条 beziehen sich auf 保有個人データ, nicht auf sämtliche Daten.",
+      "recommendation": "Den Begriff nicht als Synonym für „alle Daten“ verwenden. In der Praxis ist es unschädlich, die Pflichtangaben auf alle verarbeiteten personenbezogenen Daten zu erstrecken — dann aber einheitlich formulieren und nicht zwischen 個人データ und 保有個人データ springen.",
+      "sourceIds": ["S01", "S05"]
+    },
+    {
+      "term": "開示等の請求",
+      "issue": "Sammelbegriff — nicht mit einem unbeschränkten Löschrecht verwechseln.",
+      "explanation": "開示等の請求 umfasst 利用目的の通知 (法32条2項), 開示 (法33条), 訂正・追加・削除 (法34条), 利用停止・消去 (法35条1項・5項) und 第三者提供の停止 (法35条3項・5項). 利用停止等 ist nur unter den gesetzlichen Voraussetzungen zu gewähren; seit 2022 auch bei Wegfall des Nutzungsbedarfs, nach einer meldepflichtigen Datenpanne und bei drohender Rechtsverletzung.",
+      "recommendation": "Nach Antragsart differenzieren statt 「いつでも削除できます」 zu versprechen. Ein über die gesetzlichen Pflichten hinausgehendes Versprechen wird zur vertraglichen Nebenpflicht.",
+      "sourceIds": ["S01", "S05"]
+    },
+    {
+      "term": "個人関連情報",
+      "issue": "Der korrekte Begriff für Werbe-IDs, Cookie-IDs und Standortdaten, die für sich genommen keine 個人情報 sind.",
+      "explanation": "法2条7項: 個人関連情報 ist jede Information über eine lebende Person, die weder 個人情報 noch 仮名加工情報 noch 匿名加工情報 ist. Werbe-IDs (IDFA, AAID) sind keine 個人識別符号, weil sie nicht von einer öffentlichen Stelle vergeben und zurücksetzbar sind — sie sind daher typischerweise 個人関連情報. Sobald sie mit Konto- oder Bestandsdaten verknüpft werden, werden sie zu 個人データ.",
+      "recommendation": "IDFA/AAID ausdrücklich als 個人関連情報 einordnen und den Abschnitt 法31条 (Bestätigung/Dokumentation) davon getrennt halten. Nicht als 「個人情報」 bezeichnen, aber auch nicht verschweigen.",
+      "sourceIds": ["S03", "S12", "S16"]
+    },
+    {
+      "term": "外国にある第三者",
+      "issue": "Pauschalformeln sind unzureichend.",
+      "explanation": "法28条1項 verlangt 国名, Informationen über das Datenschutzsystem des Staates und Maßnahmen des Empfängers. 「海外のサーバーに保存することがあります」 erfüllt das nicht. Wichtig: Für 委託 gilt 法28条 nicht — dort greifen 法25条 (Aufsicht) und 別添 10-7 外的環境の把握.",
+      "recommendation": "Zwei getrennte Abschnitte: 「外国にある第三者への提供」 (nur bei echter Drittweitergabe) und 「外国にあるクラウドサービス等の利用（委託）」. Im zweiten Abschnitt Land, Anbieter, Datenkategorien und die ergriffenen Aufsichtsmaßnahmen nennen.",
+      "sourceIds": ["S01", "S06", "S15"]
+    },
+    {
+      "term": "安全管理措置",
+      "issue": "Die Beschreibung muss konkret sein, darf aber keine Sicherheitslücken offenlegen.",
+      "explanation": "施行令10条1号 verlangt die Offenlegung der ergriffenen Maßnahmen, ausgenommen solche, deren Bekanntgabe die Sicherheit beeinträchtigen würde. Die Guidelines strukturieren in 基本方針, 組織的, 人的, 物理的, 技術的安全管理措置 und 外的環境の把握.",
+      "recommendation": "Vier bis sechs konkrete Sätze, gegliedert nach 組織的/人的/物理的/技術的. Keine Nennung von Passwortrichtlinien, Schlüsselverwaltung oder konkreten Firewall-Regeln.",
+      "sourceIds": ["S01", "S05"]
+    },
+    {
+      "term": "同意",
+      "issue": "Japanisches Einwilligungsverständnis weicht vom GDPR-Modell ab.",
+      "explanation": "Das APPI verlangt für die meisten Verarbeitungen keine aktive Einwilligung, sondern Mitteilung/Veröffentlichung des Zwecks. Echte Einwilligung ist erforderlich bei 要配慮個人情報 (法20条2項), Drittweitergabe (法27条1項), Übermittlung an Dritte im Ausland (法28条1項), Zwecküberschreitung (法18条1項) und 個人関連情報-Konstellationen (über den Empfänger). Vorangekreuzte Checkboxen sind keine wirksame Einwilligung.",
+      "recommendation": "Nicht das GDPR-Cookie-Banner-Muster kopieren. Die japanische Erklärung ist primär eine Informations-/Offenlegungsurkunde, kein Consent-Dokument. Wo Einwilligung nötig ist (Werbung/Attribution), diese aktiv und unvorgewählt einholen.",
+      "sourceIds": ["S01", "S10", "S11"]
+    },
+    {
+      "term": "オプトアウト",
+      "issue": "Zwei verschiedene Rechtsinstitute mit demselben Wort.",
+      "explanation": "(a) APPI 法27条2項: Opt-out aus der Drittweitergabe — setzt Anzeige bei der PPC und Veröffentlichung von fünf Punkten voraus, gilt nicht für 要配慮個人情報. (b) 電気通信事業法 27条の12第4号: Opt-out aus der externen Übermittlung — setzt Veröffentlichung von sieben Punkten voraus und bezieht sich auf die Übermittlung bzw. Nutzung, nicht auf eine Drittweitergabe. Beide sind voneinander unabhängig.",
+      "recommendation": "Im Japanischen Text nie unspezifiziert 「オプトアウト」 schreiben, sondern 「第三者提供の停止」 bzw. 「外部送信の停止」. Für SkiExplorer ist das APPI-Opt-out nicht zu verwenden.",
+      "sourceIds": ["S07", "S08", "S16"]
+    },
+    {
+      "term": "Stil und Struktur",
+      "issue": "Japanische Rechtstexte folgen anderen Konventionen als übersetzte GDPR-Texte.",
+      "explanation": "Üblich sind: 「第1条（取得する情報）」-Gliederung oder numerierte Abschnitte, 「当社」, 「〜します」/「〜いたします」, 「以下のとおり」, 「あらかじめ」, 「遅滞なく」, 「誠実に」. Wörtlich übersetzte GDPR-Begriffe (「正当な利益」, 「データ保護責任者」, 「処理の法的根拠」) haben keine APPI-Entsprechung und wirken wie eine Maschinenübersetzung.",
+      "recommendation": "Von einem japanischen Muttersprachler mit Datenschutzhintergrund formulieren lassen, nicht aus dem Englischen übersetzen. Mustertexte japanischer Anbieter als Stilreferenz nutzen, aber inhaltlich an die eigene Verarbeitung anpassen.",
+      "sourceIds": ["S05", "S18"]
+    },
+    {
+      "term": "制定日 / 最終改定日",
+      "issue": "Fehlt in vielen ausländischen Vorlagen.",
+      "explanation": "Japanische Erklärungen enthalten am Ende 「制定日：YYYY年MM月DD日」「最終改定日：YYYY年MM月DD日」 sowie einen Abschnitt 「本ポリシーの変更」. Das ist kein gesetzliches Formerfordernis, aber Nachweis für die zeitliche Zuordnung der Offenlegung.",
+      "recommendation": "Beide Daten führen und bei jeder inhaltlichen Änderung aktualisieren. Bei wesentlichen Änderungen zusätzlich in der App informieren.",
+      "sourceIds": ["S18"]
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "P01",
+      "title": "GDPR-Konformität mit APPI-Konformität gleichsetzen",
+      "description": "Eine übersetzte GDPR-Erklärung erfüllt das APPI nicht. Es fehlen regelmäßig: die spezifische 利用目的-Bestimmung, die 保有個人データ-Pflichtangaben nach 法32条, die Trennung von 委託/共同利用/第三者提供, der Abschnitt 外国にある第三者, die 苦情の申出先 als eigener Punkt sowie die 個人関連情報-Regelung.",
+      "impact": "Hoch — die Erklärung ist formal unvollständig, unabhängig davon, wie gut sie inhaltlich ist."
+    },
+    {
+      "id": "P02",
+      "title": "Anschrift und Vertretername fehlen",
+      "description": "Bis 2022 genügte der Name des Verantwortlichen. Seit der Reform sind 住所 und — bei juristischen Personen — der Name des Repräsentanten Pflicht (法32条1項1号). Viele Vorlagen aus der Zeit davor sind unverändert im Umlauf.",
+      "impact": "Hoch — leicht prüfbarer Formalverstoß."
+    },
+    {
+      "id": "P03",
+      "title": "Unbestimmte Nutzungszwecke",
+      "description": "「サービスの改善」「品質向上のため」「その他当社の事業のため」 sind die häufigsten Beanstandungen. Bei Werbung und Analyse muss der Zweck die Analyse und die werbliche Verwendung ausdrücklich nennen.",
+      "impact": "Hoch — zentrales Prüfkriterium der PPC."
+    },
+    {
+      "id": "P04",
+      "title": "App-Store-Angaben oder ATT-Dialog als APPI-Erfüllung ansehen",
+      "description": "App-Store-Privacy-Labels, der ATT-Dialog und die iOS-Standortfreigabe sind Plattform- bzw. OS-Mechanismen. Die MIC-Guideline stellt ausdrücklich klar, dass OS-Berechtigungen allein keine ausreichende Information über Zweck, externe Übermittlung und Drittweitergabe darstellen. Die PPC positioniert das ebenso.",
+      "impact": "Hoch — verbreiteter Irrtum bei iOS-Apps."
+    },
+    {
+      "id": "P05",
+      "title": "外部送信規律 (電気通信事業法) vollständig übersehen",
+      "description": "AdMob, Firebase oder Analytics lösen die Pflicht nach 法27条の12 aus: Offenlegung pro SDK von Datenkategorien, Empfängername und Zweck — auf Japanisch, in einfacher Sprache, erreichbar vom ersten Bildschirm. Viele ausländische Apps behandeln nur das APPI.",
+      "impact": "Hoch — zweite, unabhängige Rechtsgrundlage mit eigener Aufsicht (MIC)."
+    },
+    {
+      "id": "P06",
+      "title": "Rein englische Datenschutzerklärung",
+      "description": "Das APPI enthält kein ausdrückliches Sprachgebot, aber die Offenlegung muss für japanische Nutzer verständlich sein; die PPC hat in Konsultationsantworten Japanisch (oder eine vernünftigerweise verständliche Sprache) als Maßstab genannt. Für die 外部送信規律 ist Japanisch ausdrücklich vorgeschrieben. Eine englischsprachige Erklärung ist damit jedenfalls für den SDK-Teil rechtswidrig.",
+      "impact": "Hoch"
+    },
+    {
+      "id": "P07",
+      "title": "委託 und 第三者提供 verwechseln",
+      "description": "Zwei Fehler in beide Richtungen: (a) Formspree, Apple und Google pauschal als „Dritte“ bezeichnen und dafür Einwilligungen einholen, obwohl es 委託 ist; (b) echte Drittweitergabe als 「委託」 deklarieren, um die Einwilligung zu sparen. Beide führen zu falschen Rechtsfolgen — im Fall (a) zu unnötigen Consent-Hürden, im Fall (b) zu einem Verstoß gegen 法27条.",
+      "impact": "Hoch"
+    },
+    {
+      "id": "P08",
+      "title": "Abschnitt „Übermittlung ins Ausland“ fehlt oder ist pauschal",
+      "description": "Bei Nutzung von US-Diensten (Formspree, Google) fehlt häufig jeder Auslandsbezug. Wo er steht, ist er oft unzureichend: 法28条 verlangt Staat, Informationen zum Datenschutzsystem und Maßnahmen des Empfängers — oder 基準適合体制.",
+      "impact": "Mittel bis hoch"
+    },
+    {
+      "id": "P09",
+      "title": "Werbe-IDs gar nicht oder falsch eingeordnet",
+      "description": "Häufig wird die IDFA entweder verschwiegen oder als 個人情報 bezeichnet. Beides ist ungenau: Sie ist typischerweise 個人関連情報, unterliegt aber 法31条 (Bestätigung/Dokumentation) und der 外部送信規律.",
+      "impact": "Mittel bis hoch"
+    },
+    {
+      "id": "P10",
+      "title": "法31条 und 外部送信規律 als Alternative behandeln",
+      "description": "Es sind zwei parallele Pflichten: 法31条 verlangt die Bestätigung, dass der Empfänger (Google) die Einwilligung eingeholt hat, und die Dokumentation. Die 外部送信規律 verlangt zusätzlich die Offenlegung gegenüber dem Nutzer. Wer nur eines davon erfüllt, bleibt unvollständig.",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P11",
+      "title": "HealthKit-Schreibzugriff unklar lassen",
+      "description": "Workout- und Gesundheitsdaten können 要配慮個人情報 berühren (病歴, 身体障害等). Bei reinem Schreiben in HealthKit ohne Lesen und ohne Übertragung liegt regelmäßig keine Erhebung durch die App vor — das muss die Erklärung aber ausdrücklich sagen. Schweigen erzeugt den Verdacht einer nicht offengelegten Verarbeitung sensibler Daten.",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P12",
+      "title": "Standortverarbeitung nicht präzise beschrieben",
+      "description": "„Wir nutzen Ihren Standort“ ist zu unscharf. Zu unterscheiden: rein lokale Verarbeitung (keine Übermittlung) versus Übermittlung von Koordinaten an einen Wetter- oder Kartendienst (externe Übermittlung, ggf. 個人関連情報 oder 委託).",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P13",
+      "title": "Veraltete Erklärung nach SDK- oder Funktionsänderung",
+      "description": "Neue SDKs, neue Datenkategorien oder ein neuer Anbieter machen die Erklärung unrichtig. Fehlende 制定日/最終改定日 machen das Ausmaß der Aktualität nicht nachprüfbar.",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P14",
+      "title": "Betroffenenrechte überversprechen",
+      "description": "「ご要望があればすべてのデータを削除します」 geht über 法35条 hinaus. 利用停止等 ist an gesetzliche Voraussetzungen gebunden. Ein solches Versprechen wird zur vertraglichen Pflicht und ist bei kontolosen Apps technisch oft nicht erfüllbar.",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P15",
+      "title": "個人情報保護管理者 ohne P-Mark-Zertifizierung nennen",
+      "description": "Der Begriff stammt aus JIS Q 15001 / プライバシーマーク, nicht aus dem APPI. Wird er verwendet, ohne dass die Rolle tatsächlich besteht und erreichbar ist, entsteht eine Selbstbindung. Zudem suggeriert die Nennung eine Zertifizierung, die nicht vorliegt.",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P16",
+      "title": "Kein Prozess für Datenpannen",
+      "description": "Seit 2022 besteht Meldepflicht an die PPC (法26条). 速報 richtet sich nach etwa 3–5 Tagen, 確報 nach 30 Tagen (60 Tage bei unrechtmäßiger Absicht). Meldepflichtig sind vier Typen: 要配慮個人情報 (ab 1 Person), Gefahr finanziellen Schadens (ab 1 Person), unrechtmäßige Absicht (ab 1 Person), mehr als 1.000 Betroffene. Ein rein englischer Incident-Prozess genügt nicht.",
+      "impact": "Hoch im Ereignisfall"
+    },
+    {
+      "id": "P17",
+      "title": "Formspree (USA) ohne Einordnung",
+      "description": "Das Kontaktformular übermittelt Namen, E-Mail und Nachrichteninhalt in die USA. Wird Formspree nur als Auftragsverarbeiter tätig, greifen 法25条 (Aufsicht) und 別添 10-7 (外的環境の把握), nicht 法28条. Nutzt Formspree die Daten für eigene Zwecke (z. B. Spam-Analyse, Produktverbesserung), entsteht eine Drittweitergabe mit Einwilligungsbedarf nach 法27条 und 法28条.",
+      "impact": "Mittel bis hoch"
+    },
+    {
+      "id": "P18",
+      "title": "5000-Datensatz-Schwelle für anwendbar halten",
+      "description": "Die frühere Geringfügigkeitsschwelle (5.000 Personen) wurde 2017 abgeschafft. Das APPI gilt für jeden 個人情報取扱事業者, unabhängig von der Anzahl der Datensätze.",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P19",
+      "title": "Reform 2026 als bereits geltendes Recht behandeln",
+      "description": "Das Änderungsgesetz von 2026 ist verkündet, tritt aber erst bis spätestens Juli 2028 in Kraft. Wer heute 課徴金 oder 連絡可能個人関連情報 als geltende Pflichten zusagt, beschreibt eine Rechtslage, die noch nicht besteht. Umgekehrt darf die Reform bei der Roadmap nicht ignoriert werden.",
+      "impact": "Mittel"
+    },
+    {
+      "id": "P20",
+      "title": "Fehlender japanischsprachiger Kontaktweg",
+      "description": "Die Erklärung nennt eine E-Mail-Adresse, auf die niemand japanisch antwortet. Das APPI verlangt eine funktionierende 苦情の申出先; die PPC kann gegenüber ausländischen Anbietern Berichte verlangen und Anordnungen erlassen (法171条).",
+      "impact": "Mittel"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "R01",
+      "priority": "muss",
+      "title": "Japanische Fassung der Datenschutzerklärung erstellen",
+      "detail": "Ja, eine japanische Fassung ist erforderlich. Sie ist die maßgebliche Fassung; die englische Fassung bleibt als Referenzübersetzung mit Klarstellung 「日本語版を正文とし、英語版は参考訳とします」. Ohne japanische Fassung sind die Offenlegungspflichten gegenüber japanischen Nutzern nicht erfüllt, und der SDK-Teil der 外部送信規律 ist ohne japanische Sprache sogar ausdrücklich formfehlerhaft."
+    },
+    {
+      "id": "R02",
+      "priority": "muss",
+      "title": "Empfohlene Gliederung der japanischen Fassung",
+      "detail": [
+        "第1条 事業者情報（名称・住所・代表者名・お問い合わせ窓口）",
+        "第2条 取得する情報の項目（端末情報、位置情報、HealthKitに書き込む情報、広告ID、お問い合わせ内容）",
+        "第3条 利用目的（番号付きで具体的に）",
+        "第4条 第三者提供（原則として行わない旨と法定例外）",
+        "第5条 業務委託（Formspree、Apple、ホスティング。委託先の監督、外的環境の把握）",
+        "第6条 外国にある第三者への提供（該当する場合のみ。国名・制度・相手方の措置）",
+        "第7条 個人関連情報（広告ID・Cookie等）の取扱い",
+        "第8条 情報の外部送信（SDKごとの一覧表：モジュール名／提供者／送信される情報／利用目的／リンク）",
+        "第9条 安全管理措置",
+        "第10条 開示等のご請求手続（窓口・本人確認・手数料）",
+        "第11条 苦情のお申出先",
+        "第12条 本ポリシーの変更",
+        "制定日・最終改定日"
+      ]
+    },
+    {
+      "id": "R03",
+      "priority": "muss",
+      "title": "SDK-Abschnitt als Tabelle, pro Modul",
+      "detail": "Für jedes SDK eine Zeile mit: 情報収集モジュール名称, 提供者, 取得される情報, 利用目的, Link zur Anbieter-Datenschutzerklärung. Für AdMob mindestens: 「Google AdMob（提供者：Google LLC）／広告ID（IDFA）、端末識別子、IPアドレス、おおよその位置情報、アプリの操作情報／パーソナライズ広告の配信、広告効果の測定、不正防止／https://policies.google.com/privacy」. Zusätzlich ein Satz, dass die Daten das Gerät verlassen."
+    },
+    {
+      "id": "R04",
+      "priority": "muss",
+      "title": "Lokale Verarbeitung ausdrücklich zusagen",
+      "detail": "Zwei Sätze, die den tatsächlichen Vorteil der App dokumentieren: Standortdaten werden ausschließlich auf dem Gerät verarbeitet und nicht an einen Server übermittelt (「位置情報は端末内でのみ処理され、当社のサーバーには送信されません」). HealthKit wird ausschließlich beschrieben, nicht gelesen und nicht übertragen (「HealthKitへの書き込みのみを行い、読み取りおよび外部送信は行いません」). Das reduziert den Umfang der offenzulegenden Verarbeitung erheblich und ist zugleich ein Vertrauensargument."
+    },
+    {
+      "id": "R05",
+      "priority": "muss",
+      "title": "Echte Postanschrift und japanischsprachigen Kontakt bereitstellen",
+      "detail": "法32条1項1号 verlangt eine Anschrift. Die ausländische Anschrift des Entwicklers ist zulässig. Zusätzlich sollte ein japanischsprachiger Kontaktweg bestehen (E-Mail genügt), der tatsächlich bedient wird. Ein japanischer Zustellungsbevollmächtigter ist gesetzlich nicht vorgeschrieben (anders als der EU-Vertreter nach Art. 27 DSGVO), erhöht aber die Erreichbarkeit im Beschwerdefall."
+    },
+    {
+      "id": "R06",
+      "priority": "muss",
+      "title": "Zweiteilung: APPI-Teil und 外部送信-Teil sichtbar trennen",
+      "detail": "Die 外部送信規律 verlangt, dass die Angaben vom ersten App-Bildschirm oder einem von dort mit etwa einem Schritt erreichbaren Bildschirm zugänglich sind. Praktisch: Link 「プライバシーポリシー」 auf dem Start-/Einstellungsbildschirm, der direkt auf den Abschnitt 情報の外部送信 springt (Ankerlink). Der Abschnitt sollte im Titel erkennbar sein, z. B. 「情報の外部送信について」."
+    },
+    {
+      "id": "R07",
+      "priority": "sollte",
+      "title": "Google-Bestätigung nach 法31条 einholen und archivieren",
+      "detail": "Google stellt unter business.safety.google/appi die Angaben bereit, die für die Bestätigung nach 法31条 benötigt werden (Verantwortlicher: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA; CEO Sundar Pichai; Einwilligung über Google Privacy Policy und Japan Privacy Policy Addendum; Google unterliegt als 基準適合体制 direkt dem APPI). Diese Bestätigung mit Datum dokumentieren und bei Änderungen aktualisieren. Aufzeichnungspflicht: Datum, Empfänger mit Anschrift und Vertreter, Datenkategorien."
+    },
+    {
+      "id": "R08",
+      "priority": "sollte",
+      "title": "Kein APPI-Opt-out-Verfahren einführen",
+      "detail": "Das Opt-out nach 法27条2項 erzeugt eine Anzeige bei der PPC und laufende Veröffentlichungs- und Dokumentationspflichten, ohne dass SkiExplorer eine Drittweitergabe betreibt. Stattdessen: klare Aussage, dass keine Drittweitergabe zu fremden Zwecken erfolgt, und für Werbung die Einwilligung über ATT/UMP mit anschließender google-seitiger Bestätigung."
+    },
+    {
+      "id": "R09",
+      "priority": "sollte",
+      "title": "Datenpannen-Runbook mit PPC-Meldeweg",
+      "detail": "Interner Ablauf: Erkenntniszeitpunkt dokumentieren (Startpunkt der Fristen), 速報 innerhalb von etwa 3–5 Tagen, 確報 binnen 30 Tagen (60 Tage bei unrechtmäßiger Absicht), Benachrichtigung der Betroffenen in japanischer Sprache. Schwellen: 要配慮個人情報 ab 1 Person, Gefahr finanziellen Schadens ab 1 Person, unrechtmäßige Absicht ab 1 Person, sonst mehr als 1.000 Betroffene. Formulare und japanische Textbausteine vorab vorbereiten."
+    },
+    {
+      "id": "R10",
+      "priority": "sollte",
+      "title": "Änderungsprozess und Versionskontrolle",
+      "detail": "Bei jedem neuen SDK, jeder neuen Datenkategorie und jedem Anbieterwechsel: Erklärung, App-Store-Privacy-Labels und Consent-Flows gemeinsam aktualisieren. 最終改定日 mitführen. Ein interner Datenfluss-Steckbrief (welche Daten, welcher Empfänger, welche Rechtsgrundlage, welches Land) verhindert Auseinanderlaufen."
+    },
+    {
+      "id": "R11",
+      "priority": "sollte",
+      "title": "Auf die Reform 2026 vorbereiten, aber nicht vorwegnehmen",
+      "detail": "Die 2026er-Reform (課徴金, 連絡可能個人関連情報, verschärftes Opt-out, Kinder unter 16, Gesichtsmerkmalsdaten) ist verkündet, tritt aber erst bis Juli 2028 in Kraft. Für die aktuelle Fassung nichts davon als geltende Pflicht zusagen. Intern einen Review-Punkt für 2027 setzen, sobald die Verordnung den genauen Termin festlegt."
+    },
+    {
+      "id": "R12",
+      "priority": "sollte",
+      "title": "個人情報保護管理者 nicht nennen, solange kein P-Mark vorliegt",
+      "detail": "Stattdessen intern einen 個人情報保護責任er benennen und in der Erklärung nur den Funktionskontakt angeben. Wird später ein P-Mark angestrebt, kommen die zusätzlichen Publizitätspflichten nach J.10.3 hinzu (Name oder Titel, Abteilung, Kontakt des 個人情報保護管理者)."
+    },
+    {
+      "id": "R13",
+      "priority": "kann",
+      "title": "Konsistenz mit App-Store-Angaben prüfen",
+      "detail": "Apple verlangt eine Datenschutz-URL und Privacy Labels; diese müssen zur japanischen Erklärung passen. Abweichungen zwischen Label (z. B. „Identifiers – Used for Third-Party Advertising“) und Erklärung sind der erste Punkt, den eine Prüfung vergleicht."
+    },
+    {
+      "id": "R14",
+      "priority": "kann",
+      "title": "Japanische Fassung von Muttersprachlern prüfen lassen",
+      "detail": "Maschinenübersetzungen aus dem Englischen erzeugen typische Fehler: falsche Wiedergabe von 委託/第三者提供, GDPR-Terminologie, unnatürliche Höflichkeitsformen. Eine juristisch versierte japanische Gegenlesung ist bei einem Dokument, das im Streitfall vorgelegt wird, angemessen."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "個人情報の保護に関する法律についてのガイドライン（通則編）",
+      "publisher": "個人情報保護委員会 (PPC)",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+      "type": "Aufsichtsbehörde — Guideline",
+      "language": "ja",
+      "date": "平成28年11月, 令和8年6月一部改正 (Paragraphstand 14.06.2026)",
+      "accessed": "2026-12-02",
+      "relevance": "Primärquelle für 利用目的の特定, 通知・公表, 第三者提供, 委託/共同利用, 個人関連情報, 公表事項 nach 法32条, 域外適用 und 安全管理措置."
+    },
+    {
+      "id": "S02",
+      "title": "法令・ガイドライン等（法体系の一覧）",
+      "publisher": "個人情報保護委員会 (PPC)",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/",
+      "type": "Aufsichtsbehörde — Rechtsquellenübersicht",
+      "language": "ja",
+      "date": "laufend aktualisiert (Gesetzesfassung mit Wirkung zum 02.11.2026)",
+      "accessed": "2026-12-02",
+      "relevance": "Zugang zu APPI, 施行令, 施行規則 sowie allen Guidelines (通則編, 外国にある第三者への提供編, 第三者提供時の確認・記録義務編, 仮名加工情報・匿名加工情報編) und zum Q&A."
+    },
+    {
+      "id": "S03",
+      "title": "令和８年 改正個人情報保護法について",
+      "publisher": "個人情報保護委員会 (PPC)",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
+      "type": "Aufsichtsbehörde — Reformportal",
+      "language": "ja",
+      "date": "Verkündung 17.07.2026",
+      "accessed": "2026-12-02",
+      "relevance": "Offizielle Seite zur Reform 2026: Gesetzesübersicht, Stand der Verordnung/Regeln/Guidelines, Zeitplan. Belegt, dass die Reform noch nicht in Kraft ist."
+    },
+    {
+      "id": "S04",
+      "title": "Act on the Protection of Personal Information (konsolidierte englische Fassung)",
+      "publisher": "Personal Information Protection Commission (PPC)",
+      "url": "https://www.ppc.go.jp/en/legal/",
+      "type": "Aufsichtsbehörde — Gesetzestext (englisch)",
+      "language": "en",
+      "date": "konsolidierte Fassung; PPC weist darauf hin, dass nur der japanische Originaltext rechtliche Wirkung hat",
+      "accessed": "2026-12-02",
+      "relevance": "Englische Arbeitsfassung des APPI für die interne Prüfung; für Zitate ist der japanische Text maßgeblich."
+    },
+    {
+      "id": "S05",
+      "title": "個人情報の保護に関する法律（平成15年法律第57号）",
+      "publisher": "e-Gov 法令検索 (Digital Agency)",
+      "url": "https://laws.e-gov.go.jp/law/415AC0000000057",
+      "type": "Amtlicher Gesetzestext",
+      "language": "ja",
+      "date": "zuletzt geändert mit Wirkung zum 02.11.2026",
+      "accessed": "2026-12-02",
+      "relevance": "Verbindlicher Gesetzeswortlaut für alle zitierten Artikel (2, 17, 20, 21, 23, 25–28, 31–35, 37, 38, 171)."
+    },
+    {
+      "id": "S06",
+      "title": "個人情報の保護に関する法律についてのガイドライン（外国にある第三者への提供編）",
+      "publisher": "個人情報保護委員会 (PPC), 告示第7号",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/",
+      "type": "Aufsichtsbehörde — Guideline",
+      "language": "ja",
+      "date": "平成28年 (laufend fortgeschrieben)",
+      "accessed": "2026-12-02",
+      "relevance": "Konkretisiert 法28条: 国名, Informationen zum Datenschutzsystem, Maßnahmen des Empfängers, 基準適合体制, Angemessenheitsländer (EU/UK)."
+    },
+    {
+      "id": "S07",
+      "title": "自分に関する情報が第三者に送信される場合、自身で確認できるようになります（外部送信規律）",
+      "publisher": "総務省 (MIC)",
+      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html",
+      "type": "Aufsichtsbehörde — Regelungsportal",
+      "language": "ja",
+      "date": "in Kraft seit 16.06.2023",
+      "accessed": "2026-12-02",
+      "relevance": "Offizielle Darstellung der 外部送信規律: betroffene Dienste, Pflichtangaben (Daten, Empfänger, Zweck), Formerfordernisse (Japanisch, einfache Sprache) und Ausnahmen."
+    },
+    {
+      "id": "S08",
+      "title": "外部送信規律 パンフレット（ウェブサイトやアプリケーションを運営している皆様へ）",
+      "publisher": "総務省 総合通信基盤局",
+      "url": "https://www.soumu.go.jp/main_content/000862755.pdf",
+      "type": "Aufsichtsbehörde — Praxisleitfaden (PDF)",
+      "language": "ja",
+      "date": "Februar 2023",
+      "accessed": "2026-12-02",
+      "relevance": "Konkrete Beispiele für App-SDKs, Anforderungen an die Darstellung (erster Bildschirm, ein Schritt), Ausnahmen und Opt-out-Anforderungen."
+    },
+    {
+      "id": "S09",
+      "title": "Practical notes for Japan's amended APPI: How to amend privacy notices",
+      "publisher": "IAPP (International Association of Privacy Professionals)",
+      "url": "https://iapp.org/news/a/practical-notes-for-the-amended-appi-how-to-amend-privacy-notices",
+      "type": "Fachanalyse (Wirtschaftskanzlei)",
+      "language": "en",
+      "date": "2022",
+      "accessed": "2026-12-02",
+      "relevance": "Detaillierte Analyse der Anforderungen an die 利用目的-Angabe (Specificity, Beispielsatz für Verhaltensanalyse) und der 共同利用-Publizitätspflichten nach der Reform 2022."
+    },
+    {
+      "id": "S10",
+      "title": "Practical notes for Japan's important updates of the APPI guidelines and Q&As",
+      "publisher": "IAPP",
+      "url": "https://iapp.org/news/a/practical-notes-for-japans-important-updates-of-the-appi-guidelines-and-qas",
+      "type": "Fachanalyse",
+      "language": "en",
+      "date": "2022",
+      "accessed": "2026-12-02",
+      "relevance": "Belegt die erweiterte 域外適用 (auch bei indirekter Erhebung), die PPC-Befugnisse gegenüber ausländischen Anbietern, die Meldepflichten bei Datenpannen und die erweiterten Betroffenenrechte."
+    },
+    {
+      "id": "S11",
+      "title": "Important Changes to Japan's Privacy Law Take Effect April 1, 2022: Is Your Business Ready?",
+      "publisher": "Morrison & Foerster (MoFo)",
+      "url": "https://www.mofo.com/resources/insights/220329-important-changes-japans-privacy-law-take-effect",
+      "type": "Fachanalyse (Wirtschaftskanzlei)",
+      "language": "en",
+      "date": "29.03.2022",
+      "accessed": "2026-12-02",
+      "relevance": "Kompakte Darstellung der Reform 2022: Meldepflichten, 個人関連情報, 安全管理措置-Publizität, erweiterte 域外適用 und praktische Compliance-Schritte."
+    },
+    {
+      "id": "S12",
+      "title": "【連載】法務担当者として今こそ押さえたい個人情報保護法 第13回「個人関連情報とCookie（外部送信規律）」",
+      "publisher": "IKEDA & SOMEYA (法律事務所)",
+      "url": "https://ikedasomeya.com/insight/28066",
+      "type": "Fachanalyse (Kanzlei)",
+      "language": "ja",
+      "date": "2026",
+      "accessed": "2026-12-02",
+      "relevance": "Präzise Einordnung von IDFA/AAID als 個人関連情報 (keine 個人識別符号), das Drei-Ebenen-Modell (外部送信規律 / 法31条 / allgemeine APPI-Regeln) und die Bestätigungs- und Aufzeichnungspflichten."
+    },
+    {
+      "id": "S13",
+      "title": "個人情報保護方針とプライバシーポリシーの違い｜Pマークの要件",
+      "publisher": "アールアンドイー（ISO/P-Mark-Beratung）",
+      "url": "https://ha-lo.jp/column/privacy-policy-vs-personal-information-protection-policy",
+      "type": "Fachbeitrag (Zertifizierungsberatung)",
+      "language": "ja",
+      "date": "laufend",
+      "accessed": "2026-12-02",
+      "relevance": "Belegt, dass die Pflicht zur Offenlegung des 個人情報保護管理者 (Name/Titel, Abteilung, Kontakt) aus der P-Mark-Richtlinie J.10.3 stammt und eine Zusatzpflicht gegenüber dem APPI ist."
+    },
+    {
+      "id": "S14",
+      "title": "改正JIS Q 15001：2006とプライバシーマーク制度－その４（用語及び定義）",
+      "publisher": "日経クロステック (Nikkei)",
+      "url": "https://xtech.nikkei.com/it/article/Watcher/20060728/244641",
+      "type": "Fachbeitrag",
+      "language": "ja",
+      "date": "2006 (Begriffsgeschichte weiterhin zutreffend)",
+      "accessed": "2026-12-02",
+      "relevance": "Explizite Aussage: 「個人情報保護管理者」は、保護法に定められていない概念である — der Begriff ist kein Begriff des APPI, sondern stammt aus JIS Q 15001 und der Grundsatzpolitik der Regierung."
+    },
+    {
+      "id": "S15",
+      "title": "外国事業者による個人情報保護法対応（Data and Digital Insights, Vol. 10）",
+      "publisher": "Miura & Partners (法律事務所)",
+      "url": "https://miura-partners.com/wp/wp-content/uploads/2026/02/202602_Data-and-Digital-Insights_10.pdf",
+      "type": "Fachanalyse (Kanzlei, PDF)",
+      "language": "ja",
+      "date": "Februar 2026",
+      "accessed": "2026-12-02",
+      "relevance": "Zentrale Quelle zur Sprachanforderung: PPC-Konsultationsantworten zur Sprache von 利用目的-Mitteilungen (Einzelfallbeurteilung) und zur Benachrichtigung bei Datenpannen (Japanisch oder vernünftigerweise verständliche Sprache); Empfehlung einer japanischen Fassung. Zudem: 法171条, 委託 vs. 第三者提供, 外国第三者提供."
+    },
+    {
+      "id": "S16",
+      "title": "Cookie Rules in Japan: The External Transmission Rule, APPI Consent, and How Japan Differs from the GDPR",
+      "publisher": "阿部法律事務所 (Abe Legal)",
+      "url": "https://abe-legal.jp/en/columns/cookie-regulation-japan",
+      "type": "Fachanalyse (Kanzlei)",
+      "language": "en",
+      "date": "30.03.2026 / aktualisiert 22.10.2026",
+      "accessed": "2026-12-02",
+      "relevance": "Englische Darstellung der zwei parallelen Cookie-Regime, der drei Pflichtangaben, der Formerfordernisse (Japanese required even for services used mainly by foreign residents) und der Unterschiede zum GDPR."
+    },
+    {
+      "id": "S17",
+      "title": "2026年（令和8年）改正個人情報保護法の概要（第1回・第2回）",
+      "publisher": "のぞみ総合法律事務所",
+      "url": "https://nozomisogo.gr.jp/newsletter/13819",
+      "type": "Fachanalyse (Kanzlei)",
+      "language": "ja",
+      "date": "2026",
+      "accessed": "2026-12-02",
+      "relevance": "Detaillierte Übersicht der Reform 2026: 課徴金, 連絡可能個人関連情報 (法2条8項, 法31条の2), verschärftes Opt-out (法27条7項・8項), Kinder- und Biometriedaten, Inkrafttreten bis Juli 2028."
+    },
+    {
+      "id": "S18",
+      "title": "アプリのプライバシーポリシーの書き方と、必須の記載事項",
+      "publisher": "アプリ規約作成サービス（Atlas行政書士事務所）",
+      "url": "https://app-kiyaku.atlas-gyousei.com/app-privacy-policy",
+      "type": "Praxishandbuch (App-spezifisch)",
+      "language": "ja",
+      "date": "laufend",
+      "accessed": "2026-12-02",
+      "relevance": "App-spezifische Pflichtangaben (法17条・21条・32条・27条・28条), Hinweise zu SDK-Übermittlung und Formulierungsbeispiele für japanische Datenschutzerklärungen."
+    },
+    {
+      "id": "S19",
+      "title": "APPI requirements for Businesses (Google Ads / AdMob)",
+      "publisher": "Google Safety Center",
+      "url": "https://business.safety.google/appi",
+      "type": "Anbieterdokumentation (AdMob/Google Ads)",
+      "language": "en",
+      "date": "laufend",
+      "accessed": "2026-12-02",
+      "relevance": "Konkrete Angaben für die Bestätigung nach 法31条 gegenüber Google: Verantwortlicher Google LLC mit Anschrift und CEO, Einwilligung über Google Privacy Policy und Japan Privacy Policy Addendum, Status als 基準適合体制, Datenkategorien (Cookie-IDs, IP, Geräte-IDs)."
+    },
+    {
+      "id": "S20",
+      "title": "個人情報保護委員会への報告義務｜対象4類型・速報3〜5日と確報30日の実務",
+      "publisher": "issoh",
+      "url": "https://issoh.co.jp/column/details/17840",
+      "type": "Fachbeitrag (Compliance)",
+      "language": "ja",
+      "date": "2026",
+      "accessed": "2026-12-02",
+      "relevance": "Präzise Darstellung der vier meldepflichtigen Datenpannen-Typen, der 3–5-Tage-Frist für die 速報 und der 30/60-Tage-Frist für die 確報 nach 法26条 und 施行規則7条."
+    }
+  ],
+  "meta": {
+    "researchedAt": "2026-12-02",
+    "app": "SkiExplorer (iOS)",
+    "scope": "Anforderungen an eine App-Datenschutzerklärung für Japan (APPI + 電気通信事業法 外部送信規律)",
+    "legalStatusAtResearch": "APPI in der Fassung der Reform 2022 (vollständig in Kraft seit 01.04.2022). Reform 2026 (令和8年法律第56号) verkündet am 17.07.2026, Hauptteile noch nicht in Kraft (bis spätestens 16.07.2028).",
+    "disclaimer": "Recherche-Zusammenfassung, keine Rechtsberatung. Für die Veröffentlichung ist eine juristische Prüfung durch japanische Counsel empfehlenswert."
+  }
+}

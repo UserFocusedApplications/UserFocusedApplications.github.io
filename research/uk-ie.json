@@ -1,0 +1,1161 @@
+{
+  "meta": {
+    "title": "UK and Ireland: country-specific requirements for an app privacy policy",
+    "app": "SkiExplorer (iOS)",
+    "researchDate": "2026-12-02",
+    "scope": "United Kingdom (England, Scotland, Wales, Northern Ireland) and Ireland. App facts: on-device location and ski recordings; Apple MapKit and WeatherKit; Google AdMob with ATT/IDFA and Google UMP; HealthKit write-only; no account; Formspree contact form (USA). Controller established in Ulm, Germany.",
+    "disclaimer": "Regulatory research, not legal advice. UK law changed in 2025-2026 (DUAA 2025, Information Commission). Verify current ICO/DPC guidance and the actual processor contracts before publishing."
+  },
+  "countries": [
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "language": "en-GB",
+      "regime": "UK GDPR + Data Protection Act 2018 + PECR 2003 + Data (Use and Access) Act 2025",
+      "authority": "Information Commission (continues to be known as the ICO)",
+      "territorialScope": "UK GDPR Art 3(2) applies to a controller outside the UK that offers goods or services to people in the UK or monitors their behaviour. The app is offered in the UK App Store, the policy expressly addresses UK users, and ad tracking monitors behaviour. UK GDPR therefore applies to the UK user data flows.",
+      "notes": "The UK is not an EU member state. EU GDPR does not apply to UK processing; do not use EU SCCs as the UK transfer mechanism. The UK includes Northern Ireland."
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "language": "en-IE",
+      "regime": "EU GDPR + Data Protection Act 2018 (Ireland) + ePrivacy Regulations 2011 (S.I. No. 336/2011)",
+      "authority": "Data Protection Commission (DPC)",
+      "territorialScope": "The controller is established in Germany (EU), so the EU GDPR applies and no EU representative is required. Irish users can complain to the DPC; for cross-border processing the German supervisory authority is lead under the one-stop-shop.",
+      "notes": "Ireland is an EU member state and applies the EU GDPR directly, not the UK GDPR. English is sufficient for a private app; Irish (Gaeilge) is not mandatory."
+    }
+  ],
+  "language": "en",
+  "authority": [
+    {
+      "country": "GB",
+      "name": "Information Commission (ICO)",
+      "formerName": "Information Commissioner's Office",
+      "status": "From 30 September 2026 the Information Commission is the UK's data protection regulator, replacing the Information Commissioner as a corporation sole. The office continues to be known publicly as the ICO.",
+      "address": "Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF, United Kingdom",
+      "phone": "0303 123 1113",
+      "website": "https://ico.org.uk",
+      "complaintUrl": "https://ico.org.uk/make-a-complaint/",
+      "role": "Supervisory authority for the UK GDPR, Data Protection Act 2018 and PECR 2003; handles complaints, investigations, fines, audits and guidance.",
+      "policyUse": "Name the Information Commission (ICO) as the UK complaint route and give the complaint URL/phone. 'ICO' remains acceptable as the public brand after first use."
+    },
+    {
+      "country": "IE",
+      "name": "Data Protection Commission (DPC)",
+      "irishName": "An Coimisiún um Chosaint Sonraí",
+      "address": "6 Pembroke Row, Dublin 2, D02 X963, Ireland",
+      "phone": "(01) 765 01 00 or 1800 437 437",
+      "email": "info@dataprotection.ie",
+      "website": "https://www.dataprotection.ie",
+      "complaintUrl": "https://forms.dataprotection.ie/contact",
+      "role": "Independent Irish supervisory authority established by the Data Protection Act 2018; enforces the GDPR and the ePrivacy Regulations 2011; handles complaints and inquiries; lead supervisory authority for organisations whose main EU establishment is in Ireland.",
+      "policyUse": "Name the DPC as the Irish complaint route and give the webform/email. Do not use the ICO for Irish users or the DPC for UK users.",
+      "leadAuthorityNote": "For a controller established in Germany, the German supervisory authority is lead under the GDPR one-stop-shop; the DPC remains competent for complaints from Irish users and must cooperate with the lead authority."
+    }
+  ],
+  "nationalLaws": [
+    {
+      "country": "GB",
+      "name": "UK GDPR",
+      "citation": "Retained Regulation (EU) 2016/679, as amended by S.I. 2019/419 and the Data (Use and Access) Act 2025",
+      "status": "In force since the end of the Brexit transition period (1 January 2021); amended in phases by the DUAA 2025.",
+      "keyPoints": [
+        "Seven principles, seven lawful bases (including the new recognised legitimate interests), data subject rights and the Art 13/14 transparency duty.",
+        "Applies extraterritorially to controllers outside the UK that offer goods/services to UK data subjects or monitor their behaviour (Art 3(2)).",
+        "Requires a UK representative under Art 27 where Art 3(2) applies and the narrow exemption does not.",
+        "Chapter V restricts transfers outside the UK; safeguards include UK adequacy regulations, the IDTA, the Addendum and the UK-US data bridge.",
+        "Fines: up to GBP 17.5 million or 4% of worldwide annual turnover, whichever is higher."
+      ],
+      "policyRelevance": "Use the term 'UK GDPR' (not unqualified 'GDPR') and cite the Data Protection Act 2018 alongside it."
+    },
+    {
+      "country": "GB",
+      "name": "Data Protection Act 2018",
+      "citation": "2018 c. 12",
+      "status": "In force, amended by the DUAA 2025.",
+      "keyPoints": [
+        "Supplements the UK GDPR and sets the UK's national derogations, exemptions and the ICO/Information Commission enforcement framework.",
+        "Section 9 (child's consent for information society services) was omitted on 31 December 2020 by S.I. 2019/419; the age of 13 now sits in Article 8(1) UK GDPR.",
+        "Provides for the data protection fee payable by controllers (tiers from GBP 52 to GBP 3,763)."
+      ],
+      "policyRelevance": "Cite the DPA 2018 for UK-specific law; do not rely on the repealed s.9 for the age of consent."
+    },
+    {
+      "country": "GB",
+      "name": "Privacy and Electronic Communications Regulations 2003 (PECR)",
+      "citation": "S.I. 2003/2426",
+      "status": "In force; Regulation 6 substituted and new exceptions added by the DUAA 2025 from 5 February 2026.",
+      "keyPoints": [
+        "Regulation 6 requires clear and comprehensive information and prior consent to store or access information on a user's terminal equipment, unless an exception applies.",
+        "Consent must meet the UK GDPR standard (freely given, specific, informed, unambiguous, clear affirmative action; easy withdrawal).",
+        "Applies to apps and SDKs, not just websites; Schedule A1 defines 'website' to include a mobile application.",
+        "New exceptions cover statistical, appearance and emergency-assistance storage/access; advertising storage/access is not exempt and still needs consent.",
+        "PECR fines were raised to UK GDPR levels: up to GBP 17.5 million or 4% of worldwide turnover."
+      ],
+      "policyRelevance": "The ad SDK and any local storage/identifiers need a PECR consent notice, separate from the UK GDPR lawful basis."
+    },
+    {
+      "country": "GB",
+      "name": "Data (Use and Access) Act 2025",
+      "citation": "2025 c. 18",
+      "status": "Royal Assent 19 June 2025; main data protection provisions in force 5 February 2026; controller complaints procedure 19 June 2026; Information Commission 30 September 2026.",
+      "keyPoints": [
+        "Introduces recognised legitimate interests (no balancing test) and amends the UK GDPR lawful bases.",
+        "Adds limited cookie/storage exceptions and raises PECR fines.",
+        "Replaces the 'essentially equivalent' transfer test with a 'not materially lower' data protection test.",
+        "Creates a right for data subjects to complain to controllers and requires a complaints process.",
+        "Replaces the Information Commissioner with the Information Commission.",
+        "Narrows the privacy notice duty in limited research/re-use and disproportionate-effort cases."
+      ],
+      "policyRelevance": "The policy must reflect the current UK regime: Information Commission, controller complaints route, and any reliance on recognised legitimate interests or new cookie exceptions."
+    },
+    {
+      "country": "IE",
+      "name": "General Data Protection Regulation (GDPR)",
+      "citation": "Regulation (EU) 2016/679",
+      "status": "Directly applicable in Ireland since 25 May 2018; no national transposition needed.",
+      "keyPoints": [
+        "Six lawful bases in Art 6; special category data (including health) needs an Art 9 condition, normally explicit consent.",
+        "Art 13 transparency duty; Art 27 EU representative for non-EU controllers; Chapter V transfer rules.",
+        "Fines: up to EUR 20 million or 4% of worldwide annual turnover, whichever is higher.",
+        "Ireland set the digital age of consent at 16 in the Data Protection Act 2018."
+      ],
+      "policyRelevance": "Use 'GDPR' for Ireland, not 'UK GDPR'. Cite the Irish DPA 2018 and ePrivacy Regulations 2011 alongside it."
+    },
+    {
+      "country": "IE",
+      "name": "Data Protection Act 2018 (Ireland)",
+      "citation": "No. 7 of 2018",
+      "status": "In force.",
+      "keyPoints": [
+        "Established the Data Protection Commission as the independent supervisory authority.",
+        "Section 31(1) sets the age of digital consent at 16 for information society services offered directly to a child.",
+        "Contains national derogations and enforcement provisions that operate alongside the GDPR."
+      ],
+      "policyRelevance": "Cite the Irish DPA 2018 for the DPC and the age-16 rule; do not transpose UK GDPR concepts into the Irish section."
+    },
+    {
+      "country": "IE",
+      "name": "ePrivacy Regulations 2011",
+      "citation": "S.I. No. 336 of 2011",
+      "status": "In force; enforced by the DPC.",
+      "keyPoints": [
+        "Regulation 5(3) prohibits storing or accessing information on a user's terminal equipment without consent and clear, comprehensive information.",
+        "Regulation 5(5) exempts storage/access that is strictly necessary to provide an information society service explicitly requested by the user.",
+        "Applies to apps and tracking technologies, not just cookies; the DPC's 2020 guidance expressly covers mobile apps and location tracking.",
+        "Consent must be a clear affirmative act; pre-ticked boxes and implied consent are not valid; withdrawal must be as easy as giving consent."
+      ],
+      "policyRelevance": "The ad SDK and any device storage/identifiers need ePrivacy consent; this is separate from the GDPR legal basis."
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "GB-01",
+      "country": "GB",
+      "item": "Name and contact details of the data controller",
+      "legalBasis": "UK GDPR Art 13(1)(a)",
+      "appSpecific": "The policy names Johannes Menzer, Leimgrubenweg 25, 89075 Ulm, Germany, and a contact form. Add a direct email address and make clear that the controller is established in Germany.",
+      "currentStatus": "present",
+      "action": "Keep the postal address; add an email address and a plain-language statement that the controller is the app developer."
+    },
+    {
+      "id": "GB-02",
+      "country": "GB",
+      "item": "Name and contact details of the UK representative",
+      "legalBasis": "UK GDPR Art 13(1)(a) and Art 27",
+      "appSpecific": "The controller has no UK establishment but offers the app to UK users and uses ad tracking. The Art 27 exemption (occasional processing, no large-scale special category data, no likely risk) is unlikely to apply. Appoint a UK representative and add their name, address, email and phone.",
+      "currentStatus": "missing",
+      "action": "Appoint a UK representative in writing before relying on the UK market; add the representative's details to the UK section and to the App Store privacy policy URL."
+    },
+    {
+      "id": "GB-03",
+      "country": "GB",
+      "item": "Purposes of processing and the lawful basis for each purpose",
+      "legalBasis": "UK GDPR Art 13(1)(c)",
+      "appSpecific": "The policy describes location, maps, weather, advertising, HealthKit and contact form, but states a lawful basis only for the contact form. Add a table: core app functions (contract/legitimate interests), advertising (consent), HealthKit (explicit consent), contact form (contract/legitimate interests), security (legitimate interests).",
+      "currentStatus": "partial",
+      "action": "Add a purpose-by-purpose lawful basis table; do not use a single basis for all processing."
+    },
+    {
+      "id": "GB-04",
+      "country": "GB",
+      "item": "The legitimate interests relied on, where Art 6(1)(f) is used",
+      "legalBasis": "UK GDPR Art 13(1)(d)",
+      "appSpecific": "The contact form mentions 'hilfsweise lit. f' but does not describe the interest. If legitimate interests are used for app security or core functions, describe the interest and the balancing exercise.",
+      "currentStatus": "partial",
+      "action": "Describe the specific interest (e.g., responding to messages, securing the app) and keep a legitimate interests assessment on file."
+    },
+    {
+      "id": "GB-05",
+      "country": "GB",
+      "item": "Recipients or categories of recipients",
+      "legalBasis": "UK GDPR Art 13(1)(e)",
+      "appSpecific": "Name Apple (MapKit/WeatherKit), Google Ireland Limited and Google LLC (AdMob/UMP), and Formspree, Inc. (contact form). Explain which data each receives and whether they are controllers or processors.",
+      "currentStatus": "partial",
+      "action": "Replace bare links to Apple/Google policies with a recipient table naming each entity, the data shared and the role."
+    },
+    {
+      "id": "GB-06",
+      "country": "GB",
+      "item": "International transfers and the safeguards used",
+      "legalBasis": "UK GDPR Art 13(1)(f) and Chapter V",
+      "appSpecific": "The policy mentions only Formspree's SCCs. SCCs are an EU mechanism and are not valid on their own for UK transfers. Use the UK IDTA or the UK Addendum to the EU SCCs, or rely on the UK-US data bridge where the US importer is certified to the UK Extension. Transfers to Google Ireland are covered by UK adequacy regulations for the EEA.",
+      "currentStatus": "partial",
+      "action": "Add a transfer table: recipient, country, mechanism (UK adequacy / UK-US data bridge / IDTA / Addendum), and how to obtain a copy of the safeguard."
+    },
+    {
+      "id": "GB-07",
+      "country": "GB",
+      "item": "Retention periods or the criteria used to determine them",
+      "legalBasis": "UK GDPR Art 13(2)(a)",
+      "appSpecific": "The policy says local data stays until deleted and contact form data is deleted 'once the request is dealt with'. Add specific periods (e.g., contact form messages deleted within 6 months; ad data per Google's retention).",
+      "currentStatus": "partial",
+      "action": "State concrete periods or criteria for each data category; align with the app's actual deletion behaviour."
+    },
+    {
+      "id": "GB-08",
+      "country": "GB",
+      "item": "The data subject rights available",
+      "legalBasis": "UK GDPR Art 13(2)(b) and Arts 15-22",
+      "appSpecific": "The policy lists access, rectification, erasure, restriction, portability and objection. Add the right to be informed, the right not to be subject to solely automated decision-making with legal/significant effects, and explain that the right to object must be brought to the user's attention separately.",
+      "currentStatus": "partial",
+      "action": "Add a complete UK rights list, including the right to object and the right to complain; explain how to exercise each right."
+    },
+    {
+      "id": "GB-09",
+      "country": "GB",
+      "item": "The right to withdraw consent at any time",
+      "legalBasis": "UK GDPR Art 13(2)(c) and Art 7(3)",
+      "appSpecific": "The policy mentions changing privacy options in the app but does not state the right to withdraw consent or that withdrawal is as easy as giving it.",
+      "currentStatus": "partial",
+      "action": "Add an explicit sentence: 'You can withdraw your consent at any time via Datenschutzoptionen in the app; withdrawal does not affect the lawfulness of processing before withdrawal.'"
+    },
+    {
+      "id": "GB-10",
+      "country": "GB",
+      "item": "The right to lodge a complaint with the Information Commission (ICO)",
+      "legalBasis": "UK GDPR Art 13(2)(d) and Art 77",
+      "appSpecific": "The policy says only 'a data protection supervisory authority'. Name the Information Commission (ICO), give the address/phone/website and complaint URL.",
+      "currentStatus": "missing",
+      "action": "Add: 'You have the right to complain to the Information Commission (ICO), Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF, 0303 123 1113, ico.org.uk/make-a-complaint.'"
+    },
+    {
+      "id": "GB-11",
+      "country": "GB",
+      "item": "The right to complain to the controller and the controller's complaints process",
+      "legalBasis": "DUAA 2025 amendments to the UK GDPR (in force 19 June 2026)",
+      "appSpecific": "The policy has no controller complaints route. Add a contact for complaints, an acknowledgement commitment (within 30 days) and a resolution process.",
+      "currentStatus": "missing",
+      "action": "Add a short complaints section with an email/form, acknowledgement within 30 days and escalation to the ICO."
+    },
+    {
+      "id": "GB-12",
+      "country": "GB",
+      "item": "PECR consent for storing/accessing information on the device for advertising",
+      "legalBasis": "PECR 2003 Reg 6 (as amended by the DUAA 2025)",
+      "appSpecific": "The app uses Google AdMob/UMP. UMP consent must cover all ad storage/access (not only personalised ads), name Google and other ad partners, and be as easy to withdraw as to give. The new statistical/appearance/emergency exceptions do not cover advertising.",
+      "currentStatus": "partial",
+      "action": "Configure the UMP message for the UK with granular ad purposes, a clear 'reject' option, and a persistent 'Datenschutzoptionen' link; log consent strings."
+    },
+    {
+      "id": "GB-13",
+      "country": "GB",
+      "item": "Explanation of ATT/IDFA and its relationship to legal consent",
+      "legalBasis": "UK GDPR Art 13 and PECR Reg 6; Apple AppTrackingTransparency",
+      "appSpecific": "The policy says IDFA is used only with ATT consent. That is good, but ATT is a platform permission, not PECR consent. Explain both gates and what happens if the user refuses either.",
+      "currentStatus": "partial",
+      "action": "Add a sentence distinguishing the iOS ATT prompt from the UMP/PECR consent and state that refusing either prevents personalised advertising."
+    },
+    {
+      "id": "GB-14",
+      "country": "GB",
+      "item": "Children's data and the age of consent",
+      "legalBasis": "UK GDPR Art 8(1) (age 13); ICO Children's Code (AADC)",
+      "appSpecific": "The policy says the app is not directed at children under 13. If the App Store age rating is 4+ or the app is likely to be accessed by children, the AADC applies. Add a UK-specific children's statement and explain that ad personalisation is off for children.",
+      "currentStatus": "partial",
+      "action": "Align the age rating, the children's section and the ad settings; add an AADC statement if the app is likely to be accessed by children."
+    },
+    {
+      "id": "GB-15",
+      "country": "GB",
+      "item": "Special category health data and explicit consent for HealthKit",
+      "legalBasis": "UK GDPR Art 9(2)(a) and Art 13",
+      "appSpecific": "The app writes workout data (duration, distance, elevation) to HealthKit. That is health data. The policy mentions the permission but not the Art 9 condition, the right to withdraw, or Apple's role. It also says the data stays on the device; if the user enables iCloud Health sync, Apple may sync it.",
+      "currentStatus": "partial",
+      "action": "Add an Art 9 explicit consent statement, explain that HealthKit data is managed by Apple's Health app and may sync via iCloud if the user enables it, and separate this from the ad consent."
+    },
+    {
+      "id": "GB-16",
+      "country": "GB",
+      "item": "Profiling and automated decision-making information",
+      "legalBasis": "UK GDPR Art 13(2)(f) and Art 22",
+      "appSpecific": "AdMob may profile users for ad selection. The policy does not explain profiling or whether solely automated decisions with legal/significant effects are made. Add a short profiling note.",
+      "currentStatus": "missing",
+      "action": "Describe ad profiling, the logic at a high level, the consequences (relevant ads) and the right to object/withdraw consent."
+    },
+    {
+      "id": "IE-01",
+      "country": "IE",
+      "item": "Name and contact details of the controller",
+      "legalBasis": "GDPR Art 13(1)(a)",
+      "appSpecific": "Same controller details as the German policy; add an email address and state that the controller is established in Germany.",
+      "currentStatus": "present",
+      "action": "Keep the postal address; add an email address."
+    },
+    {
+      "id": "IE-02",
+      "country": "IE",
+      "item": "Purposes and legal basis for each processing operation",
+      "legalBasis": "GDPR Art 13(1)(c)",
+      "appSpecific": "The policy describes the processing but states a legal basis only for the contact form. Add a table covering core app functions, advertising, HealthKit and the contact form.",
+      "currentStatus": "partial",
+      "action": "Add a legal-basis table using GDPR terminology ('legal basis', not 'lawful basis')."
+    },
+    {
+      "id": "IE-03",
+      "country": "IE",
+      "item": "Recipients or categories of recipients",
+      "legalBasis": "GDPR Art 13(1)(e)",
+      "appSpecific": "Name Apple, Google Ireland Limited/Google LLC and Formspree, Inc.; explain their roles and the data shared.",
+      "currentStatus": "partial",
+      "action": "Add a recipient table; do not rely on links to third-party policies."
+    },
+    {
+      "id": "IE-04",
+      "country": "IE",
+      "item": "Transfers to third countries and the safeguards used",
+      "legalBasis": "GDPR Art 13(1)(f) and Chapter V",
+      "appSpecific": "The policy mentions only Formspree's SCCs. Add the EU-US Data Privacy Framework where the US importer is certified (Google LLC is active), otherwise SCCs plus a transfer impact assessment. EEA-to-UK transfers are covered by the renewed EU adequacy decision (until 27 December 2031).",
+      "currentStatus": "partial",
+      "action": "Add a transfer table with the mechanism for each recipient and how to obtain a copy of the safeguard."
+    },
+    {
+      "id": "IE-05",
+      "country": "IE",
+      "item": "Retention periods or criteria",
+      "legalBasis": "GDPR Art 13(2)(a)",
+      "appSpecific": "Same gap as the UK: local data until deletion, contact form until the request is handled. Add specific periods.",
+      "currentStatus": "partial",
+      "action": "State concrete periods or criteria."
+    },
+    {
+      "id": "IE-06",
+      "country": "IE",
+      "item": "Data subject rights",
+      "legalBasis": "GDPR Art 13(2)(b) and Arts 15-22",
+      "appSpecific": "The policy lists most rights but omits the right to be informed, the right not to be subject to solely automated decision-making, and a specific DPC complaint route. Add the full GDPR rights list.",
+      "currentStatus": "partial",
+      "action": "Add a complete rights list with explanations and a DPC complaint link."
+    },
+    {
+      "id": "IE-07",
+      "country": "IE",
+      "item": "Right to withdraw consent",
+      "legalBasis": "GDPR Art 13(2)(c) and Art 7(3)",
+      "appSpecific": "The policy mentions privacy options but not the right to withdraw consent at any time.",
+      "currentStatus": "partial",
+      "action": "Add an explicit withdrawal statement and link to the in-app privacy options."
+    },
+    {
+      "id": "IE-08",
+      "country": "IE",
+      "item": "Right to lodge a complaint with the DPC",
+      "legalBasis": "GDPR Art 13(2)(d) and Art 77",
+      "appSpecific": "The policy says only 'a supervisory authority'. Name the DPC with address, phone, email and webform.",
+      "currentStatus": "missing",
+      "action": "Add: 'You can complain to the Data Protection Commission, 6 Pembroke Row, Dublin 2, D02 X963, info@dataprotection.ie, (01) 765 01 00 / 1800 437 437, forms.dataprotection.ie/contact.'"
+    },
+    {
+      "id": "IE-09",
+      "country": "IE",
+      "item": "Children's data and the digital age of consent",
+      "legalBasis": "GDPR Art 8 and Data Protection Act 2018 (Ireland) s.31 (age 16)",
+      "appSpecific": "The policy says under 13. In Ireland the digital age of consent is 16 where consent is the legal basis. Personalised ads rely on consent, so under-16s need parental consent; if the app is not directed at children, say so clearly and explain what happens if a child uses it.",
+      "currentStatus": "partial",
+      "action": "Add an Ireland-specific children's statement with the age-16 threshold and parental consent for consent-based ad processing."
+    },
+    {
+      "id": "IE-10",
+      "country": "IE",
+      "item": "Special category health data and explicit consent for HealthKit",
+      "legalBasis": "GDPR Art 9(2)(a) and Art 13",
+      "appSpecific": "Same HealthKit issue as the UK: workout data is health data; the policy mentions permission but not the Art 9 condition or Apple's role. Add explicit consent and iCloud sync caveat.",
+      "currentStatus": "partial",
+      "action": "Add an Art 9 explicit consent statement and explain Apple's Health app role."
+    },
+    {
+      "id": "IE-11",
+      "country": "IE",
+      "item": "ePrivacy consent for storing/accessing information on the device",
+      "legalBasis": "ePrivacy Regulations 2011 Reg 5(3)",
+      "appSpecific": "AdMob/UMP must obtain consent for ad storage/access, not just personalised ads. The DPC's 2020 guidance covers apps and says location tracking requires consent. Provide clear information and an easy withdrawal.",
+      "currentStatus": "partial",
+      "action": "Configure the UMP message for Ireland with granular purposes, a reject option and a persistent privacy settings link; log consent."
+    },
+    {
+      "id": "IE-12",
+      "country": "IE",
+      "item": "EU representative (only if the controller is outside the EU)",
+      "legalBasis": "GDPR Art 27",
+      "appSpecific": "The controller is established in Germany, so no EU representative is required. If the developer moves outside the EU, appoint an EU representative and add their details.",
+      "currentStatus": "not-applicable",
+      "action": "State internally why no EU representative is appointed; revisit if the establishment changes."
+    }
+  ],
+  "wordingNotes": [
+    {
+      "term": "data controller",
+      "uk": "The ICO uses 'data controller' in public guidance; the UK GDPR uses 'controller'.",
+      "ie": "The DPC uses 'data controller' and 'controller' interchangeably; the GDPR uses 'controller'.",
+      "recommendation": "Use 'data controller' on first mention, then 'we' or 'the controller'. Name the legal entity/individual, not just the app.",
+      "example": "Johannes Menzer is the data controller for SkiExplorer."
+    },
+    {
+      "term": "lawful basis / legal basis",
+      "uk": "The ICO's standard term is 'lawful basis' (seven bases under the UK GDPR, including recognised legitimate interests).",
+      "ie": "The DPC uses 'legal basis' or 'lawful reason' (six bases under the GDPR).",
+      "recommendation": "Use 'lawful basis' in the UK section and 'legal basis' in the Irish section. Do not mix the two in one sentence.",
+      "example": "UK: 'Our lawful basis for ... is ...'; IE: 'Our legal basis for ... is ...'."
+    },
+    {
+      "term": "your rights",
+      "uk": "List the UK rights: be informed, access, rectification, erasure, restriction, portability, objection, automated decision-making. State that the right to object must be brought to the user's attention separately.",
+      "ie": "List the GDPR rights: access, rectification, erasure, restriction, portability, objection, automated decision-making; also the right to lodge a complaint with the DPC.",
+      "recommendation": "Use a bulleted 'Your rights' section with a one-line explanation and a link/contact for each. Do not simply say 'you have rights under the GDPR'."
+    },
+    {
+      "term": "UK GDPR vs GDPR",
+      "uk": "Write 'UK GDPR and the Data Protection Act 2018'. Do not use unqualified 'GDPR' or 'DSGVO' in the UK section.",
+      "ie": "Write 'GDPR' (Regulation (EU) 2016/679). Do not use 'UK GDPR' in the Irish section.",
+      "recommendation": "Use separate headings or callout boxes for the UK and Ireland. A single 'GDPR' paragraph cannot be accurate for both."
+    },
+    {
+      "term": "Information Commission (ICO)",
+      "uk": "Since 30 September 2026 the regulator is the Information Commission; the office continues to be known as the ICO.",
+      "ie": "Not applicable.",
+      "recommendation": "On first mention: 'the Information Commission (ICO)'. Thereafter 'the ICO'. Do not call it 'the Information Commissioner's Office' as the legal authority without explaining the transition.",
+      "example": "You can complain to the Information Commission (ICO) ..."
+    },
+    {
+      "term": "Data Protection Commission (DPC)",
+      "uk": "Not applicable.",
+      "ie": "The DPC is the Irish supervisory authority; its Irish name is An Coimisiún um Chosaint Sonraí.",
+      "recommendation": "On first mention: 'the Data Protection Commission (DPC)'. Give the Dublin address and the webform, not a generic 'Irish authority'.",
+      "example": "You can lodge a complaint with the Data Protection Commission (DPC) ..."
+    },
+    {
+      "term": "restricted transfer vs transfer to a third country",
+      "uk": "The UK GDPR calls transfers outside the UK 'restricted transfers'.",
+      "ie": "The GDPR calls transfers outside the EEA 'transfers to third countries'.",
+      "recommendation": "Use 'restricted transfer' in the UK section and 'transfer to a third country' in the Irish section. Explain the destination country and the safeguard."
+    },
+    {
+      "term": "adequacy regulations vs adequacy decision",
+      "uk": "The UK uses 'UK adequacy regulations' made by the Secretary of State.",
+      "ie": "The EU uses an 'adequacy decision' of the European Commission.",
+      "recommendation": "Do not say 'adequacy decision' for a UK transfer; do not say 'adequacy regulations' for an EU transfer."
+    },
+    {
+      "term": "UK IDTA / Addendum vs SCCs",
+      "uk": "The UK safeguards are the IDTA or the Addendum to the EU SCCs; the EU SCCs alone are not valid for UK transfers.",
+      "ie": "The EU safeguard is the EU SCCs (with a transfer impact assessment) or the EU-US DPF where certified.",
+      "recommendation": "Name the actual mechanism per recipient. Do not write 'SCCs' in a policy that covers UK users without the UK Addendum/IDTA."
+    },
+    {
+      "term": "children / age of consent",
+      "uk": "The UK GDPR age is 13 for information society services (Art 8(1)). The ICO Children's Code may apply if the app is likely to be accessed by children.",
+      "ie": "The Irish digital age of consent is 16 for consent-based information society services (DPA 2018 s.31).",
+      "recommendation": "Do not use a single 'under 13' statement for both countries. Use 'under 13 in the UK and under 16 in Ireland' or a country-specific section."
+    },
+    {
+      "term": "consent vs permission",
+      "uk": "PECR/UK GDPR consent is a legal standard; the iOS ATT prompt is a platform permission.",
+      "ie": "ePrivacy/GDPR consent is a legal standard; the iOS ATT prompt is a platform permission.",
+      "recommendation": "Say 'consent' for the legal basis and 'permission' for the iOS prompt. Explain that both may be required and what happens if either is refused."
+    },
+    {
+      "term": "personal data vs personal information",
+      "uk": "The ICO increasingly uses 'personal information' in public-facing guidance; the legal term is 'personal data'.",
+      "ie": "The DPC uses 'personal data'.",
+      "recommendation": "Use 'personal data' for the legal definition, then 'your information' in plain-language explanations. Do not use 'data' as a mass noun without explaining what it covers."
+    },
+    {
+      "term": "anonymous / anonymised",
+      "uk": "IP addresses, IDFA and device identifiers are personal data; do not call them anonymous.",
+      "ie": "Same under the GDPR; pseudonymous data remains personal data.",
+      "recommendation": "Say 'pseudonymous identifiers' or 'device identifiers' and explain what they are used for. Do not claim the ad data is anonymous."
+    },
+    {
+      "term": "complaint",
+      "uk": "Say 'complain to the Information Commission (ICO)' and give the complaint URL.",
+      "ie": "Say 'lodge a complaint with the Data Protection Commission (DPC)' and give the webform/email.",
+      "recommendation": "Avoid 'your local supervisory authority' or 'the competent authority'. Name the authority for each country.",
+      "example": "UK: 'You can complain to the ICO at ico.org.uk/make-a-complaint.' IE: 'You can complain to the DPC at forms.dataprotection.ie/contact.'"
+    },
+    {
+      "term": "no tracking / no server storage",
+      "uk": "Absolute claims are risky when an ad SDK or contact form is present.",
+      "ie": "Same; the DPC expects accurate, specific descriptions.",
+      "recommendation": "Replace 'no tracking' with 'no analytics or crash SDKs; the AdMob advertising SDK processes device identifiers for ads'. Replace 'no server storage' with 'we do not operate our own server; the listed providers process data on our behalf'."
+    },
+    {
+      "term": "German legal citations",
+      "uk": "Do not use 'DSGVO', 'Art. 6 Abs. 1 lit. b DSGVO' or German procedural terms in the English UK section.",
+      "ie": "Do not use German citations in the English Irish section.",
+      "recommendation": "Translate to 'UK GDPR Art 6(1)(b)' or 'GDPR Art 6(1)(b)'. Keep the German version for German users, but do not let it leak into the English text."
+    },
+    {
+      "term": "sale of data",
+      "uk": "UK GDPR/PECR do not use a 'sale' concept; describe sharing/disclosure.",
+      "ie": "GDPR does not use a 'sale' concept; describe sharing/disclosure.",
+      "recommendation": "Do not import CCPA 'Do Not Sell' wording. Say 'we share data with ...' and name the recipients."
+    }
+  ],
+  "pitfalls": [
+    {
+      "pitfall": "Using EU SCCs as the UK transfer mechanism",
+      "why": "The EU SCCs are not valid on their own for restricted transfers under the UK GDPR; the UK requires the IDTA or the Addendum (or UK adequacy/UK-US data bridge).",
+      "fix": "For each US recipient, state the actual UK mechanism. If the provider is certified to the UK Extension, cite the UK-US data bridge; otherwise sign the IDTA or Addendum and complete a TRA.",
+      "appliesTo": "GB"
+    },
+    {
+      "pitfall": "Treating the iOS ATT prompt as PECR/ePrivacy consent",
+      "why": "ATT is a platform permission; PECR Reg 6 and ePrivacy Reg 5(3) require prior consent to UK GDPR/GDPR standard with clear information and easy withdrawal.",
+      "fix": "Keep ATT, but also run a compliant UMP/CMP consent for ad storage/access in the UK and Ireland; log both.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Relying on legitimate interests for advertising storage/access",
+      "why": "PECR/ePrivacy require consent for storage/access for advertising; the ICO says online advertising is not 'strictly necessary'.",
+      "fix": "Use consent for ad storage/access. Legitimate interests may support other processing, but not the PECR/ePrivacy consent requirement.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Saying 'no data leaves the device' while AdMob and Formspree are used",
+      "why": "AdMob receives IP, device/app data and ad interactions; Formspree receives contact form data. The statement is false as written.",
+      "fix": "Qualify: 'Your ski recordings stay on the device. Weather/map requests, ad requests and the contact form send the data described below to the named providers.'",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Saying 'no tracking SDKs' while AdMob is linked",
+      "why": "AdMob is an advertising/tracking SDK; the sentence contradicts the rest of the policy and the binary.",
+      "fix": "Say 'No analytics or crash-reporting SDKs. The AdMob advertising SDK is the only SDK that processes device identifiers for advertising.'",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Saying 'no personal data on servers' while processors operate servers",
+      "why": "Formspree stores/forwards contact form data; Google processes ad data on its servers. 'No server storage' is misleading.",
+      "fix": "Say 'We do not operate our own server for app data. The providers listed below process data on our behalf or as independent controllers.'",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Telling users to contact Google for all ad-data rights",
+      "why": "The controller remains responsible for Art 13 and Arts 15-22 requests; Google is a separate controller/processor for parts of the ad stack.",
+      "fix": "Explain that users can exercise rights against the controller and, for Google-held data, also contact Google; provide both routes.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Using 'under 13' for both countries",
+      "why": "Ireland's digital age of consent is 16; the UK's is 13. A single age statement is wrong in one country.",
+      "fix": "Use country-specific children's sections or say 'under 13 in the UK and under 16 in Ireland'.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "No UK representative",
+      "why": "The controller is in Germany and targets UK users; Art 27 UK GDPR likely requires a UK representative, and Art 13(1)(a) requires their details in the policy.",
+      "fix": "Appoint a UK representative and add their contact details.",
+      "appliesTo": "GB"
+    },
+    {
+      "pitfall": "No lawful basis per purpose",
+      "why": "Art 13(1)(c) requires the lawful/legal basis for each purpose; the current policy only states one for the contact form.",
+      "fix": "Add a purpose-by-purpose table for the UK and Ireland.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "No explicit right to withdraw consent",
+      "why": "Art 13(2)(c) and Art 7(3) require it; a 'privacy options' link alone is not enough.",
+      "fix": "Add an explicit withdrawal statement and explain how.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Vague retention",
+      "why": "Art 13(2)(a) requires a period or criteria; 'until the request is dealt with' is not specific.",
+      "fix": "State concrete periods for contact form, local data and ad data.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Naming Google Ireland only",
+      "why": "Google LLC in the US may process ad data; the policy must identify the recipient and the transfer mechanism.",
+      "fix": "Name Google Ireland Limited and Google LLC; state the UK/US transfer mechanism.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Linking Apple's privacy policy instead of naming Apple",
+      "why": "Art 13(1)(e)/(f) requires recipients and transfer safeguards; a link to Apple's general policy does not provide the required information.",
+      "fix": "Name Apple as a recipient/processor for MapKit/WeatherKit, describe the data, and state the transfer mechanism.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Confusing precise location with IP-derived region",
+      "why": "The policy says no location data goes to ads but also says Google derives an approximate region from the IP address. Users may read 'no location' literally.",
+      "fix": "Distinguish 'precise device location (not shared)' from 'approximate region derived from IP address (shared with Google)'.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Not reflecting the DUAA 2025",
+      "why": "The UK regime changed in 2026: Information Commission, controller complaints, new cookie exceptions, recognised legitimate interests and a new transfer test. A policy copied from 2024 is outdated.",
+      "fix": "Update the UK section for the DUAA; review ICO guidance updates through 2026/2027.",
+      "appliesTo": "GB"
+    },
+    {
+      "pitfall": "Overusing the DUAA 'disproportionate effort' privacy notice exemption",
+      "why": "The new exemption is narrow (research/statistics re-use; disproportionate effort). It does not excuse the Art 13 information for data collected directly from app users.",
+      "fix": "Do not rely on it for the app; provide the full Art 13 notice.",
+      "appliesTo": "GB"
+    },
+    {
+      "pitfall": "Mixing the UK and Ireland into one 'UK & Ireland' regime",
+      "why": "They are separate legal regimes: UK GDPR/DPA 2018/PECR vs EU GDPR/DPA 2018 (IE)/ePrivacy 2011; different authorities, ages and transfer mechanisms.",
+      "fix": "Use separate country sections or clearly labelled paragraphs; never use 'UK GDPR' for Ireland or 'DPC' for the UK.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Inconsistent App Store privacy labels",
+      "why": "Apple requires the App Store privacy details to match the app's actual data collection; the policy and the labels can contradict each other.",
+      "fix": "Audit the App Store privacy labels against the policy and the SDK data flows; update both together.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "Treating HealthKit permission as Art 9 explicit consent",
+      "why": "HealthKit's permission dialog is an iOS control; Art 9(2)(a) requires explicit consent with information about the special category processing.",
+      "fix": "Add an Art 9 explicit consent statement, explain the data written, the purpose, Apple's role and the right to withdraw.",
+      "appliesTo": "GB, IE"
+    },
+    {
+      "pitfall": "No controller complaints process",
+      "why": "From 19 June 2026, UK controllers must facilitate complaints, acknowledge within 30 days and resolve them without undue delay.",
+      "fix": "Add a complaints contact and process; tell users they can escalate to the ICO.",
+      "appliesTo": "GB"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "high",
+      "action": "Add separate UK and Ireland sections (or a jurisdiction annex) and stop using one 'GDPR' block for all countries.",
+      "rationale": "The two regimes now differ on the regulator, transfer mechanisms, children's age, complaints route and terminology. A single paragraph cannot be accurate for both."
+    },
+    {
+      "priority": "high",
+      "action": "Appoint a UK representative under Art 27 UK GDPR and add their name, address, email and phone to the policy.",
+      "rationale": "The controller is in Germany and targets UK users with ad tracking; the Art 27 exemption is unlikely to apply. The representative's details are mandatory Art 13(1)(a) information."
+    },
+    {
+      "priority": "high",
+      "action": "Add a purpose-by-purpose lawful/legal basis table covering location, maps, weather, advertising, HealthKit, contact form and security.",
+      "rationale": "Art 13(1)(c) requires the basis for each purpose. The current policy only states a basis for the contact form."
+    },
+    {
+      "priority": "high",
+      "action": "Add a transfer table with the actual mechanism for each recipient: UK adequacy for EEA recipients; UK-US data bridge or UK IDTA/Addendum for US recipients; EU-US DPF or EU SCCs for Irish users.",
+      "rationale": "The current 'SCCs' sentence is EU-only and does not satisfy UK GDPR Chapter V. Art 13(1)(f) requires the safeguard and how to obtain a copy."
+    },
+    {
+      "priority": "high",
+      "action": "Verify Formspree's UK transfer mechanism. If Formspree is not certified to the UK Extension, sign the UK Addendum/IDTA and complete a TRA.",
+      "rationale": "Formspree is a US processor for the contact form. A claim of 'SCCs' without the UK Addendum leaves the UK transfer unsupported."
+    },
+    {
+      "priority": "high",
+      "action": "Name all recipients and their roles: Apple (MapKit/WeatherKit), Google Ireland Limited and Google LLC (AdMob/UMP), Formspree, Inc. (contact form).",
+      "rationale": "Art 13(1)(e) requires recipients or categories. Linking to a general third-party policy is not a substitute."
+    },
+    {
+      "priority": "high",
+      "action": "Add the Information Commission (ICO) and DPC complaint details, including addresses, phone, email and complaint URLs.",
+      "rationale": "Art 13(2)(d) and Art 77 require the right to complain; the ICO expects UK users to be told they can complain to the ICO."
+    },
+    {
+      "priority": "high",
+      "action": "Add an explicit right to withdraw consent and a controller complaints route (UK: acknowledge within 30 days).",
+      "rationale": "Art 13(2)(c) and Art 7(3) require the withdrawal right; the DUAA 2025 requires a UK controller complaints process from 19 June 2026."
+    },
+    {
+      "priority": "medium",
+      "action": "Replace vague retention statements with concrete periods or criteria for local data, contact form messages and ad data.",
+      "rationale": "Art 13(2)(a) requires a period or criteria; the ICO's app guidance lists retention as core privacy information."
+    },
+    {
+      "priority": "high",
+      "action": "Add country-specific children's sections: under 13 in the UK (Art 8(1) UK GDPR) and under 16 in Ireland (DPA 2018 s.31); assess the AADC if the app is likely to be accessed by children.",
+      "rationale": "A single 'under 13' statement is wrong for Ireland and may understate the AADC obligation in the UK."
+    },
+    {
+      "priority": "high",
+      "action": "Add an Art 9 explicit consent statement for HealthKit and explain Apple's role and the iCloud Health sync caveat.",
+      "rationale": "Workout data is health data. The iOS permission dialog is not the same as Art 9 explicit consent, and the 'device only' claim may be inaccurate if iCloud Health sync is enabled."
+    },
+    {
+      "priority": "high",
+      "action": "Configure the Google UMP for the UK and Ireland to cover all ad storage/access, with granular purposes, a clear reject option and a persistent privacy settings link; keep ATT as a separate gate.",
+      "rationale": "PECR Reg 6 and ePrivacy Reg 5(3) require consent for ad storage/access; ATT is a platform permission, not legal consent. The new UK cookie exceptions do not cover advertising."
+    },
+    {
+      "priority": "medium",
+      "action": "Complete a DPIA for ad tracking, location and HealthKit; maintain a ROPA; check whether the ICO data protection fee applies (tier 1 is GBP 52 for a micro controller).",
+      "rationale": "These processing activities are likely high risk; accountability evidence is expected by both regulators."
+    },
+    {
+      "priority": "high",
+      "action": "Fix absolute claims: 'no tracking', 'no server storage', 'no data leaves the device'; distinguish precise location from IP-derived region.",
+      "rationale": "AdMob and Formspree contradict the absolute wording. Accurate, specific descriptions are required by Art 12/13 and reduce enforcement risk."
+    },
+    {
+      "priority": "medium",
+      "action": "Align the App Store privacy labels with the policy and the actual SDK data flows; update both in the same release.",
+      "rationale": "Apple requires the labels to reflect the app's data collection. A mismatch is visible to users and regulators."
+    },
+    {
+      "priority": "medium",
+      "action": "Monitor DUAA/ICO guidance updates through 2026/2027 and review the policy at least annually or whenever an SDK, feature or processor changes.",
+      "rationale": "The UK regime is still being implemented in phases; ICO guidance is being updated throughout 2026."
+    },
+    {
+      "priority": "medium",
+      "action": "Use plain English (en-GB/en-IE), define legal terms, and state which language version is authoritative for UK/IE users.",
+      "rationale": "Art 12(1) requires clear and plain language. The current policy mixes German legal citations and English text; users need one authoritative version."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "The UK's data protection legislation",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/data-protection",
+      "accessed": "2026-12-02",
+      "type": "official guidance",
+      "supports": [
+        "UK GDPR + DPA 2018",
+        "Information Commission address",
+        "data subject rights"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Who does the UK GDPR apply to?",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/who-does-the-uk-gdpr-apply-to",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "extraterritorial scope",
+        "UK GDPR applies to non-UK organisations offering services to UK individuals"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Information Commission succeeds the ICO as UK's data protection regulator",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/government/news/information-commission-succeeds-the-ico-as-uks-data-protection-regulator",
+      "accessed": "2026-12-02",
+      "type": "government announcement",
+      "supports": [
+        "Information Commission from 30 September 2026",
+        "existing powers unchanged"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ICO governance changes confirmed for 30 September 2026",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/09/ico-governance-changes-confirmed-for-30-september-2026",
+      "accessed": "2026-12-02",
+      "type": "regulator news",
+      "supports": [
+        "the office continues to be known as the ICO",
+        "transition date"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "What privacy information should we provide?",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/what-privacy-information-should-we-provide",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "Art 13 checklist",
+        "representative details",
+        "lawful basis",
+        "recipients",
+        "transfers",
+        "retention",
+        "rights",
+        "withdrawal",
+        "complaint to ICO"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "What are the PECR rules?",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-pecr-rules",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "PECR Reg 6 consent",
+        "applies to apps/SDKs",
+        "UK targeting example",
+        "consent standard and withdrawal"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "How do the rules apply to online advertising?",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/how-do-the-rules-apply-to-online-advertising",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "consent for ad storage/access",
+        "ad measurement exception",
+        "contextual advertising"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "ICO urges all app developers to prioritise privacy",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/02/ico-urges-all-app-developers-to-prioritise-privacy",
+      "accessed": "2026-12-02",
+      "type": "regulator news",
+      "supports": [
+        "four app developer tips: transparency, valid consent, lawful basis, accountability"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "What are standard data protection clauses (the UK IDTA and the Addendum)?",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/appropriate-safeguards/what-are-standard-data-protection-clauses-the-uk-idta-and-the-addendum/",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "IDTA/Addendum in force 21 March 2022",
+        "TRA required",
+        "EU SCCs not valid alone for UK transfers"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "UK-US data bridge: factsheet for UK organisations",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/government/publications/uk-us-data-bridge-supporting-documents/uk-us-data-bridge-factsheet-for-uk-organisations",
+      "accessed": "2026-12-02",
+      "type": "official guidance",
+      "supports": [
+        "UK-US data bridge from 12 October 2023",
+        "certification to UK Extension required",
+        "update privacy policies"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Commission renews decisions to allow for the free and safe flow of personal data with the UK",
+      "publisher": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_3059/IP_25_3059_EN.pdf",
+      "accessed": "2026-12-02",
+      "type": "press release",
+      "supports": [
+        "EU adequacy for UK renewed 19 December 2025",
+        "six-year sunset until 27 December 2031"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Receiving personal information from the EEA",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/receiving-personal-information-from-the-eea/",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "EU adequacy for UK",
+        "UK representative",
+        "UK/EU regime mapping"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Data Use and Access Act 2025: plans for commencement",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "accessed": "2026-12-02",
+      "type": "official guidance",
+      "supports": [
+        "main Part 5 provisions 5 February 2026",
+        "controller complaints 19 June 2026",
+        "Information Commission 30 September 2026"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Privacy and electronic communications (DUAA summary)",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-duaa-summary-of-the-changes/privacy-and-electronic-communications/",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "PECR amendments",
+        "new storage/access exceptions",
+        "schedule 12"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "UK GDPR and PECR - key DUAA reforms take effect",
+      "publisher": "Data Protection Network",
+      "url": "https://dpnetwork.org.uk/uk-gdpr-and-pecr-key-duaa-reforms-take-effect/",
+      "accessed": "2026-12-02",
+      "type": "practitioner analysis",
+      "supports": [
+        "recognised legitimate interests",
+        "PECR fines GBP 17.5m/4%",
+        "not materially lower transfer test",
+        "children's code strengthening"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "The maximum amount of a fine under UK GDPR and DPA 2018",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/about-the-ico/our-information/policies-and-procedures/data-protection-fining-guidance/statutory-background/the-maximum-amount-of-a-fine-under-uk-gdpr-and-dpa-2018",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "GBP 17.5 million or 4% higher maximum"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "What are the rules about an ISS and consent?",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/children-and-the-uk-gdpr-old/what-are-the-rules-about-an-iss-and-consent",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "UK age 13",
+        "apps funded by advertising are ISS"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "What we do",
+      "publisher": "Data Protection Commission",
+      "url": "https://www.dataprotection.ie/en/who-we-are/what-we-do",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "DPC established by DPA 2018",
+        "independent supervisory authority",
+        "complaints and inquiries"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "How can I contact the DPC?",
+      "publisher": "Data Protection Commission",
+      "url": "https://www.dataprotection.ie/en/faqs/initial-contact-dpc/how-can-i-contact-dpc",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "DPC address 6 Pembroke Row",
+        "phone numbers",
+        "webform and email"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Guidance on Cookies and Other Tracking Technologies",
+      "publisher": "Data Protection Commission",
+      "url": "https://dataprotection.ie/en/dpc-guidance/guidance-cookies-and-other-tracking-technologies",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "ePrivacy Reg 5(3) consent",
+        "Reg 5(5) strictly necessary exception",
+        "clear and comprehensive information"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Guidance note on cookies and other tracking technologies",
+      "publisher": "Data Protection Commission",
+      "url": "https://dataprotection.ie/sites/default/files/uploads/2020-04/Guidance%20note%20on%20cookies%20and%20other%20tracking%20technologies.pdf",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance (PDF)",
+      "supports": [
+        "applies to websites and mobile apps",
+        "location tracking requires consent",
+        "no pre-ticked boxes or implied consent"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Your Rights under the GDPR",
+      "publisher": "Data Protection Commission",
+      "url": "https://dataprotection.ie/en/individuals/rights-individuals-under-general-data-protection-regulation",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "six lawful reasons",
+        "individual rights",
+        "raising a concern with the DPC"
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "Making a complaint with the DPC",
+      "publisher": "Data Protection Commission",
+      "url": "https://dataprotection.ie/en/faqs/initial-contact-dpc/making-complaint-dpc",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "DPC complaint webform",
+        "email info@dataprotection.ie"
+      ]
+    },
+    {
+      "id": "S24",
+      "title": "Children's data and parental consent",
+      "publisher": "Data Protection Commission",
+      "url": "https://dataprotection.ie/sites/default/files/uploads/2023-04/DPC_ChildrensData_ParentalConsent.pdf",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance (PDF)",
+      "supports": [
+        "Ireland's digital age of consent is 16",
+        "parental consent for consent-based online services"
+      ]
+    },
+    {
+      "id": "S25",
+      "title": "Data Protection Act 2018, Section 31",
+      "publisher": "Irish Statute Book",
+      "url": "https://www.irishstatutebook.ie/eli/2018/act/7/section/31/enacted/en/html",
+      "accessed": "2026-12-02",
+      "type": "legislation",
+      "supports": [
+        "age of digital consent is 16",
+        "Article 8 GDPR"
+      ]
+    },
+    {
+      "id": "S26",
+      "title": "Checking app permissions",
+      "publisher": "Data Protection Commission",
+      "url": "https://dataprotection.ie/index.php/en/dpc-guidance/blogs/checking-app-permissions",
+      "accessed": "2026-12-02",
+      "type": "regulator blog",
+      "supports": [
+        "apps should only request permissions they need",
+        "explain why",
+        "offer while-using access"
+      ]
+    },
+    {
+      "id": "S27",
+      "title": "Guidelines 2/2023 on the Technical Scope of Art. 5(3) of the ePrivacy Directive",
+      "publisher": "European Data Protection Board",
+      "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-22023-on-technical-scope-of-art-53-of-eprivacy-directive_en",
+      "accessed": "2026-12-02",
+      "type": "EDPB guidelines",
+      "supports": [
+        "Art 5(3) applies to mobile applications and unique identifiers",
+        "consent for device storage/access"
+      ]
+    },
+    {
+      "id": "S28",
+      "title": "UK GDPR, Article 27 - Representatives of controllers or processors not established in the United Kingdom",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/eur/2016/679/article/27",
+      "accessed": "2026-12-02",
+      "type": "legislation",
+      "supports": [
+        "UK representative requirement",
+        "narrow exemption"
+      ]
+    },
+    {
+      "id": "S29",
+      "title": "UK GDPR, Article 8 - Conditions applicable to child's consent in relation to information society services",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/eur/2016/679/article/8",
+      "accessed": "2026-12-02",
+      "type": "legislation",
+      "supports": [
+        "UK age of consent is 13"
+      ]
+    },
+    {
+      "id": "S30",
+      "title": "Privacy and Electronic Communications (EC Directive) Regulations 2003, Regulation 6",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/6",
+      "accessed": "2026-12-02",
+      "type": "legislation",
+      "supports": [
+        "storage/access consent rule",
+        "terminal equipment"
+      ]
+    },
+    {
+      "id": "S31",
+      "title": "European Communities (Electronic Communications Networks and Services) (Privacy and Electronic Communications) Regulations 2011",
+      "publisher": "Irish Statute Book",
+      "url": "https://www.irishstatutebook.ie/eli/2011/si/336/made/en/html",
+      "accessed": "2026-12-02",
+      "type": "legislation",
+      "supports": [
+        "Reg 5(3) consent",
+        "Reg 5(5) strictly necessary exception"
+      ]
+    },
+    {
+      "id": "S32",
+      "title": "Guide to the data protection fee",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/data-protection-fee/data-protection-fee",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "fee tiers from GBP 52 to GBP 3,763",
+        "controllers must pay unless exempt"
+      ]
+    },
+    {
+      "id": "S33",
+      "title": "Introduction to the Children's Code",
+      "publisher": "ICO",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/introduction-to-the-childrens-code/",
+      "accessed": "2026-12-02",
+      "type": "regulator guidance",
+      "supports": [
+        "Age Appropriate Design Code applies to ISS likely to be accessed by children"
+      ]
+    },
+    {
+      "id": "S34",
+      "title": "Regulation (EU) 2016/679 (GDPR)",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "accessed": "2026-12-02",
+      "type": "legislation",
+      "supports": [
+        "EU GDPR Art 27 representative",
+        "Chapter V transfers",
+        "Art 83 fines"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,803 @@
+{
+  "country": "Niederlande",
+  "countryCode": "NL",
+  "language": "nl",
+  "languageName": "Nederlands",
+  "languageNote": "Niederländisch ist die Zielsprache für Nutzer in den Niederlanden. Die App liefert derzeit de/en/fr/es/it; für NL ist eine sechste Sprachsektion 'Nederlands' erforderlich (siehe pitfalls[0] und recommendations[0]).",
+  "researchedAt": "2026-12-02",
+  "scope": "App SkiExplorer: Standort lokal, Apple MapKit, Apple WeatherKit, Google AdMob (IDFA nur mit ATT, UMP), HealthKit nur schreibend, kein Konto, Kontaktformular über Formspree (USA), statische Datenschutzseite auf GitHub Pages.",
+  "authority": [
+    {
+      "name": "Autoriteit Persoonsgegevens (AP)",
+      "role": "Unabhängige niederländische Datenschutzaufsichtsbehörde; zuständig für die AVG und die UAVG.",
+      "legalBasis": "UAVG, hoofdstuk 2 (De Autoriteit Persoonsgegevens), in Verbindung mit AVG art. 51 ff.",
+      "address": "Postbus 93374, 2509 AJ Den Haag, Nederland",
+      "website": "https://www.autoriteitpersoonsgegevens.nl",
+      "email": "info@autoriteitpersoonsgegevens.nl",
+      "competences": [
+        "Beschwerden von Betroffenen entgegennehmen und bearbeiten (klacht indienen)",
+        "Eigene Untersuchungen (ambtshalve onderzoek) und Kontrollen, auch anlasslos",
+        "Warnbriefe, Berispungen (berisping), Verarbeitungsverbote, Lasten unter dwangsom und Bußgelder",
+        "Datenpannen-Meldestelle (datalek melden, 72 Stunden)",
+        "Genehmigung abweichender Modelverträge für Drittlandtransfers",
+        "Seit 1. September 2026: verpflichtende Veröffentlichung von Sanktionsbeschlüssen (UAVG art. 21b)"
+      ],
+      "practicalNotes": [
+        "Die AP ist für Niederländer die naheliegende Beschwerdestelle; die Datenschutzerklärung muss sie namentlich nennen, nicht nur 'eine Aufsichtsbehörde'.",
+        "Die AP versteht sich als problemgesteuerter Aufsicht mit breitem Instrumentarium; bei klaren, dokumentierten Verstößen (Cookies, Tracking, intransparente Informationen) handelt sie auch ohne Einzelbeschwerde.",
+        "Prioritäten 2026–2028: massasurveillance, AI und digitale weerbaarheid — Tracking zu Werbezwecken fällt ausdrücklich unter 'massasurveillance'.",
+        "Die AP ist nicht Beratungsstelle für die Wahl der Rechtsgrundlage; sie verweist an den Verantwortlichen. Das erhöht die Beweislast des Entwicklers."
+      ]
+    },
+    {
+      "name": "Autoriteit Consument & Markt (ACM)",
+      "role": "Verbraucher- und Wettbewerbsaufsicht; formal zuständig für die Cookie-/Device-Regel des art. 11.7a Telecommunicatiewet.",
+      "legalBasis": "Telecommunicatiewet art. 11.7a; Mededingingswet; BW 6:193a ff.",
+      "website": "https://www.acm.nl",
+      "competences": [
+        "Durchsetzung der Cookie-Bestimmung (formell), in der Praxis überlässt sie der AP den Vortritt, weil Tracking-Cookies personenbezogene Daten verarbeiten",
+        "Dark Patterns und irreführende Handelspraktiken gegenüber Verbrauchern (Bußgeld bis 900.000 EUR oder 10 % des Umsatzes)",
+        "App-Store- und Plattformverhalten"
+      ],
+      "practicalNotes": [
+        "Für die Datenschutzerklärung nur mittelbar relevant: ACM prüft, ob die Consent-Oberfläche daily patterns enthält (asymmetrische Buttons, verstecktes Ablehnen).",
+        "Ein politisch geplantes Gesetz soll die Cookie-Aufsicht ganz zur AP verlagern; bis dahin bleibt die Doppelzuständigkeit bestehen."
+      ]
+    },
+    {
+      "name": "Stichting Reclame Code / Reclame Code Commissie (RCC)",
+      "role": "Selbstregulierung der Werbewirtschaft (Niederländischer Werbekodex).",
+      "legalBasis": "Reclame Code (privateeregeling), geen wet",
+      "website": "https://www.reclamecode.nl",
+      "competences": [
+        "Beurteilung von Werbung, einschließlich Influencer- und Online-Werbung",
+        "Empfehlungen und öffentliche Rügen; keine Bußgelder"
+      ],
+      "practicalNotes": [
+        "Für eine AdMob-finanzierte App ohne eigene Werbeaussagen nicht im Vordergrund, aber relevant, sobald die App selbst mit Werbeversprechen auftritt."
+      ]
+    }
+  ],
+  "nationalLaws": [
+    {
+      "name": "Algemene verordening gegevensbescherming (AVG)",
+      "reference": "Verordening (EU) 2016/679; in NL gilt unmittelbar",
+      "relevance": "Primärer Rechtsrahmen. Die niederländische Bezeichnung ist AVG, nicht GDPR — in niederländischen Texten immer 'AVG' schreiben.",
+      "keyPoints": [
+        "Art. 12 Abs. 1: Information 'beknopt, transparant, begrijpelijk en gemakkelijk toegankelijk', in 'duidelijke en eenvoudige taal'.",
+        "Art. 13/14: Pflichtinhalte der Datenschutzerklärung.",
+        "Art. 6: sechs Rechtsgrundlagen; Art. 9: besondere Kategorien nur mit Ausnahme, Gesundheitsdaten praktisch nur mit ausdrücklicher Einwilligung.",
+        "Art. 7 Abs. 3: Widerruf der Einwilligung muss so einfach sein wie die Erteilung.",
+        "Art. 44–49: Drittlandtransfer; USA über DPF-Angemessenheitsbeschluss (nur zertifizierte Empfänger) oder SCC."
+      ]
+    },
+    {
+      "name": "Uitvoeringswet Algemene verordening gegevensbescherming (UAVG)",
+      "reference": "Wet van 16 mei 2018, BWBR0040940 (wetten.overheid.nl)",
+      "relevance": "Nationales Ausführungsgesetz; füllt die Öffnungsklauseln der AVG. Muss in der Erklärung als anwendbares nationales Recht genannt werden, wenn die Erklärung für NL gilt.",
+      "keyPoints": [
+        "Art. 5 UAVG: Einwilligungsfähigkeit bei Diensten der Informationsgesellschaft erst ab 16 Jahren (NL nutzt die Bandbreite 13–16 voll aus). Kein 13-Jahres-Standard wie in DE/USA.",
+        "Art. 5 UAVG n.F. (seit 1.9.2026): Jugendliche ab 12 Jahren können Rechte aus Kapitel III AVG selbst ausüben und eine erteilte Einwilligung selbst widerrufen; die Einwilligung selbst weiterhin erst ab 16.",
+        "Art. 21b UAVG (seit 1.9.2026): AP muss Sanktionsbeschlüsse einschließlich Unternehmensname veröffentlichen (10 Werktage nach Zustellung).",
+        "Art. 29 UAVG: Biometrie-Ausnahme stark eingeengt auf ein zwaarwegend algemeen belang — für diese App nicht einschlägig.",
+        "Art. 30 UAVG: nationale Ausnahmen für Gesundheitsdaten (Pflege, Versicherung, Arbeitgeber) — decken eine Consumer-Ski-App nicht ab.",
+        "Art. 46 UAVG: BSN (Bürgerservicenummer) nur, wenn ein Gesetz die Verarbeitung ausdrücklich vorschreibt — für diese App nicht einschlägig, aber ein typischer NL-Stolperstein bei Formularen.",
+        "Art. 35 lid 4 UAVG: Betroffene können ihre Privatsphäre-Rechte ohne Anwalt per Verzoekschrift beim Zivilgericht durchsetzen."
+      ]
+    },
+    {
+      "name": "Verzamelwet gegevensbescherming",
+      "reference": "Wijzigingswet UAVG en negen andere wetten, in werking 1 september 2026",
+      "relevance": "Aktuelle Novelle; ändert die UAVG an mehreren für Apps relevanten Stellen.",
+      "keyPoints": [
+        "Minderjährige ab 12: eigene Auskunfts-, Löschungs- und Widerrufsrechte (Art. 5 UAVG).",
+        "Verpflichtende Veröffentlichung von AP-Sanktionen (Art. 21b UAVG).",
+        "Engere Biometrie-Ausnahme (Art. 29 UAVG).",
+        "Neue Regeln für die Übertragung medizinischer Dossiers (Art. 30a/30b UAVG) — nicht einschlägig.",
+        "Der AP muss Interessierte vor neuen Beleidregels konsultieren."
+      ]
+    },
+    {
+      "name": "Telecommunicatiewet, artikel 11.7a (Cookiewet)",
+      "reference": "TW art. 11.7a",
+      "relevance": "ePrivacy-Umsetzung: Einwilligung für das Speichern und Auslesen von Informationen auf dem Gerät — gilt für Cookies, Local Storage, Fingerprinting und die IDFA gleichermaßen. Die AP behandelt Apps wie Websites.",
+      "keyPoints": [
+        "Einwilligung erforderlich, bevor etwas auf dem Gerät gespeichert oder ausgelesen wird; keine Einwilligung für strikt notwendige Funktionen und für begrenzt analytische Cookies mit geringen Privacy-Folgen.",
+        "Für die begrenzt analytischen Cookies ist auf AVG-Ebene 'gerechtvaardigd belang' möglich; für Tracking und personalisierte Werbung nicht.",
+        "Ein 'cookiemuur' (Zugang nur gegen Einwilligung) ist regelmäßig unzulässig — für Apps ebenso, wenn die App-Nutzung von Tracking-Zustimmung abhängt.",
+        "Formell prüft die ACM, faktisch die AP; Sanktionen liefen bisher über die AVG (fehlende Rechtsgrundlage, Art. 6 Abs. 1 i.V.m. Art. 5 Abs. 1 lit. a)."
+      ]
+    },
+    {
+      "name": "Burgerlijk Wetboek Boek 6, afdeling 6.3.3A (oneerlijke handelspraktijken)",
+      "reference": "BW 6:193a–193j",
+      "relevance": "Verbraucherrechtlicher Hebel gegen Dark Patterns in der Consent-Oberfläche; parallele Zuständigkeit der ACM.",
+      "keyPoints": [
+        "Irreführende oder aggressive Handelspraktiken sind unzulässig; dazu zählen auch manipulative Interface-Gestaltungen.",
+        "Bei einer Zielgruppe, die wegen Alter oder Leichtgläubigkeit besonders empfänglich ist, wird der Maßstab des durchschnittlichen Mitglieds dieser Gruppe angelegt.",
+        "Für die Datenschutzerklärung relevant: CONSENT-UI und Formulierungen müssen auch verbraucherrechtlich 'eerlijk' sein."
+      ]
+    },
+    {
+      "name": "Digital Services Act (DSA), artikel 25",
+      "reference": "Verordening (EU) 2022/2065",
+      "relevance": "Verbot irreführender Interface-Designs für Online-Plattformen. Für eine einfache App ohne Plattformcharakter nicht direkt anwendbar, aber als Referenzrahmen für die Consent-Gestaltung nützlich.",
+      "keyPoints": [
+        "Keine visuelle Bevorzugung einer Option, kein wiederholtes Nachfragen nach einer bereits getroffenen Wahl, kein erschwerter Ausstieg.",
+        "App Stores und Werbenetzwerke (Apple, Google) unterliegen der DSA selbst."
+      ]
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "controller",
+      "item": "Identität und Kontaktdaten des Verantwortlichen",
+      "detail": "Name, Anschrift und eine erreichbare Kontaktmöglichkeit (E-Mail oder Formular). Bei Sitz außerhalb der NL genügt die Anschrift des Verantwortlichen; ein EU-Vertreter ist nur nötig, wenn der Verantwortliche außerhalb der EU sitzt (hier nicht der Fall).",
+      "basis": "AVG art. 13 Abs. 1 lit. a; AP 'Recht op informatie'",
+      "appStatus": "vorhanden (Johannes Menzer, Ulm) — im NL-Text als 'verwerkingsverantwoordelijke' bezeichnen."
+    },
+    {
+      "id": "dpo",
+      "item": "Kontaktdaten eines Functionaris voor gegevensbescherming (FG), falls benannt",
+      "detail": "Wenn kein FG benannt ist, entfällt der Punkt. Keine erfundene FG-Angabe; die AP prüft die Benennungspflicht anhand von Art. 37 AVG.",
+      "basis": "AVG art. 13 Abs. 1 lit. b",
+      "appStatus": "nicht einschlägig (kein FG)."
+    },
+    {
+      "id": "purposes-basis",
+      "item": "Zweck und Rechtsgrundlage — pro Verarbeitung getrennt",
+      "detail": "Die AP akzeptiert keine Sammelformel. Für jede Verarbeitung: Zweck, Datenkategorie, grondslag. Für die App mindestens: Standort (Art. 6 Abs. 1 lit. a oder lit. b), Karten/Suche (lit. b bzw. lit. f), Wetter (lit. b), Werbung (lit. a), HealthKit (Art. 9 Abs. 2 lit. a), Kontaktformular (Art. 6 Abs. 1 lit. b, hilfsweise lit. f).",
+      "basis": "AVG art. 13 Abs. 1 lit. c; art. 6; AP 'Grondslagen AVG uitgelegd'",
+      "appStatus": "im DE-Text vorhanden, aber nicht als explizite Grondslag-Tabelle — für NL nachrüsten."
+    },
+    {
+      "id": "legitimate-interest",
+      "item": "Bei 'gerechtvaardigd belang': das konkrete Interesse benennen und die Abwägung nachvollziehbar machen",
+      "detail": "Die AP verlangt drei Schritte: tatsächliches, aktuelles und konkretes Interesse; Erforderlichkeit; Abwägung. Ein pauschales 'berechtigtes Interesse an der Verbesserung der Dienste' genügt nicht.",
+      "basis": "AVG art. 13 Abs. 1 lit. d; art. 6 Abs. 1 lit. f",
+      "appStatus": "aktuell nicht genutzt (Werbung läuft über Einwilligung) — beibehalten."
+    },
+    {
+      "id": "recipients",
+      "item": "Empfänger oder Kategorien von Empfängern",
+      "detail": "Konkret nennen: Apple (MapKit, WeatherKit), Google Ireland Limited / Google LLC (AdMob, UMP), Formspree, Inc. (USA). Die AP erwartet bei Tracking zusätzlich die Anzahl bzw. Kategorien der Empfänger und möglichst die Namen der beteiligten Parteien.",
+      "basis": "AVG art. 13 Abs. 1 lit. e; AP 'Trackingcookies'",
+      "appStatus": "im DE-Text benannt — im NL-Text mit Rechtsform und Land wiederholen."
+    },
+    {
+      "id": "third-country",
+      "item": "Drittlandtransfer: ob, wohin und auf welcher Grundlage",
+      "detail": "USA-Transfer muss ausdrücklich genannt werden, mit Instrument: EU-US Data Privacy Framework (Angemessenheitsbeschluss, nur für zertifizierte Empfänger) oder Standardvertragsklauseln (SCC). Für Google LLC ist das DPF aktiv; Formspree, Inc. hat das DPF 2022 verlassen und stützt sich als Processor auf SCC.",
+      "basis": "AVG art. 13 Abs. 1 lit. f, art. 44–46; AP 'Doorgifte persoonsgegevens naar de VS'",
+      "appStatus": "im DE-Text nur für Formspree (SCC) genannt; für Google fehlt die Transfergrundlage."
+    },
+    {
+      "id": "retention",
+      "item": "Speicherdauer oder Kriterien zu ihrer Bestimmung — pro Datenkategorie",
+      "detail": "'Zo lang als nodig' ist nach AP unzureichend. Konkrete Frist oder auslösendes Ereignis nennen, z. B. 'Aufzeichnungen bleiben auf dem Gerät bis zur Löschung durch den Nutzer', 'Kontaktanfragen werden 12 Monate nach dem letzten Kontakt gelöscht'.",
+      "basis": "AVG art. 13 Abs. 2 lit. a; AP 'Bewaren van persoonsgegevens'",
+      "appStatus": "im DE-Text qualitativ vorhanden, aber ohne Frist für Kontaktanfragen."
+    },
+    {
+      "id": "rights",
+      "item": "Rechte der Betroffenen und ihre Ausübung",
+      "detail": "Mindestens: inzage, rectificatie, gegevenswissing, beperking van de verwerking, dataportabiliteit, bezwaar. Dazu die konkrete Ausübungsroute (E-Mail/Formular) und die Reaktionsfrist von einem Monat.",
+      "basis": "AVG art. 13 Abs. 2 lit. b/c; art. 15–21; AP 'Privacyrechten AVG'",
+      "appStatus": "im DE-Text als Liste vorhanden — im NL-Text die niederländischen Rechtsbegriffe verwenden."
+    },
+    {
+      "id": "withdraw-consent",
+      "item": "Hinweis auf das jederzeitige Widerrufsrecht der Einwilligung",
+      "detail": "Der Widerruf muss so einfach sein wie die Erteilung. Für die App: Weg in 'Over en bronnen' → 'Privacyopties' ebenso prominent wie der ursprüngliche Consent-Dialog.",
+      "basis": "AVG art. 13 Abs. 2 lit. c, art. 7 Abs. 3",
+      "appStatus": "im DE-Text vorhanden (Datenschutzoptionen) — im NL-Text als 'toestemming intrekken' benennen."
+    },
+    {
+      "id": "complaint",
+      "item": "Beschwerderecht bei der Aufsichtsbehörde — mit Namen und Anschrift",
+      "detail": "Für NL: 'Autoriteit Persoonsgegevens (AP), Postbus 93374, 2509 AJ Den Haag'. Ein generischer Verweis auf 'eine Aufsichtsbehörde' ist zu wenig; die AP nennt sich selbst als zuständige Stelle für Nederland.",
+      "basis": "AVG art. 13 Abs. 2 lit. d; AP 'Recht op informatie'",
+      "appStatus": "im DE-Text nur generisch ('eine Datenschutz-Aufsichtsbehörde') — für NL nachrüsten."
+    },
+    {
+      "id": "mandatory-provision",
+      "item": "Ob die Datenbereitstellung verpflichtend ist und welche Folgen die Verweigerung hat",
+      "detail": "Für diese App: keine Pflicht; ohne Standortfreigabe funktionieren Karte und Aufzeichnung eingeschränkt, der Rest bleibt nutzbar. Ohne Tracking-Zustimmung erscheinen nicht-personalisierte Anzeigen.",
+      "basis": "AVG art. 13 Abs. 2 lit. e",
+      "appStatus": "fehlt im DE-Text."
+    },
+    {
+      "id": "automated-decisions",
+      "item": "Automatisierte Entscheidungsfindung einschließlich Profiling",
+      "detail": "Wenn keine automatisierte Entscheidung mit Rechtswirkung erfolgt, genügt die Feststellung. AdMob betreibt Profiling für Werbung; das ist keine 'automatisierte Entscheidung' i.S.d. Art. 22, sollte aber als Profiling zu Werbezwecken benannt werden.",
+      "basis": "AVG art. 13 Abs. 2 lit. f, art. 22",
+      "appStatus": "fehlt — für NL ergänzen ('profilering voor advertenties')."
+    },
+    {
+      "id": "source",
+      "item": "Datenherkunft, wenn die Daten nicht beim Betroffenen erhoben wurden",
+      "detail": "Nicht einschlägig, da kein Konto, keine Anreicherung mit Drittdaten. Wichtig: diese Aussage muss wahr bleiben; sie bricht, sobald Analytics oder ein Login ergänzt wird.",
+      "basis": "AVG art. 14 Abs. 2 lit. f",
+      "appStatus": "nicht einschlägig."
+    },
+    {
+      "id": "location",
+      "item": "Standort: Zweck, Berechtigungsumfang und lokale Speicherung",
+      "detail": "Die AP verlangt getrennte Einwilligung für jede Datenart. Konkret: Berechtigung 'Bij gebruik van de app', Zwecke (Kartenposition, Skipistentag, Fortschritt), keine Weitergabe an Werbepartner, Löschung in der App bzw. mit Deinstallation.",
+      "basis": "AVG art. 13; AP 'Privacy bij apps'",
+      "appStatus": "im DE-Text ausführlich vorhanden — 1:1 ins Niederländische übertragen."
+    },
+    {
+      "id": "maps-weather",
+      "item": "Apple MapKit und WeatherKit als Empfänger benennen",
+      "detail": "Welche Daten gehen tatsächlich raus: Suchbegriffe und sichtbarer Kartenausschnitt an MapKit; Koordinaten des gewählten Skigebiets an WeatherKit — nicht die eigenen Standortdaten der Aufzeichnung. Genau diese Abgrenzung erwartet die AP ('Mechanismus statt Kategorie').",
+      "basis": "AVG art. 13 Abs. 1 lit. e; AP 'Recht op informatie'",
+      "appStatus": "im DE-Text korrekt und konkret — übernehmen."
+    },
+    {
+      "id": "ads",
+      "item": "Werbung: Anbieter, Datenarten, IDFA/ATT, UMP und Widerruf",
+      "detail": "Google Ireland Limited als Anbieter, Datenarten (IDFA nur mit ATT, IP und abgeleitete Region, Geräte-/App-Infos, Impressionen/Klicks), UMP als Consent-Fenster, Widerruf über die App. Zusätzlich: Rechtsgrundlage Art. 6 Abs. 1 lit. a AVG und Art. 11.7a Telecommunicatiewet.",
+      "basis": "AVG art. 6 Abs. 1 lit. a, art. 13; TW art. 11.7a; AP 'Trackingcookies'",
+      "appStatus": "im DE-Text vorhanden, aber ohne Nennung von Art. 11.7a TW und ohne explizite Grundlage für den DPF-Transfer."
+    },
+    {
+      "id": "health",
+      "item": "HealthKit: Gesundheitsdaten als besondere Kategorie und ausdrückliche Einwilligung",
+      "detail": "Schreibendes HealthKit bedeutet Verarbeitung von Gesundheitsdaten (Art. 9 Abs. 1 AVG). Die UAVG-Ausnahmen (art. 30) greifen für eine Ski-App nicht. Erforderlich: ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a), klare Aussage 'die App liest keine Gesundheitsdaten', Löschung in der Health-App jederzeit möglich.",
+      "basis": "AVG art. 9 Abs. 1 und Abs. 2 lit. a; UAVG art. 30 (nicht einschlägig)",
+      "appStatus": "im DE-Text funktional beschrieben, aber nicht als 'bijzondere persoonsgegevens' eingeordnet und ohne ausdrückliche Einwilligung — für NL korrigieren."
+    },
+    {
+      "id": "no-account",
+      "item": "Keine Konten, kein Profil, keine Analyse-/Crash-SDKs",
+      "detail": "Positive Feststellung ist zulässig und für die AP nützlich, muss aber stimmen. Sobald ein SDK hinzukommt, wird die Aussage falsch.",
+      "basis": "AVG art. 5 Abs. 1 lit. a (Rechtmäßigkeit, Transparenz)",
+      "appStatus": "im DE-Text vorhanden — im NL-Text wörtlich prüfen."
+    },
+    {
+      "id": "children",
+      "item": "Kinder: Zielgruppe und Altersgrenze nach niederländischem Recht",
+      "detail": "In NL liegt die Grenze für die Einwilligung bei Diensten der Informationsgesellschaft bei 16 Jahren (UAVG art. 5). Die im DE-Text genannte Grenze 'unter 13' ist für NL falsch. Entweder 'niet gericht op kinderen onder 16' oder eine explizite Regelung mit elterlicher Einwilligung.",
+      "basis": "AVG art. 8; UAVG art. 5; AP 'Grondslag toestemming'",
+      "appStatus": "im DE-Text 'unter 13' — für NL zwingend auf 16 anzupassen."
+    },
+    {
+      "id": "changes",
+      "item": "Änderungen und Versionsstand",
+      "detail": "Datum der letzten Aktualisierung und Hinweis, dass die veröffentlichte Fassung gilt. Bei mehrsprachigen Seiten: welche Sprachfassung maßgeblich ist.",
+      "basis": "AVG art. 12 Abs. 1; AP 'Verantwoordingsplicht'",
+      "appStatus": "vorhanden ('Stand: 1. Dezember 2026') — im NL-Text 'Laatst bijgewerkt op' verwenden."
+    },
+    {
+      "id": "contact-form",
+      "item": "Kontaktformular: Formspree als Empfänger, Zweck, Rechtsgrundlage, USA-Transfer, Löschung",
+      "detail": "Name, E-Mail und Nachricht gehen an Formspree, Inc. (USA), werden von dort per E-Mail weitergeleitet. Rechtsgrundlage Art. 6 Abs. 1 lit. b (Anfrage), hilfsweise lit. f. Transfer: SCC (Formspree ist nicht mehr DPF-zertifiziert). Löschung nach Erledigung.",
+      "basis": "AVG art. 13 Abs. 1 lit. e/f; art. 44 ff.",
+      "appStatus": "im DE-Text vorhanden — im NL-Text identisch, SCC-Bezug beibehalten."
+    }
+  ],
+  "wordingNotes": [
+    {
+      "term": "verwerkingsverantwoordelijke",
+      "use": "Für den Verantwortlichen (Controller). Im NL-Text durchgehend dieser Begriff, nicht 'verantwoordelijke' allein und nicht 'eigenaar van de app'.",
+      "avoid": "'data controller', 'controller', 'beheerder'",
+      "note": "Die AP verwendet 'verwerkingsverantwoordelijke' in ihren Leitsätzen und im Woordenboek. Ein einleitender Satz der Form 'De verwerkingsverantwoordelijke voor de verwerking van uw persoonsgegevens is …' ist die erwartete Standardformel."
+    },
+    {
+      "term": "verwerker",
+      "use": "Für Auftragsverarbeiter (Processor), z. B. Formspree oder Hosting.",
+      "avoid": "'subprocessor' ohne Erklärung",
+      "note": "Wichtig für die Abgrenzung: Google/Apple sind bei MapKit, WeatherKit und AdMob nicht durchgehend 'verwerker' — Google handelt für Werbung in Teilen eigenverantwortlich. Diese Rollenklarstellung fehlt in vielen NL-Erklärungen und ist ein Prüfpunkt der AP."
+    },
+    {
+      "term": "grondslag / rechtsgrondslag",
+      "use": "Beide zulässig. 'Grondslag' ist die Alltagssprache der AP; 'rechtsgrondslag' eignet sich für juristische Überschriften.",
+      "avoid": "'juridische basis', 'legal basis'",
+      "note": "Die AP schreibt auf ihren Themenseiten fast immer 'grondslag'. Eine Formulierung wie 'Wij verwerken uw gegevens op grond van de AVG' ist keine Grundlage — pro Zweck muss die konkrete grondslag stehen."
+    },
+    {
+      "term": "betrokkene / betrokkenen",
+      "use": "Für die betroffene Person.",
+      "avoid": "'gebruiker' als Ersatz, wenn Rechte gemeint sind",
+      "note": "'Betrokkene' ist der Rechtsbegriff; 'gebruiker' ist okay für die App-Nutzung, aber die Rechte-Kapitel sollten 'betrokkene' verwenden."
+    },
+    {
+      "term": "persoonsgegevens",
+      "use": "Standardbegriff für personenbezogene Daten.",
+      "avoid": "'data', 'persoonlijke informatie'",
+      "note": "Die AP definiert 'persoonsgegevens' inklusive indirekter Identifizierbarkeit (IP-Adresse, Gerätekennung). Für Werbe-ID und IP-Adresse daher ausdrücklich als persoonsgegevens benennen."
+    },
+    {
+      "term": "privacyverklaring",
+      "use": "Titel der öffentlichen Datenschutzerklärung.",
+      "avoid": "'privacybeleid' als Titel der öffentlichen Erklärung",
+      "note": "Die AP unterscheidet ausdrücklich: 'privacyverklaring' = Information an Betroffene (Art. 12–14), 'privacybeleid' = internes Gegevensbeschermingsbeleid (Art. 24). Wer die öffentliche Seite 'privacybeleid' nennt, riskiert, die Informationspflicht nicht erfüllt zu haben. Für die Website also: 'Privacyverklaring'."
+    },
+    {
+      "term": "bewaartermijn",
+      "use": "Für Speicherdauer; mit konkreter Frist oder Kriterium.",
+      "avoid": "'zo lang als nodig', 'zolang dat noodzakelijk is' ohne Konkretisierung",
+      "note": "Die AP nennt 'niet langer dan nodig' ausdrücklich als unzureichend für die Erklärung; sie verlangt eine Periode oder ein auslösendes Ereignis."
+    },
+    {
+      "term": "inzage, rectificatie, gegevenswissing, beperking, dataportabiliteit, bezwaar",
+      "use": "Die sechs Rechte in dieser Reihenfolge und mit diesen Begriffen.",
+      "avoid": "'verwijdering' statt 'gegevenswissing' (umgangssprachlich okay, aber nicht der Rechtsbegriff)",
+      "note": "Das Nederlandse recht spricht von 'wissing' (Art. 17 AVG) und 'dataportabiliteit' (Art. 20). 'Recht op vergetelheid' nur ergänzend verwenden."
+    },
+    {
+      "term": "toestemming intrekken",
+      "use": "Für den Widerruf; mit dem Zusatz 'even gemakkelijk als het geven van toestemming'.",
+      "avoid": "'opt-out', 'afmelden'",
+      "note": "Die AP prüft aktiv, ob der Widerruf genauso einfach ist. Ein Verweis auf 'klantenservice bellen' ist ein typischer Verstoß."
+    },
+    {
+      "term": "bijzondere persoonsgegevens",
+      "use": "Für besondere Kategorien (Gesundheit, Biometrie etc.).",
+      "avoid": "'gevoelige data'",
+      "note": "HealthKit-Daten sind 'gezondheidsgegevens' und damit 'bijzondere persoonsgegevens'. Die Erklärung sollte das Wort nennen, nicht nur 'fitnessgegevens'."
+    },
+    {
+      "term": "uitdrukkelijke toestemming",
+      "use": "Für die ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a.",
+      "avoid": "einfaches 'toestemming' im selben Absatz",
+      "note": "Die AP unterscheidet 'ondubbelzinnige toestemming' (Art. 6) und 'uitdrukkelijke toestemming' (Art. 9) ausdrücklich. Für HealthKit muss die gesteigerte Form stehen."
+    },
+    {
+      "term": "doorgifte buiten de EER / derde landen",
+      "use": "Für Drittlandtransfers, mit Instrument (adequaatheidsbesluit, modelcontract/SCC, BCR).",
+      "avoid": "'internationale transfer' ohne Nennung des Instruments",
+      "note": "Die AP nennt für die USA explizit das EU-US Data Privacy Framework und verlangt, dass man prüft, ob das konkrete Produkt des zertifizierten Anbieters vom Zertifikat erfasst ist."
+    },
+    {
+      "term": "Autoriteit Persoonsgegevens (AP)",
+      "use": "Bei der ersten Nennung ausgeschrieben, danach 'AP'.",
+      "avoid": "'de Nederlandse privacywaakhond', 'de toezichthouder'",
+      "note": "Das Beschwerderecht muss sich auf eine benannte Behörde beziehen. Für NL ist das die AP mit Anschrift."
+    },
+    {
+      "term": "Functionaris voor gegevensbescherming (FG)",
+      "use": "Niederländische Bezeichnung, nicht 'DPO'.",
+      "avoid": "'DPO', 'data protection officer'",
+      "note": "Nur relevant, wenn tatsächlich ein FG benannt ist; sonst weglassen."
+    },
+    {
+      "term": "gerechtvaardigd belang",
+      "use": "Nur mit Benennung des konkreten Interesses und der Abwägung.",
+      "avoid": "als Grundlage für personalisierte Werbung",
+      "note": "Nach der Rechtsprechung des EuGH (Meta/Bundeskartellamt, C-252/21) können Nutzer nicht vernünftigerweise erwarten, dass ihre Daten ohne Einwilligung für personalisierte Werbung verwendet werden. Die AP sieht für personalisierte Werbung praktisch nur die Einwilligung."
+    },
+    {
+      "term": "profilering",
+      "use": "Für Werbe-Profiling, auch wenn Art. 22 nicht greift.",
+      "avoid": "Verschweigen, weil 'keine automatisierten Entscheidungen'",
+      "note": "AdMob erstellt Interessenprofile. Transparent als 'profilering voor advertenties' benennen und die Rechtsgrundlage (Einwilligung) daneben stellen."
+    },
+    {
+      "term": "Anrede und Stil",
+      "use": "'u' für die Ansprache, 'wij' für den Verantwortlichen; kurze Sätze, keine Anglizismen.",
+      "avoid": "'je' in formellen Rechtstexten, 'wij(=wij)' Klammerlösungen",
+      "note": "Die AP verlangt 'duidelijke en eenvoudige taal'. Ein B1-Niveau ist die praktische Messlatte; juristisches Fachchinesisch wird als Verstoß gegen Art. 12 Abs. 1 gewertet."
+    },
+    {
+      "term": "Datum und Version",
+      "use": "'Laatst bijgewerkt op 2 december 2026'",
+      "avoid": "'Stand: 01.12.2026' (deutsches Format)",
+      "note": "Niederländische Datumsangabe mit Monatsname; bei mehrsprachiger Seite die maßgebliche Sprachfassung benennen."
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "Datenschutzerklärung nicht auf Niederländisch",
+      "detail": "Die AP hat TikTok mit 750.000 EUR belegt, weil die Privacy-Erklärung für niederländische Nutzer ausschließlich englisch war. Die Entscheidung stützt sich auf Art. 12 Abs. 1 AVG und die Erwägung, dass bei einer an anderssprachige Betroffene gerichteten Verarbeitung eine Übersetzung bereitgestellt werden muss. Der Fall betraf Kinder, die Begründung ist aber allgemein formuliert und auf eine breite Nutzerbasis übertragbar.",
+      "evidence": "AP, besluit boete TikTok Inc., 9 april 2021 (veröffentlicht 22 juli 2021), Rz. 129–133: 'wanneer de verwerkingsverantwoordelijke zich richt tot betrokkenen die een andere taal spreken, zij ten minste een vertaling in die taal aan die betrokkenen verstrekt'.",
+      "severity": "hoch",
+      "appImpact": "Die Seite hat de/en/fr/es/it, aber kein Niederländisch. Für den NL-Markt ist eine sechste Sektion Pflicht."
+    },
+    {
+      "title": "Altersgrenze 13 statt 16",
+      "detail": "In den Niederlanden liegt die Grenze für die Einwilligung bei Diensten der Informationsgesellschaft bei 16 Jahren (UAVG art. 5). Die im deutschen Text genannte Grenze 'unter 13' ist eine andere Rechtsordnung und im NL-Kontext falsch. Wer Minderjährige nicht ausschließen kann, muss die elterliche Einwilligung und eine altersgerechte Sprache vorsehen.",
+      "evidence": "UAVG art. 5; AP 'Grondslag toestemming' ('In Nederland geldt de leeftijdsgrens van 16 jaar').",
+      "severity": "hoch",
+      "appImpact": "Kinder-Abschnitt im NL-Text auf 16 umstellen."
+    },
+    {
+      "title": "Vorausgewählte Häkchen und schwer erreichbares Ablehnen",
+      "detail": "Die AP hat 2024 erstmals Bußgelder für Cookie-/Tracking-Verstöße verhängt: Kruidvat 600.000 EUR (in Bezwaar auf 50.000 EUR reduziert), Coolblue 40.000 EUR. Kern war jeweils: vorausgewählte Zustimmung, zu viele Schritte zum Ablehnen, Platzierung von Trackern vor der Einwilligung. Dieselben Maßstäbe gelten für die Consent-UI einer App.",
+      "evidence": "AP, boete AS Watson/Kruidvat, 3 mei 2024; besluit op bezwaar 27 mei 2025 (50.000 EUR); AP, boete Coolblue, 11 januari 2024, bezwaar 23 december 2024 (40.000 EUR).",
+      "severity": "hoch",
+      "appImpact": "UMP-Dialog prüfen: Ablehnen gleichwertig, keine Vorauswahl, keine Tracker vor Consent."
+    },
+    {
+      "title": "ATT-Fenster für ausreichend halten",
+      "detail": "App Tracking Transparency ist eine Apple-Vorgabe, keine AVG-Einwilligung. ATT deckt nur das app- und unternehmensübergreifende Tracking; die AVG verlangt zusätzlich eine eigene, informative Einwilligung für Werbeverarbeitung, und Art. 11.7a Telecommunicatiewet verlangt sie für das Auslesen der IDFA. Wer nur ATT zeigt, hat für NL keine belastbare Grundlage.",
+      "evidence": "AP behandelt Apps wie Websites bei Art. 11.7a TW; AP 'Privacy bij apps' verlangt Einwilligung vor jedem Zugriff auf Gerätedaten, getrennt pro Datenart. Gouwers, 'App en AVG' (Nov. 2026): 'ATT komt niet in de plaats van de wet.'",
+      "severity": "hoch",
+      "appImpact": "UMP-Consent und ATT getrennt und in der richtigen Reihenfolge; Rechtsgrundlage im Text benennen."
+    },
+    {
+      "title": "'Gerechtvaardigd belang' für personalisierte Werbung",
+      "detail": "Der EuGH hat in Meta/Bundeskartellamt entschieden, dass Nutzer nicht vernünftigerweise mit einer Verarbeitung ihrer Daten für personalisierte Werbung ohne Einwilligung rechnen müssen. Die AP folgt dem und nennt für personalisierte Werbung praktisch nur die Einwilligung. Eine Erklärung, die Werbe-Tracking auf berechtigtes Interesse stützt, ist für NL angreifbar.",
+      "evidence": "EuGH C-252/21 (4 juli 2023); AP-Material zu 'pay or okay' und Einwilligung (Januar 2024).",
+      "severity": "hoch",
+      "appImpact": "Aktuell korrekt (Einwilligung) — diese Linie im NL-Text ausdrücklich beibehalten."
+    },
+    {
+      "title": "'Consent or pay' / Cookie-Wall",
+      "detail": "Ein Modell, das die App-Nutzung von der Tracking-Einwilligung abhängig macht, ist regelmäßig keine freie Einwilligung. Die AP hat zusammen mit norwegischen und deutschen Behörden ein europäisches Verfahren zu 'pay or okay' angestoßen und betont, dass Datenschutz kein Privileg zahlender Nutzer sein darf.",
+      "evidence": "AP, 'AP: privacy is een grondrecht, niet alleen voor rijke mensen', 26 januari 2024; AP 'Consent or pay'.",
+      "severity": "mittel",
+      "appImpact": "App muss ohne Tracking-Zustimmung voll nutzbar bleiben (ist der Fall)."
+    },
+    {
+      "title": "Pauschale Empfängerangaben ('Apple', 'Google')",
+      "detail": "Die AP verlangt bei Tracking die Namen der beteiligten Parteien und die Anzahl bzw. Kategorien der Empfänger. 'Apple' als Sammelbegriff verdeckt, dass MapKit und WeatherKit unterschiedliche Daten erhalten. Für Werbung ist Google Ireland Limited (Verantwortlicher) von Google LLC (US-Konzern, DPF) zu unterscheiden.",
+      "evidence": "AP 'Trackingcookies' (ontvangers en hoeveel ontvangers); AP 'Recht op informatie'.",
+      "severity": "mittel",
+      "appImpact": "NL-Text: MapKit, WeatherKit, Google Ireland Limited/Google LLC, Formspree, Inc. getrennt nennen."
+    },
+    {
+      "title": "Drittlandtransfer nur halb beschrieben",
+      "detail": "Der DE-Text nennt SCC nur für Formspree. Für Google fehlt die Transfergrundlage. Google LLC ist EU-US-DPF-zertifiziert (aktiv), Formspree, Inc. hat das DPF 2022 verlassen und stützt sich auf SCC. Beides muss getrennt und zutreffend benannt werden; ein Sammelsatz 'wir nutzen SCC' wäre für Google falsch.",
+      "evidence": "dataprivacyframework.gov, Google LLC (EU-U.S. DPF active); dataprivacyframework.gov, Formspree, Inc. (Inactive – Withdrawal, 26 april 2022); formspree.io/security ('We rely on Standard Contractual Clauses (SCCs) as a data processor').",
+      "severity": "hoch",
+      "appImpact": "Transferabschnitt im NL-Text pro Anbieter aufschlüsseln."
+    },
+    {
+      "title": "HealthKit nicht als Gesundheitsdaten behandelt",
+      "detail": "Schreibende HealthKit-Nutzung verarbeitet Gesundheitsdaten und damit besondere Kategorien. Die UAVG-Ausnahmen für Gesundheitsdaten (art. 30) sind auf Pflege, Versicherung und Arbeitgeber zugeschnitten und decken eine Ski-App nicht. Erforderlich ist die ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a AVG.",
+      "evidence": "AVG art. 9; UAVG art. 30; AP 'Bijzondere persoonsgegevens'.",
+      "severity": "hoch",
+      "appImpact": "NL-Abschnitt 'Gezondheid en fitness' mit 'bijzondere persoonsgegevens' und 'uitdrukkelijke toestemming'."
+    },
+    {
+      "title": "'Privacybeleid' als Titel der öffentlichen Seite",
+      "detail": "Die AP trennt 'privacyverklaring' (extern, Informationspflicht) und 'privacybeleid' (intern, Rechenschaftspflicht). Wer die öffentliche Seite als 'privacybeleid' bezeichnet, läuft Gefahr, die Informationspflicht formell nicht erfüllt zu haben — ein von Kanzleien häufig beschriebener Fehler.",
+      "evidence": "AP 'Verantwoordingsplicht' ('Let op: dit is niet hetzelfde als een privacybeleid'); Considerati, 'Het verschil tussen een privacyverklaring en een privacybeleid'.",
+      "severity": "mittel",
+      "appImpact": "NL-Titel: 'Privacyverklaring'."
+    },
+    {
+      "title": "Beschwerderecht ohne Behördennamen",
+      "detail": "Der DE-Text verweist nur auf 'eine Datenschutz-Aufsichtsbehörde'. Die AP erwartet die Benennung der zuständigen Stelle. Für NL ist das die AP mit Anschrift; bei Sitz in Deutschland ist zusätzlich die dortige Behörde als Alternative denkbar.",
+      "evidence": "AVG art. 13 Abs. 2 lit. d; AP 'Recht op informatie' (Klacht indienen bij de AP).",
+      "severity": "mittel",
+      "appImpact": "NL-Abschnitt 'Uw rechten': AP namentlich mit Postbus 93374, 2509 AJ Den Haag."
+    },
+    {
+      "title": "Unklare oder fehlende Aufbewahrungsfristen",
+      "detail": "'Zo lang als nodig' genügt der AP nicht. Für Kontaktanfragen fehlt im DE-Text eine Frist; für Werbedaten fehlt die Angabe, dass Google als Verantwortlicher eigene Fristen setzt. Beides ist im NL-Text zu präzisieren.",
+      "evidence": "AP 'Bewaren van persoonsgegevens'; AP 'Recht op informatie' (bewaartermijn verplicht onderdeel).",
+      "severity": "mittel",
+      "appImpact": "Konkrete Frist für Kontaktanfragen ergänzen (z. B. 12 Monate nach Abschluss)."
+    },
+    {
+      "title": "Werbung als 'keine Tracking-SDKs' darstellen",
+      "detail": "Sobald AdMob eingebunden ist, ist die Aussage 'keine Tracking-SDKs' falsch. Der DE-Text formuliert korrekt ('außer dem genannten Werbe-SDK'); bei der NL-Übersetzung geht diese Einschränkung leicht verloren. Die AP prüft die Konsistenz zwischen Erklärung und tatsächlichem SDK-Bestand.",
+      "evidence": "AP 'Privacy bij apps' (Apps müssen offenlegen, ob Nutzungsdaten mit Werbetreibenden geteilt werden); Skill 'app-legal-pages' (Pitfall: 'No tracking SDKs' is false the moment an ad SDK is linked).",
+      "severity": "hoch",
+      "appImpact": "NL-Text: 'geen analyse- of crash-SDK's, met uitzondering van de genoemde advertentie-SDK'."
+    },
+    {
+      "title": "Maschinelle Übersetzung ohne Muttersprachler-Prüfung",
+      "detail": "Die AP beurteilt 'duidelijke en eenvoudige taal' am Ergebnis. Eine maschinell übersetzte Passage zur Werbedatenverarbeitung, die unklar oder falsch ist, ist schlechter als eine fehlende Übersetzung, weil sie eine falsche Zusicherung enthält.",
+      "evidence": "AVG art. 12 Abs. 1; TikTok-Entscheidung (Sprachanforderung); Skill 'app-legal-pages' (Pitfall: machine-translated legal text).",
+      "severity": "mittel",
+      "appImpact": "NL-Fassung von einem Muttersprachler gegenlesen lassen; als 'te controleren' markieren, bis das geschehen ist."
+    },
+    {
+      "title": "Sanktionsveröffentlichung unterschätzen",
+      "detail": "Seit 1. September 2026 muss die AP Sanktionsbeschlüsse einschließlich Firmenname veröffentlichen (UAVG art. 21b). Ein Cookie- oder Transparenzverstoß ist damit nicht mehr nur ein Bußgeld, sondern ein dauerhaft auffindbarer Reputationsschaden.",
+      "evidence": "UAVG art. 21b; ICTRecht, 'Klaar voor de nieuwe UAVG?' (22 oktober 2026); Legalz, 'Wijziging UAVG' (2026).",
+      "severity": "mittel",
+      "appImpact": "Erhöht die Priorität einer sauberen Consent- und Transparenzgestaltung vor dem NL-Launch."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "R1",
+      "action": "Sechste Sprachsektion 'Nederlands' anlegen und als gleichwertig behandeln",
+      "rationale": "Ohne niederländische Fassung ist die Informationspflicht für NL-Nutzer nicht erfüllt; die AP hat dafür 750.000 EUR verhängt. Die Seite unterstützt bereits de/en/fr/es/it — die Mechanik (supported-Array, ?lang=nl, localStorage, Fallback) ist vorhanden und muss nur erweitert werden.",
+      "priority": "muss"
+    },
+    {
+      "id": "R2",
+      "action": "NL-Titel 'Privacyverklaring' statt 'Privacybeleid'; im Text 'verwerkingsverantwoordelijke', 'grondslag', 'betrokkene' verwenden",
+      "rationale": "Die AP unterscheidet die Begriffe ausdrücklich; die falsche Überschrift ist ein vermeidbarer Formfehler. Die Begriffe sind die, die AP-Leitsätze und Gerichte verwenden.",
+      "priority": "muss"
+    },
+    {
+      "id": "R3",
+      "action": "Rechtsgrundlage pro Verarbeitung als Tabelle oder Liste ausweisen (Standort, kaarten, weer, advertenties, gezondheid, contactformulier)",
+      "rationale": "Die AP akzeptiert keine Sammelformel. Eine Zuordnung 'doel → grondslag' ist der schnellste Weg, die Prüfung zu bestehen und die eigene Dokumentation konsistent zu halten.",
+      "priority": "muss"
+    },
+    {
+      "id": "R4",
+      "action": "HealthKit-Abschnitt als 'bijzondere persoonsgegevens' mit 'uitdrukkelijke toestemming' (Art. 9 Abs. 2 lit. a AVG) formulieren",
+      "rationale": "Die UAVG-Ausnahmen für Gesundheitsdaten decken eine Consumer-Ski-App nicht ab. Ohne ausdrückliche Einwilligung fehlt die Grundlage für das Schreiben in Health.",
+      "priority": "muss"
+    },
+    {
+      "id": "R5",
+      "action": "Kinderabschnitt auf die niederländische 16-Jahres-Grenze umstellen (UAVG art. 5)",
+      "rationale": "Die Grenze 13 stammt aus einer anderen Rechtsordnung. In NL ist sie falsch und im Streitfall ein offener Angriffspunkt.",
+      "priority": "muss"
+    },
+    {
+      "id": "R6",
+      "action": "Transferabschnitt pro Anbieter aufschlüsseln: Google LLC (EU-US DPF, aktiv) und Formspree, Inc. (SCC, DPF 2022 verlassen)",
+      "rationale": "Ein pauschales 'SCC' wäre für Google falsch, ein pauschales 'DPF' für Formspree falsch. Die AP verlangt das konkrete Instrument und die Prüfung, ob das Produkt vom Zertifikat erfasst ist.",
+      "priority": "muss"
+    },
+    {
+      "id": "R7",
+      "action": "Beschwerdeabschnitt mit 'Autoriteit Persoonsgegevens (AP), Postbus 93374, 2509 AJ Den Haag' konkretisieren",
+      "rationale": "Art. 13 Abs. 2 lit. d AVG verlangt die Benennung; die AP nennt sich selbst als zuständige Stelle für Nederland.",
+      "priority": "muss"
+    },
+    {
+      "id": "R8",
+      "action": "UMP-Consent und ATT getrennt prüfen: Ablehnen gleichwertig, keine Vorauswahl, keine Tracker vor Einwilligung, Widerruf gleich einfach",
+      "rationale": "Die AP hat 2024/2025 genau diese Punkte bebußt (Kruidvat, Coolblue) und kontrolliert seit 2025 systematisch per Warnbrief und Bot. Der Widerruf ist bereits in der App vorhanden ('Privacyopties') — die Gleichwertigkeit muss dokumentiert sein.",
+      "priority": "muss"
+    },
+    {
+      "id": "R9",
+      "action": "Aufbewahrungsfristen konkretisieren, mindestens für Kontaktanfragen (z. B. 12 Monate nach Abschluss)",
+      "rationale": "'Zo lang als nodig' ist der AP nicht genug. Eine konkrete Frist ist billig zu formulieren und entfernt einen Standardkritikpunkt.",
+      "priority": "soll"
+    },
+    {
+      "id": "R10",
+      "action": "Abschnitt 'Verplichte verstrekking' ergänzen: keine Pflicht, Folgen der Verweigerung (Standort, Tracking) benennen",
+      "rationale": "Pflichtinhalt nach Art. 13 Abs. 2 lit. e AVG, fehlt im DE-Text und damit auch in jeder Übersetzung.",
+      "priority": "soll"
+    },
+    {
+      "id": "R11",
+      "action": "Profilering für Werbung ausdrücklich benennen, auch ohne automatisierte Entscheidung i.S.d. Art. 22",
+      "rationale": "AdMob erstellt Interessenprofile. Transparenz darüber ist Teil der Informationspflicht und passt zur AP-Linie 'Mechanismus statt Kategorie'.",
+      "priority": "soll"
+    },
+    {
+      "id": "R12",
+      "action": "Formulierung 'keine Tracking-SDKs' im NL-Text entschärfen: 'geen analyse- of crash-SDK's, met uitzondering van de genoemde advertentie-SDK'",
+      "rationale": "Die Einschränkung geht bei Übersetzungen erfahrungsgemäß verloren; ohne sie ist die Aussage falsch, sobald AdMob eingebunden ist.",
+      "priority": "soll"
+    },
+    {
+      "id": "R13",
+      "action": "NL-Fassung von einem niederländischen Muttersprachler gegenlesen und bis dahin als 'te controleren' kennzeichnen",
+      "rationale": "Die AP bewertet Verständlichkeit am Ergebnis. Eine maschinelle Übersetzung über Werbedatenverarbeitung ist ein vermeidbares Risiko.",
+      "priority": "soll"
+    },
+    {
+      "id": "R14",
+      "action": "Zweisprachige Auszeichnung: im NL-Text klarstellen, welche Sprachfassung maßgeblich ist (bisher: Deutsch)",
+      "rationale": "Bei sechs Sprachfassungen braucht es eine Regel. Für NL-Nutzer ist eine deutsche Maßgeblichkeit ungewöhnlich, aber zulässig, solange sie transparent ist und die NL-Fassung inhaltlich vollständig bleibt.",
+      "priority": "kann"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Privacy bij apps",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/themas/internet-slimme-apparaten/smartphone-apps/privacy-bij-apps",
+      "type": "Behördenleitfaden",
+      "date": "aktualisiert 19. Mai 2026",
+      "supports": "Apps müssen vor jedem Zugriff auf Gerätedaten einwilligen lassen, getrennt pro Datenart; Ziele dürfen sich nicht nachträglich ändern; Recht, die Einwilligung zu widerrufen, die App zu deinstallieren und Daten zu löschen; lesbare, zugängliche Privacy-Erklärung."
+    },
+    {
+      "id": "S2",
+      "title": "Recht op informatie",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/privacyrechten-avg/recht-op-informatie",
+      "type": "Behördenleitfaden",
+      "date": "2026",
+      "supports": "Vollständige Liste der Pflichtinhalte der Privacy-Erklärung (12 Punkte), Mehrschichtigkeit, klare und einfache Sprache, Rechenschaftspflicht."
+    },
+    {
+      "id": "S3",
+      "title": "Grondslag toestemming",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/avg-algemeen/grondslag-toestemming",
+      "type": "Behördenleitfaden",
+      "date": "aktualisiert September 2026",
+      "supports": "Vier Anforderungen an die Einwilligung; keine vorausgewählten Häkchen; Widerruf so einfach wie die Erteilung; NL-Altersgrenze 16; ab 12 Jahren eigenständiger Widerruf."
+    },
+    {
+      "id": "S4",
+      "title": "Cookies",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://autoriteitpersoonsgegevens.nl/themas/internet-slimme-apparaten/cookies",
+      "type": "Behördenleitfaden",
+      "date": "2026",
+      "supports": "Drei Cookie-Kategorien; Einwilligung für Tracking-Cookies; Verweis auf Art. 11.7a Telecommunicatiewet; Apps werden wie Websites behandelt."
+    },
+    {
+      "id": "S5",
+      "title": "Trackingcookies",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://autoriteitpersoonsgegevens.nl/themas/internet-slimme-apparaten/cookies/trackingcookies",
+      "type": "Behördenleitfaden",
+      "date": "2026",
+      "supports": "Informationspflichten bei Tracking (Datenarten, Zwecke, Empfänger und deren Anzahl, Widerruf, Speicherdauer); 'allgemeine Zwecke wie Dienstverbesserung sind nicht spezifisch genug'; Cookie-Wall unzulässig; keine Tracker vor Einwilligung."
+    },
+    {
+      "id": "S6",
+      "title": "Vuistregels heldere cookiebanners",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/themas/internet-slimme-apparaten/cookies/vuistregels-heldere-cookiebanners",
+      "type": "Behördenleitfaden",
+      "date": "2026",
+      "supports": "Konkrete Anforderungen an eine zulässige Consent-Oberfläche; begrenzt analytische Cookies ohne Einwilligung, aber mit Informationspflicht und Widerspruchsmöglichkeit."
+    },
+    {
+      "id": "S7",
+      "title": "Verantwoordingsplicht",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/avg-algemeen/verantwoordingsplicht",
+      "type": "Behördenleitfaden",
+      "date": "2026",
+      "supports": "Ausdrücklicher Unterschied 'privacyverklaring' (extern, immer Pflicht) vs. 'privacybeleid' (intern, Art. 24); Pflichtmaßnahmen (Verarbeitungsregister, DPIA, Datenpannenregister, Nachweis der Einwilligung)."
+    },
+    {
+      "id": "S8",
+      "title": "Besluit boete TikTok Inc. (Recht op informatie)",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/uploads/imported/boete_tiktok.pdf",
+      "type": "Sanktionsbeschluss (Primärquelle)",
+      "date": "9. April 2021, veröffentlicht 22. Juli 2021",
+      "supports": "750.000 EUR Bußgeld, Art. 12 Abs. 1 AVG, ausschließlich englische Privacy-Erklärung für niederländische Nutzer; Rz. 133: bei an anderssprachige Betroffene gerichteter Verarbeitung ist eine Übersetzung zu verstreichen."
+    },
+    {
+      "id": "S9",
+      "title": "Boete van 600.000 euro voor tracking cookies op Kruidvat.nl",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/boete-van-600000-euro-voor-tracking-cookies-op-kruidvatnl",
+      "type": "Pressemitteilung / Sanktion",
+      "date": "16. Juli 2024",
+      "supports": "Erstes Bußgeld der AP für Cookie-Verstöße; vorausgewählte Häkchen, viele Schritte zum Ablehnen, sensible Daten von Millionen Besuchern."
+    },
+    {
+      "id": "S10",
+      "title": "Besluit op bezwaar AS Watson – Kruidvat",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/documenten/besluit-op-bezwaar-as-watson-kruidvat",
+      "type": "Sanktionsbeschluss (Primärquelle)",
+      "date": "27. Mai 2025, veröffentlicht 12. Juni 2025",
+      "supports": "Reduktion von 600.000 auf 50.000 EUR im Widerspruch; der Verstoß (Art. 6 Abs. 1 i.V.m. Art. 5 Abs. 1 lit. a AVG) bleibt bestehen — die Norm wird nicht abgesenkt."
+    },
+    {
+      "id": "S11",
+      "title": "Boete voor Coolblue voor het ongevraagd gebruiken van cookies",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/boete-voor-coolblue-voor-het-ongevraagd-gebruiken-van-cookies",
+      "type": "Pressemitteilung / Sanktion",
+      "date": "24. Dezember 2024",
+      "supports": "40.000 EUR nach Widerspruch; stillschweigende Zustimmung und vorausgewählte Pakete sind keine gültige Einwilligung; Warnbrief der AP macht den späteren Verstoß vorwerfbar."
+    },
+    {
+      "id": "S12",
+      "title": "Doorgifte persoonsgegevens naar de VS",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/themas/internationaal/doorgifte-binnen-en-buiten-de-eer/doorgifte-persoonsgegevens-naar-de-vs",
+      "type": "Behördenleitfaden",
+      "date": "2026",
+      "supports": "Prüfung der DPF-Zertifizierung einschließlich der Frage, ob das konkrete Produkt erfasst ist; ohne DPF: Transferinstrument (SCC/BCR) plus zusätzliche Maßnahmen."
+    },
+    {
+      "id": "S13",
+      "title": "Doorgifte persoonsgegevens buiten de EER",
+      "publisher": "Autoriteit Persoonsgegevens",
+      "url": "https://autoriteitpersoonsgegevens.nl/themas/internationaal/doorgifte-binnen-en-buiten-de-eer/doorgifte-persoonsgegevens-buiten-de-eer",
+      "type": "Behördenleitfaden",
+      "date": "2026",
+      "supports": "Drei Transferwege (Angemessenheitsbeschluss, geeignete Garantien, Ausnahmen); AP-Aufsicht und Bußgeld bei unrechtmäßiger Übermittlung."
+    },
+    {
+      "id": "S14",
+      "title": "Uitvoeringswet Algemene verordening gegevensbescherming (UAVG)",
+      "publisher": "Wetten.overheid.nl",
+      "url": "https://wetten.overheid.nl/BWBR0040940/2026-09-01/0",
+      "type": "Gesetzestext (Primärquelle)",
+      "date": "Fassung 1. September 2026",
+      "supports": "Art. 5 (Alter 16, Rechte ab 12), art. 21b (Veröffentlichung von Sanktionen), art. 29 (Biometrie), art. 30 (Gesundheitsdaten), art. 35 lid 4 (Gerichtsweg ohne Anwalt), art. 46 (BSN)."
+    },
+    {
+      "id": "S15",
+      "title": "Klaar voor de nieuwe UAVG?",
+      "publisher": "ICTRecht",
+      "url": "https://ictrecht.nl/blog/klaar-voor-de-nieuwe-uavg",
+      "type": "Kanzlei-/Beratungsblog",
+      "date": "22. Oktober 2026",
+      "supports": "Verzamelwet gegevensbescherming seit 1. September 2026: Rechte ab 12, Pflicht zur Veröffentlichung von Sanktionen, engere Biometrie-Ausnahme, Änderungen bei medizinischen Dossiers."
+    },
+    {
+      "id": "S16",
+      "title": "Wijziging UAVG: wat moet uw organisatie aanpassen?",
+      "publisher": "Legalz",
+      "url": "https://legalz.nl/blog/wijziging-uavg-wat-moet-uw-organisatie-aanpassen",
+      "type": "Kanzlei-/Beratungsblog",
+      "date": "2026",
+      "supports": "Praktische Folgen der UAVG-Novelle: minderjährige Betroffene, Widerruf ab 12, Anpassung von Verfahren und Privacy-Texten."
+    },
+    {
+      "id": "S17",
+      "title": "App en AVG: privacy, tracking en privacylabels geregeld",
+      "publisher": "Gouwers",
+      "url": "https://gouwers.nl/app-privacy",
+      "type": "Beratungs-/Entwicklerleitfaden",
+      "date": "aktualisiert 15. November 2026",
+      "supports": "Dreischichtigkeit AVG / Telecommunicatiewet / Store-Regeln; ATT ersetzt die gesetzliche Einwilligung nicht; Verantwortlicher ist der Anbieter, auch für SDKs; Altersgrenze 16 in NL."
+    },
+    {
+      "id": "S18",
+      "title": "Het verschil tussen een privacyverklaring en een privacybeleid onder de AVG",
+      "publisher": "Considerati",
+      "url": "https://considerati.com/nl/kennisbank/wat-is-het-verschil-tussen-een-privacyverklaring-en-een-privacybeleid-onder-de-avg.html",
+      "type": "Kanzlei-/Beratungsblog",
+      "date": "o. J. (Abruf 2026)",
+      "supports": "AP-Terminologie: privacyverklaring = Art. 12–14 (extern), privacybeleid = Art. 24 (intern); typischer Fehler, das interne Policy-Dokument als Erfüllung der Informationspflicht zu behandeln."
+    },
+    {
+      "id": "S19",
+      "title": "Boetebeleidsregels Autoriteit Persoonsgegevens 2023",
+      "publisher": "Wetten.overheid.nl / Autoriteit Persoonsgegevens",
+      "url": "https://wetten.overheid.nl/BWBR0049034/2023-12-12/0",
+      "type": "Beleidsregel (Primärquelle)",
+      "date": "2023",
+      "supports": "Bußgeldkategorien: bis 10 Mio. EUR / 2 % bzw. 20 Mio. EUR / 4 % des weltweiten Jahresumsatzes; Einstufung von Verstößen gegen Art. 5, 6, 7, 9, 12–22 in die höhere Kategorie."
+    },
+    {
+      "id": "S20",
+      "title": "Data Privacy Framework – Google LLC",
+      "publisher": "U.S. Department of Commerce (dataprivacyframework.gov)",
+      "url": "https://www.dataprivacyframework.gov/participant/5780",
+      "type": "Registereintrag",
+      "date": "Abruf 2. Dezember 2026",
+      "supports": "Google LLC ist unter dem EU-U.S. DPF aktiv zertifiziert (nächste Rezertifizierung 13. September 2027) — taugt als Transfergrundlage für AdMob/UMP."
+    },
+    {
+      "id": "S21",
+      "title": "Data Privacy Framework – Formspree, Inc.",
+      "publisher": "U.S. Department of Commerce (dataprivacyframework.gov)",
+      "url": "https://www.dataprivacyframework.gov/participant/7240",
+      "type": "Registereintrag",
+      "date": "Abruf 2. Dezember 2026",
+      "supports": "Formspree, Inc. ist seit 26. April 2022 nicht mehr DPF-zertifiziert (Inactive – Withdrawal); Transfer muss über SCC erfolgen."
+    },
+    {
+      "id": "S22",
+      "title": "Security – GDPR",
+      "publisher": "Formspree",
+      "url": "https://formspree.io/security",
+      "type": "Anbieterdokumentation",
+      "date": "Abruf 2. Dezember 2026",
+      "supports": "Formspree stützt sich als Processor auf die Standard Contractual Clauses (SCC); Hosting bei AWS in den USA."
+    }
+  ],
+  "quickChecklist": [
+    "NL-Sektion vorhanden und über ?lang=nl erreichbar",
+    "Titel 'Privacyverklaring', nicht 'Privacybeleid'",
+    "Verwerkingsverantwoordelijke mit Anschrift und Kontaktweg",
+    "Pro Zweck eine grondslag (Standort, kaarten, weer, advertenties, gezondheid, contactformulier)",
+    "Empfänger: Apple (MapKit, WeatherKit), Google Ireland Limited/Google LLC, Formspree, Inc.",
+    "Transfer: Google LLC über EU-US DPF; Formspree über SCC — getrennt benannt",
+    "Bewaartermijnen konkret, mindestens für Kontaktanfragen",
+    "Rechte in NL-Terminologie + Ausübungsweg + 1-Monats-Frist",
+    "Widerruf der Einwilligung, gleich einfach wie die Erteilung ('Privacyopties')",
+    "Beschwerderecht mit 'Autoriteit Persoonsgegevens, Postbus 93374, 2509 AJ Den Haag'",
+    "Pflicht zur Datenbereitstellung und Folgen der Verweigerung",
+    "Profilering für Werbung benannt",
+    "HealthKit als 'bijzondere persoonsgegevens' mit 'uitdrukkelijke toestemming'",
+    "Kinderabschnitt auf 16 Jahre (UAVG art. 5)",
+    "Keine Aussage 'keine Tracking-SDKs' ohne AdMob-Ausnahme",
+    "Keine vorausgewählten Häkchen, Ablehnen gleichwertig, keine Tracker vor Consent",
+    "Datum 'Laatst bijgewerkt op' und maßgebliche Sprachfassung",
+    "NL-Fassung muttersprachlich gegengelesen"
+  ]
+}

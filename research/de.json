@@ -1,0 +1,948 @@
+{
+  "country": "Deutschland",
+  "language": "de",
+  "authority": [
+    {
+      "name": "Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg (LfDI BW)",
+      "type": "Zuständige Aufsichtsbehörde",
+      "competence": "Aufsichtsbehörde für den nicht-öffentlichen Bereich in Baden-Württemberg. Der Verantwortliche hat seinen Sitz in Ulm (Baden-Württemberg); damit ist der LfDI BW nach Art. 55 Abs. 1 DSGVO die zuständige Aufsichtsbehörde. Er kontrolliert Unternehmen und Vereine im Land und kann Bußgelder verhängen.",
+      "address": "Heilbronner Straße 35, 70191 Stuttgart (Postanschrift: Postfach 10 29 32, 70025 Stuttgart). Achtung: neue Hausanschrift seit 22.12.2025; ältere Nennungen mit Lautenschlagerstraße sind veraltet.",
+      "phone": "0711 615541-0",
+      "email": "poststelle@lfdi.bwl.de",
+      "website": "https://www.baden-wuerttemberg.datenschutz.de",
+      "mentionInPolicy": true,
+      "mentionAssessment": "Nicht gesetzlich zwingend: Art. 13 Abs. 2 lit. d DSGVO verlangt nur die Information über das Bestehen eines Beschwerderechts, nicht die Nennung einer konkreten Behörde. Die Nennung ist aber sinnvoll und in Deutschland üblich: Sie macht das Recht ausübbar, entspricht den Mustern der Aufsichtsbehörden (z. B. IHK München, BayLDA) und vermeidet den Eindruck, Betroffene müssten die Behörde selbst suchen. Wenn genannt, dann vollständig und richtig; eine falsche Behörde ist schlechter als keine Nennung.",
+      "legalBasis": "Art. 13 Abs. 2 lit. d, Art. 77 Abs. 1 DSGVO; Art. 55 Abs. 1 DSGVO, § 40 BDSG"
+    },
+    {
+      "name": "Jede Aufsichtsbehörde nach Wahl der betroffenen Person (Art. 77 Abs. 1 DSGVO)",
+      "type": "Alternative Beschwerdestelle",
+      "competence": "Betroffene können sich insbesondere an die Aufsichtsbehörde ihres gewöhnlichen Aufenthaltsorts, ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes wenden. Ein Nutzer aus Bayern kann daher das BayLDA ansprechen, ein Nutzer aus Nordrhein-Westfalen die LDI NRW. Der BfDI ist für private App-Anbieter nicht zuständig.",
+      "address": "Je nach Aufenthaltsort der betroffenen Person",
+      "phone": "",
+      "email": "",
+      "website": "https://www.bfdi.bund.de/DE/Service/Anschriften/anschriften_node.html",
+      "mentionInPolicy": true,
+      "mentionAssessment": "In der Erklärung als Satz aufnehmen: 'Du kannst dich auch an jede andere Aufsichtsbehörde wenden, insbesondere an die deines gewöhnlichen Aufenthalts.' So wird die Behörde nicht als ausschließlich zuständig dargestellt.",
+      "legalBasis": "Art. 77 Abs. 1 DSGVO"
+    },
+    {
+      "name": "Bayerisches Landesamt für Datenschutzaufsicht (BayLDA) — Beispiel einer weiteren Behörde",
+      "type": "Beispiel / nicht zuständig für den Verantwortlichen",
+      "competence": "Zuständig für nicht-öffentliche Stellen in Bayern. Für den Verantwortlichen mit Sitz in Baden-Württemberg nicht zuständig, aber Anlaufstelle für Beschwerden von Nutzern mit gewöhnlichem Aufenthalt in Bayern (Art. 77 Abs. 1 DSGVO).",
+      "address": "Promenade 18, 91522 Ansbach",
+      "phone": "0981 180093-0",
+      "email": "poststelle@lda.bayern.de",
+      "website": "https://www.lda.bayern.de",
+      "mentionInPolicy": false,
+      "mentionAssessment": "Nicht in die Erklärung aufnehmen. Die Erklärung sollte die für den Verantwortlichen zuständige Behörde nennen und auf das Wahlrecht nach Art. 77 Abs. 1 DSGVO hinweisen; eine Liste aller 16 Landesbehörden wäre unverhältnismäßig.",
+      "legalBasis": "Art. 77 Abs. 1 DSGVO"
+    }
+  ],
+  "nationalLaws": [
+    {
+      "law": "Bundesdatenschutzgesetz (BDSG)",
+      "provision": "§ 38 Abs. 1",
+      "title": "Datenschutzbeauftragte nichtöffentlicher Stellen",
+      "relevance": "Benennungspflicht, wenn in der Regel mindestens 20 Personen ständig mit automatisierter Verarbeitung personenbezogener Daten beschäftigt sind; außerdem unabhängig von der Personenzahl bei Verarbeitungen mit Datenschutz-Folgenabschätzung oder bei geschäftsmäßiger Verarbeitung zum Zweck der Übermittlung, anonymisierten Übermittlung oder für Markt-/Meinungsforschung.",
+      "appSpecific": "Einzelentwickler: keine Benennungspflicht. Auch Art. 37 Abs. 1 DSGVO greift nicht: Die App führt keine umfangreiche, regelmäßige und systematische Überwachung als Kerntätigkeit durch, und die HealthKit-Verarbeitung ist optional sowie nicht umfangreich im Sinne der Kerntätigkeit.",
+      "consequence": "Kein DSB-Kontakt in der Erklärung erforderlich. Ein Satz 'Ein Datenschutzbeauftragter ist nicht benannt, weil die gesetzlichen Voraussetzungen nicht vorliegen' ist zulässig und schafft Klarheit."
+    },
+    {
+      "law": "Bundesdatenschutzgesetz (BDSG)",
+      "provision": "§ 22",
+      "title": "Verarbeitung besonderer Kategorien personenbezogener Daten",
+      "relevance": "Nationale Öffnungsklausel zu Art. 9 DSGVO. Sie erlaubt besondere Kategorien u. a. für Gesundheitsvorsorge, medizinische Diagnostik, Gesundheitsversorgung und Verwaltung von Gesundheitssystemen.",
+      "appSpecific": "Für die optionalen HealthKit-Einträge (Dauer, Distanz, Höhenmeter) passt § 22 BDSG nicht: Es handelt sich nicht um Gesundheitsversorgung oder medizinische Diagnostik. Die Verarbeitung ist auf die ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a DSGVO zu stützen.",
+      "consequence": "In der Erklärung Art. 9 Abs. 2 lit. a DSGVO nennen; § 22 BDSG nicht als Rechtsgrundlage zitieren."
+    },
+    {
+      "law": "Bundesdatenschutzgesetz (BDSG)",
+      "provision": "§§ 32–35",
+      "title": "Beschränkungen der Informations-, Auskunfts- und Löschungsrechte",
+      "relevance": "Nationale Ausnahmen von Art. 13, 15 und 17 DSGVO, etwa bei Gefährdung der Aufgabenerfüllung, öffentlicher Sicherheit, Aufbewahrungspflichten oder nicht automatisierter Datenverarbeitung.",
+      "appSpecific": "Für eine App ohne eigenes Backend und ohne gesetzliche Aufbewahrungspflichten praktisch nicht einschlägig. Die Ausnahmen sollten nicht in die Erklärung aufgenommen werden, weil sie den Eindruck einer Rechtebeschränkung erwecken.",
+      "consequence": "Bei Betroffenenanfragen prüfen, ob eine Ausnahme greift; in der Datenschutzerklärung keine Ausnahme zitieren."
+    },
+    {
+      "law": "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG, früher TTDSG)",
+      "provision": "§ 25 Abs. 1 und Abs. 2",
+      "title": "Schutz der Privatsphäre bei Endeinrichtungen",
+      "relevance": "Jede Speicherung von Informationen auf dem Endgerät und jeder Zugriff auf dort gespeicherte Informationen ist nur mit Einwilligung der Endnutzer zulässig. Die Norm ist technikneutral und erfasst Apps, SDKs, Werbe-IDs, lokale Speicher und Fingerprinting; ein Personenbezug ist nicht erforderlich. Ausnahme: unbedingt erforderliche Speicherung/Zugriffe für einen ausdrücklich gewünschten digitalen Dienst (§ 25 Abs. 2 Nr. 2).",
+      "appSpecific": "Der Zugriff des AdMob-SDK auf die IDFA und ggf. auf lokale Speicher ist einwilligungspflichtig. Favoriten, letzte Suchen und Aufzeichnungen sind für die App-Funktion unbedingt erforderlich und nach § 25 Abs. 2 Nr. 2 einwilligungsfrei. Die Speicherung der Einwilligungsentscheidung selbst ist ebenfalls erforderlich.",
+      "consequence": "Zwei Einwilligungen getrennt darstellen und getrennt dokumentieren: § 25 Abs. 1 TDDDG (Endgerätezugriff) und Art. 6 Abs. 1 lit. a DSGVO (Datenverarbeitung). Die DSK verlangt, dass beide Rechtsgrundlagen separat benannt werden."
+    },
+    {
+      "law": "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG)",
+      "provision": "§ 19 Abs. 2",
+      "title": "Anonyme oder pseudonyme Nutzung",
+      "relevance": "Anbieter digitaler Dienste müssen die Nutzung und Bezahlung anonym oder unter Pseudonym ermöglichen, soweit technisch möglich und zumutbar, und den Nutzer zu Beginn des Nutzungsvorgangs darüber informieren.",
+      "appSpecific": "Die App verlangt kein Konto und keine Registrierung; die Nutzung ist faktisch anonym. Ein Hinweis 'Die Nutzung ist ohne Konto und ohne Angabe von Namen oder E-Mail-Adresse möglich' erfüllt die Informationspflicht.",
+      "consequence": "Kurzen Satz in die Erklärung aufnehmen, am besten im Abschnitt 'Keine Konten, kein Profil'."
+    },
+    {
+      "law": "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG)",
+      "provision": "§ 28 Abs. 1 Nr. 13, Abs. 2",
+      "title": "Bußgeldvorschriften",
+      "relevance": "Verstöße gegen § 25 Abs. 1 TDDDG sind Ordnungswidrigkeiten und können mit einer Geldbuße bis zu 300.000 Euro geahndet werden.",
+      "appSpecific": "Relevant, wenn AdMob oder ein anderes SDK ohne wirksame Einwilligung auf IDFA oder Gerätespeicher zugreift.",
+      "consequence": "Neben dem TDDDG-Bußgeld drohen DSGVO-Bußgelder (Art. 83 DSGVO) und zivilrechtliche Abmahnungen."
+    },
+    {
+      "law": "Digitale-Dienste-Gesetz (DDG)",
+      "provision": "§ 5",
+      "title": "Allgemeine Informationspflichten (Impressum)",
+      "relevance": "Geschäftsmäßige, in der Regel gegen Entgelt angebotene digitale Dienste müssen Name, Anschrift, schnelle elektronische Kontaktaufnahme und weitere Angaben leicht erkennbar, unmittelbar erreichbar und ständig verfügbar halten. Auch werbefinanzierte, kostenlos abrufbare Seiten können geschäftsmäßig sein.",
+      "appSpecific": "Die Datenschutzseite auf GitHub Pages ist ein geschäftsmäßiger digitaler Dienst (werbefinanzierte App). Ein Impressum fehlt derzeit; die Anschrift in der Datenschutzerklärung ersetzt es nicht.",
+      "consequence": "Separates Impressum mit Link im Footer erstellen. Verstöße sind nach § 5 DDG und UWG abmahnfähig."
+    },
+    {
+      "law": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+      "provision": "§ 5a Abs. 1, § 8 Abs. 3 Nr. 3, § 13 Abs. 4",
+      "title": "Wettbewerbsrechtliche Verfolgung von Datenschutzverstößen",
+      "relevance": "BGH, Urteil vom 27.03.2025 – I ZR 186/17 (App-Zentrum III): Verstöße gegen Art. 12 Abs. 1, Art. 13 Abs. 1 lit. c und e DSGVO sind unlauter, weil die Informationen für Verbraucher wesentlich sind. Qualifizierte Einrichtungen können ohne konkreten Betroffenen klagen. Nach EuGH C-21/23 (Lindenapotheke) können auch Mitbewerber wettbewerbsrechtlich vorgehen.",
+      "appSpecific": "Fehlende Rechtsgrundlagen, fehlende Empfängerangaben und fehlende Drittlandinformationen sind genau die Konstellationen, die nach dieser Rechtsprechung abgemahnt werden.",
+      "consequence": "Abmahnkosten regelmäßig im vierstelligen Bereich plus Unterlassungserklärung mit Vertragsstrafe; bei Mitbewerber-Abmahnungen ist der Kostenersatz nach § 13 Abs. 4 UWG eingeschränkt."
+    },
+    {
+      "law": "Datenschutz-Grundverordnung (DSGVO) — nationale Besonderheit",
+      "provision": "Art. 8 Abs. 1",
+      "title": "Einwilligung von Kindern bei Diensten der Informationsgesellschaft",
+      "relevance": "Die DSGVO setzt grundsätzlich 16 Jahre voraus; die Mitgliedstaaten durften die Grenze auf 13 Jahre senken. Deutschland hat von dieser Möglichkeit keinen Gebrauch gemacht.",
+      "appSpecific": "Die Erklärung nennt 'Kinder unter 13 Jahren'. Das ist die US-amerikanische COPPA-Schwelle, nicht die deutsche. Für Deutschland gilt 16 Jahre.",
+      "consequence": "Satz auf 'Kinder und Jugendliche unter 16 Jahren' umstellen und die App nicht an Minderjährige richten; bei personalisierter Werbung keine gezielte Ansprache von Minderjährigen."
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "M01",
+      "item": "Name und Kontaktdaten des Verantwortlichen",
+      "legalBasis": "Art. 13 Abs. 1 lit. a DSGVO",
+      "requirement": "Name, Anschrift und elektronische Kontaktmöglichkeit; bei einer natürlichen Person Vor- und Nachname.",
+      "appSpecific": "Johannes Menzer, Leimgrubenweg 25, 89075 Ulm ist genannt. Eine E-Mail-Adresse fehlt; es gibt nur das Kontaktformular.",
+      "status": "teilweise",
+      "action": "E-Mail-Adresse (z. B. eine dedizierte Datenschutz-Adresse) ergänzen; das Kontaktformular als zusätzlichen Weg behalten."
+    },
+    {
+      "id": "M02",
+      "item": "Kontaktdaten des Datenschutzbeauftragten",
+      "legalBasis": "Art. 13 Abs. 1 lit. b DSGVO; Art. 37 DSGVO; § 38 BDSG",
+      "requirement": "Nur erforderlich, wenn ein Datenschutzbeauftragter benannt ist.",
+      "appSpecific": "Kein DSB erforderlich: Einzelentwickler, keine Art.-37-Kerntätigkeit, weniger als 20 Personen mit automatisierter Verarbeitung.",
+      "status": "nicht erforderlich",
+      "action": "Optional den Satz aufnehmen: 'Ein Datenschutzbeauftragter ist nicht benannt; die gesetzlichen Voraussetzungen für eine Benennung liegen nicht vor.'"
+    },
+    {
+      "id": "M03",
+      "item": "Zwecke der Verarbeitung",
+      "legalBasis": "Art. 13 Abs. 1 lit. c DSGVO",
+      "requirement": "Jeder Zweck konkret und für Laien verständlich; keine Sammelbegriffe wie 'Verbesserung der Nutzererfahrung'.",
+      "appSpecific": "Standort, Karten/Suche, Wetter, Werbung, HealthKit und Kontaktformular sind beschrieben.",
+      "status": "vorhanden",
+      "action": "Zwecke mit den Rechtsgrundlagen verknüpfen; 'Werbung' in personalisierte und nicht personalisierte Werbung trennen."
+    },
+    {
+      "id": "M04",
+      "item": "Rechtsgrundlage jeder Verarbeitung",
+      "legalBasis": "Art. 13 Abs. 1 lit. c DSGVO",
+      "requirement": "Art. 6 Abs. 1 lit. a bis f konkret nennen; bei lit. f zusätzlich das berechtigte Interesse beschreiben.",
+      "appSpecific": "Die Erklärung nennt Art. 6 Abs. 1 lit. b/f nur beim Kontaktformular. Für Standort, Karten, Wetter, Werbung und HealthKit fehlen die Rechtsgrundlagen vollständig.",
+      "status": "fehlt",
+      "action": "Rechtsgrundlagen je Verarbeitung ergänzen (Tabelle oder Abschnitt 'Rechtsgrundlagen')."
+    },
+    {
+      "id": "M05",
+      "item": "Berechtigtes Interesse bei Art. 6 Abs. 1 lit. f",
+      "legalBasis": "Art. 13 Abs. 1 lit. d DSGVO",
+      "requirement": "Das konkrete Interesse benennen, nicht nur 'berechtigtes Interesse' behaupten.",
+      "appSpecific": "Relevant für nicht personalisierte Werbung, Hosting/Server-Logs und ggf. die Beantwortung von Kontaktanfragen.",
+      "status": "fehlt",
+      "action": "Formulieren: 'Finanzierung der kostenlosen App durch Werbung', 'technische Bereitstellung und Sicherheit der Website', 'Beantwortung von Kontaktanfragen'."
+    },
+    {
+      "id": "M06",
+      "item": "Empfänger oder Kategorien von Empfängern",
+      "legalBasis": "Art. 13 Abs. 1 lit. e DSGVO",
+      "requirement": "Alle Empfänger nennen, auch Auftragsverarbeiter und eigenständig Verantwortliche.",
+      "appSpecific": "Apple (MapKit, WeatherKit, HealthKit, App Store), Google Ireland Limited und Google LLC (AdMob), Formspree Inc. (Kontaktformular) und GitHub Inc. (Hosting) sind im Text teilweise genannt, aber nicht systematisch als Empfänger mit Rolle und Zweck.",
+      "status": "teilweise",
+      "action": "Empfängerabschnitt mit Rolle (Auftragsverarbeiter oder eigenständig Verantwortlicher), Datenkategorien und Zweck ergänzen."
+    },
+    {
+      "id": "M07",
+      "item": "Übermittlung in ein Drittland und Garantien",
+      "legalBasis": "Art. 13 Abs. 1 lit. f DSGVO",
+      "requirement": "Drittland nennen, Angemessenheitsbeschluss oder geeignete Garantien angeben und erklären, wie eine Kopie erhältlich ist.",
+      "appSpecific": "Die USA-Übermittlungen an Google, Apple, Formspree und GitHub werden nicht als Drittlandübermittlung dargestellt. Nur für Formspree werden SCCs genannt.",
+      "status": "fehlt",
+      "action": "Abschnitt 'Übermittlung in die USA' mit DPF (Google, Microsoft, GitHub) und SCC (Apple, Formspree) ergänzen."
+    },
+    {
+      "id": "M08",
+      "item": "Speicherdauer oder Kriterien für die Speicherdauer",
+      "legalBasis": "Art. 13 Abs. 2 lit. a DSGVO",
+      "requirement": "Konkrete Dauer oder nachvollziehbare Kriterien; 'so lange wie nötig' genügt nur, wenn keine konkrete Frist bekannt ist.",
+      "appSpecific": "Lokale Daten: bis Löschung/Deinstallation (gut). Werbedaten: nur Verweis auf Google (schwach). Kontaktformular: bis Erledigung (gut).",
+      "status": "teilweise",
+      "action": "Für Werbedaten die Google-Aufbewahrung benennen oder auf die Google-Datenschutzerklärung mit konkreten Kriterien verlinken; GitHub-Logs ergänzen."
+    },
+    {
+      "id": "M09",
+      "item": "Betroffenenrechte",
+      "legalBasis": "Art. 13 Abs. 2 lit. b DSGVO",
+      "requirement": "Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch; verständlich und mit Ausübungsweg.",
+      "appSpecific": "Die Liste ist vorhanden, aber knapp und ohne Erklärung; der Unterschied zwischen Widerruf und Widerspruch wird nicht deutlich.",
+      "status": "teilweise",
+      "action": "Rechte einzeln erklären und den Ausübungsweg nennen (E-Mail oder Kontaktformular)."
+    },
+    {
+      "id": "M10",
+      "item": "Widerruf der Einwilligung",
+      "legalBasis": "Art. 13 Abs. 2 lit. c, Art. 7 Abs. 3 DSGVO",
+      "requirement": "Hinweis auf jederzeitigen Widerruf; Widerruf so einfach wie die Erteilung; Rechtmäßigkeit der bisherigen Verarbeitung bleibt unberührt.",
+      "appSpecific": "Kein Widerrufsabschnitt vorhanden. Der UMP-Widerruf ist in der App unter 'Über und Quellen → Datenschutzoptionen' möglich, wird in der Erklärung aber nicht beschrieben.",
+      "status": "fehlt",
+      "action": "Abschnitt 'Widerruf' mit App-Pfad und Apple-Einstellungen ergänzen; den Standardsatz zur Rechtmäßigkeit aufnehmen."
+    },
+    {
+      "id": "M11",
+      "item": "Beschwerderecht bei einer Aufsichtsbehörde",
+      "legalBasis": "Art. 13 Abs. 2 lit. d, Art. 77 DSGVO",
+      "requirement": "Information über das Bestehen des Rechts; Nennung der konkreten Behörde ist nicht zwingend, aber sinnvoll.",
+      "appSpecific": "Ein Satz ist vorhanden, aber ohne Behörde und ohne Hinweis auf das Wahlrecht.",
+      "status": "teilweise",
+      "action": "LfDI BW mit Adresse und E-Mail nennen; ergänzen: 'Du kannst dich auch an jede andere Aufsichtsbehörde wenden, insbesondere an die deines gewöhnlichen Aufenthalts.'"
+    },
+    {
+      "id": "M12",
+      "item": "Pflicht zur Bereitstellung und Folgen der Nichtbereitstellung",
+      "legalBasis": "Art. 13 Abs. 2 lit. e DSGVO",
+      "requirement": "Angabe, ob die Bereitstellung gesetzlich oder vertraglich vorgeschrieben ist und welche Folgen die Nichtbereitstellung hat.",
+      "appSpecific": "Standort und HealthKit sind freiwillig; ohne sie funktionieren die jeweiligen Funktionen nicht. Die Angabe fehlt.",
+      "status": "fehlt",
+      "action": "Satz je optionaler Berechtigung ergänzen: 'Die Bereitstellung ist freiwillig. Ohne die Berechtigung kannst du die Kartenposition/Aufzeichnung bzw. den HealthKit-Eintrag nicht nutzen; die übrige App funktioniert weiter.'"
+    },
+    {
+      "id": "M13",
+      "item": "Automatisierte Entscheidungsfindung einschließlich Profiling",
+      "legalBasis": "Art. 13 Abs. 2 lit. f DSGVO",
+      "requirement": "Nur bei Entscheidungen nach Art. 22 Abs. 1 und 4 DSGVO zwingend; Werbe-Profilbildung sollte dennoch als Zweck und mit Widerspruchsmöglichkeit transparent gemacht werden.",
+      "appSpecific": "Personalisierte AdMob-Anzeigen können auf Profilbildung beruhen. Die Erklärung sagt nur 'personalisierte Werbung' und erklärt die Logik nicht.",
+      "status": "teilweise",
+      "action": "Klarstellen: 'Personalisierte Werbung kann auf einer Profilbildung beruhen. Du kannst der Werbung nach Art. 21 Abs. 2 DSGVO widersprechen.'"
+    },
+    {
+      "id": "M14",
+      "item": "Widerspruchsrecht nach Art. 21 DSGVO",
+      "legalBasis": "Art. 21 Abs. 4 DSGVO",
+      "requirement": "Ausdrücklicher Hinweis, verständlich und von anderen Informationen getrennt, spätestens bei der ersten Kommunikation.",
+      "appSpecific": "Kein separater Hinweis; 'Widerspruch' erscheint nur in der Aufzählung der Rechte.",
+      "status": "fehlt",
+      "action": "Hervorgehobenen Abschnitt 'Widerspruch gegen Werbung' ergänzen, getrennt von den übrigen Informationen."
+    },
+    {
+      "id": "M15",
+      "item": "Information über Speicherung und Zugriff auf dem Endgerät",
+      "legalBasis": "§ 25 Abs. 1 S. 2 TDDDG i.V.m. Art. 13 DSGVO",
+      "requirement": "Klären, wer auf das Endgerät zugreift, in welcher Form, zu welchem Zweck, wie lange und ob Dritte Zugriff haben; getrennt von der DSGVO-Einwilligung.",
+      "appSpecific": "Der IDFA-Zugriff durch AdMob und die lokale Speicherung (Favoriten, Aufzeichnungen, Einwilligungsentscheidung) sind nicht nach § 25 TDDDG dargestellt.",
+      "status": "fehlt",
+      "action": "Abschnitt 'Zugriff auf dein Gerät' mit den zwei Einwilligungen (§ 25 TDDDG und Art. 6 Abs. 1 lit. a DSGVO) ergänzen."
+    },
+    {
+      "id": "M16",
+      "item": "Ausdrückliche Einwilligung in Gesundheitsdaten",
+      "legalBasis": "Art. 9 Abs. 2 lit. a DSGVO i.V.m. Art. 6 Abs. 1 lit. a DSGVO",
+      "requirement": "Ausdrückliche, informierte Einwilligung; Widerruf jederzeit möglich; keine Verarbeitung ohne diese Einwilligung.",
+      "appSpecific": "Die in HealthKit geschriebenen Trainingsdaten (Dauer, Distanz, Höhenmeter) sind vorsorglich als Gesundheitsdaten zu behandeln. Die Erklärung nennt keine Art.-9-Grundlage.",
+      "status": "fehlt",
+      "action": "Art. 9 Abs. 2 lit. a DSGVO ausdrücklich nennen; klarstellen, dass keine Gesundheitsdaten gelesen und keine an einen Server übermittelt werden."
+    },
+    {
+      "id": "M17",
+      "item": "Kinder und Jugendliche",
+      "legalBasis": "Art. 8 DSGVO",
+      "requirement": "Deutschland: 16 Jahre für Dienste der Informationsgesellschaft; darunter ist die Einwilligung der Eltern erforderlich.",
+      "appSpecific": "'Kinder unter 13 Jahren' ist die falsche Schwelle und passt nicht zum deutschen Recht.",
+      "status": "fehlerhaft",
+      "action": "Auf 'Kinder und Jugendliche unter 16 Jahren' umstellen; App Store-Altersfreigabe dazu passend wählen."
+    },
+    {
+      "id": "M18",
+      "item": "Verfügbarkeit vor Installation und im App Store",
+      "legalBasis": "Art. 12 Abs. 1, Art. 13 DSGVO; Apple App Store Review Guidelines 5.1.1",
+      "requirement": "Datenschutzerklärung im App Store und in der App leicht auffindbar; App-Privacy-Angaben müssen mit der Erklärung übereinstimmen.",
+      "appSpecific": "Die Erklärung liegt auf GitHub Pages. Der Link muss in App Store Connect und in der App vorhanden sein.",
+      "status": "offen (extern zu prüfen)",
+      "action": "Privacy-Policy-URL in App Store Connect setzen; App Privacy Labels mit den tatsächlichen Datenströmen abgleichen."
+    },
+    {
+      "id": "M19",
+      "item": "Hosting der Datenschutzseite (GitHub Pages)",
+      "legalBasis": "Art. 13 Abs. 1 lit. e und f DSGVO",
+      "requirement": "Hosting-Anbieter, Server-Logs und Drittlandübermittlung nennen.",
+      "appSpecific": "GitHub Pages (GitHub Inc., USA) fehlt vollständig, obwohl beim Aufruf der Seite IP-Adressen und Logdaten an GitHub übermittelt werden.",
+      "status": "fehlt",
+      "action": "Abschnitt 'Hosting dieser Seite' mit GitHub, IP-Logs, DPF/SCC und Speicherdauer ergänzen."
+    },
+    {
+      "id": "M20",
+      "item": "Kontaktformular/Formspree",
+      "legalBasis": "Art. 13 Abs. 1 lit. e und f, Art. 28 DSGVO",
+      "requirement": "Anbieter, Datenkategorien, Zweck, Drittland, Speicherdauer und Auftragsverarbeitungsvertrag.",
+      "appSpecific": "Formspree ist genannt, SCC und Löschung sind genannt. Ein AVV/DPA ist nicht belegt; die Datenkategorien sind knapp.",
+      "status": "teilweise",
+      "action": "AVV mit Formspree schließen; das Formular mit einem Link zur Erklärung und einem Datenschutzhinweis versehen."
+    },
+    {
+      "id": "M21",
+      "item": "Stand, Version und Sprachfassungen",
+      "legalBasis": "Art. 12 Abs. 1 DSGVO",
+      "requirement": "Klar erkennbar, leicht zugänglich und verständlich; Sprachfassungen müssen inhaltlich übereinstimmen.",
+      "appSpecific": "'Stand: 1. Dezember 2026' und fünf Sprachen sind vorhanden; die deutsche Fassung ist maßgeblich.",
+      "status": "vorhanden",
+      "action": "Änderungshistorie und den Hinweis 'Es gilt die deutsche Fassung' beibehalten."
+    },
+    {
+      "id": "M22",
+      "item": "Keine Konten, kein Profil",
+      "legalBasis": "Art. 5 Abs. 1 lit. c, Art. 13 DSGVO",
+      "requirement": "Datenminimierung transparent machen.",
+      "appSpecific": "Vorhanden und inhaltlich richtig.",
+      "status": "vorhanden",
+      "action": "Beibehalten; die Aussage 'keine Analyse-SDKs' präzisieren, weil das Werbe-SDK Anzeigenmessung betreibt."
+    }
+  ],
+  "wordingNotes": [
+    {
+      "topic": "Leitbegriff 'Verantwortlicher'",
+      "guidance": "Den Begriff 'Verantwortlicher' im Sinne von Art. 4 Nr. 7 DSGVO verwenden, nicht 'Anbieter' oder 'Betreiber'.",
+      "example": "'Verantwortlicher für die Datenverarbeitung ist Johannes Menzer, …'",
+      "reason": "Deutsche Aufsichtsbehörden und Gerichte prüfen die Rollenklarheit. 'Anbieter' ist ein Begriff des DDG/TDDDG und sagt nichts über die datenschutzrechtliche Verantwortlichkeit."
+    },
+    {
+      "topic": "Ich oder wir",
+      "guidance": "Bei einer natürlichen Person als Verantwortlichem entweder die Ich-Form oder die neutrale Form 'der Verantwortliche' verwenden; nicht zwischen 'ich', 'wir' und 'der Anbieter' wechseln.",
+      "example": "'Ich verarbeite deine Daten nur, soweit dies in dieser Erklärung beschrieben ist.'",
+      "reason": "Die Erklärung nennt eine natürliche Person, keine Gesellschaft. 'Wir' ist nicht verboten, kann aber den falschen Eindruck eines Unternehmens erwecken; ein Wechsel der Perspektive erschwert die Lesbarkeit (Art. 12 Abs. 1 DSGVO)."
+    },
+    {
+      "topic": "'du' oder 'Sie'",
+      "guidance": "Die deutsche Rechtstradition verwendet 'Sie'. Für eine Consumer-App ist 'du' zulässig und oft verständlicher; entscheidend ist die durchgängige Verwendung.",
+      "example": "'Du kannst deine Einwilligung jederzeit widerrufen.' — nicht im selben Text 'Der Nutzer hat das Recht …'.",
+      "reason": "Art. 12 Abs. 1 DSGVO verlangt klare und einfache Sprache, keine bestimmte Anrede. Ein Wechsel zwischen 'du', 'Sie' und unpersönlichen Formen wirkt unsauber und kann bei der Prüfung von Informationspflichten negativ auffallen."
+    },
+    {
+      "topic": "Rechtsgrundlage je Verarbeitung",
+      "guidance": "Nicht eine globale Rechtsgrundlage nennen, sondern für jeden Zweck die konkrete Norm (Art. 6 Abs. 1 lit. a, b, c, e oder f DSGVO).",
+      "example": "'Für die Anzeige des Wetters: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von dir gewählten Funktion).'",
+      "reason": "Art. 13 Abs. 1 lit. c DSGVO verlangt die Rechtsgrundlage der Verarbeitung; die DSK und der BGH (App-Zentrum III) beanstanden pauschale Angaben."
+    },
+    {
+      "topic": "Einwilligung, Widerruf und Widerspruch",
+      "guidance": "Drei Begriffe sauber trennen: 'Einwilligung' (Art. 6 Abs. 1 lit. a), 'Widerruf' der Einwilligung (Art. 7 Abs. 3) und 'Widerspruch' gegen Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. e/f (Art. 21).",
+      "example": "'Du kannst deine Einwilligung jederzeit widerrufen' (nicht: 'widersprechen'). 'Du kannst der Verarbeitung auf Grundlage unseres berechtigten Interesses widersprechen.'",
+      "reason": "Die Begriffe haben unterschiedliche Voraussetzungen und Rechtsfolgen. Die Verwechslung ist ein häufiger Prüfpunkt der Aufsichtsbehörden."
+    },
+    {
+      "topic": "Art. 21 Abs. 4: Widerspruch hervorheben",
+      "guidance": "Den Hinweis auf das Widerspruchsrecht ausdrücklich, verständlich und von den übrigen Informationen getrennt darstellen — nicht als Aufzählungspunkt in einer Rechte-Liste verstecken.",
+      "example": "Hervorgehobener Absatz: 'Widerspruch gegen Werbung: Du hast das Recht, der Verarbeitung deiner Daten zu Werbezwecken jederzeit zu widersprechen.'",
+      "reason": "Art. 21 Abs. 4 DSGVO verlangt diese Form ausdrücklich. Die DSK-Orientierungshilfe Werbung behandelt den Werbewiderspruch als eigenen Prüfpunkt."
+    },
+    {
+      "topic": "Standardssatz zum Widerruf",
+      "guidance": "Bei jeder Einwilligung den Satz aufnehmen, dass der Widerruf die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung nicht berührt.",
+      "example": "'Der Widerruf berührt nicht die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung.'",
+      "reason": "Art. 7 Abs. 3 S. 3 DSGVO; die DSK verlangt den Hinweis auch im Einwilligungsdialog (OH Digitale Dienste, Rz. 37)."
+    },
+    {
+      "topic": "Drittland, Angemessenheitsbeschluss, SCC",
+      "guidance": "Von 'Drittland' und 'Übermittlung' sprechen; die Garantie benennen: Angemessenheitsbeschluss (EU-US Data Privacy Framework) oder Standardvertragsklauseln. 'Privacy Shield' und 'Safe Harbor' sind veraltet.",
+      "example": "'Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework; für Formspree auf die Standardvertragsklauseln.'",
+      "reason": "Art. 13 Abs. 1 lit. f DSGVO verlangt die Garantie und die Möglichkeit, eine Kopie zu erhalten. Veraltete Mechanismen sind ein typischer Abmahnpunkt."
+    },
+    {
+      "topic": "Auftragsverarbeiter oder eigenständig Verantwortlicher",
+      "guidance": "Bei Google AdMob nicht pauschal von 'Auftragsverarbeiter' sprechen: Google handelt für die Anzeigenauslieferung als eigenständiger Verantwortlicher, für einzelne Funktionen als Auftragsverarbeiter.",
+      "example": "'Google Ireland Limited und Google LLC verarbeiten die Daten für die Anzeigenauslieferung in eigener Verantwortung; für einzelne Funktionen handelt Google als Auftragsverarbeiter.'",
+      "reason": "Google selbst beschreibt die Rolle als 'independent controller' für AdMob. Eine falsche Rollenangabe ist eine unrichtige Information nach Art. 13 DSGVO."
+    },
+    {
+      "topic": "'anonymisiert' versus 'pseudonymisiert'",
+      "guidance": "IP-Adressen, Geräte-IDs und Werbe-IDs nicht als 'anonym' bezeichnen. Wenn keine Identifizierung möglich ist, 'pseudonymisiert' oder 'nicht mit deiner Person verknüpft' schreiben.",
+      "example": "'Die Werbe-ID ist ein pseudonymes Kennzeichen; sie wird nicht mit deinem Namen verknüpft.'",
+      "reason": "Der EuGH und die DSK behandeln IP-Adressen als personenbezogene Daten. Die Behauptung 'anonym' ist eine häufige Fehlangabe."
+    },
+    {
+      "topic": "'Tracking' erklären",
+      "guidance": "Den Begriff 'Tracking' nicht voraussetzen; die konkrete Technik nennen: 'Werbe-ID (IDFA)', 'app-übergreifende Verfolgung', 'Profilbildung für Werbung'.",
+      "example": "'Mit deiner Erlaubnis darf AdMob die Werbe-ID (IDFA) lesen, um Anzeigen zu personalisieren und ihre Wirkung zu messen.'",
+      "reason": "Art. 12 Abs. 1 DSGVO verlangt verständliche Informationen; 'Tracking' ist ein Anglizismus, der ohne Erklärung unterschiedlich verstanden wird."
+    },
+    {
+      "topic": "Kinder: 16 Jahre",
+      "guidance": "Von 'Kindern und Jugendlichen unter 16 Jahren' sprechen, nicht von 'unter 13'.",
+      "example": "'Die App richtet sich nicht an Kinder und Jugendliche unter 16 Jahren.'",
+      "reason": "Deutschland hat die Altersgrenze des Art. 8 DSGVO nicht auf 13 herabgesetzt. '13' ist die US-amerikanische COPPA-Schwelle."
+    },
+    {
+      "topic": "Stand und maßgebliche Sprachfassung",
+      "guidance": "Ein Datum ('Stand: …'), eine Versionsangabe und den Hinweis aufnehmen, welche Sprachfassung maßgeblich ist.",
+      "example": "'Stand: 1. Dezember 2026, Version 1.0. Maßgeblich ist die deutsche Fassung.'",
+      "reason": "Art. 12 Abs. 1 DSGVO verlangt leichte Zugänglichkeit; bei mehrsprachigen Erklärungen muss klar sein, welche Fassung im Zweifel gilt. Die deutsche Fassung sollte maßgeblich sein."
+    },
+    {
+      "topic": "Keine Selbstzertifizierung 'DSGVO-konform'",
+      "guidance": "Formulierungen wie 'Diese App ist DSGVO-konform' vermeiden.",
+      "example": "'Diese Erklärung beschreibt, wie die App personenbezogene Daten verarbeitet.'",
+      "reason": "Eine solche Aussage ist eine rechtliche Selbstbewertung, die bei abweichender Praxis irreführend sein kann (Art. 5 Abs. 1 lit. a DSGVO, UWG)."
+    },
+    {
+      "topic": "§ 25 TDDDG getrennt von Art. 6 DSGVO",
+      "guidance": "Zwei Einwilligungen ausdrücklich unterscheiden: die Einwilligung in den Endgerätezugriff nach § 25 Abs. 1 TDDDG und die Einwilligung in die Datenverarbeitung nach Art. 6 Abs. 1 lit. a DSGVO.",
+      "example": "'Für den Zugriff auf die Werbe-ID ist deine Einwilligung nach § 25 Abs. 1 TDDDG erforderlich; für die anschließende Verarbeitung deiner Daten zusätzlich nach Art. 6 Abs. 1 lit. a DSGVO.'",
+      "reason": "Die DSK verlangt in der OH Digitale Dienste (Rz. 41–42), dass beide Rechtsgrundlagen separat benannt werden, wenn ein Banner beide Einwilligungen einholt."
+    },
+    {
+      "topic": "'Beim Verwenden der App'",
+      "guidance": "Die iOS-Berechtigungsstufe exakt bezeichnen ('Beim Verwenden der App'), nicht 'nur bei Nutzung' oder 'immer'.",
+      "example": "'Die Standortberechtigung lautet „Beim Verwenden der App“.'",
+      "reason": "Die Angabe muss mit der tatsächlichen iOS-Berechtigung übereinstimmen. Wenn die Aufzeichnung im Hintergrund läuft, ist 'Immer' erforderlich und muss offengelegt werden."
+    },
+    {
+      "topic": "'Übermittlung' statt 'Weitergabe'",
+      "guidance": "Den Oberbegriff 'Übermittlung' verwenden und zwischen 'Auftragsverarbeitung' und 'eigenständiger Verantwortlichkeit' unterscheiden.",
+      "example": "'Die Suchbegriffe werden an Apple übermittelt.'",
+      "reason": "'Weitergabe' ist umgangssprachlich; 'Übermittlung' ist der Anknüpfungspunkt von Art. 13 Abs. 1 lit. e/f DSGVO."
+    }
+  ],
+  "pitfalls": [
+    {
+      "id": "P01",
+      "pitfall": "Fehlende oder pauschale Rechtsgrundlagen",
+      "why": "Die Erklärung beschreibt die Verarbeitung, nennt aber für Standort, Karten, Wetter, Werbung und HealthKit keine Art. 6-Norm.",
+      "consequence": "Verstoß gegen Art. 13 Abs. 1 lit. c DSGVO; nach BGH App-Zentrum III (I ZR 186/17) wettbewerbsrechtlich abmahnfähig. Veröffentlichter Fall: 10.000 Euro Geldbuße plus Zwangsgelder (16.000 Euro gesamt) bei fehlender Datenschutzerklärung.",
+      "fix": "Rechtsgrundlagen je Verarbeitung ergänzen; bei lit. f das berechtigte Interesse konkret beschreiben."
+    },
+    {
+      "id": "P02",
+      "pitfall": "Widersprüchliche Aussage 'Die App überträgt keine personenbezogenen Daten an einen Server'",
+      "why": "Abschnitt 9 sagt dies, obwohl Abschnitte 3–5 die Übermittlung an Apple und Google beschreiben.",
+      "consequence": "Verstoß gegen das Transparenz- und Fairnessgebot (Art. 5 Abs. 1 lit. a, Art. 12 Abs. 1 DSGVO); die Erklärung ist in sich widersprüchlich und angreifbar.",
+      "fix": "Satz ersetzen durch: 'Der Anbieter betreibt keinen eigenen Server und speichert keine personenbezogenen Daten aus der App auf eigenen Systemen. Für Karten, Wetter und Werbung werden Daten an Apple und Google übermittelt (siehe Abschnitte 3–5).'"
+    },
+    {
+      "id": "P03",
+      "pitfall": "Behauptung 'keine Analyse-, Crash- oder Tracking-SDKs' trotz AdMob",
+      "why": "AdMob ist ein Werbe-SDK, das Anzeigenauslieferung und -interaktionen misst. Der Zusatz 'außer dem genannten Werbe-SDK' relativiert die Aussage, wird aber leicht überlesen.",
+      "consequence": "Falsche Angabe nach Art. 13 DSGVO; Apple kann die App wegen unrichtiger App-Privacy-Angaben ablehnen, Wettbewerber können abmahnen.",
+      "fix": "Präzisieren: 'Es sind keine eigenständigen Analyse- oder Crash-Reporting-SDKs eingebunden. Das Werbe-SDK von Google misst die Auslieferung und Interaktion von Anzeigen (siehe Abschnitt 5).'"
+    },
+    {
+      "id": "P04",
+      "pitfall": "Fehlender Drittlandabschnitt / veraltete Übermittlungsgrundlage",
+      "why": "Die Erklärung nennt die USA nur beiläufig bei Formspree; Google, Apple und GitHub werden nicht als Drittlandübermittlung behandelt. 'Privacy Shield' oder 'Safe Harbor' dürfen nicht mehr verwendet werden.",
+      "consequence": "Verstoß gegen Art. 13 Abs. 1 lit. f DSGVO; Abmahnung und Bußgeld möglich.",
+      "fix": "Abschnitt 'Übermittlung in die USA' mit DPF (Google, Microsoft, GitHub) und SCC (Apple, Formspree) ergänzen; Kopie-Möglichkeit nennen."
+    },
+    {
+      "id": "P05",
+      "pitfall": "UMP-Einwilligung erst nach Initialisierung des AdMob-SDK",
+      "why": "§ 25 TDDDG verlangt die Einwilligung, bevor auf das Endgerät zugegriffen wird. Wird das SDK vor der UMP-Abfrage initialisiert, kann es die IDFA bereits lesen.",
+      "consequence": "Ordnungswidrigkeit nach § 28 Abs. 1 Nr. 13 TDDDG (bis 300.000 Euro) und DSGVO-Verstoß.",
+      "fix": "AdMob erst nach Abschluss der UMP-Abfrage initialisieren; keine einwilligungspflichtigen SDK-Aufrufe während der Anzeige des Consent-Banners."
+    },
+    {
+      "id": "P06",
+      "pitfall": "ATT und UMP verwechseln",
+      "why": "ATT ist die iOS-Systemberechtigung für app-übergreifendes Tracking (IDFA); UMP ist die DSGVO-Einwilligung. Die eine ersetzt die andere nicht.",
+      "consequence": "Personalisierte Werbung ohne wirksame DSGVO-Einwilligung oder ohne ATT-Erlaubnis; App-Store-Ablehnung und Aufsichtsrisiko.",
+      "fix": "Beide Abfragen in der richtigen Reihenfolge und mit eigenständigen Informationen erklären; in der Erklärung beide Wege nennen."
+    },
+    {
+      "id": "P07",
+      "pitfall": "Ablehnen ist nicht so einfach wie Zustimmen",
+      "why": "Ein Consent-Banner, das 'Akzeptieren' prominent und 'Ablehnen' versteckt anbietet, ist nach EuGH Planet49 und DSK unwirksam.",
+      "consequence": "Unwirksame Einwilligung; TDDDG-Bußgeld und Abmahnung durch Wettbewerber oder Verbraucherverbände.",
+      "fix": "Gleichwertige Schaltflächen auf der ersten Ebene; keine vorausgewählten Optionen; keine einwilligungspflichtigen Tools vor der Entscheidung laden."
+    },
+    {
+      "id": "P08",
+      "pitfall": "Widerruf ist nicht so einfach wie die Einwilligung",
+      "why": "Art. 7 Abs. 3 DSGVO verlangt, dass der Widerruf so einfach ist wie die Erteilung. Ein tiefer Menüpunkt oder eine E-Mail-Hürde genügt nicht.",
+      "consequence": "Unwirksame Einwilligung und Verstoß gegen Art. 7 Abs. 3, Art. 13 Abs. 2 lit. c DSGVO.",
+      "fix": "Den UMP-Widerruf direkt in der App unter 'Über und Quellen → Datenschutzoptionen' erreichbar halten und in der Erklärung den Pfad nennen."
+    },
+    {
+      "id": "P09",
+      "pitfall": "Nicht personalisierte Anzeigen als einwilligungsfrei behandeln",
+      "why": "Auch nicht personalisierte Anzeigen können auf lokale Speicher oder Gerätekennungen zugreifen (Frequency Capping, Betrugsprävention). § 25 TDDDG ist technikneutral.",
+      "consequence": "Verstoß gegen § 25 Abs. 1 TDDDG, wenn ohne Einwilligung auf den Gerätespeicher zugegriffen wird.",
+      "fix": "Prüfen, welche Zugriffe AdMob im Modus 'nicht personalisiert' tatsächlich ausführt; erforderlichenfalls auch dafür eine Einwilligung einholen oder eine konfigurationsbedingte Ausnahme dokumentieren."
+    },
+    {
+      "id": "P10",
+      "pitfall": "Art. 21-Hinweis in der Rechte-Liste versteckt",
+      "why": "Art. 21 Abs. 4 DSGVO verlangt einen ausdrücklichen, von anderen Informationen getrennten Hinweis.",
+      "consequence": "Formfehler, der die Informationspflicht verletzt und abmahnfähig ist.",
+      "fix": "Separaten, hervorgehobenen Abschnitt 'Widerspruch gegen Werbung' einfügen."
+    },
+    {
+      "id": "P11",
+      "pitfall": "Altersgrenze 13 statt 16",
+      "why": "Die Erklärung übernimmt die US-amerikanische COPPA-Schwelle; Deutschland hat die DSGVO-Grenze nicht auf 13 gesenkt.",
+      "consequence": "Falsche Angabe nach Art. 8 DSGVO; bei Werbung an Minderjährige besonders sensibel.",
+      "fix": "Auf 16 Jahre umstellen und die App Store-Altersfreigabe konsistent wählen."
+    },
+    {
+      "id": "P12",
+      "pitfall": "HealthKit-Daten ohne Art. 9-Grundlage",
+      "why": "Trainingsdaten (Dauer, Distanz, Höhenmeter) können Gesundheitsdaten sein; die Erklärung nennt nur eine allgemeine Einwilligung.",
+      "consequence": "Verarbeitung besonderer Kategorien ohne ausdrückliche Einwilligung; Bußgeld und App-Store-Risiko.",
+      "fix": "Art. 9 Abs. 2 lit. a DSGVO ausdrücklich nennen; klarstellen, dass die App keine Gesundheitsdaten liest und nichts an einen Server überträgt."
+    },
+    {
+      "id": "P13",
+      "pitfall": "Formspree und GitHub Pages nicht als Empfänger/Hosting benannt",
+      "why": "Beide verarbeiten personenbezogene Daten (Kontaktangaben bzw. IP-Logs) in den USA. Ein veröffentlichtes DPA ist nicht auffindbar; ein AVV muss angefordert werden.",
+      "consequence": "Verstoß gegen Art. 13 Abs. 1 lit. e/f und Art. 28 DSGVO.",
+      "fix": "Beide Anbieter mit Rolle, Zweck, Drittland und Garantie nennen; AVV mit Formspree schließen; GitHub-Logs und Speicherdauer beschreiben."
+    },
+    {
+      "id": "P14",
+      "pitfall": "App-Privacy-Angaben widersprechen der Datenschutzerklärung",
+      "why": "Apple verlangt im App Store Angaben zu erhobenen Daten; sie müssen mit der Erklärung übereinstimmen.",
+      "consequence": "App-Store-Ablehnung oder Entfernung; zugleich irreführende Angaben nach UWG.",
+      "fix": "App Privacy Labels und Erklärung aus derselben Datenflussliste ableiten und bei jeder SDK-Änderung gemeinsam aktualisieren."
+    },
+    {
+      "id": "P15",
+      "pitfall": "Fehlendes Impressum auf der Datenschutzseite",
+      "why": "Die werbefinanzierte App und die GitHub-Pages-Seite sind geschäftsmäßig; § 5 DDG verlangt Name, Anschrift und schnelle elektronische Kontaktaufnahme.",
+      "consequence": "Abmahnung nach UWG; die Datenschutzerklärung ersetzt das Impressum nicht.",
+      "fix": "Separates Impressum erstellen und im Footer der Seite verlinken."
+    },
+    {
+      "id": "P16",
+      "pitfall": "Falsche oder ausschließlich genannte Aufsichtsbehörde",
+      "why": "Die Erklärung nennt keine Behörde; würde sie eine falsche nennen oder den LfDI BW als 'die einzige zuständige' darstellen, wäre das irreführend.",
+      "consequence": "Verstoß gegen Art. 13 Abs. 2 lit. d DSGVO; Vertrauensverlust.",
+      "fix": "LfDI BW vollständig und richtig nennen; Satz zum Wahlrecht nach Art. 77 Abs. 1 DSGVO ergänzen."
+    },
+    {
+      "id": "P17",
+      "pitfall": "Maschinell übersetzte Sprachfassungen weichen voneinander ab",
+      "why": "Fünf Sprachen bedeuten fünf Texte; eine abweichende Aussage zur Werbe-ID oder zu HealthKit in einer Fassung ist eine falsche Information.",
+      "consequence": "Art. 12 Abs. 1 DSGVO und Art. 13 DSGVO; im Streitfall gilt die deutsche Fassung, aber die abweichende Fassung bleibt angreifbar.",
+      "fix": "Deutsche Fassung als maßgeblich kennzeichnen; Übersetzungen von Muttersprachlern prüfen lassen; bei Änderungen alle Fassungen synchron aktualisieren."
+    },
+    {
+      "id": "P18",
+      "pitfall": "Google pauschal als Auftragsverarbeiter bezeichnen",
+      "why": "Für AdMob ist Google nach eigener Darstellung eigenständiger Verantwortlicher; nur einzelne Funktionen werden als Auftragsverarbeitung beschrieben.",
+      "consequence": "Unrichtige Rollenangabe nach Art. 13 DSGVO; die Pflichten gegenüber Google (Controller-Controller Terms) werden verkannt.",
+      "fix": "Rolle differenzieren und die Google Controller-Controller Data Protection Terms sowie die Ads Data Processing Terms berücksichtigen."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "R01",
+      "priority": "hoch",
+      "action": "Rechtsgrundlagen je Verarbeitung ergänzen",
+      "detail": "Standort: Art. 6 Abs. 1 lit. b DSGVO für die Bereitstellung der von dir ausdrücklich gewählten Funktion (Kartenposition, Aufzeichnung), hilfsweise lit. f; die iOS-Berechtigung 'Beim Verwenden der App' steuert den Zugriff technisch und ist kein Ersatz für die Rechtsgrundlage. Karten/Suche und Wetter: Art. 6 Abs. 1 lit. b (Bereitstellung der Funktion), für die technische IP-Übermittlung hilfsweise lit. f. Werbung: Art. 6 Abs. 1 lit. a + § 25 Abs. 1 TDDDG für personalisierte Anzeigen; Art. 6 Abs. 1 lit. f für nicht personalisierte Anzeigen. HealthKit: Art. 6 Abs. 1 lit. a + Art. 9 Abs. 2 lit. a. Kontaktformular: Art. 6 Abs. 1 lit. b, hilfsweise lit. f. Hosting: Art. 6 Abs. 1 lit. f (technische Bereitstellung und Sicherheit).",
+      "targetSection": "Alle Abschnitte, besonders 2–6 und 12"
+    },
+    {
+      "id": "R02",
+      "priority": "hoch",
+      "action": "Abschnitt 'Empfänger und Drittländer' ergänzen",
+      "detail": "Apple Distribution International Ltd. (Cork, Irland) und Apple Inc. (Cupertino, USA) für MapKit, WeatherKit, HealthKit und App Store; Google Ireland Limited (Dublin) und Google LLC (USA) für AdMob; Formspree Inc. (USA) für das Kontaktformular; GitHub Inc. / Microsoft (USA) für das Hosting. USA-Übermittlung: DPF für Google, Microsoft und GitHub (im DPF-Register bestätigt); für Apple SCC (Apple Inc. ist im DPF-Register nicht geführt); SCC für Formspree. Kopie der Garantien auf Anfrage.",
+      "targetSection": "Neuer Abschnitt nach 'Werbung' oder vor 'Deine Rechte'"
+    },
+    {
+      "id": "R03",
+      "priority": "hoch",
+      "action": "Abschnitt 'Widerruf und Widerspruch' ergänzen",
+      "detail": "Widerruf der Einwilligung: in der App unter 'Über und Quellen → Datenschutzoptionen', für ATT unter iOS-Einstellungen → Datenschutz & Sicherheit → Tracking, für HealthKit unter iOS-Einstellungen → Gesundheit. Widerspruch gegen Werbung nach Art. 21 Abs. 2 DSGVO. Standardsatz zur Rechtmäßigkeit der bisherigen Verarbeitung.",
+      "targetSection": "Neuer Abschnitt vor 'Deine Rechte'"
+    },
+    {
+      "id": "R04",
+      "priority": "hoch",
+      "action": "Widersprüchliche Aussage zur Serverübertragung korrigieren",
+      "detail": "Abschnitt 9 Satz 'Da die App keine personenbezogenen Daten an einen Server überträgt' ersetzen. Richtig ist: Der Anbieter betreibt keinen eigenen Server; Apple und Google erhalten die in den Abschnitten 3–5 beschriebenen Daten.",
+      "targetSection": "Abschnitt 9 'Deine Rechte'"
+    },
+    {
+      "id": "R05",
+      "priority": "hoch",
+      "action": "HealthKit als Gesundheitsdaten nach Art. 9 DSGVO behandeln",
+      "detail": "Ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a DSGVO nennen; klarstellen, dass die App keine Gesundheitsdaten liest, keine Daten an einen Server überträgt und die Einträge in der Health-App jederzeit gelöscht werden können.",
+      "targetSection": "Abschnitt 6 'Health und Fitness'"
+    },
+    {
+      "id": "R06",
+      "priority": "hoch",
+      "action": "Altersgrenze auf 16 Jahre korrigieren",
+      "detail": "'Die App richtet sich nicht an Kinder und Jugendliche unter 16 Jahren.' Die App Store-Altersfreigabe dazu passend wählen; bei personalisierter Werbung keine gezielte Ansprache Minderjähriger.",
+      "targetSection": "Abschnitt 10 'Kinder'"
+    },
+    {
+      "id": "R07",
+      "priority": "hoch",
+      "action": "LfDI Baden-Württemberg als zuständige Aufsichtsbehörde nennen",
+      "detail": "Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Heilbronner Straße 35, 70191 Stuttgart, Telefon 0711 615541-0, poststelle@lfdi.bwl.de. Ergänzen: 'Du kannst dich auch an jede andere Aufsichtsbehörde wenden, insbesondere an die deines gewöhnlichen Aufenthalts.'",
+      "targetSection": "Abschnitt 9 'Deine Rechte'"
+    },
+    {
+      "id": "R08",
+      "priority": "mittel",
+      "action": "Art. 13 Abs. 2 lit. e DSGVO ergänzen",
+      "detail": "Für Standort und HealthKit: Bereitstellung freiwillig; ohne die Berechtigung funktionieren die jeweiligen Funktionen nicht, die übrige App bleibt nutzbar.",
+      "targetSection": "Abschnitte 2 und 6"
+    },
+    {
+      "id": "R09",
+      "priority": "mittel",
+      "action": "§ 25 TDDDG separat darstellen",
+      "detail": "Abschnitt 'Zugriff auf dein Gerät': IDFA-Zugriff durch AdMob nur nach Einwilligung nach § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO; lokale Speicherung von Favoriten, Aufzeichnungen und Einwilligungsentscheidung nach § 25 Abs. 2 Nr. 2 TDDDG einwilligungsfrei.",
+      "targetSection": "Neuer Abschnitt bei 'Werbung' oder 'Standort'"
+    },
+    {
+      "id": "R10",
+      "priority": "mittel",
+      "action": "Satz zum Datenschutzbeauftragten aufnehmen",
+      "detail": "'Ein Datenschutzbeauftragter ist nicht benannt; die gesetzlichen Voraussetzungen nach Art. 37 DSGVO und § 38 BDSG liegen nicht vor.' Das ist optional, beantwortet aber eine häufige Rückfrage.",
+      "targetSection": "Abschnitt 1 'Verantwortlicher'"
+    },
+    {
+      "id": "R11",
+      "priority": "mittel",
+      "action": "Impressum nach § 5 DDG erstellen",
+      "detail": "Name, Anschrift, E-Mail und ein weiterer schneller Kontaktweg; im Footer der Datenschutzseite verlinken. Die Datenschutzerklärung ersetzt das Impressum nicht.",
+      "targetSection": "Website-Footer"
+    },
+    {
+      "id": "R12",
+      "priority": "mittel",
+      "action": "GitHub Pages als Hosting offenlegen",
+      "detail": "GitHub Inc. (USA) verarbeitet beim Aufruf der Seite IP-Adressen und Logdaten. Rechtsgrundlage Art. 6 Abs. 1 lit. f; Übermittlung auf Grundlage der DPF-Zertifizierung von GitHub (im DPF-Register bestätigt); Speicherdauer nach GitHub-Vorgaben.",
+      "targetSection": "Neuer Abschnitt 'Hosting dieser Seite'"
+    },
+    {
+      "id": "R13",
+      "priority": "mittel",
+      "action": "App-Privacy-Angaben mit der Erklärung abgleichen",
+      "detail": "In App Store Connect die Privacy-Policy-URL setzen und die App Privacy Labels (Standort, Kontaktangaben, Kennungen, Werbedaten, Gesundheit) aus derselben Datenflussliste ableiten wie die Erklärung. Abweichungen sind ein Ablehnungs- und Abmahnrisiko.",
+      "targetSection": "App Store Connect / App"
+    },
+    {
+      "id": "R14",
+      "priority": "mittel",
+      "action": "UMP- und ATT-Reihenfolge technisch prüfen",
+      "detail": "AdMob erst nach Abschluss der UMP-Abfrage initialisieren; ATT-Abfrage vor dem IDFA-Zugriff; Ablehnen gleichwertig gestalten; Widerruf in der App gleichwertig erreichbar halten. Keine einwilligungspflichtigen SDK-Aufrufe während des Banners.",
+      "targetSection": "App-Code / Consent-Flow"
+    },
+    {
+      "id": "R15",
+      "priority": "mittel",
+      "action": "Auftragsverarbeitungsvertrag mit Formspree schließen",
+      "detail": "Formspree verarbeitet Kontaktangaben in den USA und stützt sich auf SCC; ein veröffentlichtes DPA ist nicht auffindbar. AVV anfordern und abschließen; Speicherdauer und Löschkonzept dokumentieren. Alternativ einen EU-Formulardienst prüfen.",
+      "targetSection": "Abschnitt 12 'Kontaktformular' / Vertragsunterlagen"
+    },
+    {
+      "id": "R16",
+      "priority": "niedrig",
+      "action": "Deutsche Fassung als maßgeblich kennzeichnen und Änderungshistorie führen",
+      "detail": "Bei fünf Sprachen einen Versionsstand und den Hinweis 'Maßgeblich ist die deutsche Fassung' aufnehmen. Übersetzungen von Muttersprachlern prüfen lassen; bei Änderungen alle Fassungen synchron aktualisieren.",
+      "targetSection": "Kopf und Fuß der Seite"
+    },
+    {
+      "id": "R17",
+      "priority": "niedrig",
+      "action": "Hintergrundstandort prüfen",
+      "detail": "Wenn die Aufzeichnung eines Skitags bei gesperrtem Bildschirm weiterläuft, verlangt iOS 'Immer' statt 'Beim Verwenden der App'. Dann muss die Erklärung die Hintergrundverarbeitung ausdrücklich nennen; andernfalls ist die aktuelle Angabe korrekt.",
+      "targetSection": "Abschnitt 2 'Standort'"
+    },
+    {
+      "id": "R18",
+      "priority": "niedrig",
+      "action": "Rechtliche Prüfung vor Veröffentlichung",
+      "detail": "Diese Analyse ist eine Recherchegrundlage, keine Rechtsberatung. Vor der Veröffentlichung sollte ein auf deutsches IT-Datenschutzrecht spezialisierter Anwalt die endgültige Fassung prüfen, insbesondere die Rechtsgrundlagen, die Drittlandübermittlungen und den Consent-Flow.",
+      "targetSection": "Gesamtdokument"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Kontakt aufnehmen",
+      "publisher": "Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg",
+      "url": "https://www.baden-wuerttemberg.datenschutz.de/kontakt-aufnehmen",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Anschrift, Telefon, E-Mail und neue Hausanschrift des LfDI BW"
+    },
+    {
+      "id": "S02",
+      "title": "Aufgaben und Zuständigkeiten",
+      "publisher": "Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg",
+      "url": "https://www.baden-wuerttemberg.datenschutz.de/aufgaben-und-zustandigkeiten/",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Zuständigkeit für den nicht-öffentlichen Bereich in Baden-Württemberg"
+    },
+    {
+      "id": "S03",
+      "title": "Eine Beschwerde einreichen",
+      "publisher": "Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg",
+      "url": "https://www.baden-wuerttemberg.datenschutz.de/beschwerde",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Beschwerdeweg und Kontaktangaben"
+    },
+    {
+      "id": "S04",
+      "title": "Anschriften und Links – Baden-Württemberg",
+      "publisher": "Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)",
+      "url": "https://www.bfdi.bund.de/SharedDocs/Adressen/DE/LfD/BadenWuerttemberg.html",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Bestätigung der Behördenanschrift und der Zuständigkeit"
+    },
+    {
+      "id": "S05",
+      "title": "Orientierungshilfe für Anbieter:innen von digitalen Diensten (OH Digitale Dienste), Version 1.2",
+      "publisher": "Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (DSK)",
+      "url": "https://www.bfdi.bund.de/SharedDocs/Downloads/DE/DSK/Orientierungshilfen/OH_Digitale-Dienste.pdf?__blob=publicationFile",
+      "type": "Behörde",
+      "date": "Stand November 2024",
+      "usedFor": "§ 25 TDDDG, zwei getrennte Einwilligungen, Informiertheit, Widerruf, Transparenz von Consent-Bannern"
+    },
+    {
+      "id": "S06",
+      "title": "Orientierungshilfe zur Verarbeitung von personenbezogenen Daten für Zwecke der Direktwerbung",
+      "publisher": "Datenschutzkonferenz (DSK), Redaktion BayLDA",
+      "url": "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/2022/2022-DSK_OH-Werbung.pdf",
+      "type": "Behörde",
+      "date": "Stand Februar 2022",
+      "usedFor": "Informationspflichten bei Werbung, berechtigtes Interesse, Werbewiderspruch"
+    },
+    {
+      "id": "S07",
+      "title": "Orientierungshilfe zu den Datenschutzanforderungen an App-Entwickler und App-Anbieter",
+      "publisher": "Düsseldorfer Kreis / Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)",
+      "url": "https://www.lda.bayern.de/media/oh_apps.pdf",
+      "type": "Behörde",
+      "date": "16.06.2014",
+      "usedFor": "App-spezifische Informationspflichten, Berechtigungen, Lesbarkeit, App-Store-Verfügbarkeit"
+    },
+    {
+      "id": "S08",
+      "title": "Informationen für Betreiber von Webseiten und Apps („Digitale Dienste“)",
+      "publisher": "Der Landesbeauftragte für den Datenschutz Niedersachsen",
+      "url": "https://www.lfd.niedersachsen.de/dsgvo/informationen_fur_betreiber_von_webseiten/informationen-fur-betreiber-von-webseiten-und-apps-digitale-dienste-164589.html",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Datenschutzerklärung im App Store und in der App, § 19 Abs. 2 TDDDG, § 25 TDDDG"
+    },
+    {
+      "id": "S09",
+      "title": "FAQ – Telekommunikation-Digitale-Dienste-Datenschutzgesetz (TDDDG)",
+      "publisher": "Der Landesbeauftragte für den Datenschutz Niedersachsen",
+      "url": "https://lfd.niedersachsen.de/faqfaq-telekommunikation-digitale-dienste-datenschutzgesetz-tdddg-206449.html",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Bußgeld bis 300.000 Euro nach § 28 TDDDG"
+    },
+    {
+      "id": "S10",
+      "title": "§ 38 BDSG – Datenschutzbeauftragte nichtöffentlicher Stellen",
+      "publisher": "Bundesministerium der Justiz, gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
+      "type": "Gesetz",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "20-Personen-Schwelle und risikoabhängige Benennungspflicht"
+    },
+    {
+      "id": "S11",
+      "title": "§ 22 BDSG – Verarbeitung besonderer Kategorien personenbezogener Daten",
+      "publisher": "Bundesministerium der Justiz, gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/bdsg_2018/__22.html",
+      "type": "Gesetz",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Öffnungsklausel zu Art. 9 DSGVO; Abgrenzung zu HealthKit-Fitnessdaten"
+    },
+    {
+      "id": "S12",
+      "title": "§ 32 BDSG – Informationspflicht bei Erhebung von personenbezogenen Daten",
+      "publisher": "Bundesministerium der Justiz, gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/bdsg_2018/__32.html",
+      "type": "Gesetz",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Nationale Ausnahmen von der Informationspflicht"
+    },
+    {
+      "id": "S13",
+      "title": "§ 35 BDSG – Recht auf Löschung",
+      "publisher": "Bundesministerium der Justiz, gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/bdsg_2018/__35.html",
+      "type": "Gesetz",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Nationale Löschungsbeschränkungen"
+    },
+    {
+      "id": "S14",
+      "title": "§ 25 TDDDG – Schutz der Privatsphäre bei Endeinrichtungen",
+      "publisher": "dejure.org",
+      "url": "https://dejure.org/gesetze/TDDDG/25.html",
+      "type": "Gesetz",
+      "date": "Fassung 14.05.2024",
+      "usedFor": "Einwilligung für Endgerätezugriff, Ausnahme für unbedingt erforderliche Dienste"
+    },
+    {
+      "id": "S15",
+      "title": "§ 19 TDDDG – Technische und organisatorische Vorkehrungen",
+      "publisher": "dejure.org",
+      "url": "https://dejure.org/gesetze/TDDDG/19.html",
+      "type": "Gesetz",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Anonyme/pseudonyme Nutzung und Informationspflicht"
+    },
+    {
+      "id": "S16",
+      "title": "§ 28 TDDDG – Bußgeldvorschriften",
+      "publisher": "gesetz-tdddg.de",
+      "url": "https://gesetz-tdddg.de/28-tdddg",
+      "type": "Gesetz",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Bußgeldrahmen bis 300.000 Euro"
+    },
+    {
+      "id": "S17",
+      "title": "§ 5 DDG – Allgemeine Informationspflichten",
+      "publisher": "Bundesministerium der Justiz, gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/ddg/__5.html",
+      "type": "Gesetz",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Impressumspflicht für geschäftsmäßige digitale Dienste"
+    },
+    {
+      "id": "S18",
+      "title": "Muss über die Datenschutzbehörde informiert werden?",
+      "publisher": "IT-Recht Kanzlei München",
+      "url": "https://it-recht-kanzlei.de/Datenschutzerkl%C3%A4rung-Auskunftsrecht-Angabe-konkrete-Datenschutzbeh%C3%B6rde.html",
+      "type": "Kanzlei",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Nennung der konkreten Aufsichtsbehörde ist nicht zwingend; Art. 77 gewährt Wahlrecht"
+    },
+    {
+      "id": "S19",
+      "title": "Pressemitteilung Nr. 059/2025 zum Urteil vom 27.03.2025 – I ZR 186/17 (App-Zentrum III)",
+      "publisher": "Bundesgerichtshof",
+      "url": "https://bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2025/2025059.html",
+      "type": "Gericht",
+      "date": "27.03.2025",
+      "usedFor": "Verstöße gegen Art. 12/13 DSGVO sind wettbewerbsrechtlich verfolgbar"
+    },
+    {
+      "id": "S20",
+      "title": "DSGVO-Abmahnung durch Wettbewerber: Was das BGH-Urteil „App-Zentrum III“ bedeutet",
+      "publisher": "Kanzlei Kramarz",
+      "url": "https://kanzlei-kramarz.de/bgh-dsgvo-abmahnung-durch-wettbewerber-moeglich",
+      "type": "Kanzlei",
+      "date": "2025",
+      "usedFor": "Abmahnpraxis, Kosten und betroffene Informationspflichten"
+    },
+    {
+      "id": "S21",
+      "title": "How Google uses AdMob data",
+      "publisher": "Google Support",
+      "url": "https://support.google.com/admob/answer/7665968",
+      "type": "Anbieter",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Google als eigenständiger Verantwortlicher für AdMob"
+    },
+    {
+      "id": "S22",
+      "title": "Advertising and analytics products: Information about international data transfers",
+      "publisher": "Google",
+      "url": "https://business.safety.google/adsdatatransfers",
+      "type": "Anbieter",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "EU-US Data Privacy Framework und SCC für Google-Werbeprodukte"
+    },
+    {
+      "id": "S23",
+      "title": "Mitteilungen gemäß EU-Verordnungen",
+      "publisher": "Google Ad Manager Help",
+      "url": "https://support.google.com/admanager/answer/10076805?hl=de",
+      "type": "Anbieter",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Zertifizierte CMP-Pflicht für AdMob im EWR seit 16.01.2024"
+    },
+    {
+      "id": "S24",
+      "title": "Security – GDPR, Hosting und Standardvertragsklauseln",
+      "publisher": "Formspree, Inc.",
+      "url": "https://formspree.io/security",
+      "type": "Anbieter",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Hosting bei AWS in den USA, SCC als Auftragsverarbeiter"
+    },
+    {
+      "id": "S25",
+      "title": "Datenschutzerklärung in Apps – Inhalt, Form und der richtige Weg",
+      "publisher": "Dr. Datenschutz",
+      "url": "https://www.dr-datenschutz.de/datenschutzerklaerung-in-apps",
+      "type": "Kanzlei",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "App-Store-Verfügbarkeit, App-Privacy-Labels, app-spezifische Informationspflichten"
+    },
+    {
+      "id": "S26",
+      "title": "Muster-Informationspflichten nach Art. 13 und 14 DSGVO",
+      "publisher": "IHK München und Oberbayern",
+      "url": "https://www.ihk-muenchen.de/ihk/documents/Recht-Steuern/Datenschutz/20261015_Muster-Informationspflichten_Barrierefrei.pdf",
+      "type": "Kammer",
+      "date": "15.10.2026",
+      "usedFor": "Mustertext mit Nennung der zuständigen Aufsichtsbehörde"
+    },
+    {
+      "id": "S27",
+      "title": "DSGVO – BDSG: Informationsbroschüre",
+      "publisher": "Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)",
+      "url": "https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Broschueren/INFO1.pdf?__blob=publicationFile",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Deutschland: Einwilligung von Kindern erst ab 16 Jahren; Art. 9 Abs. 2 lit. a"
+    },
+    {
+      "id": "S28",
+      "title": "Bußgeld wegen fehlender Datenschutzerklärung: 16.000 Euro für Freelancer",
+      "publisher": "e-rechtsanwaelte.de",
+      "url": "https://e-rechtsanwaelte.de/urteile/bussgeld-wegen-fehlender-datenschutzerklaerung-16-000-euro-fuer-freelancer",
+      "type": "Kanzlei",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "Konkreter Bußgeldfall bei fehlender Datenschutzerklärung"
+    },
+    {
+      "id": "S29",
+      "title": "900.000 Euro Bußgeld gegen Kreditinstitut wegen Profilbildung zu Werbezwecken",
+      "publisher": "Der Landesbeauftragte für den Datenschutz Niedersachsen",
+      "url": "https://www.lfd.niedersachsen.de/startseite/infothek/presseinformationen/900-000-euro-bussgeld-gegen-kreditinstitut-wegen-profilbildung-zu-werbezwecken-213925.html",
+      "type": "Behörde",
+      "date": "28.07.2022",
+      "usedFor": "Profilbildung für Werbung ohne Einwilligung als Bußgeldrisiko"
+    },
+    {
+      "id": "S30",
+      "title": "Data Privacy Framework List",
+      "publisher": "U.S. Department of Commerce, International Trade Administration",
+      "url": "https://www.dataprivacyframework.gov/list",
+      "type": "Behörde",
+      "date": "abgerufen 02.12.2026",
+      "usedFor": "DPF-Status: Google LLC, Microsoft Corporation und GitHub aktiv; Apple Inc. nicht im Register geführt"
+    }
+  ]
+}

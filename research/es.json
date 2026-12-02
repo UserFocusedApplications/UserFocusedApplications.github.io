@@ -1,0 +1,733 @@
+{
+  "country": "Spanien (España)",
+  "language": "Spanisch (Castellano, es-ES)",
+  "authority": [
+    {
+      "name": "Agencia Española de Protección de Datos (AEPD)",
+      "officialName": "Agencia Española de Protección de Datos, Autoridad Administrativa Independiente",
+      "type": "Unabhängige staatliche Aufsichtsbehörde (autoridad administrativa independiente)",
+      "legalBasis": "Art. 44 ff. LOPDGDD; Art. 51, 57 und 58 RGPD",
+      "address": "C/ Jorge Juan, 6, 28001 Madrid, Spanien",
+      "phone": "901 100 099 / 900 293 183",
+      "web": "https://www.aepd.es",
+      "sedeElectronica": "https://sedeagpd.gob.es",
+      "competence": "Staatliche Aufsicht über die Anwendung des RGPD und der LOPDGDD in Spanien; zuständig für Apps, die spanischen Nutzern angeboten werden, sowie für Beschwerden von Betroffenen mit Aufenthalt in Spanien.",
+      "powers": [
+        "Untersuchungen und Inspektionen (Art. 57, 58 RGPD; Art. 51 ff. LOPDGDD)",
+        "Abhilfemaßnahmen und Anordnungen, z. B. Löschung, Aussetzung der Verarbeitung, Berichtigung",
+        "Bußgelder nach Art. 83 RGPD bis 20 Mio. EUR oder 4 % des weltweiten Jahresumsatzes (je nach Verstoß)",
+        "Sanktionen wegen Verstößen gegen Art. 22.2 LSSI (Cookies/Gerätespeicher), z. B. bis 30.000 EUR bei leichten Verstößen",
+        "Anerkennung von Verhaltenskodizes, Zertifizierungen und Genehmigung von Übermittlungsgarantien",
+        "Zusammenarbeit im Europäischen Datenschutzausschuss (EDPB); AEPD ist gemeinsame Vertreterin der spanischen Aufsichtsbehörden"
+      ],
+      "complaint": "Beschwerde online über die sede electrónica (https://sedeagpd.gob.es) oder postalisch an C/ Jorge Juan, 6, 28001 Madrid. Vor einer Beschwerde sollte der Verantwortliche kontaktiert und ihm die Möglichkeit zur Stellungnahme gegeben werden; die AEPD prüft die Rechteausübung und kann ein Apercibimiento (Warnung) oder eine Geldbuße verhängen.",
+      "practicalNote": "Für eine in Deutschland niedergelassene Entwicklerin bzw. einen in Deutschland niedergelassenen Entwickler kann bei grenzüberschreitender Verarbeitung die deutsche Aufsichtsbehörde Lead Authority nach Art. 56 RGPD sein. Die AEPD bleibt Ansprechpartner für Betroffene in Spanien und für Beschwerden; in der spanischen Fassung der Erklärung ist die AEPD als Beschwerdestelle ausdrücklich zu nennen. Autonome Behörden (z. B. APDCAT in Katalonien, AVPD im Baskenland) sind nur bei einem spezifischen regionalen Bezug gesondert zu prüfen."
+    }
+  ],
+  "nationalLaws": [
+    {
+      "law": "Reglamento (UE) 2016/679 (RGPD)",
+      "status": "Unmittelbar in Spanien anwendbar; geht als EU-Verordnung nationalen Vorschriften vor.",
+      "relevance": "Allgemeine Pflichten: Rechtmäßigkeit, Transparenz, Informationspflichten (Art. 12–14), Rechtsgrundlagen (Art. 6), besondere Kategorien (Art. 9), Rechte (Art. 15–22), Verantwortlicher/Auftragsverarbeiter (Art. 24–28), Sicherheit (Art. 32), Übermittlungen (Art. 44 ff.), Sanktionen (Art. 83).",
+      "keyArticles": [
+        "Art. 5",
+        "Art. 6",
+        "Art. 9",
+        "Art. 12",
+        "Art. 13",
+        "Art. 14",
+        "Art. 15–22",
+        "Art. 28",
+        "Art. 32",
+        "Art. 44 ff.",
+        "Art. 56",
+        "Art. 83"
+      ]
+    },
+    {
+      "law": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)",
+      "status": "Spanisches Ausführungs- und Ergänzungsgesetz zum RGPD; in Kraft seit 7. Dezember 2018, mehrfach geändert.",
+      "relevance": "Spanische Besonderheiten: Einwilligungsalter 14 Jahre (Art. 7); gesetzlich geregelte Information in zwei Schichten (Art. 11); besondere Kategorien und Grenzen der Einwilligung (Art. 9); Datenblockierung (Art. 32); Rechteausübung (Art. 12–18); Aufsichtsbehörde (Art. 44–56); Sanktionskatalog und Verjährungsfristen (Art. 72–78); Titel X zu digitalen Rechten (Art. 79–97).",
+      "keyArticles": [
+        "Art. 5",
+        "Art. 6",
+        "Art. 7",
+        "Art. 9",
+        "Art. 11",
+        "Art. 12–18",
+        "Art. 32",
+        "Art. 44–56",
+        "Art. 72–78",
+        "Art. 79–97"
+      ],
+      "differencesToGDPR": [
+        "Einwilligungsfähigkeit: 14 Jahre statt 16 Jahre nach Art. 8 RGPD; unter 14 Jahren Einwilligung der Inhaber der patria potestad oder tutela (Art. 7 LOPDGDD).",
+        "Informationspflicht: Art. 11 LOPDGDD gibt der Information in zwei Schichten (información por capas) ausdrücklich Gesetzesrang; die erste Schicht muss mindestens Identität des Verantwortlichen und ggf. seines Vertreters, die Finalität und die Möglichkeit zur Ausübung der Rechte aus Art. 15–22 RGPD enthalten; bei Profiling auch diesen Hinweis und das Widerspruchsrecht gegen automatisierte Entscheidungen.",
+        "Besondere Kategorien: Nach Art. 9.1 LOPDGDD reicht die bloße Einwilligung nicht aus, wenn die Hauptfinalität darin besteht, Ideologie, Gewerkschaftszugehörigkeit, Religion, sexuelle Orientierung, Überzeugungen oder rassische/ethnische Herkunft zu identifizieren; für die übrigen Fälle des Art. 9.2 RGPD bleibt es bei den dortigen Grundlagen.",
+        "Datenblockierung: Art. 32 LOPDGDD verpflichtet nach Berichtigung oder Löschung zur Blockierung der Daten während der Verjährungsfristen; die Daten dürfen nur noch für die Geltendmachung von Ansprüchen vorgehalten werden und sind danach zu löschen.",
+        "Sanktionen: Art. 72–74 LOPDGDD klassifiziert muy graves/graves/leves mit Verjährungsfristen von 3/2/1 Jahren; Art. 78 regelt die Verjährung der Sanktionen nach Betrag. Die Geldbußenhöhe folgt dem RGPD-Rahmen (Art. 83).",
+        "Digitale Rechte: Titel X (Art. 79–97 LOPDGDD) enthält zusätzliche spanische Garantien (u. a. Privatsphäre bei digitalen Geräten, Deskonnektion, Schutz Minderjähriger im Internet); für eine App-Policy vor allem als Hintergrund und bei Funktionen mit Minderjährigen relevant.",
+        "DPD: Die LOPDGDD konkretisiert Bestellung, Mitteilung an die AEPD (10 Werktage), Stellung und Aufgaben des Delegado de Protección de Datos; ein DPD ist nicht automatisch für jede App erforderlich."
+      ]
+    },
+    {
+      "law": "Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI)",
+      "status": "Spanisches Sondergesetz für Informationsgesellschafts- und E-Commerce-Dienste; AEPD ist für Art. 22.2 LSSI zuständig (Art. 43.1 LSSI).",
+      "relevance": "Art. 22.2 LSSI verlangt vor dem Speichern oder Abrufen von Informationen auf Geräten (Cookies, Local Storage, SDK-Zugriffe, Werbe-IDs) eine vorherige klare und vollständige Information und Einwilligung, außer für technisch notwendige Speicherung/Zugriffe. Die AEPD wendet die Kriterien ihrer Cookie-Leitfäden auch auf Apps an, soweit diese auf Gerätespeicher oder Kennungen zugreifen. Art. 10 LSSI enthält zusätzliche Anbieterangaben (Name, Anschrift, E-Mail, ggf. Registerdaten) für den Web-/App-Auftritt.",
+      "keyArticles": [
+        "Art. 10",
+        "Art. 22.2",
+        "Art. 43.1"
+      ]
+    },
+    {
+      "law": "AEPD-Leitfäden und technische Notizen (soft law, aber Aufsichtskriterium)",
+      "status": "Keine Gesetze, aber die AEPD stützt ihre Auslegung und Verfahren darauf; Abweichungen müssen begründet und dokumentiert werden.",
+      "relevance": "Insbesondere: Nota técnica „El deber de informar y otras medidas de responsabilidad proactiva en apps para dispositivos móviles“ (2019); Nota técnica „Control del usuario en la personalización de anuncios en Android“ (2019); „Guía sobre el uso de las cookies“ (Mai 2024); „Decálogo para la adaptación al RGPD de las políticas de privacidad en internet“ (2018); „Medidas para minimizar el seguimiento en internet“ (2020); „Facilita EMPRENDE“ (Selbstbedienungstool).",
+      "keyArticles": []
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "controller",
+      "item": "Vollständige Identität und Kontaktdaten des Verantwortlichen",
+      "details": "Name bzw. Firma, NIF/CIF oder vergleichbare Steuernummer, Postanschrift und E-Mail-Adresse. Bei einem Vertreter in der EU oder einem DPD sind deren Kontaktdaten ebenfalls anzugeben. Für SkiExplorer: Johannes Menzer, Leimgrubenweg 25, 89075 Ulm, Deutschland; Kontakt über das Formular oder eine funktionierende E-Mail-Adresse. Da der Sitz in Deutschland (EU) liegt, ist kein EU-Vertreter nach Art. 27 RGPD erforderlich; die Identität muss aber auch in der spanischen Fassung vollständig sein.",
+      "legalBasis": "Art. 13.1.a RGPD; Art. 11.2.a LOPDGDD; AEPD-Decálogo Nr. 1"
+    },
+    {
+      "id": "purposes",
+      "item": "Getrennte und konkrete Finalitäten je Verarbeitung",
+      "details": "Mindestens: Standort/Kartenposition, Kartensuche/MapKit, Wetter/WeatherKit, Werbung/AdMob, HealthKit-Schreibvorgang, Kontaktformular/Formspree, Hosting der Datenschutzseite (GitHub Pages). Keine Sammelformel wie „zur Verbesserung der Nutzererfahrung“ oder „zur Bereitstellung der Dienste“ ohne konkrete Beschreibung. Notwendige und optionale Verarbeitungen sind zu unterscheiden.",
+      "legalBasis": "Art. 5.1.b, 13.1.c RGPD; AEPD-Nota técnica Apps Nr. 7, 8 und 13; AEPD-Decálogo Nr. 2"
+    },
+    {
+      "id": "legal_basis",
+      "item": "Konkrete Rechtsgrundlage pro Finalität",
+      "details": "Für jede Finalität die einschlägige Grundlage nach Art. 6.1 RGPD nennen: Einwilligung (lit. a), Vertrag/vorvertragliche Maßnahmen (lit. b), rechtliche Verpflichtung (lit. c), lebenswichtige Interessen (lit. d), öffentliche Aufgabe (lit. e) oder berechtigtes Interesse (lit. f). Bei berechtigtem Interesse die konkreten Interessen und die Abwägung benennen, nicht nur „berechtigtes Interesse“. Bei Gesundheitsdaten (HealthKit) zusätzlich Art. 9.2.a RGPD (ausdrückliche Einwilligung) prüfen und dokumentieren. Werbung/Tracking darf nicht auf eine pauschale Einwilligung in die gesamte Privatsphäre-Erklärung gestützt werden.",
+      "legalBasis": "Art. 6 und 9 RGPD; Art. 6 LOPDGDD; AEPD-Nota técnica Apps Nr. 9 und 13; AEPD-Decálogo Nr. 2 und 3"
+    },
+    {
+      "id": "data_categories",
+      "item": "Datenkategorien und Datenherkunft pro Finalität",
+      "details": "Konkret benennen: Standortdaten (präzise/ungefähr, nur bei Nutzung), Suchbegriffe und sichtbarer Kartenausschnitt, Koordinaten des gewählten Skigebiets, IDFA/Werbe-ID, IP-Adresse und abgeleitete Region, Geräte- und App-Informationen, Anzeigeninteraktionen, Gesundheitsdaten (Dauer, Distanz, Höhenmeter), Kontaktdaten (Name, E-Mail, Nachricht). Bei nicht direkt erhobenen Daten die Quelle nennen (z. B. Apple, Google, Formspree).",
+      "legalBasis": "Art. 13.1.c, 14.1.d RGPD; Art. 11 LOPDGDD"
+    },
+    {
+      "id": "recipients",
+      "item": "Empfänger und Kategorien von Empfängern",
+      "details": "Namentlich bzw. nach Kategorien: Apple (MapKit, WeatherKit), Google Ireland Limited/Google LLC (AdMob), Formspree, Inc. (Kontaktformular, USA), GitHub Pages (Hosting). Jeweils Rolle (Auftragsverarbeiter, gemeinsam Verantwortlicher oder eigenständig Verantwortlicher) und Link zur Datenschutzerklärung angeben. Nicht nur „Dritte“ oder „Partner“ schreiben. Bei AdMob ist zu erklären, dass Google Werbe-ID, IP, Geräte-/App-Daten und Interaktionen für Werbung und Messung verarbeitet.",
+      "legalBasis": "Art. 13.1.e, 28 RGPD; AEPD-Nota técnica Apps Nr. 24; AEPD-Decálogo Nr. 6"
+    },
+    {
+      "id": "transfers",
+      "item": "Internationale Datenübermittlungen konkret darstellen",
+      "details": "Für Apple, Google und Formspree die Übermittlung in die USA und das konkrete Instrument nennen: EU-US Data Privacy Framework (falls der Empfänger zertifiziert ist), Standardvertragsklauseln (SCC) und/oder ergänzende Maßnahmen. Nicht pauschal „angemessene Garantien“ schreiben; die AEPD verlangt konkrete Angaben und einen Weg, eine Kopie der Garantien zu erhalten. Bei Formspree die eigene Datenschutzerklärung und die DPA/SCC prüfen; bei Google und Apple die jeweiligen Entwickler- und Datenschutzbedingungen.",
+      "legalBasis": "Art. 13.1.f, 44 ff. RGPD; AEPD-Nota técnica Apps Nr. 15 und 25; AEPD-Decálogo Nr. 9"
+    },
+    {
+      "id": "retention",
+      "item": "Konkrete Speicherdauer oder Kriterien",
+      "details": "Pro Datenkategorie: lokale Daten bis Löschung in der App oder Deinstallation; Kontaktanfragen bis Erledigung und ggf. gesetzliche Aufbewahrungsfristen; Werbe-/Messdaten nach den Google-Aufbewahrungsregeln; Server-Logs nach den Hosting-Regeln. Nach Wegfall des Zwecks sind Daten zu löschen und nach Art. 32 LOPDGDD zu blockieren, solange gesetzliche Verjährungsfristen bestehen. Keine Formel „so lange wie nötig“ ohne Erläuterung.",
+      "legalBasis": "Art. 13.2.a RGPD; Art. 32 LOPDGDD; AEPD-Nota técnica Apps Nr. 11; AEPD-Decálogo Nr. 4"
+    },
+    {
+      "id": "rights",
+      "item": "Vollständige Betroffenenrechte und Ausübungsverfahren",
+      "details": "Informieren über: Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–22 RGPD); Recht auf Widerruf der Einwilligung jederzeit; Recht, nicht einer ausschließlich automatisierten Entscheidung einschließlich Profiling unterworfen zu werden; Recht auf Beschwerde bei der AEPD. Konkreten Kontakt (E-Mail/Formular), Verfahren, Antwortfrist von einem Monat und kostenlose Ausübung nennen. Bei lokalen Daten auf die Löschmöglichkeit in der App und die Deinstallation hinweisen; bei Werbedaten nicht allein auf Google verweisen, sondern eigene Zuständigkeit für die eigene Verarbeitung klarstellen.",
+      "legalBasis": "Art. 13.2.b–d, 15–22 RGPD; Art. 11.2.c, 12–18 LOPDGDD"
+    },
+    {
+      "id": "profiling",
+      "item": "Hinweis auf Profiling und automatisierte Entscheidungen",
+      "details": "Personalisierte Werbung ist regelmäßig Profiling. Informationen über die Logik, die Bedeutung und die möglichen Folgen sowie über das Widerspruchsrecht/ die Opt-out-Möglichkeit sind erforderlich. Falls keine automatisierte Entscheidung mit rechtlicher Wirkung oder erheblicher Beeinträchtigung getroffen wird, kann dies klargestellt werden; die Werbe-Personalisierung ist davon zu unterscheiden und gesondert zu beschreiben.",
+      "legalBasis": "Art. 13.2.f, 22 RGPD; AEPD-Nota técnica Apps Nr. 12; AEPD-Decálogo Nr. 8"
+    },
+    {
+      "id": "permissions",
+      "item": "App-Berechtigungen und SDK-Zugriffe erklären",
+      "details": "Auflisten, welche Berechtigungen die App und ihre Bibliotheken anfordern: Standort „Beim Verwenden der App“, Tracking/ATT, HealthKit-Schreiben, ggf. Mitteilungen. Für jede Berechtigung Zweck, Umfang (Lesen/Schreiben), Vorder-/Hintergrundnutzung und Widerrufsweg in den iOS-Einstellungen nennen. Die AEPD verlangt, dass die Policy die über SDKs möglichen Zugriffe und deren Finalität offenlegt; die bloße iOS-Systemabfrage reicht nicht.",
+      "legalBasis": "Art. 13, 25 RGPD; AEPD-Nota técnica Apps Nr. 8 und 19"
+    },
+    {
+      "id": "minors",
+      "item": "Minderjährigenschutz nach spanischem Recht",
+      "details": "In Spanien kann die Einwilligung eines Minderjährigen ab 14 Jahren die Verarbeitung tragen; bei unter 14-Jährigen ist die Einwilligung der Inhaber der patria potestad oder tutela erforderlich. Die App sollte klarstellen, dass sie sich nicht an Kinder richtet, oder – falls doch – einen Altersnachweis und die elterliche Einwilligung vorsehen. Keine personalisierte Werbung auf Basis von Daten Minderjähriger.",
+      "legalBasis": "Art. 8 RGPD; Art. 7 LOPDGDD; AEPD-Nota técnica Apps Nr. 6"
+    },
+    {
+      "id": "cookies_tracking",
+      "item": "Gerätespeicher, Werbe-IDs und Tracking-Technologien",
+      "details": "Für native Apps: ATT-Abfrage, IDFA-Zugriff, UMP-Consent-Flow und lokale Speicherung beschreiben. Vor jedem nicht notwendigen Zugriff auf Gerätespeicher oder Werbe-ID informieren und einwilligen; keine nicht notwendigen Tracking-SDKs vor der Einwilligung initialisieren; Ablehnung muss so einfach wie Zustimmung sein; Einwilligung mindestens alle 24 Monate erneuern, wenn die AEPD-Kriterien zugrunde gelegt werden. Für die GitHub-Pages-Seite gilt zusätzlich Art. 22.2 LSSI (Cookie-Hinweis, falls Cookies/Analytics eingesetzt werden).",
+      "legalBasis": "Art. 22.2 LSSI; Art. 6, 7 RGPD; AEPD-Cookie-Leitfaden 2024; AEPD-Nota técnica Android-Werbe-ID"
+    },
+    {
+      "id": "health",
+      "item": "Gesundheitsdaten/HealthKit gesondert behandeln",
+      "details": "HealthKit-Daten sind Gesundheitsdaten (besondere Kategorie, Art. 9 RGPD). Die App schreibt nur auf ausdrückliche Nutzeranfrage Trainingsdaten (Dauer, Distanz, Höhenmeter), liest keine Gesundheitsdaten und übermittelt keine an eigene Server oder Werbepartner. Rechtsgrundlage ist die ausdrückliche Einwilligung (Art. 9.2.a RGPD); die Einwilligung ist getrennt von Werbe- und Tracking-Einwilligungen einzuholen. Löschung in der Health-App und Widerruf in den iOS-Einstellungen erklären. HealthKit-Daten dürfen nicht für Werbung oder Profiling verwendet werden.",
+      "legalBasis": "Art. 9.2.a RGPD; Art. 9 LOPDGDD; Apple HealthKit-Bedingungen"
+    },
+    {
+      "id": "contact_form",
+      "item": "Kontaktformular/Formspree transparency",
+      "details": "Name, E-Mail und Nachricht werden an Formspree, Inc. (USA) übermittelt und per E-Mail an den Verantwortlichen weitergeleitet. Zweck: Bearbeitung der Anfrage. Rechtsgrundlage: in der Regel Einwilligung (Art. 6.1.a RGPD) oder berechtigtes Interesse an der Beantwortung (Art. 6.1.f RGPD); „Vertrag“ nach Art. 6.1.b ist nur bei vorvertraglichem Bezug tragfähig und sollte nicht pauschal verwendet werden. US-Übermittlung und Garantien (SCC/DPF) sowie Löschung nach Erledigung angeben.",
+      "legalBasis": "Art. 6.1.a/f, 13 RGPD; AEPD-Nota técnica Apps Nr. 13 und 15"
+    },
+    {
+      "id": "no_accounts",
+      "item": "Keine Konten/Profile: lokale Daten und Löschung erklären",
+      "details": "Die App verlangt keine Registrierung und legt kein Nutzerkonto an. Lokale Daten (Favoriten, letzte Suchen, Aufzeichnungen, Kartendaten) bleiben bis zur Löschung in der App oder Deinstallation auf dem Gerät. Dennoch bestehen Betroffenenrechte für die über AdMob, Apple und Formspree verarbeiteten Daten; ein Kontaktweg und ein Verfahren für Löschanfragen sind erforderlich.",
+      "legalBasis": "Art. 5.1.c/e, 13 RGPD; Art. 32 LOPDGDD"
+    },
+    {
+      "id": "accessibility",
+      "item": "Auffindbarkeit, Sprache und Konsistenz",
+      "details": "Die Datenschutzerklärung muss sowohl in der App als auch im App-Store-Eintrag verfügbar sein; der Zugriff aus der App sollte idealerweise höchstens zwei Klicks erfordern. Die spanische Fassung muss vollständig und in Castellano verfügbar sein, wenn die App spanischsprachigen Nutzern angeboten wird. Inhalt, App-Store-Datenschutzlabel und ATT-Purpose-String müssen übereinstimmen; Datum/Version der Erklärung angeben.",
+      "legalBasis": "Art. 12, 13 RGPD; AEPD-Nota técnica Apps Nr. 2, 3, 5 und 6"
+    },
+    {
+      "id": "security",
+      "item": "Sicherheit und Vertraulichkeit",
+      "details": "Geeignete technische und organisatorische Maßnahmen beschreiben (Verschlüsselung, Zugriffskontrolle, Löschkonzept, Vorfallsmanagement). Die Pflicht zur Vertraulichkeit gilt auch nach Ende der Beziehung (Art. 5 LOPDGDD). Bei einem allein lokal arbeitenden Feature sind die Maßnahmen auf dem Gerät und die Apple-Systemschutzmechanismen zu erläutern, ohne absolute Sicherheitsversprechen.",
+      "legalBasis": "Art. 32 RGPD; Art. 5 LOPDGDD"
+    },
+    {
+      "id": "no_sale",
+      "item": "Keine pauschalen „Wir verkaufen keine Daten“-Aussagen ohne Prüfung",
+      "details": "Eine Aussage „no vendemos datos“ ist nur zulässig, wenn sie auch für AdMob, Apple und Formspree zutrifft und „Verkauf“ rechtlich definiert ist. Besser konkret beschreiben, welche Daten an wen zu welchem Zweck übermittelt werden und ob eine Vergütung oder Gegenleistung erfolgt. Die Weitergabe an Werbenetzwerke ist jedenfalls offenzulegen, auch wenn sie nicht als „Verkauf“ bezeichnet wird.",
+      "legalBasis": "Art. 5.1.a, 13 RGPD; AEPD-Nota técnica Apps Nr. 24"
+    }
+  ],
+  "wordingNotes": [
+    {
+      "concept": "Verantwortlicher (DSGVO)",
+      "use": "responsable del tratamiento",
+      "avoid": "responsable de los datos, propietario de la app, empresa",
+      "example": "El responsable del tratamiento es Johannes Menzer, con domicilio en Leimgrubenweg 25, 89075 Ulm (Alemania), y correo electrónico …",
+      "note": "Der spanische Rechtsbegriff ist „responsable del tratamiento“. „Responsable“ allein ist unpräzise; „propietario“ ist kein Datenschutzbegriff."
+    },
+    {
+      "concept": "Auftragsverarbeiter",
+      "use": "encargado del tratamiento",
+      "avoid": "procesador, proveedor de servicios (allein)",
+      "example": "Formspree actúa como encargado del tratamiento para la gestión del formulario de contacto.",
+      "note": "Rolle und Vertrag (Art. 28 RGPD) müssen tatsächlich geprüft werden; „procesador“ ist ein Anglizismus und im spanischen Recht unüblich."
+    },
+    {
+      "concept": "Betroffene Person",
+      "use": "interesado / interesada, persona afectada",
+      "avoid": "usuario (wenn Rechte gemeint sind)",
+      "example": "El interesado puede ejercer sus derechos …",
+      "note": "„Usuario“ ist technisch/vertraglich, „interesado“ ist der datenschutzrechtliche Begriff für die betroffene Person."
+    },
+    {
+      "concept": "Rechtsgrundlage",
+      "use": "base jurídica / base legitimadora del tratamiento",
+      "avoid": "fundamento legal (zu allgemein), razón legal",
+      "example": "La base jurídica es el consentimiento del interesado (art. 6.1.a del RGPD).",
+      "note": "Die AEPD verwendet sowohl „base jurídica“ als auch „base legitimadora“. Für jede Finalität die konkrete Ziffer des Art. 6.1 RGPD nennen."
+    },
+    {
+      "concept": "Finalität/Zweck",
+      "use": "finalidad del tratamiento",
+      "avoid": "propósito, uso previsto",
+      "example": "La finalidad del tratamiento es la gestión de su solicitud de contacto.",
+      "note": "„Finalidad“ ist der gesetzliche Begriff; mehrere Finalitäten getrennt aufführen."
+    },
+    {
+      "concept": "Datenkategorien",
+      "use": "categorías de datos personales",
+      "avoid": "tipos de datos (zu unspezifisch)",
+      "example": "Se tratan las siguientes categorías de datos: datos de ubicación, identificadores publicitarios, dirección IP …",
+      "note": "Die AEPD verlangt konkrete Kategorien, nicht nur „Daten, die Sie uns zur Verfügung stellen“."
+    },
+    {
+      "concept": "Empfänger",
+      "use": "destinatarios / categorías de destinatarios",
+      "avoid": "terceros, socios (allein)",
+      "example": "Los destinatarios son Apple Inc., Google Ireland Limited y Formspree, Inc.",
+      "note": "„Terceros“ ist zu unbestimmt; die AEPD verlangt Namen oder Kategorien und die Rolle."
+    },
+    {
+      "concept": "Internationale Übermittlung",
+      "use": "transferencia internacional de datos",
+      "avoid": "transferencia al extranjero, envío fuera de la UE",
+      "example": "Se realiza una transferencia internacional de datos a Estados Unidos, amparada en …",
+      "note": "Konkret Empfänger, Land und Garantie (DPF, SCC, Ausnahmen) nennen; „angemessene Garantien“ allein genügt nicht."
+    },
+    {
+      "concept": "Speicherdauer",
+      "use": "plazo de conservación / criterios para determinar el plazo",
+      "avoid": "tiempo de almacenamiento, el tiempo necesario (allein)",
+      "example": "Los datos se conservarán durante un plazo de … o hasta que solicite su supresión.",
+      "note": "Die AEPD verlangt konkrete Fristen oder nachvollziehbare Kriterien; bei Löschung Blockierung nach Art. 32 LOPDGDD erwähnen."
+    },
+    {
+      "concept": "Löschung",
+      "use": "derecho de supresión",
+      "avoid": "derecho de borrado, derecho al olvido (als Synonym)",
+      "example": "Tiene derecho a solicitar la supresión de sus datos personales.",
+      "note": "„Derecho al olvido“ ist ein eigener Begriff im Internetkontext; im DSGVO-Kontext ist „supresión“ richtig."
+    },
+    {
+      "concept": "Widerruf der Einwilligung",
+      "use": "retirada del consentimiento",
+      "avoid": "revocación (allein), cancelación",
+      "example": "Puede retirar su consentimiento en cualquier momento, sin que ello afecte a la licitud del tratamiento previo.",
+      "note": "Art. 7.3 RGPD und Art. 13.2.c RGPD verlangen den Hinweis auf die jederzeitige Rücknahme; „retirada“ ist der übliche spanische Terminus."
+    },
+    {
+      "concept": "Beschwerde bei der Aufsichtsbehörde",
+      "use": "reclamación ante la Agencia Española de Protección de Datos (AEPD)",
+      "avoid": "queja ante una autoridad de control (zu unbestimmt)",
+      "example": "Puede presentar una reclamación ante la Agencia Española de Protección de Datos, C/ Jorge Juan, 6, 28001 Madrid, o en su sede electrónica.",
+      "note": "In der spanischen Fassung die AEPD namentlich, mit Anschrift und sede electrónica nennen; ein bloßer Verweis auf „eine Aufsichtsbehörde“ ist für spanische Nutzer zu unklar."
+    },
+    {
+      "concept": "Datenschutzbeauftragter",
+      "use": "Delegado de Protección de Datos (DPD)",
+      "avoid": "DPO (allein), oficial de protección de datos",
+      "example": "El Delegado de Protección de Datos puede ser contactado en …",
+      "note": "Falls kein DPD bestellt ist, keinen solchen angeben; die Bestellung ist nicht für jede App zwingend, aber die Notwendigkeit ist zu dokumentieren."
+    },
+    {
+      "concept": "Ausdrückliche Einwilligung",
+      "use": "consentimiento explícito",
+      "avoid": "consentimiento tácito, consentimiento implícito",
+      "example": "El tratamiento de datos de salud se basa en su consentimiento explícito (art. 9.2.a del RGPD).",
+      "note": "Für Gesundheitsdaten und andere besondere Kategorien reicht „inequívoco“ nicht; „tácito“ ist nach Art. 4.11 RGPD und Art. 6 LOPDGDD gerade nicht ausreichend."
+    },
+    {
+      "concept": "Werbe-ID/Tracking",
+      "use": "identificador publicitario (IDFA), seguimiento",
+      "avoid": "datos anónimos del dispositivo, identificador anónimo",
+      "example": "Solo accedemos al identificador publicitario (IDFA) si ha aceptado el seguimiento.",
+      "note": "IDFA/IP sind personenbezogene Daten; „anonym“ ist rechtlich falsch, wenn eine Kennung das Gerät wiedererkennbar macht. ATT ist Apple-Systembegriff; die spanische Entsprechung in der App sollte konsistent sein."
+    },
+    {
+      "concept": "Profiling",
+      "use": "elaboración de perfiles",
+      "avoid": "personalización (allein), segmentación",
+      "example": "La publicidad personalizada implica la elaboración de perfiles …",
+      "note": "Die AEPD verlangt eine einfache Erklärung der Logik und der Folgen; „personalización“ allein verschleiert das Profiling."
+    },
+    {
+      "concept": "Minderjährige",
+      "use": "menor de 14 años; patria potestad o tutela",
+      "avoid": "menor de 13 años (für Spanien), padres (allein)",
+      "example": "Para los menores de 14 años, el consentimiento debe ser otorgado por los titulares de la patria potestad o tutela.",
+      "note": "Spanien senkt das Einwilligungsalter auf 14 Jahre; die im deutschen Text genannten „unter 13“ sind für Spanien falsch bzw. zu eng."
+    },
+    {
+      "concept": "Gesetzesabkürzungen",
+      "use": "RGPD (Reglamento General de Protección de Datos) und LOPDGDD (Ley Orgánica 3/2018)",
+      "avoid": "GDPR (englische Abkürzung) in der spanischen Fassung",
+      "example": "De conformidad con el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD) …",
+      "note": "Bei der ersten Nennung ausschreiben; danach die spanischen Abkürzungen RGPD und LOPDGDD verwenden."
+    },
+    {
+      "concept": "Verarbeitung",
+      "use": "tratamiento",
+      "avoid": "procesamiento",
+      "example": "El tratamiento de sus datos se realiza para …",
+      "note": "„Procesamiento“ ist verständlich, aber „tratamiento“ ist der gesetzliche Begriff und sollte konsistent verwendet werden."
+    },
+    {
+      "concept": "Datenweitergabe",
+      "use": "comunicación de datos / cesión de datos",
+      "avoid": "transferencia (für jede Weitergabe)",
+      "example": "No se prevén comunicaciones de datos a terceros distintos de los indicados.",
+      "note": "„Transferencia“ ist im Spanischen eher für internationale Übermittlungen reserviert; für Weitergaben an Dritte ist „comunicación“ präziser. „Cesión“ wird umgangssprachlich oft verwendet, impliziert aber eher eine Übertragung."
+    },
+    {
+      "concept": "Sprachfassung",
+      "use": "Para los usuarios en España, la versión en español es la de referencia.",
+      "avoid": "La versión alemana es la versión auténtica (in der spanischen Fassung)",
+      "example": "Esta versión en español es la de referencia para los usuarios residentes en España.",
+      "note": "Die deutsche Fassung kann für Deutschland maßgeblich bleiben; für spanische Nutzer sollte die spanische Fassung nicht als bloße untergeordnete Übersetzung erscheinen. Eine Klausel, die allein die deutsche Fassung für maßgeblich erklärt, kann die Transparenz gegenüber spanischen Verbrauchern beeinträchtigen."
+    },
+    {
+      "concept": "Anrede",
+      "use": "konsistent „usted“ oder „tú“",
+      "avoid": "Mix aus „usted“ und „tú“",
+      "example": "Puede ejercer sus derechos … / Puedes ejercer tus derechos …",
+      "note": "Die AEPD verwendet in Formularen meist „usted“. Für eine App ist „tú“ üblich, solange es durchgängig und klar bleibt; ein Wechsel innerhalb der spanischen Fassung wirkt unseriös."
+    }
+  ],
+  "pitfalls": [
+    {
+      "pitfall": "Datenschutzerklärung nur auf Deutsch/Englisch oder nur maschinell übersetzt",
+      "why": "Die AEPD verlangt für eine auf Spanisch angebotene App eine spanische Datenschutzerklärung. Eine ausschließlich englische Erklärung wurde in PS/00047/2022 mit 5.000 EUR (Art. 13 RGPD) geahndet; insgesamt 10.000 EUR wegen zusätzlich fehlender Einwilligung.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 6: „… aplicaciones disponibles en castellano … deben proporcionar la política de privacidad en castellano“. AEPD PS/00047/2022: „información en un idioma no oficial en España“ + unvollständige Angaben.",
+      "source": "AEPD-Nota técnica Apps; AEPD PS/00047/2022"
+    },
+    {
+      "pitfall": "Pauschale Aussage „keine Daten verlassen das Gerät“ oder „keine Serververarbeitung“",
+      "why": "MapKit/WeatherKit übermitteln Suchbegriffe/Koordinaten an Apple, AdMob übermittelt Werbe-ID/IP/Gerätedaten an Google, das Kontaktformular geht an Formspree, und GitHub Pages kann IP-Adressen in Logs verarbeiten. Die Aussage ist dann falsch und widerspricht der eigenen Erklärung.",
+      "evidence": "Die App-Policy muss laut AEPD alle Empfänger und Übermittlungen konkret nennen (Nota técnica Nr. 8, 15, 24, 25); absolute „keine Daten“-Aussagen sind mit der realen SDK-Datenflüssen nicht vereinbar.",
+      "source": "AEPD-Nota técnica Apps; SkiExplorer-Policy (Ist-Stand)"
+    },
+    {
+      "pitfall": "„Keine Weitergabe an Dritte“ erklären, obwohl die App Daten an Dritte übermittelt",
+      "why": "Die AEPD hat in PA/00052/2025 einen Fall behandelt, in dem über eine App Daten an das Consell Comarcal del Tarragonès – Àrea d’Esports übermittelt wurden, obwohl die Politik erklärte, es würden keine Daten an andere Dritte weitergegeben. Das war eine nicht offengelegte Kommunikation; die AEPD erteilte einen Apercibimiento und verlangte die Korrektur der Informationsschichten.",
+      "evidence": "AEPD PA/00052/2025: „Cesión de datos a terceros no informada … sin haberlo informado en la política de privacidad, donde se indicaba que no se realizarían cesiones a otros terceros.“",
+      "source": "AEPD PA/00052/2025"
+    },
+    {
+      "pitfall": "Generische Website-Policy oder Konzern-Policy statt app-spezifischer Erklärung",
+      "why": "Die AEPD kritisiert „fatiga informativa“ und generische Beschreibungen, die nicht auf die App und ihre SDKs eingehen. Die Policy muss die konkreten Datenflüsse der App abbilden (Standort, Karten, Wetter, Werbung, HealthKit, Kontaktformular).",
+      "evidence": "AEPD-Nota técnica Apps Nr. 7 und 8; AEPD-Decálogo Nr. 10.",
+      "source": "AEPD-Nota técnica Apps; AEPD-Decálogo"
+    },
+    {
+      "pitfall": "Policy nur im App Store, nicht in der App (oder umgekehrt)",
+      "why": "Die AEPD verlangt die Verfügbarkeit sowohl in der App als auch im App-Store-Eintrag und inhaltliche Konsistenz. Abweichungen zwischen Store-Label und Policy sind ein typischer Prüfpunkt.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 2 und 5.",
+      "source": "AEPD-Nota técnica Apps"
+    },
+    {
+      "pitfall": "Verantwortlicher nicht oder nur unvollständig identifiziert",
+      "why": "Die AEPD hat in mehreren Apercibimiento-Verfahren (z. B. PA/00025/2025 und PA/00022/2025) beanstandet, dass die Politik keinen oder keinen vollständig identifizierbaren Verantwortlichen nannte. Name, Anschrift und Kontaktweg sind Pflicht.",
+      "evidence": "Art. 13.1.a RGPD; AEPD-Decálogo Nr. 1; AEPD PA/00025/2025 und PA/00022/2025.",
+      "source": "AEPD PA/00025/2025; AEPD PA/00022/2025; AEPD-Decálogo"
+    },
+    {
+      "pitfall": "Vage Rechtsgrundlagen und Floskeln („para mejorar su experiencia“, „para conocerle mejor“)",
+      "why": "Die AEPD hat in PS/00070/2019 gegen eine Finanzgruppe 5 Mio. EUR verhängt; u. a. wegen unpräziser Sprache, unklarer Finalitäten und unzureichender Rechtsgrundlagen. Das Decálogo sagt ausdrücklich, dass eine pauschale Berufung auf „berechtigtes Interesse“ oder „para conocerte mejor“ nicht genügt.",
+      "evidence": "PwC-Analyse zu PS/00070/2019: 2 Mio. EUR für Art. 13/14, 3 Mio. EUR für Art. 6; AEPD-Decálogo Nr. 2.",
+      "source": "PwC-Analyse PS/00070/2019; AEPD-Decálogo"
+    },
+    {
+      "pitfall": "Einwilligung wird gebündelt, vorausgewählt oder über „Nicht-Wollen“-Kästchen erteilt",
+      "why": "Die AEPD beanstandete in PS/00070/2019 ein Modell, bei dem die Zustimmung zur gesamten Politik als Einwilligung galt und der Nutzer negative Kästchen („no quiero“) ankreuzen musste, um einzelne Zwecke abzulehnen. Das ist keine klare affirmative Handlung. Art. 6.3 LOPDGDD verbietet zudem, die Vertragsdurchführung von Einwilligungen in nicht notwendige Zwecke abhängig zu machen.",
+      "evidence": "PwC-Analyse PS/00070/2019; AEPD-Decálogo Nr. 3; Art. 6.3 LOPDGDD.",
+      "source": "PwC-Analyse PS/00070/2019; AEPD-Decálogo; LOPDGDD"
+    },
+    {
+      "pitfall": "AdMob/Tracking wird beim App-Start initialisiert, bevor der Nutzer entscheiden konnte",
+      "why": "Die AEPD-Nota técnica Apps Nr. 22 verlangt, die Übermittlung an Analyse- und Werbedienste nicht schon beim Start der App ohne Nutzerentscheidung zuzulassen. Die Android-Notiz zeigt, dass Werbe-IDs bereits beim Öffnen einer App an Werbenetzwerke gesendet werden können, selbst wenn die Personalisierung deaktiviert ist.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 20–23; AEPD-Nota técnica Android-Werbe-ID: „El simple hecho de abrir esta aplicación produce la comunicación del AAID …“.",
+      "source": "AEPD-Nota técnica Apps; AEPD-Nota técnica Android-Werbe-ID"
+    },
+    {
+      "pitfall": "ATT-Abfrage wird als DSGVO-Einwilligung missverstanden",
+      "why": "Apple ATT regelt den Zugriff auf den IDFA und das app-übergreifende Tracking, ersetzt aber weder die Rechtsgrundlage nach Art. 6 RGPD noch die Informationspflicht oder die Anforderungen an eine freie, spezifische und informierte Einwilligung. Die AEPD behandelt Werbe-IDs als personenbezogene Daten und verlangt eine Rechtsgrundlage.",
+      "evidence": "AEPD-Nota técnica Android-Werbe-ID (IDFA/AAID als Kennungen, Datenfluss an Werbenetzwerke); AEPD-Nota técnica Apps Nr. 9, 20–23.",
+      "source": "AEPD-Nota técnica Android-Werbe-ID; AEPD-Nota técnica Apps"
+    },
+    {
+      "pitfall": "„Nicht personalisierte Anzeigen“ werden als datenfrei dargestellt",
+      "why": "Auch nicht personalisierte Anzeigen können IP-Adresse, Geräte-/App-Informationen und Interaktionen verarbeiten. Die AEPD verlangt eine Offenlegung der Datenkategorien und eine Rechtsgrundlage; „non-personalized“ bedeutet nicht „keine personenbezogenen Daten“.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 13 und 24; AEPD-Cookie-Leitfaden zur Reichweitenmessung/Online-Werbung.",
+      "source": "AEPD-Nota técnica Apps; AEPD-Cookie-Leitfaden"
+    },
+    {
+      "pitfall": "USA-Übermittlungen werden nicht oder nur pauschal erwähnt",
+      "why": "Apple, Google und Formspree können Daten in die USA übermitteln. Die AEPD verlangt konkrete Angaben zu Empfänger, Land und Garantien (DPF, SCC, Ausnahmen). Ein pauschaler Verweis auf die Datenschutzerklärung des Anbieters oder „angemessene Garantien“ genügt nicht.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 15 und 25; AEPD-Decálogo Nr. 9.",
+      "source": "AEPD-Nota técnica Apps; AEPD-Decálogo"
+    },
+    {
+      "pitfall": "HealthKit-Daten werden wie normale Fitnessdaten behandelt",
+      "why": "HealthKit-Daten sind Gesundheitsdaten nach Art. 9 RGPD. Die App muss die ausdrückliche Einwilligung einholen, die Datenkategorie offenlegen, die Nutzung für Werbung/Profiling ausschließen und die Löschung in der Health-App erklären. Ein bloßer Satz „ohne Zustimmung wird nichts geschrieben“ reicht nicht.",
+      "evidence": "Art. 9.2.a RGPD; AEPD-Nota técnica Apps Nr. 8 und 13; Art. 9 LOPDGDD.",
+      "source": "AEPD-Nota técnica Apps; LOPDGDD"
+    },
+    {
+      "pitfall": "Altersgrenze 13 statt 14 Jahren",
+      "why": "Die spanische LOPDGDD setzt die Einwilligungsfähigkeit bei 14 Jahren an (Art. 7). Eine Aussage „nicht an Kinder unter 13“ ist für Spanien zu eng und kann bei einer App, die von 13-Jährigen genutzt wird, die erforderliche elterliche Einwilligung vermissen lassen.",
+      "evidence": "Art. 7 LOPDGDD; Art. 8 RGPD.",
+      "source": "LOPDGDD; AEPD-Nota técnica Apps Nr. 6"
+    },
+    {
+      "pitfall": "Betroffenenrechte werden nur an Google/Apple verwiesen",
+      "why": "Der App-Entwickler bleibt für seine eigene Verarbeitung verantwortlich; er kann Betroffene nicht pauschal an Werbepartner verweisen. Er muss einen eigenen Kontaktweg, ein Verfahren und die Rechte nach Art. 15–22 RGPD anbieten; für Werbedaten kann er mit Google zusammenarbeiten, muss aber die eigene Zuständigkeit erklären.",
+      "evidence": "Art. 12–15 RGPD; AEPD-Nota técnica Apps Nr. 14; AEPD-Decálogo Nr. 5.",
+      "source": "AEPD-Nota técnica Apps; AEPD-Decálogo"
+    },
+    {
+      "pitfall": "Keine konkreten Speicherfristen oder nur „so lange wie nötig“",
+      "why": "Die AEPD verlangt konkrete Fristen oder nachvollziehbare Kriterien sowie Informationen zum endgültigen Verbleib der Daten. Bei Löschung ist die Blockierung nach Art. 32 LOPDGDD zu berücksichtigen.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 11; AEPD-Decálogo Nr. 4; Art. 32 LOPDGDD.",
+      "source": "AEPD-Nota técnica Apps; AEPD-Decálogo; LOPDGDD"
+    },
+    {
+      "pitfall": "Kein Hinweis auf Widerruf der Einwilligung und Beschwerde bei der AEPD",
+      "why": "Art. 13.2.c und d RGPD verlangen beide Hinweise. In der spanischen Fassung sollte die AEPD namentlich mit Anschrift und sede electrónica genannt werden; „una autoridad de control“ ist zu unbestimmt.",
+      "evidence": "Art. 13.2.c/d RGPD; AEPD-Decálogo Nr. 5; AEPD PS/00047/2022.",
+      "source": "AEPD-Decálogo; AEPD PS/00047/2022"
+    },
+    {
+      "pitfall": "Keine Informationen zu Profiling/automatisierten Entscheidungen bei personalisierter Werbung",
+      "why": "Die AEPD verlangt bei Profiling eine einfache Erklärung der Logik, der Bedeutung und der möglichen Folgen sowie das Widerspruchsrecht. Personalisierte Werbung ist ein typischer Profiling-Fall; die pauschale Aussage „personalisierte Werbung“ genügt nicht.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 12; Art. 13.2.f RGPD; AEPD-Decálogo Nr. 8.",
+      "source": "AEPD-Nota técnica Apps; AEPD-Decálogo"
+    },
+    {
+      "pitfall": "App-Store-Datenschutzlabel und Policy widersprechen sich",
+      "why": "Die AEPD fordert Konsistenz zwischen App-Store-Informationen und App-Policy. Das Apple-App-Privacy-Label und der ATT-Purpose-String müssen die tatsächlichen Datenflüsse (Werbe-ID, Kontaktformular, HealthKit) widerspiegeln.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 5; Apple App Store Review Guidelines / App Privacy Details.",
+      "source": "AEPD-Nota técnica Apps"
+    },
+    {
+      "pitfall": "Cookies/Analytics auf der GitHub-Pages-Datenschutzseite ohne Hinweis",
+      "why": "Falls die Seite Cookies, Analytics oder externe Schriftarten/Embeds einsetzt, gilt Art. 22.2 LSSI: vorherige Information und Einwilligung für nicht technisch notwendige Technologien. Auch Hosting-Logs können IP-Adressen verarbeiten; die Aussage „keine Serverdaten“ ist dann falsch.",
+      "evidence": "Art. 22.2 LSSI; AEPD-Cookie-Leitfaden 2024; AEPD-Nota técnica Apps Nr. 24.",
+      "source": "AEPD-Cookie-Leitfaden; LSSI"
+    },
+    {
+      "pitfall": "„Responsable“ statt „responsable del tratamiento“ und andere unpräzise Begriffe",
+      "why": "Die spanische Fassung der SkiExplorer-Policy verwendet „Responsable“ als Überschrift und „El proveedor“ für den Verantwortlichen. Das ist verständlich, aber rechtlich unpräzise; die AEPD erwartet die gesetzlichen Begriffe. Auch „procesa“ statt „trata“ und „autoridad de control“ ohne AEPD-Nennung sind typische Schwächen.",
+      "evidence": "SkiExplorer-Policy, spanische Fassung, Abschnitte 1 und 9 (Ist-Stand); AEPD-Decálogo Nr. 1 und 5.",
+      "source": "SkiExplorer-Policy (Ist-Stand); AEPD-Decálogo"
+    },
+    {
+      "pitfall": "Deutsche Fassung wird in der spanischen Version als „auténtica“ bezeichnet",
+      "why": "Für spanische Verbraucher kann eine Klausel, die allein die deutsche Fassung für maßgeblich erklärt, die Verständlichkeit und Fairness der Information beeinträchtigen. Die spanische Fassung sollte für Spanien vollständig und referenzfähig sein; die deutsche Fassung kann für Deutschland maßgeblich bleiben.",
+      "evidence": "AEPD-Nota técnica Apps Nr. 6; AEPD PS/00047/2022 (Sprache als Teil der Informationspflicht).",
+      "source": "AEPD-Nota técnica Apps; AEPD PS/00047/2022"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "hoch",
+      "action": "Spanische Fassung als vollwertige, rechtlich geprüfte Version erstellen",
+      "details": "Die spanische Fassung nicht als Anhang der deutschen Fassung behandeln. Sie sollte von einer spanischen Muttersprachlerin/einem spanischen Muttersprachler mit Datenschutzkenntnissen geprüft werden, die gesetzlichen Begriffe (responsable del tratamiento, base jurídica, derechos, AEPD) korrekt verwenden und für Spanien vollständig sein. Für Spanien sollte die spanische Fassung die Referenz sein; die deutsche Fassung kann für Deutschland maßgeblich bleiben."
+    },
+    {
+      "priority": "hoch",
+      "action": "AEPD als Beschwerdestelle ausdrücklich nennen",
+      "details": "In die spanische Fassung einen Abschnitt „Autoridad de control“ mit „Agencia Española de Protección de Datos (AEPD)“, Anschrift C/ Jorge Juan, 6, 28001 Madrid, Website https://www.aepd.es und sede electrónica https://sedeagpd.gob.es aufnehmen. Den Hinweis auf das Recht, sich an die AEPD zu wenden, mit dem Hinweis verbinden, dass die AEPD die Beschwerde prüft und der Verantwortliche vorher kontaktiert werden kann."
+    },
+    {
+      "priority": "hoch",
+      "action": "Rechteabschnitt vollständig neu fassen",
+      "details": "Alle Rechte nach Art. 15–22 RGPD einzeln nennen: acceso, rectificación, supresión, limitación del tratamiento, portabilidad, oposición. Ergänzen: retirada del consentimiento, derecho a no ser objeto de decisiones individuales automatizadas (incluido el perfilado), reclamación ante la AEPD. Konkreten Kontakt, Verfahren, Antwortfrist von einem Monat und Kostenfreiheit angeben. Bei lokalen Daten auf Löschung in der App/Deinstallation verweisen; bei Werbedaten die eigene Zuständigkeit klarstellen."
+    },
+    {
+      "priority": "hoch",
+      "action": "Rechtsgrundlagen pro Finalität in einer Tabelle dokumentieren",
+      "details": "Tabelle mit Finalität, Datenkategorien, Rechtsgrundlage (Art. 6.1.a/b/c/d/e/f RGPD), Empfängern, Übermittlung und Speicherdauer. Für das Kontaktformular die Rechtsgrundlage prüfen: Bei einer reinen Kontaktanfrage ist Art. 6.1.b RGPD (Vertrag) oft nicht tragfähig; Art. 6.1.a (Einwilligung) oder Art. 6.1.f (berechtigtes Interesse) sind regelmäßig näherliegend. Für HealthKit Art. 9.2.a (ausdrückliche Einwilligung) separat ausweisen."
+    },
+    {
+      "priority": "hoch",
+      "action": "Übermittlungen in die USA für Apple, Google und Formspree konkretisieren",
+      "details": "Für jeden Empfänger prüfen und im Text nennen: Empfänger, Land, Rolle, Garantie (EU-US Data Privacy Framework, SCC, ggf. ergänzende Maßnahmen), Link zur Datenschutzerklärung und Informationen, wie eine Kopie der Garantien erhältlich ist. Bei Formspree die DPA/SCC und die eigene Datenschutzerklärung prüfen; bei Google die AdMob-Datenschutzbedingungen und die EU-Consent-Anforderungen; bei Apple die MapKit-/WeatherKit-/HealthKit-Bedingungen."
+    },
+    {
+      "priority": "hoch",
+      "action": "Speicherdauer und Lösch-/Blockierungskonzept ergänzen",
+      "details": "Tabelle mit konkreten Fristen: lokale Daten bis Löschung/Deinstallation; Kontaktanfragen bis Erledigung + gesetzliche Aufbewahrung; Werbedaten nach Google-Vorgaben; Hosting-Logs nach GitHub-Vorgaben. Nach Zweckwegfall Löschung und Blockierung nach Art. 32 LOPDGDD vorsehen; ein internes Löschkonzept und eine Nachweisdokumentation anlegen."
+    },
+    {
+      "priority": "hoch",
+      "action": "HealthKit-Abschnitt mit ausdrücklicher Einwilligung und klarer Zweckbindung",
+      "details": "Klarstellen: HealthKit wird nur beschrieben, keine Gesundheitsdaten werden gelesen; das Schreiben erfolgt ausschließlich auf Nutzeranfrage; die Daten werden nicht an eigene Server oder Werbepartner übermittelt und nicht für Werbung/Profiling verwendet; Rechtsgrundlage ist die ausdrückliche Einwilligung (Art. 9.2.a RGPD); Löschung in der Health-App und Widerruf in den iOS-Einstellungen sind möglich. Die Einwilligung getrennt von Werbe-/Tracking-Einwilligungen einholen."
+    },
+    {
+      "priority": "hoch",
+      "action": "Altersgrenze für Spanien auf 14 Jahre korrigieren",
+      "details": "In der spanischen Fassung „menores de 14 años“ und „patria potestad o tutela“ verwenden. Wenn die App nicht an Kinder gerichtet ist, klarstellen, dass keine wissentliche Verarbeitung von Daten unter 14 Jahren erfolgt. Falls die App für Jugendliche attraktiv ist, einen Altershinweis und ggf. eine Eltern-Einwilligung vorsehen; keine personalisierte Werbung für Minderjährige."
+    },
+    {
+      "priority": "hoch",
+      "action": "Werbe-/Tracking-Consent technisch und dokumentarisch absichern",
+      "details": "AdMob erst nach ATT-Abfrage und UMP-Consent initialisieren; keine Werbe-ID und keine nicht notwendigen SDK-Daten vor der Einwilligung senden. UMP so konfigurieren, dass „Ablehnen“ genauso einfach wie „Zustimmen“ ist, eine granularere Auswahl möglich ist und die Wahl jederzeit unter „Datenschutzoptionen“ geändert werden kann. Einwilligungsnachweise (Zeitpunkt, Version, Auswahl) speichern; ATT-Purpose-String und App-Store-Label in Spanisch konsistent formulieren."
+    },
+    {
+      "priority": "hoch",
+      "action": "Berechtigungs- und SDK-Tabelle in die Policy aufnehmen",
+      "details": "Für Standort, ATT/Tracking, HealthKit-Schreiben und ggf. Mitteilungen: Berechtigung, Zweck, Umfang (Lesen/Schreiben), Vorder-/Hintergrund, SDK/Anbieter und Widerrufsweg in den iOS-Einstellungen. Die AEPD verlangt, dass die Policy die über SDKs möglichen Zugriffe und Finalitäten offenlegt; die Systemabfrage allein reicht nicht."
+    },
+    {
+      "priority": "mittel",
+      "action": "Informationsschichten in App und App Store umsetzen",
+      "details": "Erste Schicht in der App (z. B. Onboarding oder „Über und Quellen“): Verantwortlicher, einfache Zweckbeschreibung inkl. Profiling, Rechtsgrundlage, Empfänger/Transfer, Rechte, Link zur vollständigen Erklärung. Zugriff aus der App maximal zwei Klicks; vollständige Erklärung auch im App-Store-Eintrag und auf der GitHub-Pages-Seite. Die Inhalte müssen überall identisch sein."
+    },
+    {
+      "priority": "mittel",
+      "action": "Absolute Aussagen über „keine Daten“ entfernen und durch konkrete Datenflüsse ersetzen",
+      "details": "Sätze wie „El proveedor no almacena en servidores ningún dato personal“ oder „la aplicación no transmite datos personales a un servidor“ sind mit MapKit, WeatherKit, AdMob und Formspree nicht haltbar. Formulierungen wie „Wir speichern keine Standort- oder Aufzeichnungsdaten auf eigenen Servern; die folgenden Dienste erhalten die genannten Daten …“ verwenden. Das erhöht Glaubwürdigkeit und vermeidet Widersprüche zur App-Store-Erklärung."
+    },
+    {
+      "priority": "mittel",
+      "action": "Rollen von Apple, Google und Formspree prüfen und dokumentieren",
+      "details": "Verträge und Bedingungen prüfen: Auftragsverarbeitung (Art. 28 RGPD), gemeinsame Verantwortlichkeit (Art. 26 RGPD) oder eigenständige Verantwortlichkeit. Google AdMob nicht pauschal als Auftragsverarbeiter darstellen; die Rolle kann je nach Dienst und Kontext unterschiedlich sein. Die Ergebnisse in der Policy und im Verzeichnis der Verarbeitungstätigkeiten dokumentieren."
+    },
+    {
+      "priority": "mittel",
+      "action": "Cookie-/Hosting-Abschnitt für die GitHub-Pages-Seite ergänzen",
+      "details": "Prüfen, ob die Datenschutzseite Cookies, Analytics, externe Schriftarten, Embeds oder Formspree-Skripte lädt. Nur technisch notwendige Cookies ohne Einwilligung; für nicht notwendige Cookies/Analytics einen LSSI-konformen Hinweis mit Ablehnungsmöglichkeit vorsehen. Hosting-Logs von GitHub Pages (IP-Adressen) als mögliche Verarbeitung erwähnen, statt „keine Serverdaten“ zu behaupten."
+    },
+    {
+      "priority": "mittel",
+      "action": "Versions- und Änderungsmanagement einführen",
+      "details": "Datum und Version der spanischen Fassung sichtbar machen; bei wesentlichen Änderungen (neue SDKs, neue Zwecke, neue Empfänger) die Erklärung aktualisieren und die Nutzer informieren. Die fünf Sprachfassungen synchron halten; die spanische Fassung nicht hinter der deutschen zurücklassen. Änderungshistorie und Freigaben archivieren."
+    },
+    {
+      "priority": "mittel",
+      "action": "AEPD-Tools als Checkliste nutzen, aber nicht ungeprüft übernehmen",
+      "details": "„Facilita EMPRENDE“ der AEPD kann als Strukturhilfe für eine zweiseitige Information und eine Datenschutzerklärung für Start-ups/Apps dienen. Wegen Werbe-Tracking, HealthKit und US-Transfers ist die App kein reiner Low-Risk-Fall; die generierten Texte müssen an die tatsächlichen Datenflüsse angepasst und rechtlich geprüft werden."
+    },
+    {
+      "priority": "mittel",
+      "action": "Einwilligungsnachweise und Rechte-Workflow dokumentieren",
+      "details": "Für ATT/UMP: Zeitpunkt, Version der Consent-Nachricht, Auswahl und Widerruf speichern. Für Betroffenenanfragen: Eingangskanal, Identitätsprüfung, Bearbeitungsfrist (ein Monat), Antwort und Löschung/Blockierung dokumentieren. Ein simples E-Mail-Postfach oder Formular mit klarer Zuständigkeit ist für einen Ein-Entwickler-Betrieb ausreichend, muss aber tatsächlich funktionieren."
+    },
+    {
+      "priority": "niedrig",
+      "action": "DPD-Bedarf prüfen und dokumentieren",
+      "details": "Ein DPD ist nicht automatisch erforderlich. Prüfen, ob die Kernaktivitäten eine umfangreiche regelmäßige und systematische Überwachung oder umfangreiche Verarbeitung besonderer Kategorien umfassen. Bei HealthKit-Schreiben und AdMob ist die Schwelle wahrscheinlich nicht erreicht, aber die Einschätzung sollte dokumentiert werden. Falls ein DPD bestellt wird, Kontaktdaten in die Policy aufnehmen und die Bestellung innerhalb von 10 Werktagen an die AEPD melden."
+    },
+    {
+      "priority": "niedrig",
+      "action": "Regelmäßige Überprüfung (mindestens jährlich)",
+      "details": "Bei Änderungen an iOS, AdMob, Apple MapKit/WeatherKit, Formspree oder der App-Funktionalität die Datenflüsse und die Policy überprüfen. AEPD-Leitfäden und Rechtsprechung beobachten; die spanische Fassung bei Änderungen der deutschen Fassung zeitnah nachziehen."
+    }
+  ],
+  "sources": [
+    {
+      "id": "aepd-apps-2019",
+      "title": "El deber de informar y otras medidas de responsabilidad proactiva en apps para dispositivos móviles",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2019",
+      "type": "Nota técnica / Leitfaden",
+      "url": "https://www.aepd.es/guias/nota-tecnica-apps-moviles.pdf",
+      "relevance": "Kernquelle für App-Pflichten: Policy in App und App Store, max. 2 Klicks, Sprache, App-spezifische Informationen, Berechtigungen, granulare Einwilligung, Retention, Profiling, internationale Transfers, SDK-Kontrolle."
+    },
+    {
+      "id": "aepd-android-adid-2019",
+      "title": "Control del usuario en la personalización de anuncios en Android",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2019",
+      "type": "Nota técnica",
+      "url": "https://www.aepd.es/guias/nota-tecnica-android-advertising-id.pdf",
+      "relevance": "Werbe-IDs (IDFA/AAID) als personenbezogene Daten; Datenflüsse an Werbenetzwerke bereits beim App-Start; Grenzen der Deaktivierung personalisierter Werbung; Empfehlungen für Entwickler und SDK-Anbieter."
+    },
+    {
+      "id": "aepd-cookies-2024",
+      "title": "Guía sobre el uso de las cookies (actualizada en mayo de 2024)",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2024",
+      "type": "Leitfaden",
+      "url": "https://www.aepd.es/guias/guia-cookies.pdf",
+      "relevance": "Consentimiento previo, granular und widerruflich; Ablehnen auf derselben Ebene wie Akzeptieren; keine vorausgewählten Kästchen; „Seguir navegando“ kein Consent; 24-Monats-Erneuerung; Dark Patterns; Anwendung auf Apps/Gerätespeicher."
+    },
+    {
+      "id": "aepd-decalogo-2018",
+      "title": "Decálogo para la adaptación al RGPD de las políticas de privacidad en internet",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2018",
+      "type": "Leitfaden / Checkliste",
+      "url": "https://www.aepd.es/sites/default/files/2019-09/decalogo-politicas-de-privacidad-adaptacion-RGPD.pdf",
+      "relevance": "10 konkrete Prüffragen für die Policy: Verantwortlicher, Finalität/Rechtsgrundlage, Einwilligung, Retention, Rechte, Empfänger, Pflichtangaben, Profiling, internationale Transfers, Darstellung/Informationsschichten."
+    },
+    {
+      "id": "aepd-derecho-informacion",
+      "title": "Derecho de información",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2023",
+      "type": "Informatische Seite",
+      "url": "https://www.aepd.es/derechos-y-deberes/conoce-tus-derechos/derecho-de-informacion",
+      "relevance": "AEPD-Empfehlung zur Information in zwei Schichten: erste Schicht mit Identität, Finalitäten inkl. Profiling, Rechtsgrundlage, Empfänger/Transfer und Rechten; zweite Schicht mit Details."
+    },
+    {
+      "id": "aepd-faq-0217",
+      "title": "¿Qué información debe facilitarse cuando los datos se obtengan directamente del afectado?",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "o. J.",
+      "type": "FAQ",
+      "url": "https://www.aepd.es/preguntas-frecuentes/2-tus-obligaciones-como-responsable-del-tratamiento/6-el-deber-de-informacion/FAQ-0217-que-informacion-debe-facilitarse-cuando-los-datos-se-obtengan-directamente-del-afectado",
+      "relevance": "Detaillierte Liste der Pflichtangaben in der ersten und zweiten Informationsschicht; Grundlage für die Inhaltsprüfung der spanischen Policy."
+    },
+    {
+      "id": "aepd-tracking-2020",
+      "title": "Medidas para minimizar el seguimiento en internet",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2020",
+      "type": "Nota técnica",
+      "url": "https://www.aepd.es/sites/default/files/2020-09/nota-tecnica-evitar-seguimiento.pdf",
+      "relevance": "Tracking über Werbe-IDs, Cookies, Local Storage und geräteübergreifende Kennungen; Empfehlungen zur Minimierung und zur Kontrolle durch Nutzer."
+    },
+    {
+      "id": "boe-lopdgdd",
+      "title": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)",
+      "publisher": "Boletín Oficial del Estado (BOE)",
+      "year": "2018",
+      "type": "Gesetz (konsolidierte Fassung)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+      "relevance": "Offizieller Gesetzestext: Art. 7 (14 Jahre), Art. 9 (besondere Kategorien), Art. 11 (Information in Schichten), Art. 32 (Blockierung), Art. 44–56 (AEPD), Art. 72–78 (Sanktionen/Verjährung), Titel X (digitale Rechte)."
+    },
+    {
+      "id": "aepd-ps-00047-2022",
+      "title": "Resolución PS/00047/2022 (EXP202105309) – Ackermann & Schwartz Attorneys at Law SLP",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2022",
+      "type": "Sanktionsentscheidung",
+      "url": "https://www.aepd.es/documento/ps-00047-2022.pdf",
+      "relevance": "5.000 EUR Strafe für eine nur englische und unvollständige Datenschutzerklärung (Art. 13 RGPD); insgesamt 10.000 EUR inkl. fehlender Einwilligung. Belegt die spanische Sprachpflicht und die Pflichtangaben."
+    },
+    {
+      "id": "aepd-pa-00052-2025",
+      "title": "Resolución PA/00052/2025 (EXP202415305) – Club Judo Dojo Tarraco",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2025",
+      "type": "Apercibimiento-Entscheidung",
+      "url": "https://www.aepd.es/documento/pa-00052-2025.pdf",
+      "relevance": "App-Fall: nicht offengelegte Datenweitergabe über eine App an das Consell Comarcal del Tarragonès – Àrea d’Esports, obwohl die Politik „keine Weitergabe“ behauptete; unvollständige zweite Informationsschicht; AEPD-Apercibimiento."
+    },
+    {
+      "id": "pwc-ps-00070-2019",
+      "title": "Sanción de la AEPD por incumplir el RGPD: 5 millones de euros por infracción de los artículos 6, 13 y 14",
+      "publisher": "PwC España (Periscopio Fiscal y Legal)",
+      "year": "o. J. (zu PS/00070/2019)",
+      "type": "Kanzlei-/Wirtschaftsprüfungsanalyse",
+      "url": "https://periscopiofiscalylegal.pwc.es/sancion-de-la-aepd-por-incumplir-el-rgpd-5-millones-de-euros-por-infraccion-de-los-articulos-6-13-y-14",
+      "relevance": "Fallanalyse: 2 Mio. EUR für Art. 13/14 RGPD und 3 Mio. EUR für Art. 6 RGPD; unpräzise Sprache, unklare Finalitäten, negative Opt-out-Kästchen und pauschale Einwilligung. Wichtiges Beispiel für typische Policy-Fehler."
+    },
+    {
+      "id": "osborne-lopdgdd",
+      "title": "La entrada en vigor de la Ley Orgánica de Protección de Datos y Garantía de los Derechos Digitales",
+      "publisher": "Osborne Clarke",
+      "year": "2018",
+      "type": "Kanzleianalyse",
+      "url": "https://www.osborneclarke.com/es/insights/la-entrada-en-vigor-de-la-ley-organica-de-proteccion-de-datos-y-garantia-de-los-derechos-digitales",
+      "relevance": "Überblick über die LOPDGDD: 14 Jahre, Informationsschichten mit Gesetzesrang, DPD-Regelungen, Sanktionskategorien und Verjährungsfristen, digitale Rechte."
+    },
+    {
+      "id": "cuatrecasas-cookies-2024",
+      "title": "Entra en vigor el nuevo criterio de la AEPD sobre uso de cookies",
+      "publisher": "Cuatrecasas",
+      "year": "2024",
+      "type": "Kanzleianalyse",
+      "url": "https://www.cuatrecasas.com/es/spain/propiedad-intelectual/art/entra-vigor-nuevo-criterio-aepd-uso-de-cookies",
+      "relevance": "Analyse der AEPD-Cookie-Kriterien 2023/2024: Ablehnen auf der ersten Ebene, gleiche Gestaltung wie Akzeptieren, keine Dark Patterns, Ausnahmen für technische Cookies."
+    },
+    {
+      "id": "aepd-facilita-emprende",
+      "title": "Facilita EMPRENDE",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "o. J.",
+      "type": "Selbstbedienungstool",
+      "url": "https://www.aepd.es/guias-y-herramientas/herramientas/facilita-emprende",
+      "relevance": "Kostenloses AEPD-Tool für Start-ups/Apps; generiert eine zweiseitige Informationspflicht und eine Datenschutzerklärung. Als Strukturhilfe nutzbar, aber wegen Werbe-Tracking/HealthKit/US-Transfers nicht ungeprüft übernehmen."
+    },
+    {
+      "id": "aepd-apps-press-2019",
+      "title": "La AEPD publica unas directrices orientadas a aplicaciones móviles educativas y de actividad física, bienestar y salud",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2019",
+      "type": "Pressemitteilung",
+      "url": "https://www.aepd.es/es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-unas-directrices-orientadas-aplicaciones",
+      "relevance": "Offizielle Einordnung der App-Leitlinien: einfacher Zugang zur Policy, klare Identifikation des Verantwortlichen, konsistente Informationen in App und Store, altersgerechte Sprache."
+    },
+    {
+      "id": "aepd-privacy-legal",
+      "title": "Política de privacidad y aviso legal",
+      "publisher": "Agencia Española de Protección de Datos (AEPD)",
+      "year": "2026",
+      "type": "Offizielle Website",
+      "url": "https://www.aepd.es/politica-de-privacidad-y-aviso-legal",
+      "relevance": "Bestätigt Anschrift, Telefon und Selbstdarstellung der AEPD; nützlich für die korrekte Angabe der Beschwerdestelle in der Policy."
+    }
+  ]
+}

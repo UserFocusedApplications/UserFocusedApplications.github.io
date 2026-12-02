@@ -1,0 +1,815 @@
+{
+ "language": "de",
+ "countries": [
+  {
+   "code": "AT",
+   "name": "Österreich",
+   "region": "EU/EWR",
+   "legalFramework": "DSGVO (unmittelbar anwendbar) + Datenschutzgesetz (DSG, BGBl. I Nr. 165/1999 idgF) + TKG 2021",
+   "supervisoryAuthority": "Österreichische Datenschutzbehörde (DSB)",
+   "summary": "Die DSGVO gilt unmittelbar; das DSG ergänzt sie. Besonderheiten: Grundrecht auf Datenschutz in § 1 DSG, Einwilligungsalter 14 (§ 4 Abs. 4), Verwarnungspraxis (§ 11), Beschwerdefristen (§ 24), Verwaltungsstrafen bis EUR 50.000 (§ 62). Für Tracking auf Endgeräten gilt zusätzlich § 165 Abs. 3 TKG 2021."
+  },
+  {
+   "code": "CH",
+   "name": "Schweiz",
+   "region": "Nicht EU/EWR – Drittstaat",
+   "legalFramework": "Bundesgesetz über den Datenschutz (DSG, SR 235.1, revidiert, in Kraft seit 1.9.2023) + DSV (SR 235.11) + FMG Art. 45c",
+   "supervisoryAuthority": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB)",
+   "summary": "Eigenes, DSGVO-ähnliches Recht, aber keine DSGVO-Geltung allein wegen Nutzern in der Schweiz. Informationspflicht Art. 19, Auslandbekanntgabe Art. 16/17, Terminalequipment-Regel Art. 45c FMG, Bussen bis CHF 250.000 (Art. 60) nur bei vorsätzlicher Informationspflichtverletzung und auf Antrag."
+  }
+ ],
+ "authority": [
+  {
+   "country": "AT",
+   "name": "Österreichische Datenschutzbehörde",
+   "shortName": "DSB",
+   "address": "Barichgasse 40–42, 1030 Wien, Österreich",
+   "phone": "+43 1 52 152-0",
+   "email": "dsb@dsb.gv.at",
+   "web": "https://dsb.gv.at",
+   "competences": [
+    "Aufsicht über DSGVO und DSG",
+    "Beschwerden nach Art. 77 DSGVO/§ 24 DSG",
+    "Verwarnungen und Geldbußen",
+    "Meldung von Datenschutzverletzungen (Art. 33 DSGVO)"
+   ],
+   "complaintNotes": "Beschwerde muss die Angaben nach § 24 Abs. 2 DSG enthalten. Anspruch erlischt binnen eines Jahres ab Kenntnis, längstens binnen drei Jahren ab Ereignis (§ 24 Abs. 4 DSG). Beschwerde grundsätzlich unentgeltlich; bei missbräuchlicher Beschwerde Gebühr bis EUR 400 möglich.",
+   "notes": [
+    "Monokratisch organisierte, unabhängige Behörde",
+    "Kein zusätzlicher österreichischer Schwellenwert für Datenschutzbeauftragte; Art. 37 DSGVO gilt"
+   ]
+  },
+  {
+   "country": "CH",
+   "name": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter",
+   "shortName": "EDÖB",
+   "address": "Feldeggweg 1, 3003 Bern, Schweiz",
+   "phone": "+41 58 462 43 95 (Hotline Mo–Fr 10:00–11:30)",
+   "email": "info@edoeb.admin.ch",
+   "web": "https://www.edoeb.admin.ch",
+   "competences": [
+    "Aufsicht und Beratung",
+    "Untersuchungen und Verfügungen",
+    "Empfehlungen",
+    "Anzeige bei der Strafverfolgungsbehörde",
+    "Entgegennahme von Meldungen über Verletzungen der Datensicherheit (Art. 24 DSG)"
+   ],
+   "complaintNotes": "Anzeige/Beschwerde beim EDÖB möglich; der EDÖB verhängt keine Bussen. Bussen nach Art. 60–63 DSG werden auf Antrag von den kantonalen Strafverfolgungsbehörden bzw. Gerichten verhängt.",
+   "notes": [
+    "Keine Bußgeldkompetenz des EDÖB",
+    "Meldung von Datensicherheitsverletzungen über das Data-Breach-Meldeportal",
+    "Vertretung nach Art. 14 DSG nur unter kumulativen Voraussetzungen"
+   ]
+  }
+ ],
+ "nationalLaws": [
+  {
+   "country": "AT",
+   "law": "Datenschutzgesetz (DSG)",
+   "citation": "BGBl. I Nr. 165/1999 idgF",
+   "provisions": [
+    {
+     "ref": "§ 1 DSG",
+     "title": "Grundrecht auf Datenschutz",
+     "relevance": "Verfassungsrechtliches Grundrecht; unabhängig von der DSGVO verletzbar."
+    },
+    {
+     "ref": "§ 4 Abs. 4 DSG",
+     "title": "Einwilligungsalter 14",
+     "relevance": "Bei Diensten der Informationsgesellschaft ist die Einwilligung ab 14 Jahren wirksam; nicht 16 wie in der DSGVO."
+    },
+    {
+     "ref": "§ 4 Abs. 6 DSG",
+     "title": "Auskunft und Geschäftsgeheimnis",
+     "relevance": "Auskunft kann bei Gefährdung von Geschäfts- oder Betriebsgeheimnissen eingeschränkt werden."
+    },
+    {
+     "ref": "§ 11 DSG",
+     "title": "Verwarnung durch die DSB",
+     "relevance": "Bei erstmaligen Verstößen soll die DSB proportional verwarnen."
+    },
+    {
+     "ref": "§ 24 DSG",
+     "title": "Beschwerde an die DSB",
+     "relevance": "Formelle Anforderungen und Fristen (1 Jahr ab Kenntnis, max. 3 Jahre)."
+    },
+    {
+     "ref": "§ 30 DSG",
+     "title": "Geldbußen gegen juristische Personen",
+     "relevance": "DSB kann Geldbußen gegen juristische Personen verhängen (Art. 83 DSGVO)."
+    },
+    {
+     "ref": "§ 62 DSG",
+     "title": "Verwaltungsstrafbestimmung",
+     "relevance": "Geldstrafe bis EUR 50.000 für bestimmte vorsätzliche Verstöße (u. a. Datengeheimnis, widerrechtlicher Zugang, Bildverarbeitung)."
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "law": "Telekommunikationsgesetz 2021 (TKG 2021)",
+   "citation": "BGBl. I Nr. 190/2021",
+   "provisions": [
+    {
+     "ref": "§ 165 Abs. 3 TKG 2021",
+     "title": "Speicherung/Zugriff auf Endeinrichtungen",
+     "relevance": "Anbieter von Diensten der Informationsgesellschaft (Apps) müssen über Daten, Rechtsgrundlage, Zwecke und Speicherdauer informieren; Ermittlung nur mit aktiver Einwilligung nach klarer und umfassender Information. Technisch notwendige Speicherung ist ausgenommen. Gilt zusätzlich zur DSGVO."
+    }
+   ]
+  },
+  {
+   "country": "CH",
+   "law": "Bundesgesetz über den Datenschutz (DSG)",
+   "citation": "SR 235.1, Fassung vom 7. Juli 2025 (revDSG, in Kraft seit 1.9.2023)",
+   "provisions": [
+    {
+     "ref": "Art. 3 DSG",
+     "title": "Räumlicher Geltungsbereich",
+     "relevance": "Gilt für Sachverhalte, die sich in der Schweiz auswirken, auch wenn sie im Ausland veranlasst werden."
+    },
+    {
+     "ref": "Art. 5 DSG",
+     "title": "Begriffe",
+     "relevance": "Personendaten, Bearbeiten, Bekanntgeben, Profiling, besonders schützenswerte Personendaten (u. a. Gesundheitsdaten)."
+    },
+    {
+     "ref": "Art. 6 DSG",
+     "title": "Grundsätze",
+     "relevance": "Rechtmässigkeit, Treu und Glauben, Verhältnismässigkeit, Zweckbindung, Datenrichtigkeit, Einwilligung; ausdrückliche Einwilligung bei besonders schützenswerten Daten und Profiling mit hohem Risiko."
+    },
+    {
+     "ref": "Art. 7 DSG",
+     "title": "Privacy by Design/Default",
+     "relevance": "Datenschutz durch Technik und datenschutzfreundliche Voreinstellungen."
+    },
+    {
+     "ref": "Art. 10 DSG",
+     "title": "Datenschutzberater",
+     "relevance": "Für private Verantwortliche freiwillig; nicht mit dem DSGVO-Datenschutzbeauftragten gleichzusetzen."
+    },
+    {
+     "ref": "Art. 12 DSG",
+     "title": "Verzeichnis der Bearbeitungstätigkeiten",
+     "relevance": "Pflicht für Verantwortliche und Auftragsbearbeiter; Ausnahme für Unternehmen mit weniger als 250 Mitarbeitenden und geringem Risiko (Art. 12 Abs. 5)."
+    },
+    {
+     "ref": "Art. 14 DSG",
+     "title": "Vertretung in der Schweiz",
+     "relevance": "Ausländische Verantwortliche nur bei kumulativ: Angebot/Beobachtung in CH, umfangreiche und regelmässige Bearbeitung, hohes Risiko."
+    },
+    {
+     "ref": "Art. 16–17 DSG",
+     "title": "Bekanntgabe ins Ausland",
+     "relevance": "Angemessener Schutz (Anhang 1 DSV) oder geeignete Garantien (SCC, BCR) oder Ausnahme; USA: Swiss-U.S. DPF nur für zertifizierte Unternehmen."
+    },
+    {
+     "ref": "Art. 19 DSG",
+     "title": "Informationspflicht",
+     "relevance": "Mindestangaben: Identität/Kontakt des Verantwortlichen, Zweck, Empfänger; bei indirekter Beschaffung zusätzlich Datenkategorien; bei Auslandbekanntgabe Staat und Garantien; bei indirekter Beschaffung innerhalb eines Monats."
+    },
+    {
+     "ref": "Art. 22 DSG",
+     "title": "Datenschutz-Folgenabschätzung",
+     "relevance": "Bei hohem Risiko; insbesondere umfangreiche besonders schützenswerte Daten oder systematische umfangreiche Überwachung."
+    },
+    {
+     "ref": "Art. 24 DSG",
+     "title": "Meldung von Verletzungen der Datensicherheit",
+     "relevance": "Meldung an EDÖB so rasch als möglich bei voraussichtlich hohem Risiko; keine 72-Stunden-Frist wie Art. 33 DSGVO."
+    },
+    {
+     "ref": "Art. 25 DSG",
+     "title": "Auskunftsrecht",
+     "relevance": "Auskunft über Bearbeitung, Daten, Zweck, Aufbewahrungsdauer, Empfänger, Auslandbekanntgabe usw."
+    },
+    {
+     "ref": "Art. 28 DSG",
+     "title": "Recht auf Datenherausgabe oder -übertragung",
+     "relevance": "Daten, die die betroffene Person bekannt gegeben hat, in gängigem elektronischen Format; kostenlos."
+    },
+    {
+     "ref": "Art. 30–31 DSG",
+     "title": "Persönlichkeitsverletzung und Rechtfertigung",
+     "relevance": "Kein allgemeines Rechtsgrundlagenerfordernis wie Art. 6 DSGVO; Rechtfertigung durch Einwilligung, überwiegendes Interesse oder Gesetz."
+    },
+    {
+     "ref": "Art. 32 DSG",
+     "title": "Rechtsansprüche",
+     "relevance": "Berichtigung, Löschung/Vernichtung, Verbot der Bearbeitung/Bekanntgabe, Bestreitungsvermerk; zivilrechtlich nach Art. 28 ff. ZGB."
+    },
+    {
+     "ref": "Art. 60 DSG",
+     "title": "Verletzung von Informationspflichten",
+     "relevance": "Busse bis CHF 250.000 bei vorsätzlicher falscher/unvollständiger Auskunft oder vorsätzlicher Unterlassung der Information nach Art. 19 Abs. 1/2; auf Antrag."
+    },
+    {
+     "ref": "Art. 64 DSG",
+     "title": "Widerhandlungen in Geschäftsbetrieben",
+     "relevance": "Ersatzbusse gegen den Geschäftsbetrieb bis CHF 50.000 möglich, wenn Ermittlung der natürlichen Personen unverhältnismässig."
+    }
+   ]
+  },
+  {
+   "country": "CH",
+   "law": "Fernmeldegesetz (FMG)",
+   "citation": "SR 780.10",
+   "provisions": [
+    {
+     "ref": "Art. 45c FMG",
+     "title": "Speicherung und Zugriff auf Endeinrichtungen",
+     "relevance": "Informationspflicht und Widerspruchsmöglichkeit für Cookies und ähnliche Technologien in Apps und Webseiten; gilt kumulativ zum DSG."
+    },
+    {
+     "ref": "Art. 53 FMG",
+     "title": "Busse",
+     "relevance": "Vorsätzliche oder fahrlässige Verletzung von Art. 45c FMG: Busse bis CHF 5.000."
+    }
+   ]
+  },
+  {
+   "country": "CH",
+   "law": "Datenschutzverordnung (DSV)",
+   "citation": "SR 235.11",
+   "provisions": [
+    {
+     "ref": "Anhang 1 DSV",
+     "title": "Staatenliste",
+     "relevance": "Liste der Staaten mit angemessenem Datenschutz; USA seit 15.9.2024 nur für zertifizierte Unternehmen des Swiss-U.S. DPF."
+    }
+   ]
+  }
+ ],
+ "mandatoryItems": [
+  {
+   "id": "controller",
+   "item": "Identität und Kontaktdaten des Verantwortlichen",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 13 Abs. 1 lit. a DSGVO",
+    "CH": "Art. 19 Abs. 2 lit. a DSG"
+   },
+   "appSpecific": "Name, Anschrift und E-Mail des App-Anbieters; kein Konto, daher keine kontobezogene Stelle."
+  },
+  {
+   "id": "purposes",
+   "item": "Zwecke der Verarbeitung",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 13 Abs. 1 lit. c DSGVO",
+    "CH": "Art. 19 Abs. 2 lit. b DSG"
+   },
+   "appSpecific": "Standortsuche, Karten/Route, Wetter, Werbung, HealthKit-Schreibvorgang, Kontaktformular."
+  },
+  {
+   "id": "legalBasis",
+   "item": "Rechtsgrundlage",
+   "countries": [
+    "AT"
+   ],
+   "basis": {
+    "AT": "Art. 6 Abs. 1, Art. 13 Abs. 1 lit. c DSGVO",
+    "CH": "Kein allgemeines Rechtsgrundlagenerfordernis; Art. 30/31 DSG (Rechtfertigung)"
+   },
+   "appSpecific": "AT: Berechtigtes Interesse (App-Funktion), Einwilligung (Werbung/Tracking), Vertrag (Kontaktanfrage). CH: Rechtfertigung durch Einwilligung/überwiegendes Interesse; keine DSGVO-Sprache nötig."
+  },
+  {
+   "id": "recipients",
+   "item": "Empfänger und Auftragsverarbeiter",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 13 Abs. 1 lit. e DSGVO",
+    "CH": "Art. 19 Abs. 2 lit. c DSG"
+   },
+   "appSpecific": "Apple (MapKit, WeatherKit, HealthKit), Google AdMob (inkl. Mediationspartner), Formspree; jeweils Zweck und Rolle nennen."
+  },
+  {
+   "id": "internationalTransfer",
+   "item": "Drittlandübermittlung und Garantien",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 13 Abs. 1 lit. f, Art. 44 ff. DSGVO",
+    "CH": "Art. 19 Abs. 4, Art. 16–17 DSG"
+   },
+   "appSpecific": "USA: Formspree und Google; Angabe des Staates und der Garantien. EU-US DPF nur für zertifizierte Unternehmen; Swiss-US DPF separat prüfen; sonst SCCs."
+  },
+  {
+   "id": "retention",
+   "item": "Speicherdauer oder Kriterien",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 13 Abs. 2 lit. a DSGVO",
+    "CH": "Art. 19 Abs. 2 Einleitung, Art. 25 Abs. 2 lit. d DSG"
+   },
+   "appSpecific": "Standort nur lokal/Flüchtig; Kontaktanfragen bis Erledigung; Werbe-IDs nach Consent-Widerruf; keine Konten."
+  },
+  {
+   "id": "rights",
+   "item": "Betroffenenrechte",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 15–21, Art. 13 Abs. 2 lit. b/c DSGVO",
+    "CH": "Art. 25–28, Art. 32 DSG"
+   },
+   "appSpecific": "Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenherausgabe; bei CH „Recht auf Datenherausgabe oder -übertragung“ nennen."
+  },
+  {
+   "id": "complaint",
+   "item": "Beschwerderecht und Aufsichtsbehörde",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 77 DSGVO, § 24 DSG",
+    "CH": "Art. 49/50 DSG, Art. 32 DSG"
+   },
+   "appSpecific": "AT: DSB, Barichgasse 40–42, 1030 Wien, dsb@dsb.gv.at, dsb.gv.at. CH: EDÖB, Feldeggweg 1, 3003 Bern, edoeb.admin.ch."
+  },
+  {
+   "id": "withdrawal",
+   "item": "Widerruf der Einwilligung",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 7 Abs. 3 DSGVO",
+    "CH": "Art. 6 Abs. 6/7 DSG"
+   },
+   "appSpecific": "ATT-Einstellung, UMP-Consent-Einstellungen, iOS-Einstellungen; Widerruf so einfach wie Erteilung."
+  },
+  {
+   "id": "automatedDecision",
+   "item": "Automatisierte Einzelentscheidung",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 13 Abs. 2 lit. f, Art. 22 DSGVO",
+    "CH": "Art. 21 DSG"
+   },
+   "appSpecific": "Derzeit nicht anwendbar; AdMob-Personalisierung ist keine Entscheidung mit Rechtswirkung. Bei künftigen Features prüfen."
+  },
+  {
+   "id": "dataSource",
+   "item": "Herkunft der Daten bei indirekter Erhebung",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 14 DSGVO",
+    "CH": "Art. 19 Abs. 3 DSG"
+   },
+   "appSpecific": "Apple WeatherKit/MapKit liefern Wetter-/Kartendaten; keine Personenprofile. Formspree übermittelt Formularinhalt."
+  },
+  {
+   "id": "children",
+   "item": "Kinder und Einwilligungsalter",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "§ 4 Abs. 4 DSG, Art. 8 DSGVO",
+    "CH": "Kein festes Alter im DSG; Urteilsfähigkeit nach ZGB"
+   },
+   "appSpecific": "AT: 14 Jahre. CH: kein starres Alter; App-Store-Altersfreigabe und ZGB beachten. Keine gezielte Ansprache von Kindern."
+  },
+  {
+   "id": "tracking",
+   "item": "Tracking und Endeinrichtungen",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "§ 165 Abs. 3 TKG 2021",
+    "CH": "Art. 45c FMG"
+   },
+   "appSpecific": "AdMob/IDFA: Information, aktive Einwilligung (AT) bzw. Information + Widerspruch (CH); ATT und UMP; keine Werbe-ID ohne Zustimmung."
+  },
+  {
+   "id": "health",
+   "item": "Gesundheitsdaten/HealthKit",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 9 DSGVO",
+    "CH": "Art. 5 lit. c, Art. 6 Abs. 7 lit. a DSG"
+   },
+   "appSpecific": "HealthKit nur Schreiben; Gesundheitsdaten sind besonders schützenswert; Apple-Health-Berechtigung und ausdrückliche Einwilligung."
+  },
+  {
+   "id": "contactForm",
+   "item": "Kontaktformular und Formspree",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 13 DSGVO",
+    "CH": "Art. 19 DSG"
+   },
+   "appSpecific": "Formspree, Inc. (USA) als Auftragsverarbeiter nennen; Übermittlungsgrundlage (SCC/DPF) und Zweck angeben."
+  },
+  {
+   "id": "noAccount",
+   "item": "Kein Konto, kein Profil",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Transparenzgrundsatz Art. 5 Abs. 1 lit. a DSGVO",
+    "CH": "Art. 6 Abs. 2/3 DSG"
+   },
+   "appSpecific": "Klarstellen: keine Registrierung, kein Nutzerkonto, keine serverseitige Profilbildung durch den Anbieter."
+  },
+  {
+   "id": "changes",
+   "item": "Änderungen, Version und Sprache",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "basis": {
+    "AT": "Art. 12 Abs. 1 DSGVO",
+    "CH": "Art. 19 Abs. 2 DSG"
+   },
+   "appSpecific": "Versionsdatum, Änderungshinweis, deutsche Fassung maßgeblich, EN-Fallback; in-App und Web verlinkt."
+  }
+ ],
+ "wordingNotes": [
+  {
+   "country": "AT",
+   "note": "„Datenschutzbehörde“ oder „DSB“ verwenden, nicht „Datenschutzkommission“ (seit 2014 abgelöst)."
+  },
+  {
+   "country": "AT",
+   "note": "Begriffe: Verarbeitung, Verantwortlicher, Auftragsverarbeiter, personenbezogene Daten, Einwilligung, berechtigte Interessen."
+  },
+  {
+   "country": "AT",
+   "note": "Einwilligungsalter 14 Jahre nennen (§ 4 Abs. 4 DSG), nicht 16."
+  },
+  {
+   "country": "AT",
+   "note": "§ 1 DSG als Grundrecht auf Datenschutz erwähnen; die DSGVO allein ist nicht der einzige Maßstab."
+  },
+  {
+   "country": "AT",
+   "note": "Bei Tracking zusätzlich § 165 Abs. 3 TKG 2021 nennen; „technisch notwendig“ nur für wirklich notwendige Speicherung."
+  },
+  {
+   "country": "AT",
+   "note": "Beschwerdeweg mit DSB-Adresse und Hinweis auf § 24 DSG (1 Jahr/3 Jahre) ausformulieren."
+  },
+  {
+   "country": "CH",
+   "note": "Begriffe: Personendaten, Bearbeitung/bearbeiten, Verantwortlicher, Auftragsbearbeiter, besonders schützenswerte Personendaten, Datenschutzberater."
+  },
+  {
+   "country": "CH",
+   "note": "Nicht „Datenschutzbeauftragter“, sondern „Datenschutzberater“ (Art. 10 DSG); dieser ist freiwillig."
+  },
+  {
+   "country": "CH",
+   "note": "Nicht „Verarbeitungsverzeichnis“, sondern „Verzeichnis der Bearbeitungstätigkeiten“ (Art. 12 DSG)."
+  },
+  {
+   "country": "CH",
+   "note": "Nicht „Datenportabilität“, sondern „Recht auf Datenherausgabe oder -übertragung“ (Art. 28 DSG)."
+  },
+  {
+   "country": "CH",
+   "note": "Schweizer Orthografie: „ss“ statt „ß“ (massgeblich, gross, ausschliesslich); CHF statt EUR."
+  },
+  {
+   "country": "CH",
+   "note": "Nicht pauschal „DSGVO“ schreiben; „Schweizer Datenschutzgesetz (DSG)“ nennen und die DSGVO nur für die EU/den EU-Verantwortlichen erwähnen."
+  },
+  {
+   "country": "CH",
+   "note": "Bei Werbung/Profilierung zwischen „normalem Profiling“ (Opt-out möglich) und „Profiling mit hohem Risiko“ (ausdrückliche Einwilligung) unterscheiden."
+  },
+  {
+   "country": "ALL",
+   "note": "Keine Pauschalaussage „100 % DSGVO-konform“; keine Aussage „wir tracken nicht“, solange IDFA/AdMob eingesetzt wird."
+  }
+ ],
+ "pitfalls": [
+  {
+   "title": "Schweiz als EU behandeln",
+   "countries": [
+    "CH"
+   ],
+   "detail": "Die Schweiz ist nicht EU/EWR; DSGVO gilt nicht allein wegen Nutzern in der Schweiz. Eigenes DSG, eigener EDÖB, eigene Fristen und Begriffe."
+  },
+  {
+   "title": "DSGVO-Text eins zu eins übernehmen",
+   "countries": [
+    "CH"
+   ],
+   "detail": "Art. 19 DSG verlangt u. a. Angaben zu Staat und Garantien bei Auslandbekanntgabe; die DSGVO-Systematik (Rechtsgrundlagen, DPO, Art. 15) passt nicht vollständig."
+  },
+  {
+   "title": "Art. 45c FMG übersehen",
+   "countries": [
+    "CH"
+   ],
+   "detail": "Für Apps gilt zusätzlich die Terminalequipment-Regel: Information und Widerspruchsmöglichkeit; Verstoß bis CHF 5.000."
+  },
+  {
+   "title": "EDÖB als Bußgeldbehörde darstellen",
+   "countries": [
+    "CH"
+   ],
+   "detail": "Der EDÖB verhängt keine Bussen; Bussen nach Art. 60–63 DSG setzen einen Antrag und kantonale Strafverfolgung voraus."
+  },
+  {
+   "title": "US-DPF pauschal annehmen",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "DPF-Zertifizierung ist unternehmens- und rahmenspezifisch; EU-US DPF und Swiss-US DPF sind getrennt. Formspree ist nicht automatisch zertifiziert."
+  },
+  {
+   "title": "Nur Apple nennen",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "AdMob/Google und Formspree sind eigene Empfänger; ohne Nennung ist die Erklärung unvollständig und potenziell falsch."
+  },
+  {
+   "title": "„Keine Weitergabe an Dritte“ behaupten",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "AdMob gibt Daten an Werbepartner weiter; Formspree übermittelt Formularinhalte in die USA."
+  },
+  {
+   "title": "„Kein Tracking“ behaupten",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "IDFA/ATT und personalisierte Werbung sind Tracking; die Aussage widerspricht der technischen Realität."
+  },
+  {
+   "title": "HealthKit vergessen",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "HealthKit-Schreibvorgänge betreffen Gesundheitsdaten (Art. 9 DSGVO; Art. 5 lit. c DSG) und müssen disclosure-technisch erwähnt werden."
+  },
+  {
+   "title": "Alter 16 statt 14 in Österreich",
+   "countries": [
+    "AT"
+   ],
+   "detail": "§ 4 Abs. 4 DSG senkt das Einwilligungsalter für Dienste der Informationsgesellschaft auf 14."
+  },
+  {
+   "title": "„ß“ in Schweizer Texten",
+   "countries": [
+    "CH"
+   ],
+   "detail": "Schweizer Hochdeutsch verwendet „ss“; „ß“ wirkt wie eine ungeprüfte Kopie eines DE-Textes."
+  },
+  {
+   "title": "„Datenschutzkommission“ schreiben",
+   "countries": [
+    "AT"
+   ],
+   "detail": "Die Datenschutzkommission wurde 2014 durch die Datenschutzbehörde ersetzt."
+  },
+  {
+   "title": "Vage Aufbewahrungsangaben",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "„So lange wie nötig“ erfüllt die Transparenzanforderung nicht; konkrete Fristen oder Kriterien nennen."
+  },
+  {
+   "title": "„Technisch notwendig“ für AdMob",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "Werbe-Tracking ist nicht technisch notwendig; § 165 TKG/Art. 45c FMG verlangen Information und Einwilligung/Widerspruch."
+  },
+  {
+   "title": "Consent-Banner ohne Ablehnung",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "Ein „Akzeptieren“-Button ohne gleichwertige Ablehnung ist keine wirksame Einwilligung; UMP entsprechend konfigurieren."
+  },
+  {
+   "title": "Policy nicht mit App Store Labels abgeglichen",
+   "countries": [
+    "AT",
+    "CH"
+   ],
+   "detail": "App-Store-Datenschutzlabels, ATT-Prompt und Datenschutzerklärung müssen dieselben Datenkategorien nennen."
+  }
+ ],
+ "recommendations": [
+  {
+   "country": "AT",
+   "priority": "hoch",
+   "action": "Vollständige Art.-13/14-DSGVO-Information beibehalten und um einen DSB-Abschnitt mit Adresse, E-Mail und § 24-DSG-Hinweis ergänzen."
+  },
+  {
+   "country": "AT",
+   "priority": "hoch",
+   "action": "Einwilligungsalter 14 Jahre ausdrücklich nennen und die ATT-/UMP-Einwilligung davon getrennt behandeln."
+  },
+  {
+   "country": "AT",
+   "priority": "hoch",
+   "action": "Für AdMob/IDFA § 165 Abs. 3 TKG 2021 als zusätzliche Rechtsgrundlage der Terminalzugriffe nennen."
+  },
+  {
+   "country": "AT",
+   "priority": "mittel",
+   "action": "Keinen Datenschutzbeauftragten erfinden; nur bei Erfüllung von Art. 37 DSGVO benennen und dann Kontakt veröffentlichen."
+  },
+  {
+   "country": "AT",
+   "priority": "mittel",
+   "action": "DSFA-Entscheidung dokumentieren (DSFA-V prüfen), auch wenn für die aktuelle App voraussichtlich keine DSFA erforderlich ist."
+  },
+  {
+   "country": "CH",
+   "priority": "hoch",
+   "action": "Eigenen Schweiz-Abschnitt oder Schweizer Addendum mit den Art.-19-DSG-Mindestangaben und EDÖB-Kontakt aufnehmen."
+  },
+  {
+   "country": "CH",
+   "priority": "hoch",
+   "action": "Schweizer Text in Schweizer Orthografie (ss) und mit CH-Terminologie erstellen; deutsche Fassung als maßgeblich bezeichnen."
+  },
+  {
+   "country": "CH",
+   "priority": "hoch",
+   "action": "Art. 45c FMG umsetzen: Trackinginformation und einfacher Widerspruch; UMP für die Schweiz aktivieren und ATT-Prompt erklären."
+  },
+  {
+   "country": "CH",
+   "priority": "hoch",
+   "action": "USA-Übermittlung nach Art. 19 Abs. 4 DSG offenlegen: Staat USA, Garantien je Empfänger (DPF-Zertifizierung oder SCCs)."
+  },
+  {
+   "country": "CH",
+   "priority": "mittel",
+   "action": "Art.-14-DSG-Vertretung prüfen und das Ergebnis dokumentieren; bei geringem Umfang/keinem Hochrisiko regelmäßig keine Vertretung erforderlich."
+  },
+  {
+   "country": "CH",
+   "priority": "mittel",
+   "action": "Verzeichnis der Bearbeitungstätigkeiten (Art. 12 DSG) anlegen; KMU-Ausnahme nur bei <250 Mitarbeitenden und geringem Risiko prüfen."
+  },
+  {
+   "country": "CH",
+   "priority": "mittel",
+   "action": "Keine DSGVO-Aussage für Schweizer Nutzer; klar zwischen EU/EWR (DSGVO) und Schweiz (DSG) unterscheiden."
+  },
+  {
+   "country": "ALL",
+   "priority": "hoch",
+   "action": "Datenschutzerklärung in-App und auf der Website verlinken, versionieren und mit den App-Store-Datenschutzlabels synchron halten."
+  },
+  {
+   "country": "ALL",
+   "priority": "hoch",
+   "action": "Formspree, AdMob und Apple als Empfänger mit Zweck, Rolle und Übermittlungsgrundlage nennen; keine pauschalen „keine Weitergabe“-Aussagen."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Österreichische Datenschutzbehörde – Rechtsquellen",
+   "url": "https://dsb.gv.at/rechte-pflichten/rechtsquellen",
+   "publisher": "DSB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "Datenschutzgesetz (DSG), konsolidierte Fassung",
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597",
+   "publisher": "RIS/BKA",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "DSB – Verpflichtungen für Unternehmen (DSB, DSFA, DSFA-V)",
+   "url": "https://dsb.gv.at/faqs/verpflichtungen-fuer-unternehmen",
+   "publisher": "DSB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "DSB – Datenschutz & Cookies",
+   "url": "https://dsb.gv.at/faqs/datenschutz-cookies",
+   "publisher": "DSB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "§ 165 TKG 2021, konsolidierte Fassung",
+   "url": "https://www.ris.bka.gv.at/eli/bgbl/i/2021/190/P165/NOR40238623",
+   "publisher": "RIS/BKA",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "DSB – Beschwerde",
+   "url": "https://dsb.gv.at/eingabe-an-die-dsb/beschwerde",
+   "publisher": "DSB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "DSB – Kontakt",
+   "url": "https://dsb.gv.at/ueber-die-datenschutzbehoerde/kontakt",
+   "publisher": "DSB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "Bundesgesetz über den Datenschutz (DSG), SR 235.1",
+   "url": "https://www.fedlex.admin.ch/eli/cc/2022/491/de",
+   "publisher": "Fedlex/Schweizerischer Bundesrat",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "EDÖB – Das neue Datenschutzgesetz aus Sicht des EDÖB",
+   "url": "https://www.edoeb.admin.ch/dam/de/sd-web/uZlw439wGOR9/Leitfaden%20Das%20neue%20Datenschutzgesetz%20aus%20Sicht%20des%20ED%C3%96B_20221009_DE.pdf",
+   "publisher": "EDÖB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "EDÖB – Leitfaden Cookies und ähnliche Technologien (V1.1, 6.10.2025)",
+   "url": "https://edoeb.admin.ch/dam/de/sd-web/brLL9rM3ny9d/Leitfaden%20des%20ED%C3%96B%20betreffend%20Datenbearbeitungen%20mittels%20Cookies%20und%20%C3%A4hnlichen%20Technologien%20V.%201.1%20vom%2006.10.2025_DE.pdf",
+   "publisher": "EDÖB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "EDÖB – Datenschutzerklärungen im Internet",
+   "url": "https://edoeb.admin.ch/de/datenschutzerklaerungen-im-internet",
+   "publisher": "EDÖB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "EDÖB – Bekanntgabe von Personendaten ins Ausland",
+   "url": "https://www.edoeb.admin.ch/de/bekanntgabe-von-personendaten-ins-ausland",
+   "publisher": "EDÖB",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "Swiss-U.S. Data Privacy Framework – Medienmitteilung",
+   "url": "https://www.admin.ch/de/nsb?id=102054",
+   "publisher": "Schweizerischer Bundesrat",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "KMU.admin.ch – Neues Datenschutzgesetz (revDSG)",
+   "url": "https://www.kmu.admin.ch/de/neues-datenschutzgesetz-revdsg",
+   "publisher": "SECO/KMU",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "Apple – User Privacy and Data Use (ATT, Privacy Labels)",
+   "url": "https://developer.apple.com/app-store/user-privacy-and-data-use",
+   "publisher": "Apple",
+   "accessed": "2026-12-02"
+  },
+  {
+   "title": "Google AdMob – How the Google CMP works (EEA, UK, Switzerland)",
+   "url": "https://support.google.com/admob/answer/16918505?hl=en",
+   "publisher": "Google",
+   "accessed": "2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "countries": [
+  "SE",
+  "NO",
+  "FI",
+  "DK"
+ ],
+ "language": "de",
+ "languageNote": "Empfohlene Seitensprachen: sv, nb, fi, da — Fallback Englisch akzeptabel, aber nicht DSGVO-optimal.",
+ "authority": [
+  {
+   "country": "SE",
+   "name": "Integritetsskyddsmyndigheten (IMY)",
+   "address": "Box 8114, 104 20 Stockholm",
+   "phone": "+46 8 657 61 00",
+   "email": "imy@imy.se",
+   "note": "Bis 31.12.2020 Datainspektionen. Cookies: PTS ist alleinige Aufsichtsbehörde (LEK 9 kap. 28 §), IMY nur für nachgelagerte DSGVO-Verarbeitung."
+  },
+  {
+   "country": "NO",
+   "name": "Datatilsynet",
+   "address": "Postboks 458 Sentrum, 0105 Oslo",
+   "phone": "+47 22 39 69 00",
+   "note": "Rechtsmittel: Personvernnemnda. Norwegen ist EWR, nicht EU — DSGVO gilt über EWR-Abkommen seit 20.07.2018."
+  },
+  {
+   "country": "FI",
+   "name": "Tietosuojavaltuutetun toimisto",
+   "address": "Lintulahdenkuja 4, 00530 Helsinki",
+   "phone": "+358 29 566 6700",
+   "email": "tietosuoja@om.fi",
+   "note": "Cookies: Traficom überwacht (Laki sähköisen viestinnän palveluista 917/2014 § 205)."
+  },
+  {
+   "country": "DK",
+   "name": "Datatilsynet",
+   "address": "Carl Jacobsens Vej 35, 2500 Valby",
+   "phone": "+45 33 19 32 00",
+   "email": "dt@datatilsynet.dk",
+   "note": "Cookies seit 15.12.2022 bei Digitaliseringsstyrelsen (vorher Erhvervsstyrelsen). Gemeinsame Leitlinie gilt ausdrücklich auch für Apps und SDK-Identifikatoren."
+  }
+ ],
+ "nationalLaws": [
+  {
+   "country": "SE",
+   "act": "Dataskyddslagen (2018:218)",
+   "provisions": [
+    "2 kap. 4 §: Einwilligungsalter 13",
+    "3 kap. 10 §: Personnummer nur ohne Einwilligung, wenn 'klart motiverat'",
+    "3 kap. 1–7 §: besondere Kategorien",
+    "Cookies: LEK (2022:482) 9 kap. 28 §"
+   ]
+  },
+  {
+   "country": "NO",
+   "act": "Personopplysningsloven (LOV-2018-06-15-38)",
+   "provisions": [
+    "§ 1: GDPR gilt als norwegisches Recht mit EWR-Anpassungen",
+    "§ 4: Territorialität",
+    "§ 5: Alter 13 (Hearing 07/2025 schlägt 15 vor, noch nicht in Kraft)",
+    "§ 12: Fødselsnummer nur bei 'saklig behov'",
+    "Cookies: neues Ekomlov (LOV-2024-12-13-76) § 3-15 seit 01.01.2025; § 2-7b aufgehoben"
+   ]
+  },
+  {
+   "country": "FI",
+   "act": "Tietosuojalaki (1050/2018)",
+   "provisions": [
+    "§ 5: Alter 13",
+    "§ 8: Behörde",
+    "§ 29: Henkilötunnus nur mit Einwilligung/Gesetz",
+    "§ 6: besondere Kategorien",
+    "Cookies: Laki sähköisen viestinnän palveluista (917/2014) § 205"
+   ]
+  },
+  {
+   "country": "DK",
+   "act": "Databeskyttelsesloven (LBK nr. 289 af 08.03.2024)",
+   "provisions": [
+    "§ 6 Abs. 2: Alter 15 (nicht 13!)",
+    "§ 7: sensible Daten",
+    "§ 11: CPR-Nummer nur bei Gesetz/Einwilligung",
+    "Cookies: Cookiebekendtgørelsen (BEK nr. 1148 af 09.12.2011)",
+    "Forbrugeraftaleloven § 8 Abs. 1: Wer auf Dänisch wirbt, muss Pflichtinformationen auf Dänisch geben"
+   ]
+  }
+ ],
+ "mandatoryItems": [
+  {
+   "item": "Einwilligungsalter je Land nennen",
+   "detail": "SE 13, NO 13, FI 13, DK 15 — die aktuelle Angabe 'unter 13' ist für Dänemark falsch."
+  },
+  {
+   "item": "Aufsichtsbehörde mit Adresse und Beschwerdeweg",
+   "detail": "Unterschiedliche Behörden für DSGVO und Cookies in SE (PTS), FI (Traficom) und DK (Digitaliseringsstyrelsen)."
+  },
+  {
+   "item": "Cookies/Tracking getrennt von DSGVO-Einwilligung erklären",
+   "detail": "ATT ist keine Einwilligung; UMP vor dem ersten Ad-Request."
+  },
+  {
+   "item": "Nationale Identifikationsnummern nicht abfragen",
+   "detail": "SE 3:10, NO § 12, FI § 29, DK § 11 — im Kontaktformular nicht erheben."
+  },
+  {
+   "item": "Drittlandtransfer USA",
+   "detail": "DPF nur für zertifizierte Empfänger; sonst SCC + TIA. Formspree ist aus dem DPF ausgeschieden."
+  },
+  {
+   "item": "HealthKit-Daten nie an Ad-SDKs",
+   "detail": "Apple-Verbot; Art. 9 DSGVO."
+  }
+ ],
+ "wordingNotes": [
+  "SE: integritetspolicy / personuppgiftsansvarig",
+  "NO: personvernerklæring / behandlingsansvarlig",
+  "FI: tietosuojaseloste / rekisterinpitäjä (nicht das veraltete rekisteriseloste)",
+  "DK: privatlivspolitik / dataansvarlig"
+ ],
+ "pitfalls": [
+  "Aufsichts-Splitting: SE PTS/IMY, FI Traficom/DPA, DK Digitaliseringsstyrelsen/Datatilsynet — falsche Behörde in der Erklärung",
+  "Alter 13 für Dänemark falsch (15)",
+  "Norwegen als EU behandeln (ist EWR)",
+  "Veraltete Behördennamen (Datainspektionen, Erhvervsstyrelsen)",
+  "ATT als DSGVO-Einwilligung darstellen"
+ ],
+ "recommendations": [
+  "Vier Landessprachen oder mindestens Englisch mit klarer Kennzeichnung",
+  "Behörde je Land nennen, inkl. Cookie-Behörde",
+  "Dänische Fassung wegen Forbrugeraftaleloven § 8 priorisieren",
+  "Altersangaben je Land differenzieren"
+ ],
+ "sources": [
+  {
+   "title": "IMY – Vad ska en integritetspolicy innehålla",
+   "url": "https://www.imy.se/vanliga-fragor-och-svar/vad-ska-en-integritetspolicy-innehalla"
+  },
+  {
+   "title": "Dataskyddslagen (2018:218)",
+   "url": "https://lagen.se/sfs/2018_218.xhtml"
+  },
+  {
+   "title": "PTS – Kakor",
+   "url": "https://pts.se/internet-och-telefoni/kakor-cookies/"
+  },
+  {
+   "title": "IMY – Apoteket 37 Mio. SEK",
+   "url": "https://www.imy.se/tillsyner/apoteket"
+  },
+  {
+   "title": "Datatilsynet – Personopplysningsloven",
+   "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/om-personopplysningsloven-og-nar-den-gjelder/"
+  },
+  {
+   "title": "Datatilsynet – Sporingsverktøy",
+   "url": "https://www.datatilsynet.no/personvern-pa-ulike-omrader/internett-og-apper/bruk-av-sporingsverktoy-pa-nettsteder-og-i-apper/kan-jeg-bruke-sporingsverktoy-pa-tjenesten-min/"
+  },
+  {
+   "title": "Tietosuoja – Rekisteröidyn informointi",
+   "url": "https://tietosuoja.fi/rekisteroidyn-informointi"
+  },
+  {
+   "title": "Tietosuojalaki (1050/2018)",
+   "url": "https://finlex.fi/fi/laki/ajantasa/2018/20181050"
+  },
+  {
+   "title": "Databeskyttelsesloven (LBK nr. 289)",
+   "url": "https://www.retsinformation.dk/eli/lta/2024/289"
+  },
+  {
+   "title": "Datatilsynet DK – Fællesvejledning cookies",
+   "url": "https://datatilsynet.dk/Media/638829899950476628/F%C3%A6llesvejledning%20med%20DIGST%20-%20Cookie%20og%20lignende%20teknologier.pdf"
+  },
+  {
+   "title": "Forbrugerombudsmanden – Dansk markedsføring",
+   "url": "https://www.forbrugerombudsmanden.dk/find-sager/sager/forbrugeraftaleloven/ehandel/virksomheder-som-markedsfoerer-sig-paa-dansk-skal-give-lovpligtige-oplysninger-paa-dansk"
+  }
+ ]
+}
