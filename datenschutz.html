@@ -25,6 +25,19 @@
   }
   section[lang] { display: none; }
   section[lang].active { display: block; }
+  details { border-bottom: 1px solid #e5e7eb; padding: 0.35rem 0 0.9rem; }
+  details[open] { padding-bottom: 1.1rem; }
+  summary { font-size: 1.15rem; font-weight: 600; cursor: pointer; list-style: none;
+            padding: 0.85rem 2rem 0.85rem 0; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::marker { content: ""; }
+  summary { list-style: none; }
+  summary::after { content: "+"; position: absolute; right: 0.15rem; top: 0.7rem;
+                   font-weight: 400; font-size: 1.4rem; line-height: 1; color: #6b7280; }
+  details[open] summary::after { content: "\2212"; }
+  summary .num { color: #6b7280; font-weight: 400; }
+  @media (prefers-color-scheme: dark) { details { border-color: #374151; } }
+
 
   .contact { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #d1d5db; }
   .contact form { display: grid; gap: 1rem; max-width: 32rem; }
@@ -69,9 +82,13 @@ an wen sie übermittelt werden. Grundsatz: Standortdaten und Aufzeichnungen blei
 Gerät. Online verlassen nur die Daten das Gerät, die für Wetter, Karten und Werbung technisch
 nötig sind.</p>
 
-<h2>1. Kontaktformular</h2>
+<details open>
+<summary><span class="num">1.</span> Kontaktformular</summary>
 <p>Für Nachrichten nutzt diese Seite ein Kontaktformular des Dienstes Formspree (Formspree, Inc., USA). Die von dir eingegebenen Angaben — Name, E-Mail-Adresse und Nachricht — werden an Formspree übermittelt und von dort per E-Mail an den Verantwortlichen weitergeleitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bearbeitung deiner Anfrage), hilfsweise lit. f (berechtigtes Interesse an der Beantwortung). Die Übermittlung in die USA stützt sich auf die Standardvertragsklauseln des Anbieters. Die Angaben werden gelöscht, sobald die Anfrage erledigt ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
-<h2>2. Standort</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Standort</summary>
 <p>Die App fragt den Standort nur ab, wenn du ihn aktiv nutzt — für die Kartenposition, die
 Aufzeichnung eines Skitags und die Fortschrittsanzeige bei einer Route. Die Standortberechtigung
 lautet „Beim Verwenden der App“.</p>
@@ -85,50 +102,73 @@ lautet „Beim Verwenden der App“.</p>
       gespeicherten Daten entfernt.</li>
 </ul>
 <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch die iOS-Freigabe)</p>
+</details>
 
-<h2>3. Karten und Suche</h2>
+<details>
+<summary><span class="num">3.</span> Karten und Suche</summary>
 <p>Kartenmaterial, Satellitenbilder und die Ortssuche stammen von Apple Maps (MapKit). Dabei
 werden die von dir gesuchten Begriffe und der sichtbare Kartenausschnitt an Apple übermittelt.
 Es gilt die Datenschutzerklärung von Apple.</p>
 <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO, hilfsweise lit. f (Bereitstellung der Kartenfunktion)</p>
+</details>
 
-<h2>4. Wetter</h2>
+<details>
+<summary><span class="num">4.</span> Wetter</summary>
 <p>Für das Wetter eines Skigebiets werden dessen Koordinaten an Apple WeatherKit übermittelt.
 Apple verarbeitet diese Anfrage, um die Wetterdaten zu liefern. Es gilt die
 Datenschutzerklärung von Apple. Eigene Standortdaten aus einer Aufzeichnung werden dabei nicht
 übermittelt, sondern nur die Koordinaten des gewählten Skigebiets.</p>
 <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Anzeige der Wetterdaten)</p>
+</details>
 
-<h2>5. Werbung</h2>
+<details>
+<summary><span class="num">5.</span> Werbung</summary>
 <p>Die App finanziert sich teilweise über Werbung von Google AdMob. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; Google handelt dabei als eigenständiger Verantwortlicher für die Werbeverarbeitung, nicht als Auftragsverarbeiter des App-Anbieters. Rechtsgrundlage für personalisierte Werbung ist deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, für nicht personalisierte Werbung das berechtigte Interesse an der Finanzierung der App nach Art. 6 Abs. 1 lit. f DSGVO.</p>
 <p>Beim Laden einer Anzeige verarbeitet Google unter anderem die Werbe-ID des Geräts (IDFA), die IP-Adresse und die daraus abgeleitete Region, Geräte- und App-Informationen sowie Interaktionen mit der Anzeige. Die Werbe-ID wird nur übermittelt, wenn du dem Tracking über den Systemdialog von iOS zugestimmt hast. Dieser Systemdialog ist eine Plattformabfrage und ersetzt keine datenschutzrechtliche Einwilligung; deshalb wird zusätzlich über ein zertifiziertes Einwilligungsfenster (Google User Messaging Platform) gefragt, bevor personalisierte Werbung geladen wird. Verweigerst du beide, erscheinen nur nicht personalisierte Anzeigen. Du kannst deine Wahl jederzeit in der App unter „Über und Quellen“ → „Datenschutzoptionen“ ändern.</p>
+</details>
 
-<h2>6. Health und Fitness</h2>
+<details>
+<summary><span class="num">6.</span> Health und Fitness</summary>
 <p>Auf Wunsch trägt die App deinen aufgezeichneten Skitag als Training in die Health-App ein: Dauer, Distanz und die aufsummierten Höhenmeter. Dafür fragt sie einmalig die Berechtigung zum Schreiben von Trainings ab. Gesundheitsdaten sind besonders geschützte Daten nach Art. 9 DSGVO; die Verarbeitung stützt sich auf deine ausdrückliche Einwilligung, die du mit der Freigabe in der Health-App erteilst und jederzeit dort widerrufen kannst. Die App liest keine Gesundheitsdaten und übermittelt keine an einen Server; die Einträge entstehen ausschließlich auf dem Gerät und können in der Health-App jederzeit gelöscht werden. HealthKit-Daten werden nicht für Werbung genutzt oder an Werbenetzwerke weitergegeben. Ohne deine Zustimmung wird nichts geschrieben, die Aufzeichnung in der App funktioniert unabhängig davon.</p>
+</details>
 
-<h2>7. Keine Konten, kein Profil</h2>
+<details>
+<summary><span class="num">7.</span> Keine Konten, kein Profil</summary>
 <p>Die App verlangt keine Registrierung und legt kein Nutzerkonto an. Es gibt keine Analyse-,
 Crash- oder Tracking-SDKs außer dem genannten Werbe-SDK.</p>
+</details>
 
-<h2>8. Speicherdauer</h2>
+<details>
+<summary><span class="num">8.</span> Speicherdauer</summary>
 <p>Lokal gespeicherte Daten (Favoriten, letzte Suchen, Aufzeichnungen, Kartendaten) bleiben so
 lange auf dem Gerät, bis du sie löschst oder die App deinstallierst. Auf Servern speichert der
 Anbieter keine personenbezogenen Daten aus dieser App.</p>
+</details>
 
-<h2>9. Deine Rechte</h2>
+<details>
+<summary><span class="num">9.</span> Deine Rechte</summary>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Eine erteilte Einwilligung — etwa für Werbe-Tracking — kannst du jederzeit widerrufen, und zwar so einfach, wie du sie erteilt hast: in der App unter „Über und Quellen“ → „Datenschutzoptionen“ oder in den iOS-Einstellungen unter Datenschutz → Tracking. Der Widerruf wirkt für die Zukunft und lässt die bis dahin rechtmäßige Verarbeitung unberührt. Da die App keine personenbezogenen Daten an einen eigenen Server überträgt, betreffen diese Rechte vor allem die lokal gespeicherten Daten, die du direkt in der App löschen kannst. Für Werbedaten wende dich an Google. Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren — zuständig ist die Behörde deines gewöhnlichen Aufenthaltsorts, in Deutschland etwa die Landesbeauftragte für Datenschutz und Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart. Für Nutzer in Frankreich ist es die CNIL, in Italien der Garante, in Spanien die AEPD, in den Niederlanden die Autoriteit Persoonsgegevens, in Österreich die Datenschutzbehörde und in der Schweiz der EDÖB.</p>
+</details>
 
-<h2>10. Kinder und Einwilligungsalter</h2>
+<details>
+<summary><span class="num">10.</span> Kinder und Einwilligungsalter</summary>
 <p>Die App richtet sich nicht an Kinder und spricht sie nicht gezielt an. Das gesetzliche Einwilligungsalter für Dienste der Informationsgesellschaft liegt je nach Land zwischen 13 und 16 Jahren: 13 in Schweden, Norwegen, Finnland und im Vereinigten Königreich; 14 in Österreich, Italien, Spanien und Bulgarien; 15 in Frankreich, Tschechien, Slowenien und Dänemark; 16 in Deutschland, den Niederlanden, Polen, der Slowakei, Rumänien und Irland. In der Schweiz und in Japan gilt keine feste Altersgrenze; dort ist die Urteilsfähigkeit maßgeblich. Wer die Altersgrenze seines Landes noch nicht erreicht hat, darf die App nur mit Zustimmung der Erziehungsberechtigten nutzen. Es werden wissentlich keine Daten von Kindern erhoben.</p>
+</details>
 
-<h2>11. Änderungen</h2>
+<details>
+<summary><span class="num">11.</span> Änderungen</summary>
 <p>Diese Erklärung wird angepasst, wenn sich die Datenverarbeitung ändert. Es gilt die auf
 dieser Seite veröffentlichte Fassung.</p>
-<h2>12. Übermittlung in die USA</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Übermittlung in die USA</summary>
 <p>Mehrere der genannten Dienste sitzen in den Vereinigten Staaten. Apple verarbeitet MapKit-, WeatherKit- und HealthKit-Anfragen; Google verarbeitet Werbedaten; Formspree verarbeitet Formularnachrichten; GitHub hostet diese Seite. Für Google und GitHub besteht eine Zertifizierung nach dem EU-US Data Privacy Framework. Für Apple und Formspree stützt sich die Übermittlung auf die Standardvertragsklauseln der EU-Kommission; bei Apple kommt hinzu, dass die Verarbeitung für die Bereitstellung der angeforderten Kartendaten technisch erforderlich ist. Bei Formspree werden die Formulardaten nur zur Weiterleitung an den Verantwortlichen verarbeitet. Eine Übermittlung von Aufzeichnungen oder Standortverläufen an diese Anbieter findet nicht statt.</p>
 <p><strong>Rechtsgrundlage:</strong> Art. 44 ff. DSGVO (Drittlandübermittlung mit Standardvertragsklauseln bzw. Angemessenheitsbeschluss)</p>
+</details>
 
-<h2>13. Verantwortlicher</h2>
+<details>
+<summary><span class="num">13.</span> Verantwortlicher</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -138,6 +178,7 @@ E-Mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Kontakt: <a href="#kontakt">Kontaktformular</a><br>
 Impressum: <a href="impressum.html">Impressum</a>
 </p>
+</details>
 
 </section>
 
@@ -149,12 +190,14 @@ Impressum: <a href="impressum.html">Impressum</a>
 sent to. The principle: location data and recordings stay on the device. Only the data that is
 technically required for weather, maps and advertising leaves the device.</p>
 
-<h2>1. Contact form</h2>
+<details open>
+<summary><span class="num">1.</span> Contact form</summary>
 <p>This page uses a contact form provided by Formspree (Formspree, Inc., USA) for messages. The details you enter — name, email address and message — are transmitted to Formspree and forwarded from there by email to the controller. The legal basis is Art. 6(1)(b) GDPR (handling your request), alternatively Art. 6(1)(f) (legitimate interest in responding). The transfer to the USA is based on the provider's standard contractual clauses. The details are deleted once the request has been dealt with and no statutory retention obligations apply.</p>
 <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR, alternatively (f) (answering the request)</p>
+</details>
 
-
-<h2>2. Location</h2>
+<details>
+<summary><span class="num">2.</span> Location</summary>
 <p>The app requests your location only when you actively use it — for the map position, for
 recording a ski day, and for progress display during a route. The location permission is
 "While Using the App".</p>
@@ -166,49 +209,72 @@ recording a ski day, and for progress display during a route. The location permi
   <li>You can delete recordings in the app. Deleting the app removes all locally stored data.</li>
 </ul>
 <p><strong>Legal basis:</strong> Art. 6(1)(a) GDPR (consent given via the iOS permission)</p>
+</details>
 
-<h2>3. Maps and search</h2>
+<details>
+<summary><span class="num">3.</span> Maps and search</summary>
 <p>Map material, satellite imagery and place search come from Apple Maps (MapKit). The search
 terms you enter and the visible map area are transmitted to Apple. Apple's privacy policy
 applies.</p>
 <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR, alternatively (f) (providing the map feature)</p>
+</details>
 
-<h2>4. Weather</h2>
+<details>
+<summary><span class="num">4.</span> Weather</summary>
 <p>For a resort's weather, its coordinates are sent to Apple WeatherKit. Apple processes this
 request to deliver the weather data. Apple's privacy policy applies. Your own location data from
 a recording is not transmitted — only the coordinates of the selected resort.</p>
 <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR (displaying weather data)</p>
+</details>
 
-<h2>5. Advertising</h2>
+<details>
+<summary><span class="num">5.</span> Advertising</summary>
 <p>The app is partly financed by advertising from Google AdMob. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; Google acts as an independent controller for advertising processing, not as a processor of the app provider. The legal basis for personalised advertising is your consent under Art. 6(1)(a) GDPR, and for non-personalised advertising the legitimate interest in financing the app under Art. 6(1)(f) GDPR.</p>
 <p>When an ad loads, Google processes among other things the device advertising identifier (IDFA), the IP address and the region derived from it, device and app information, and interactions with the ad. The advertising identifier is only transmitted if you have consented to tracking via the iOS system dialog. That system dialog is a platform prompt and does not replace data protection consent; therefore a certified consent window (Google User Messaging Platform) additionally asks before personalised advertising is loaded. If you refuse both, only non-personalised ads appear. You can change your choice at any time in the app under About and sources, Privacy options.</p>
+</details>
 
-<h2>6. Health and fitness</h2>
+<details>
+<summary><span class="num">6.</span> Health and fitness</summary>
 <p>On request, the app writes your recorded ski day into the Health app as a workout: duration, distance and accumulated elevation gain. For this it asks once for permission to write workouts. Health data is special category data under Art. 9 GDPR; processing relies on your explicit consent, which you give by granting access in the Health app and can withdraw there at any time. The app does not read any health data and does not transmit any to a server; entries are created exclusively on the device and can be deleted in the Health app at any time. HealthKit data is not used for advertising or shared with ad networks. Without your consent nothing is written, and recording in the app works independently of it.</p>
+</details>
 
-<h2>7. No accounts, no profile</h2>
+<details>
+<summary><span class="num">7.</span> No accounts, no profile</summary>
 <p>The app requires no registration and creates no user account. There are no analytics, crash
 or tracking SDKs other than the advertising SDK mentioned above.</p>
+</details>
 
-<h2>8. Retention</h2>
+<details>
+<summary><span class="num">8.</span> Retention</summary>
 <p>Locally stored data (favourites, recent searches, recordings, map data) remains on the device
 until you delete it or uninstall the app. The provider stores no personal data from this app on
 servers.</p>
+</details>
 
-<h2>9. Your rights</h2>
+<details>
+<summary><span class="num">9.</span> Your rights</summary>
 <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection. You may withdraw any consent you have given — for advertising tracking, for example — at any time, as easily as you gave it: in the app under About and sources, Privacy options, or in iOS Settings under Privacy, Tracking. Withdrawal applies going forward and does not affect the lawfulness of processing before it. Since the app does not transmit personal data to a server of its own, these rights mainly concern locally stored data, which you can delete directly in the app. For advertising data, contact Google. You also have the right to lodge a complaint with a supervisory authority — the one in your habitual residence, for example the State Commissioner for Data Protection and Freedom of Information Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart, Germany. Users in France may contact the CNIL, in Italy the Garante, in Spain the AEPD, in the Netherlands the Autoriteit Persoonsgegevens, in Austria the Datenschutzbehörde and in Switzerland the EDÖB.</p>
+</details>
 
-<h2>10. Children and age of consent</h2>
+<details>
+<summary><span class="num">10.</span> Children and age of consent</summary>
 <p>The app is not directed at children and does not address them specifically. The statutory age of consent for information society services ranges from 13 to 16 depending on the country: 13 in Sweden, Norway, Finland and the United Kingdom; 14 in Austria, Italy, Spain and Bulgaria; 15 in France, Czechia, Slovenia and Denmark; 16 in Germany, the Netherlands, Poland, Slovakia, Romania and Ireland. Switzerland and Japan have no fixed age threshold; legal capacity applies there. Anyone below their country's threshold may use the app only with parental consent. No data from children is knowingly collected.</p>
+</details>
 
-<h2>11. Changes</h2>
+<details>
+<summary><span class="num">11.</span> Changes</summary>
 <p>This policy is updated when data processing changes. The version published on this page
 applies.</p>
-<h2>12. Transfers to the United States</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Transfers to the United States</summary>
 <p>Several of the services named above are based in the United States. Apple processes MapKit, WeatherKit and HealthKit requests; Google processes advertising data; Formspree processes contact form messages; GitHub hosts this page. Google and GitHub are certified under the EU-US Data Privacy Framework. For Apple and Formspree, the transfer relies on the European Commission's standard contractual clauses; for Apple, processing is also technically necessary to provide the requested map data. Formspree processes form data only to forward it to the controller. Recordings and location histories are not transferred to these providers.</p>
 <p><strong>Legal basis:</strong> Art. 44 ff. GDPR (third-country transfer under standard contractual clauses or an adequacy decision)</p>
+</details>
 
-<h2>13. Controller</h2>
+<details>
+<summary><span class="num">13.</span> Controller</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -218,6 +284,7 @@ Email: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><
 Contact: <a href="#kontakt">contact form</a><br>
 Legal notice: <a href="impressum.html">Legal notice</a>
 </p>
+</details>
 
 </section>
 
@@ -230,12 +297,14 @@ qui elles sont transmises. Principe : les données de localisation et les enregi
 sur l'appareil. Seules les données techniquement nécessaires à la météo, aux cartes et à la
 publicité quittent l'appareil.</p>
 
-<h2>1. Formulaire de contact</h2>
+<details open>
+<summary><span class="num">1.</span> Formulaire de contact</summary>
 <p>Cette page utilise un formulaire de contact du service Formspree (Formspree, Inc., États-Unis) pour les messages. Les informations que vous saisissez — nom, adresse e-mail et message — sont transmises à Formspree puis transmises par e-mail au responsable. La base juridique est l'art. 6, par. 1, point b) du RGPD (traitement de votre demande), à défaut le point f) (intérêt légitime à répondre). Le transfert vers les États-Unis repose sur les clauses contractuelles types du fournisseur. Les informations sont supprimées dès que la demande est traitée et qu'aucune obligation légale de conservation ne s'y oppose.</p>
 <p><strong>Base légale:</strong> art. 6, par. 1, point b) du RGPD, à défaut point f) (réponse à la demande)</p>
+</details>
 
-
-<h2>2. Localisation</h2>
+<details>
+<summary><span class="num">2.</span> Localisation</summary>
 <p>L'application ne demande votre position que lorsque vous l'utilisez activement — pour la
 position sur la carte, l'enregistrement d'une journée de ski et l'affichage de la progression
 pendant un itinéraire. L'autorisation de localisation est « Lors de l'utilisation de
@@ -250,51 +319,74 @@ l'application ».</p>
       l'application efface toutes les données stockées localement.</li>
 </ul>
 <p><strong>Base légale:</strong> art. 6, par. 1, point a) du RGPD (consentement donné via l'autorisation iOS)</p>
+</details>
 
-<h2>3. Cartes et recherche</h2>
+<details>
+<summary><span class="num">3.</span> Cartes et recherche</summary>
 <p>Les cartes, les images satellites et la recherche de lieux proviennent d'Apple Maps (MapKit).
 Les termes recherchés et la zone de carte visible sont transmis à Apple. La politique de
 confidentialité d'Apple s'applique.</p>
 <p><strong>Base légale:</strong> art. 6, par. 1, point b) du RGPD, à défaut point f) (fourniture de la fonction cartographique)</p>
+</details>
 
-<h2>4. Météo</h2>
+<details>
+<summary><span class="num">4.</span> Météo</summary>
 <p>Pour la météo d'un domaine skiable, ses coordonnées sont transmises à Apple WeatherKit. Apple
 traite cette demande pour fournir les données météo. La politique de confidentialité d'Apple
 s'applique. Vos propres données de localisation issues d'un enregistrement ne sont pas
 transmises — uniquement les coordonnées du domaine sélectionné.</p>
 <p><strong>Base légale:</strong> art. 6, par. 1, point b) du RGPD (affichage des données météo)</p>
+</details>
 
-<h2>5. Publicité</h2>
+<details>
+<summary><span class="num">5.</span> Publicité</summary>
 <p>L'application est en partie financée par la publicité de Google AdMob. Le fournisseur est Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande ; Google agit en qualité de responsable indépendant pour le traitement publicitaire, et non en qualité de sous-traitant de l'éditeur. La base légale de la publicité personnalisée est votre consentement au sens de l'art. 6, par. 1, point a) du RGPD ; pour la publicité non personnalisée, il s'agit de l'intérêt légitime au financement de l'application au sens du point f).</p>
 <p>Lors du chargement d'une annonce, Google traite notamment l'identifiant publicitaire de l'appareil (IDFA), l'adresse IP et la région qui en est déduite, les informations sur l'appareil et l'application, ainsi que les interactions avec l'annonce. L'identifiant publicitaire n'est transmis que si vous avez consenti au suivi via la boîte de dialogue système d'iOS. Cette boîte de dialogue est une invite de plateforme et ne remplace pas le consentement au sens du RGPD ; c'est pourquoi une fenêtre de consentement certifiée (Google User Messaging Platform) est en outre affichée avant le chargement de publicités personnalisées. Si vous refusez les deux, seules des annonces non personnalisées apparaissent. Vous pouvez modifier votre choix à tout moment dans l'application sous À propos et sources, Options de confidentialité.</p>
+</details>
 
-<h2>6. Santé et forme physique</h2>
+<details>
+<summary><span class="num">6.</span> Santé et forme physique</summary>
 <p>Sur demande, l'application enregistre votre journée de ski comme entraînement dans l'application Santé : durée, distance et dénivelé cumulé. Pour cela, elle demande une fois l'autorisation d'écrire des entraînements. Les données de santé sont des données particulièrement protégées au sens de l'art. 9 du RGPD ; le traitement repose sur votre consentement explicite, que vous donnez en autorisant l'accès dans l'application Santé et que vous pouvez retirer à tout moment. L'application ne lit aucune donnée de santé et n'en transmet aucune à un serveur ; les entrées sont créées exclusivement sur l'appareil et peuvent être supprimées à tout moment dans l'application Santé. Les données HealthKit ne sont ni utilisées à des fins publicitaires ni transmises à des réseaux publicitaires. Sans votre consentement, rien n'est écrit.</p>
+</details>
 
-<h2>7. Aucun compte, aucun profil</h2>
+<details>
+<summary><span class="num">7.</span> Aucun compte, aucun profil</summary>
 <p>L'application ne nécessite aucune inscription et ne crée aucun compte utilisateur. Il n'y a
 aucun SDK d'analyse, de plantage ou de suivi en dehors du SDK publicitaire mentionné.</p>
+</details>
 
-<h2>8. Durée de conservation</h2>
+<details>
+<summary><span class="num">8.</span> Durée de conservation</summary>
 <p>Les données stockées localement (favoris, recherches récentes, enregistrements, données
 cartographiques) restent sur l'appareil jusqu'à ce que vous les supprimiez ou désinstalliez
 l'application. Le fournisseur ne stocke aucune donnée personnelle issue de cette application sur
 des serveurs.</p>
+</details>
 
-<h2>9. Vos droits</h2>
+<details>
+<summary><span class="num">9.</span> Vos droits</summary>
 <p>Vous disposez des droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité des données et d'opposition. Vous pouvez retirer à tout moment tout consentement donné — par exemple pour le suivi publicitaire — aussi facilement que vous l'avez donné : dans l'application sous À propos et sources, Options de confidentialité, ou dans les réglages iOS sous Confidentialité, Suivi. Le retrait vaut pour l'avenir et ne remet pas en cause la licéité du traitement antérieur. Comme l'application ne transmet aucune donnée personnelle à un serveur propre, ces droits concernent principalement les données stockées localement, que vous pouvez supprimer directement dans l'application. Pour les données publicitaires, adressez-vous à Google. Vous avez également le droit d'introduire une réclamation auprès d'une autorité de contrôle — celle de votre résidence habituelle, par exemple la CNIL, 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07. En Italie, le Garante ; en Espagne, l'AEPD ; aux Pays-Bas, l'Autoriteit Persoonsgegevens ; en Autriche, la Datenschutzbehörde ; en Suisse, l'EDÖB.</p>
+</details>
 
-<h2>10. Enfants et âge du consentement</h2>
+<details>
+<summary><span class="num">10.</span> Enfants et âge du consentement</summary>
 <p>L'application ne s'adresse pas aux enfants et ne les cible pas. L'âge légal du consentement pour les services de la société de l'information varie selon le pays entre 13 et 16 ans : 13 en Suède, Norvège, Finlande et au Royaume-Uni ; 14 en Autriche, Italie, Espagne et Bulgarie ; 15 en France, Tchéquie, Slovénie et Danemark ; 16 en Allemagne, aux Pays-Bas, en Pologne, Slovaquie, Roumanie et Irlande. La Suisse et le Japon n'ont pas de seuil fixe ; la capacité de discernement s'applique. Toute personne n'ayant pas atteint l'âge de son pays ne peut utiliser l'application qu'avec l'accord parental. Aucune donnée d'enfant n'est collectée sciemment.</p>
+</details>
 
-<h2>11. Modifications</h2>
+<details>
+<summary><span class="num">11.</span> Modifications</summary>
 <p>Cette politique est adaptée lorsque le traitement des données change. La version publiée sur
 cette page fait foi.</p>
-<h2>12. Transferts vers les États-Unis</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Transferts vers les États-Unis</summary>
 <p>Plusieurs des services cités sont situés aux États-Unis. Apple traite les requêtes MapKit, WeatherKit et HealthKit ; Google traite les données publicitaires ; Formspree traite les messages du formulaire ; GitHub héberge cette page. Google et GitHub sont certifiés au titre du cadre de protection des données UE-États-Unis. Pour Apple et Formspree, le transfert repose sur les clauses contractuelles types de la Commission européenne ; pour Apple, le traitement est en outre techniquement nécessaire à la fourniture des données cartographiques demandées. Formspree ne traite les données du formulaire que pour les transmettre au responsable. Aucun enregistrement ni historique de localisation n'est transmis à ces prestataires.</p>
 <p><strong>Base légale:</strong> art. 44 et suivants du RGPD (transfert vers un pays tiers sur la base de clauses contractuelles types ou d’une décision d’adéquation)</p>
+</details>
 
-<h2>13. Responsable du traitement</h2>
+<details>
+<summary><span class="num">13.</span> Responsable du traitement</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -304,6 +396,7 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Contact: <a href="#kontakt">formulaire de contact</a><br>
 Mentions légales: <a href="impressum.html">Mentions légales</a>
 </p>
+</details>
 
 </section>
 
@@ -316,12 +409,14 @@ se transmiten. Principio: los datos de ubicación y las grabaciones permanecen e
 Solo salen del dispositivo los datos técnicamente necesarios para el tiempo, los mapas y la
 publicidad.</p>
 
-<h2>1. Formulario de contacto</h2>
+<details open>
+<summary><span class="num">1.</span> Formulario de contacto</summary>
 <p>Esta página utiliza un formulario de contacto del servicio Formspree (Formspree, Inc., EE. UU.) para los mensajes. Los datos que introduzcas — nombre, dirección de correo y mensaje — se transmiten a Formspree y desde allí se reenvían por correo al responsable. La base jurídica es el art. 6, apdo. 1, letra b) del RGPD (tramitación de tu solicitud), subsidiariamente la letra f) (interés legítimo en responder). La transferencia a EE. UU. se basa en las cláusulas contractuales tipo del proveedor. Los datos se eliminan una vez tramitada la solicitud y siempre que no existan obligaciones legales de conservación.</p>
 <p><strong>Base jurídica:</strong> art. 6, apdo. 1, letra b) del RGPD, subsidiariamente letra f) (respuesta a la solicitud)</p>
+</details>
 
-
-<h2>2. Ubicación</h2>
+<details>
+<summary><span class="num">2.</span> Ubicación</summary>
 <p>La aplicación solo solicita tu ubicación cuando la usas activamente — para la posición en el
 mapa, la grabación de un día de esquí y la indicación del progreso durante una ruta. El permiso
 de ubicación es «Al usar la aplicación».</p>
@@ -335,50 +430,73 @@ de ubicación es «Al usar la aplicación».</p>
       todos los datos almacenados localmente.</li>
 </ul>
 <p><strong>Base jurídica:</strong> art. 6, apdo. 1, letra a) del RGPD (consentimiento otorgado mediante el permiso de iOS)</p>
+</details>
 
-<h2>3. Mapas y búsqueda</h2>
+<details>
+<summary><span class="num">3.</span> Mapas y búsqueda</summary>
 <p>La cartografía, las imágenes satelitales y la búsqueda de lugares provienen de Apple Maps
 (MapKit). Los términos buscados y la zona visible del mapa se transmiten a Apple. Se aplica la
 política de privacidad de Apple.</p>
 <p><strong>Base jurídica:</strong> art. 6, apdo. 1, letra b) del RGPD, subsidiariamente letra f) (prestación de la función de mapas)</p>
+</details>
 
-<h2>4. Tiempo</h2>
+<details>
+<summary><span class="num">4.</span> Tiempo</summary>
 <p>Para el tiempo de una estación de esquí se transmiten sus coordenadas a Apple WeatherKit.
 Apple procesa esta solicitud para entregar los datos meteorológicos. Se aplica la política de
 privacidad de Apple. Tus propios datos de ubicación de una grabación no se transmiten, solo las
 coordenadas de la estación seleccionada.</p>
 <p><strong>Base jurídica:</strong> art. 6, apdo. 1, letra b) del RGPD (visualización de los datos meteorológicos)</p>
+</details>
 
-<h2>5. Publicidad</h2>
+<details>
+<summary><span class="num">5.</span> Publicidad</summary>
 <p>La aplicación se financia en parte con publicidad de Google AdMob. El proveedor es Google Ireland Limited, Gordon House, Barrow Street, Dublín 4, Irlanda; Google actúa como responsable independiente del tratamiento publicitario, no como encargado del proveedor de la aplicación. La base jurídica de la publicidad personalizada es tu consentimiento según el art. 6, apdo. 1, letra a) del RGPD; para la publicidad no personalizada, el interés legítimo en financiar la aplicación según la letra f).</p>
 <p>Al cargar un anuncio, Google procesa, entre otros, el identificador publicitario del dispositivo (IDFA), la dirección IP y la región derivada de ella, información del dispositivo y de la aplicación, así como las interacciones con el anuncio. El identificador publicitario solo se transmite si has consentido el seguimiento mediante el diálogo del sistema de iOS. Ese diálogo es una solicitud de plataforma y no sustituye el consentimiento en materia de protección de datos; por eso se pregunta además mediante una ventana de consentimiento certificada (Google User Messaging Platform) antes de cargar publicidad personalizada. Si rechazas ambas, solo aparecen anuncios no personalizados. Puedes cambiar tu elección en cualquier momento en la aplicación en Acerca de y fuentes, Opciones de privacidad.</p>
+</details>
 
-<h2>6. Salud y forma física</h2>
+<details>
+<summary><span class="num">6.</span> Salud y forma física</summary>
 <p>Si lo deseas, la aplicación guarda tu día de esquí grabado como entrenamiento en la app Salud: duración, distancia y desnivel acumulado. Para ello solicita una vez el permiso para escribir entrenamientos. Los datos de salud son datos especialmente protegidos según el art. 9 del RGPD; el tratamiento se basa en tu consentimiento explícito, que otorgas al autorizar el acceso en la app Salud y puedes retirar en cualquier momento allí. La aplicación no lee datos de salud ni los transmite a un servidor; las entradas se crean exclusivamente en el dispositivo y pueden borrarse en la app Salud en cualquier momento. Los datos de HealthKit no se usan para publicidad ni se comparten con redes publicitarias. Sin tu consentimiento no se escribe nada.</p>
+</details>
 
-<h2>7. Sin cuentas, sin perfil</h2>
+<details>
+<summary><span class="num">7.</span> Sin cuentas, sin perfil</summary>
 <p>La aplicación no requiere registro ni crea ninguna cuenta de usuario. No hay SDK de análisis,
 de fallos ni de seguimiento aparte del SDK publicitario mencionado.</p>
+</details>
 
-<h2>8. Conservación</h2>
+<details>
+<summary><span class="num">8.</span> Conservación</summary>
 <p>Los datos almacenados localmente (favoritos, búsquedas recientes, grabaciones, datos
 cartográficos) permanecen en el dispositivo hasta que los elimines o desinstales la aplicación.
 El proveedor no almacena en servidores ningún dato personal de esta aplicación.</p>
+</details>
 
-<h2>9. Tus derechos</h2>
+<details>
+<summary><span class="num">9.</span> Tus derechos</summary>
 <p>Tienes derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad de los datos y oposición. Puedes retirar en cualquier momento cualquier consentimiento otorgado —por ejemplo para el seguimiento publicitario— con la misma facilidad con que lo diste: en la aplicación en Acerca de y fuentes, Opciones de privacidad, o en los ajustes de iOS en Privacidad, Seguimiento. La retirada surte efecto hacia el futuro y no afecta a la licitud del tratamiento anterior. Como la aplicación no transmite datos personales a un servidor propio, estos derechos afectan principalmente a los datos almacenados localmente, que puedes eliminar directamente en la aplicación. Para los datos publicitarios, dirígete a Google. También tienes derecho a reclamar ante una autoridad de control —la de tu residencia habitual, por ejemplo la AEPD, C/ Jorge Juan 6, 28001 Madrid. En Francia, la CNIL; en Italia, el Garante; en los Países Bajos, la Autoriteit Persoonsgegevens; en Austria, la Datenschutzbehörde; en Suiza, el EDÖB.</p>
+</details>
 
-<h2>10. Menores y edad de consentimiento</h2>
+<details>
+<summary><span class="num">10.</span> Menores y edad de consentimiento</summary>
 <p>La aplicación no está dirigida a menores ni se dirige específicamente a ellos. La edad legal de consentimiento para servicios de la sociedad de la información varía según el país entre 13 y 16 años: 13 en Suecia, Noruega, Finlandia y Reino Unido; 14 en Austria, Italia, España y Bulgaria; 15 en Francia, Chequia, Eslovenia y Dinamarca; 16 en Alemania, Países Bajos, Polonia, Eslovaquia, Rumanía e Irlanda. Suiza y Japón no tienen umbral fijo; se aplica la capacidad de discernimiento. Quien no haya alcanzado la edad de su país solo puede usar la aplicación con consentimiento parental. No se recopilan conscientemente datos de menores.</p>
+</details>
 
-<h2>11. Cambios</h2>
+<details>
+<summary><span class="num">11.</span> Cambios</summary>
 <p>Esta política se adapta cuando cambia el tratamiento de datos. Se aplica la versión publicada
 en esta página.</p>
-<h2>12. Transferencias a Estados Unidos</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Transferencias a Estados Unidos</summary>
 <p>Varios de los servicios mencionados están en Estados Unidos. Apple procesa las solicitudes de MapKit, WeatherKit y HealthKit; Google procesa datos publicitarios; Formspree procesa los mensajes del formulario; GitHub aloja esta página. Google y GitHub están certificados conforme al Marco de Privacidad de Datos UE-EE. UU. Para Apple y Formspree, la transferencia se basa en las cláusulas contractuales tipo de la Comisión Europea; en el caso de Apple, el tratamiento es además técnicamente necesario para facilitar los datos cartográficos solicitados. Formspree solo procesa los datos del formulario para remitirlos al responsable. No se transmiten grabaciones ni historiales de ubicación a estos proveedores.</p>
 <p><strong>Base jurídica:</strong> art. 44 y siguientes del RGPD (transferencia a un tercer país mediante cláusulas contractuales tipo o una decisión de adecuación)</p>
+</details>
 
-<h2>13. Responsable</h2>
+<details>
+<summary><span class="num">13.</span> Responsable</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -388,6 +506,7 @@ Correo electrónico: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@
 Contacto: <a href="#kontakt">formulario de contacto</a><br>
 Aviso legal: <a href="impressum.html">Aviso legal</a>
 </p>
+</details>
 
 </section>
 
@@ -399,12 +518,14 @@ Aviso legal: <a href="impressum.html">Aviso legal</a>
 trasmessi. Principio: i dati di posizione e le registrazioni restano sul dispositivo. Lasciano il
 dispositivo solo i dati tecnicamente necessari per meteo, mappe e pubblicità.</p>
 
-<h2>1. Modulo di contatto</h2>
+<details open>
+<summary><span class="num">1.</span> Modulo di contatto</summary>
 <p>Questa pagina utilizza un modulo di contatto del servizio Formspree (Formspree, Inc., USA) per i messaggi. I dati che inserisci — nome, indirizzo e-mail e messaggio — vengono trasmessi a Formspree e da lì inoltrati via e-mail al titolare. La base giuridica è l'art. 6, par. 1, lett. b) del GDPR (gestione della tua richiesta), in subordine la lett. f) (interesse legittimo a rispondere). Il trasferimento negli USA si basa sulle clausole contrattuali tipo del fornitore. I dati vengono cancellati non appena la richiesta è stata evasa e non sussistono obblighi legali di conservazione.</p>
 <p><strong>Base giuridica:</strong> art. 6, par. 1, lett. b) del GDPR, in subordine lett. f) (risposta alla richiesta)</p>
+</details>
 
-
-<h2>2. Posizione</h2>
+<details>
+<summary><span class="num">2.</span> Posizione</summary>
 <p>L'app richiede la posizione solo quando la usi attivamente — per la posizione sulla mappa, la
 registrazione di una giornata di sci e l'indicazione del progresso durante un percorso. Il
 permesso di localizzazione è «Durante l'uso dell'app».</p>
@@ -418,50 +539,73 @@ permesso di localizzazione è «Durante l'uso dell'app».</p>
       salvati localmente.</li>
 </ul>
 <p><strong>Base giuridica:</strong> art. 6, par. 1, lett. a) del GDPR (consenso prestato tramite l'autorizzazione iOS)</p>
+</details>
 
-<h2>3. Mappe e ricerca</h2>
+<details>
+<summary><span class="num">3.</span> Mappe e ricerca</summary>
 <p>Cartografia, immagini satellitari e ricerca dei luoghi provengono da Apple Maps (MapKit). I
 termini cercati e l'area visibile della mappa vengono trasmessi ad Apple. Si applica
 l'informativa sulla privacy di Apple.</p>
 <p><strong>Base giuridica:</strong> art. 6, par. 1, lett. b) del GDPR, in subordine lett. f) (fornitura della funzione mappe)</p>
+</details>
 
-<h2>4. Meteo</h2>
+<details>
+<summary><span class="num">4.</span> Meteo</summary>
 <p>Per il meteo di un comprensorio sciistico le sue coordinate vengono trasmesse ad Apple
 WeatherKit. Apple elabora questa richiesta per fornire i dati meteo. Si applica l'informativa
 sulla privacy di Apple. I tuoi dati di posizione di una registrazione non vengono trasmessi,
 solo le coordinate del comprensorio selezionato.</p>
 <p><strong>Base giuridica:</strong> art. 6, par. 1, lett. b) del GDPR (visualizzazione dei dati meteo)</p>
+</details>
 
-<h2>5. Pubblicità</h2>
+<details>
+<summary><span class="num">5.</span> Pubblicità</summary>
 <p>L'app si finanzia in parte con pubblicità di Google AdMob. Il fornitore è Google Ireland Limited, Gordon House, Barrow Street, Dublino 4, Irlanda; Google agisce come titolare autonomo del trattamento pubblicitario, non come responsabile del fornitore dell'app. La base giuridica della pubblicità personalizzata è il tuo consenso ai sensi dell'art. 6, par. 1, lett. a) del GDPR; per la pubblicità non personalizzata è il legittimo interesse al finanziamento dell'app ai sensi della lett. f).</p>
 <p>Durante il caricamento di un annuncio, Google tratta tra l'altro l'identificatore pubblicitario del dispositivo (IDFA), l'indirizzo IP e la regione da esso derivata, informazioni su dispositivo e app, nonché le interazioni con l'annuncio. L'identificatore pubblicitario viene trasmesso solo se hai acconsentito al tracciamento tramite la finestra di sistema di iOS. Questa finestra è una richiesta di piattaforma e non sostituisce il consenso ai sensi del GDPR; per questo viene inoltre richiesto tramite una finestra di consenso certificata (Google User Messaging Platform) prima di caricare pubblicità personalizzata. Se rifiuti entrambe, compaiono solo annunci non personalizzati. Puoi modificare la tua scelta in qualsiasi momento nell'app sotto Informazioni e fonti, Opzioni privacy.</p>
+</details>
 
-<h2>6. Salute e fitness</h2>
+<details>
+<summary><span class="num">6.</span> Salute e fitness</summary>
 <p>Su richiesta, l'app salva la giornata di sci registrata come allenamento nell'app Salute: durata, distanza e dislivello accumulato. Per questo richiede una volta il permesso di scrivere allenamenti. I dati sanitari sono dati particolarmente protetti ai sensi dell'art. 9 GDPR; il trattamento si basa sul tuo consenso esplicito, che presti autorizzando l'accesso nell'app Salute e che puoi revocare in qualsiasi momento. L'app non legge dati sanitari e non li trasmette a un server; le voci vengono create esclusivamente sul dispositivo e possono essere eliminate in qualsiasi momento nell'app Salute. I dati HealthKit non vengono usati per pubblicità né condivisi con reti pubblicitarie. Senza il tuo consenso non viene scritto nulla.</p>
+</details>
 
-<h2>7. Nessun account, nessun profilo</h2>
+<details>
+<summary><span class="num">7.</span> Nessun account, nessun profilo</summary>
 <p>L'app non richiede registrazione e non crea alcun account utente. Non ci sono SDK di analisi,
 crash o tracciamento oltre all'SDK pubblicitario menzionato.</p>
+</details>
 
-<h2>8. Conservazione</h2>
+<details>
+<summary><span class="num">8.</span> Conservazione</summary>
 <p>I dati salvati localmente (preferiti, ricerche recenti, registrazioni, dati cartografici)
 restano sul dispositivo finché non li elimini o disinstalli l'app. Il fornitore non memorizza su
 server alcun dato personale di questa app.</p>
+</details>
 
-<h2>9. I tuoi diritti</h2>
+<details>
+<summary><span class="num">9.</span> I tuoi diritti</summary>
 <p>Hai diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei dati e opposizione. Puoi revocare in qualsiasi momento un consenso prestato — ad esempio per il tracciamento pubblicitario — con la stessa facilità con cui lo hai dato: nell'app sotto Informazioni e fonti, Opzioni privacy, oppure nelle impostazioni iOS sotto Privacy, Tracciamento. La revoca vale per il futuro e non pregiudica la liceità del trattamento precedente. Poiché l'app non trasmette dati personali a un server proprio, questi diritti riguardano principalmente i dati salvati localmente, che puoi eliminare direttamente nell'app. Per i dati pubblicitari rivolgiti a Google. Hai inoltre il diritto di proporre reclamo a un'autorità di controllo — quella della tua residenza abituale, ad esempio il Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma. In Francia la CNIL, in Spagna l'AEPD, nei Paesi Bassi l'Autoriteit Persoonsgegevens, in Austria la Datenschutzbehörde, in Svizzera l'EDÖB.</p>
+</details>
 
-<h2>10. Minori ed età del consenso</h2>
+<details>
+<summary><span class="num">10.</span> Minori ed età del consenso</summary>
 <p>L'app non è rivolta ai minori e non li raggiunge in modo mirato. L'età legale del consenso per i servizi della società dell'informazione varia da paese a paese tra 13 e 16 anni: 13 in Svezia, Norvegia, Finlandia e Regno Unito; 14 in Austria, Italia, Spagna e Bulgaria; 15 in Francia, Cechia, Slovenia e Danimarca; 16 in Germania, Paesi Bassi, Polonia, Slovacchia, Romania e Irlanda. Svizzera e Giappone non hanno una soglia fissa; vale la capacità di discernimento. Chi non ha raggiunto l'età del proprio paese può usare l'app solo con il consenso dei genitori. Non vengono raccolti consapevolmente dati di minori.</p>
+</details>
 
-<h2>11. Modifiche</h2>
+<details>
+<summary><span class="num">11.</span> Modifiche</summary>
 <p>Questa informativa viene adattata quando cambia il trattamento dei dati. Fa fede la versione
 pubblicata su questa pagina.</p>
-<h2>12. Trasferimenti negli Stati Uniti</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Trasferimenti negli Stati Uniti</summary>
 <p>Diversi dei servizi citati hanno sede negli Stati Uniti. Apple tratta le richieste MapKit, WeatherKit e HealthKit; Google tratta i dati pubblicitari; Formspree tratta i messaggi del modulo; GitHub ospita questa pagina. Google e GitHub sono certificati ai sensi del quadro UE-USA per la protezione dei dati. Per Apple e Formspree il trasferimento si basa sulle clausole contrattuali tipo della Commissione europea; per Apple il trattamento è inoltre tecnicamente necessario per fornire i dati cartografici richiesti. Formspree tratta i dati del modulo solo per inoltrarli al titolare. Nessuna registrazione o cronologia di posizione viene trasmessa a questi fornitori.</p>
 <p><strong>Base giuridica:</strong> art. 44 e seguenti del GDPR (trasferimento verso un paese terzo sulla base di clausole contrattuali tipo o di una decisione di adeguatezza)</p>
+</details>
 
-<h2>13. Titolare del trattamento</h2>
+<details>
+<summary><span class="num">13.</span> Titolare del trattamento</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -471,6 +615,7 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Contatto: <a href="#kontakt">modulo di contatto</a><br>
 Note legali: <a href="impressum.html">Note legali</a>
 </p>
+</details>
 
 </section>
 
@@ -494,9 +639,13 @@ Note legali: <a href="impressum.html">Note legali</a>
 <p class="stand">Snow Explorer · 1 december 2026</p>
 <p>Deze verklaring beschrijft welke gegevens de app Snow Explorer verwerkt, waar ze blijven en aan wie ze worden doorgegeven. Uitgangspunt: locatiegegevens en opnames blijven op je toestel.</p>
 
-<h2>1. Contactformulier</h2>
+<details open>
+<summary><span class="num">1.</span> Contactformulier</summary>
 <p>Voor berichten gebruikt deze pagina een contactformulier van de dienst Formspree (Formspree, Inc., VS). De gegevens die je invoert — naam, e-mailadres en bericht — worden aan Formspree doorgegeven en van daaruit per e-mail aan de verwerkingsverantwoordelijke doorgestuurd. De grondslag is art. 6, lid 1, onder b, AVG (afhandeling van je verzoek), subsidiair art. 6, lid 1, onder f, AVG (gerechtvaardigd belang bij het beantwoorden van je bericht). De doorgifte naar de VS berust op de standaardcontractbepalingen van de aanbieder (art. 46, lid 2, onder c, AVG). De gegevens worden verwijderd zodra het verzoek is afgehandeld en er geen wettelijke bewaarplichten in de weg staan.</p>
-<h2>2. Locatie</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Locatie</summary>
 <p>De app vraagt je locatie alleen op wanneer je die actief gebruikt — voor je positie op de kaart, het opnemen van een skidag en de voortgangsweergave bij een route. De locatiemachtiging is ingesteld op 'Bij gebruik van de app'.</p>
 <ul>
   <li>Opgenomen tochten, het herkende traject en het hoogteprofiel worden uitsluitend lokaal op je toestel opgeslagen.</li>
@@ -504,34 +653,67 @@ Note legali: <a href="impressum.html">Note legali</a>
   <li>Je kunt opnames in de app verwijderen. Als je de app verwijdert, worden alle lokaal opgeslagen gegevens gewist.</li>
 </ul>
 <p><strong>Grondslag:</strong> art. 6, lid 1, onder a, AVG (toestemming). Je geeft die toestemming met de iOS-locatiemachtiging en kunt haar op elk moment in de iOS-instellingen intrekken. Het lokaal opslaan van een opname is de functie die je zelf start en valt onder dezelfde grondslag. Zonder toestemming blijven kaartpositie, opname en voortgangsweergave achterwege; de rest van de app werkt gewoon.</p>
-<h2>3. Kaarten en zoeken</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Kaarten en zoeken</summary>
 <p>Kaartmateriaal, satellietbeelden en de plaatszoekfunctie komen van Apple Maps (MapKit). Daarbij worden de zoektermen die je invoert en het zichtbare kaartgedeelte aan Apple doorgegeven. Op die verwerking is het privacybeleid van Apple van toepassing.</p>
 <p><strong>Grondslag:</strong> art. 6, lid 1, onder b, AVG (uitvoering van de overeenkomst). Het laden van kaartmateriaal en het uitvoeren van je zoekopdracht is de functie die je opvraagt; het doorgeven van zoekterm, kaartgedeelte en IP-adres is daarvoor technisch noodzakelijk. Voor zover er geen overeenkomst is, geldt art. 6, lid 1, onder f, AVG: ons gerechtvaardigde belang bij een werkende kaart- en zoekfunctie. De doorgifte aan Apple valt onder hoofdstuk V van de AVG; zie punt 12.</p>
-<h2>4. Weer</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Weer</summary>
 <p>Voor het weer van een skigebied worden de coördinaten van dat gebied aan Apple WeatherKit doorgegeven. Apple verwerkt die aanvraag om de weergegevens te leveren. Op die verwerking is het privacybeleid van Apple van toepassing. Je eigen locatiegegevens uit een opname worden daarbij niet doorgegeven, alleen de coördinaten van het gekozen skigebied.</p>
 <p><strong>Grondslag:</strong> art. 6, lid 1, onder b, AVG (uitvoering van de overeenkomst). De weersverwachting is de functie die je opvraagt; het doorgeven van de coördinaten en van je IP-adres is daarvoor technisch noodzakelijk. De doorgifte aan Apple valt onder hoofdstuk V van de AVG; zie punt 12.</p>
-<h2>5. Advertenties</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Advertenties</summary>
 <p>De app wordt deels gefinancierd met advertenties van Google AdMob. De aanbieder is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ierland; Google handelt daarbij als zelfstandig verwerkingsverantwoordelijke voor de advertentieverwerking en niet als verwerker van de aanbieder van de app. De grondslag voor gepersonaliseerde advertenties is je toestemming op grond van art. 6, lid 1, onder a, AVG; voor niet-gepersonaliseerde advertenties is dat het gerechtvaardigde belang bij de financiering van de app op grond van art. 6, lid 1, onder f, AVG.</p>
 <p>Bij het laden van een advertentie verwerkt Google onder meer de advertentie-ID van je toestel (IDFA), je IP-adres en de daaruit afgeleide regio, informatie over je toestel en de app, en je interacties met de advertentie. De advertentie-ID wordt alleen doorgegeven als je in de systeemdialoog van iOS toestemming hebt gegeven voor tracking. Die systeemdialoog is een platformvraag en vervangt geen toestemming onder de AVG; daarom wordt daarnaast via een gecertificeerd toestemmingsvenster (Google User Messaging Platform) om toestemming gevraagd voordat gepersonaliseerde advertenties worden geladen. Weiger je beide, dan verschijnen alleen niet-gepersonaliseerde advertenties. Je kunt je keuze op elk moment in de app wijzigen onder 'Over en bronnen' → 'Privacyopties'.</p>
-<h2>6. Gezondheid en fitness</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Gezondheid en fitness</summary>
 <p>Als je dat wilt, schrijft de app je opgenomen skidag als training in de Health-app: duur, afstand en de totale hoogtemeters. Daarvoor vraagt ze eenmalig toestemming om trainingen te schrijven. Gezondheidsgegevens zijn bijzondere persoonsgegevens in de zin van art. 9 AVG; de verwerking berust op je uitdrukkelijke toestemming, die je geeft door de toegang in de Health-app toe te staan en die je daar op elk moment kunt intrekken. De app leest geen gezondheidsgegevens en stuurt ze niet naar een server; de registraties ontstaan uitsluitend op je toestel en kun je op elk moment in de Health-app verwijderen. HealthKit-gegevens worden niet voor advertenties gebruikt en niet aan advertentienetwerken doorgegeven. Zonder je toestemming wordt er niets geschreven; de opname in de app werkt daar los van.</p>
 <p><strong>Grondslag:</strong> art. 9, lid 2, onder a, AVG (uitdrukkelijke toestemming), in samenhang met art. 6, lid 1, onder a, AVG. De toestemming geldt alleen voor het schrijven naar de Health-app en kan daar of via de iOS-instellingen worden ingetrokken.</p>
-<h2>7. Geen accounts, geen profiel</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Geen accounts, geen profiel</summary>
 <p>De app vereist geen registratie en maakt geen gebruikersaccount aan. Er zijn geen analyse-, crash- of tracking-SDK's, afgezien van de genoemde advertentie-SDK. Voor dit onderdeel geldt geen afzonderlijke grondslag, omdat er geen persoonsgegevens worden verwerkt.</p>
-<h2>8. Bewaartermijn</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Bewaartermijn</summary>
 <p>Lokaal opgeslagen gegevens (favorieten, recente zoekopdrachten, opnames, kaartgegevens) blijven op je toestel staan tot je ze verwijdert of de app deinstalleert. Op servers bewaart de aanbieder geen persoonsgegevens uit deze app.</p>
 <p><strong>Grondslag:</strong> het bewaren op je toestel hoort bij de functie die je gebruikt — voor opnames is dat je toestemming (art. 6, lid 1, onder a, AVG), voor favorieten en recente zoekopdrachten de uitvoering van de gevraagde functionaliteit (art. 6, lid 1, onder b, AVG). De bewaartermijn eindigt op het moment dat je de gegevens of de app verwijdert.</p>
-<h2>9. Je rechten</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Je rechten</summary>
 <p>Als betrokkene heb je recht op inzage, rectificatie, gegevenswissing, beperking van de verwerking, dataportabiliteit en bezwaar (art. 15–21 AVG). Een gegeven toestemming — bijvoorbeeld voor advertentietracking — kun je op elk moment intrekken, net zo gemakkelijk als je haar hebt gegeven: in de app onder 'Over en bronnen' → 'Privacyopties' of in de iOS-instellingen onder Privacy → Tracking. De intrekking geldt voor de toekomst en laat de rechtmatigheid van de verwerking tot het moment van intrekking onverlet. Omdat de app geen persoonsgegevens naar een eigen server doorgeeft, hebben deze rechten vooral betrekking op de lokaal opgeslagen gegevens, die je direct in de app kunt verwijderen. Voor advertentiegegevens kun je je tot Google wenden.</p>
 <p>Je hebt ook het recht een klacht in te dienen bij een toezichthoudende autoriteit (art. 77 AVG). Bevoegd is de autoriteit van je gewone verblijfplaats: in Nederland de Autoriteit Persoonsgegevens, Postbus 93374, 2509 AJ Den Haag. In Duitsland is dat bijvoorbeeld de Landesbeauftragte für Datenschutz und Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart; in Frankrijk de CNIL, in Italië de Garante, in Spanje de AEPD, in Oostenrijk de Datenschutzbehörde en in Zwitserland de EDÖB.</p>
-<h2>10. Kinderen en de leeftijd voor toestemming</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Kinderen en de leeftijd voor toestemming</summary>
 <p>De app richt zich niet op kinderen en spreekt hen niet gericht aan. De wettelijke leeftijd voor toestemming bij diensten van de informatiemaatschappij ligt per land tussen 13 en 16 jaar: 13 in Zweden, Noorwegen, Finland en het Verenigd Koninkrijk; 14 in Oostenrijk, Italië, Spanje en Bulgarije; 15 in Frankrijk, Tsjechië, Slovenië en Denemarken; 16 in Duitsland, Nederland, Polen, Slowakije, Roemenië en Ierland. In Nederland geldt de grens van 16 jaar op grond van art. 5 UAVG. Zwitserland en Japan kennen geen vaste leeftijdsgrens; daar is het oordeelsvermogen bepalend. Wie in zijn of haar land de leeftijdsgrens nog niet heeft bereikt, mag de app alleen met toestemming van de ouders of voogd gebruiken. Er worden bewust geen gegevens van kinderen verzameld.</p>
-<h2>11. Wijzigingen</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Wijzigingen</summary>
 <p>Deze verklaring wordt aangepast wanneer de gegevensverwerking verandert. De versie die op deze pagina is gepubliceerd, geldt.</p>
-<h2>12. Doorgifte naar de Verenigde Staten</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Doorgifte naar de Verenigde Staten</summary>
 <p>Verschillende van de genoemde diensten zijn gevestigd in de Verenigde Staten. Apple verwerkt MapKit-, WeatherKit- en HealthKit-aanvragen; Google verwerkt advertentiegegevens; Formspree verwerkt berichten uit het contactformulier; GitHub host deze pagina. Voor Google en GitHub bestaat een certificering onder het EU-VS-kader voor gegevensbescherming (EU-US Data Privacy Framework). Voor Apple en Formspree berust de doorgifte op de standaardcontractbepalingen van de Europese Commissie; bij Apple komt daarbij dat de verwerking technisch noodzakelijk is om de gevraagde kaartgegevens te leveren. Bij Formspree worden de formuliergegevens alleen verwerkt om ze aan de verwerkingsverantwoordelijke door te geven. Opnames of locatiegeschiedenis worden niet aan deze aanbieders doorgegeven.</p>
 <p><strong>Grondslag:</strong> de doorgifte buiten de EER valt onder hoofdstuk V van de AVG (art. 44 e.v.). Ze is toegestaan op grond van een adequaatheidsbesluit (art. 45 AVG) voor zover de ontvanger onder het EU-VS Data Privacy Framework is gecertificeerd, en anders op grond van de standaardcontractbepalingen (art. 46, lid 2, onder c, AVG).</p>
-<h2>13. Verwerkingsverantwoordelijke</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Verwerkingsverantwoordelijke</summary>
 <p>De verwerkingsverantwoordelijke voor de verwerking van je persoonsgegevens is:</p>
 <p>
 Johannes Menzer<br>
@@ -542,6 +724,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Contact: <a href="#kontakt">contactformulier</a><br>
 Colofon: <a href="impressum.html">Colofon</a>
 </p>
+</details>
+
 </section>
 
 
@@ -550,11 +734,15 @@ Colofon: <a href="impressum.html">Colofon</a>
 <p class="stand">Snow Explorer · 1 grudnia 2026</p>
 <p>Niniejsza polityka opisuje, jakie dane przetwarza aplikacja Snow Explorer, gdzie pozostają i komu są przekazywane. Zasada: dane lokalizacyjne i nagrania pozostają na urządzeniu.</p>
 
-<h2>1. Formularz kontaktowy</h2>
+<details open>
+<summary><span class="num">1.</span> Formularz kontaktowy</summary>
 <p>Do wysyłania wiadomości ta strona wykorzystuje formularz kontaktowy usługi Formspree (Formspree, Inc., USA). Podane przez Ciebie informacje — imię i nazwisko, adres e-mail i treść wiadomości — są przekazywane do Formspree, a stamtąd pocztą elektroniczną do administratora.</p>
 <p><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO (obsługa Twojego zapytania), pomocniczo art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes w udzieleniu odpowiedzi). Przekazanie do USA opiera się na standardowych klauzulach umownych dostawcy (art. 46 ust. 2 lit. c RODO).</p>
 <p>Dane są usuwane, gdy zapytanie zostanie rozpatrzone i nie stoją temu na przeszkodzie ustawowe obowiązki przechowywania.</p>
-<h2>2. Lokalizacja</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Lokalizacja</summary>
 <p>Aplikacja pyta o Twoją lokalizację tylko wtedy, gdy aktywnie z niej korzystasz — aby wskazać Twoją pozycję na mapie, zapisać dzień na nartach i pokazać postęp na trasie. Uprawnienie do lokalizacji ma zakres „Podczas korzystania z aplikacji”.</p>
 <ul>
 <li>Zarejestrowane trasy, wykryty przebieg trasy i profil wysokościowy są przechowywane wyłącznie lokalnie na urządzeniu.</li>
@@ -562,34 +750,67 @@ Colofon: <a href="impressum.html">Colofon</a>
 <li>Możesz usuwać nagrania w aplikacji. Odinstalowanie aplikacji usuwa wszystkie dane przechowywane lokalnie.</li>
 </ul>
 <p><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO — przetwarzanie jest niezbędne do wykonania umowy o korzystanie z aplikacji, czyli do udostępnienia funkcji, których żądasz (pozycja na mapie, zapis dnia na nartach, postęp na trasie). Przetwarzanie odbywa się na Twoim urządzeniu; administrator nie otrzymuje danych lokalizacyjnych.</p>
-<h2>3. Mapy i wyszukiwanie</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Mapy i wyszukiwanie</summary>
 <p>Materiały mapowe, zdjęcia satelitarne i wyszukiwanie miejsc pochodzą z Apple Maps (MapKit). Wpisywane przez Ciebie hasła wyszukiwania oraz widoczny fragment mapy są przekazywane do Apple. Obowiązuje polityka prywatności Apple.</p>
 <p><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO — przetwarzanie jest niezbędne do wykonania umowy o korzystanie z aplikacji, czyli do udostępnienia żądanej funkcji mapy i wyszukiwania miejsc.</p>
-<h2>4. Pogoda</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Pogoda</summary>
 <p>Aby wyświetlić pogodę dla ośrodka narciarskiego, jego współrzędne są przekazywane do Apple WeatherKit. Apple przetwarza to zapytanie w celu dostarczenia danych pogodowych. Obowiązuje polityka prywatności Apple. Twoje własne dane lokalizacyjne z nagrania nie są przy tym przekazywane — przekazywane są wyłącznie współrzędne wybranego ośrodka.</p>
 <p><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO — przetwarzanie jest niezbędne do wykonania umowy o korzystanie z aplikacji, czyli do dostarczenia żądanej informacji o pogodzie.</p>
-<h2>5. Reklamy</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Reklamy</summary>
 <p>Aplikacja jest częściowo finansowana z reklam Google AdMob. Dostawcą jest Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlandia; Google działa przy tym jako samodzielny administrator przetwarzania danych reklamowych, a nie jako podmiot przetwarzający dostawcy aplikacji.</p>
 <p>Podczas wczytywania reklamy Google przetwarza m.in. identyfikator reklamowy urządzenia (IDFA), adres IP oraz wywnioskowany z niego region, informacje o urządzeniu i aplikacji oraz interakcje z reklamą. Identyfikator reklamowy jest przekazywany tylko wtedy, gdy wyraziłeś zgodę na śledzenie w oknie systemowym iOS. To okno systemowe jest mechanizmem platformy i nie zastępuje zgody w rozumieniu przepisów o ochronie danych osobowych; dlatego dodatkowo, przed wczytaniem reklamy personalizowanej, wyświetlane jest certyfikowane okno zgody (Google User Messaging Platform). Jeśli odmówisz w obu przypadkach, wyświetlane są wyłącznie reklamy niepersonalizowane. Swój wybór możesz w każdej chwili zmienić w aplikacji w sekcji „O aplikacji i źródła” → „Opcje prywatności”.</p>
 <p><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. a RODO (zgoda) w przypadku reklamy personalizowanej oraz art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes w finansowaniu aplikacji) w przypadku reklamy niepersonalizowanej. Dostęp do identyfikatora reklamowego i pamięci urządzenia wymaga ponadto zgody na podstawie art. 399 ustawy – Prawo komunikacji elektronicznej.</p>
-<h2>6. Zdrowie i aktywność fizyczna</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Zdrowie i aktywność fizyczna</summary>
 <p>Na Twoje życzenie aplikacja zapisuje zarejestrowany dzień na nartach jako trening w aplikacji Health: czas trwania, dystans i sumę przewyższeń. W tym celu jednorazowo prosi o uprawnienie do zapisywania treningów. Dane dotyczące zdrowia to szczególne kategorie danych w rozumieniu art. 9 RODO; przetwarzanie opiera się na Twojej wyraźnej zgodzie, której udzielasz, zezwalając na dostęp w aplikacji Health, i którą możesz w każdej chwili tam wycofać. Aplikacja nie odczytuje żadnych danych dotyczących zdrowia i nie przekazuje ich na serwer; wpisy powstają wyłącznie na urządzeniu i można je w każdej chwili usunąć w aplikacji Health. Dane z HealthKit nie są wykorzystywane do reklam ani przekazywane sieciom reklamowym. Bez Twojej zgody nic nie jest zapisywane, a rejestracja w aplikacji działa niezależnie od niej.</p>
 <p><strong>Podstawa prawna:</strong> art. 9 ust. 2 lit. a RODO w związku z art. 6 ust. 1 lit. a RODO — Twoja wyraźna zgoda.</p>
-<h2>7. Brak kont i brak profilu</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Brak kont i brak profilu</summary>
 <p>Aplikacja nie wymaga rejestracji i nie tworzy konta użytkownika. Poza wymienionym SDK reklamowym nie ma żadnych SDK analitycznych, SDK do raportowania awarii ani SDK służących do śledzenia.</p>
 <p>W tym zakresie administrator nie przetwarza danych osobowych, dlatego nie jest wymagana odrębna podstawa prawna.</p>
-<h2>8. Okres przechowywania</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Okres przechowywania</summary>
 <p>Dane przechowywane lokalnie (ulubione, ostatnie wyszukiwania, nagrania, dane mapowe) pozostają na urządzeniu do czasu ich usunięcia przez Ciebie lub odinstalowania aplikacji. Administrator nie przechowuje na serwerach żadnych danych osobowych pochodzących z tej aplikacji.</p>
-<h2>9. Twoje prawa</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Twoje prawa</summary>
 <p>Jako osoba, której dane dotyczą, masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz wniesienia sprzeciwu. Udzieloną zgodę — na przykład na śledzenie reklamowe — możesz w każdej chwili wycofać, równie łatwo, jak jej udzieliłeś: w aplikacji w sekcji „O aplikacji i źródła” → „Opcje prywatności” lub w ustawieniach iOS w sekcji Prywatność i bezpieczeństwo → Śledzenie. Wycofanie zgody działa na przyszłość i nie wpływa na zgodność z prawem przetwarzania dokonanego przed jej wycofaniem. Ponieważ aplikacja nie przekazuje danych osobowych na własny serwer, prawa te dotyczą przede wszystkim danych przechowywanych lokalnie, które możesz usunąć bezpośrednio w aplikacji. W sprawie danych reklamowych zwróć się do Google. Masz również prawo wniesienia skargi do organu nadzorczego — właściwy jest organ Twojego miejsca zwykłego pobytu, w Polsce Prezes Urzędu Ochrony Danych Osobowych (Prezes UODO), ul. Stanisława Moniuszki 1A, 00-014 Warszawa, e-mail: kancelaria@uodo.gov.pl, uodo.gov.pl. Dla użytkowników we Francji jest to CNIL, we Włoszech Garante, w Hiszpanii AEPD, w Holandii Autoriteit Persoonsgegevens, w Austrii Datenschutzbehörde, a w Szwajcarii EDÖB.</p>
-<h2>10. Dzieci i wiek wyrażenia zgody</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Dzieci i wiek wyrażenia zgody</summary>
 <p>Aplikacja nie jest skierowana do dzieci i nie kieruje do nich swoich treści. Ustawowy wiek wyrażenia zgody na korzystanie z usług społeczeństwa informacyjnego wynosi w zależności od kraju od 13 do 16 lat: 13 lat w Szwecji, Norwegii, Finlandii i Zjednoczonym Królestwie; 14 lat w Austrii, Włoszech, Hiszpanii i Bułgarii; 15 lat we Francji, Czechach, Słowenii i Danii; 16 lat w Niemczech, Holandii, Polsce, Słowacji, Rumunii i Irlandii. W Szwajcarii i Japonii nie obowiązuje sztywna granica wieku; decyduje zdolność do świadomego wyrażenia zgody. Osoba, która nie osiągnęła obowiązującej w jej kraju granicy wieku, może korzystać z aplikacji wyłącznie za zgodą rodziców lub opiekunów. Świadomie nie zbieramy danych dzieci.</p>
-<h2>11. Zmiany</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Zmiany</summary>
 <p>Niniejsza polityka jest aktualizowana, gdy zmienia się przetwarzanie danych. Obowiązuje wersja opublikowana na tej stronie.</p>
-<h2>12. Przekazywanie danych do Stanów Zjednoczonych</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Przekazywanie danych do Stanów Zjednoczonych</summary>
 <p>Niektóre z wymienionych usług mają siedzibę w Stanach Zjednoczonych. Apple przetwarza zapytania MapKit, WeatherKit i HealthKit; Google przetwarza dane reklamowe; Formspree przetwarza wiadomości z formularza; GitHub hostuje tę stronę. Google i GitHub są certyfikowane na podstawie ram ochrony danych UE–USA (EU-US Data Privacy Framework). W przypadku Apple i Formspree przekazywanie opiera się na standardowych klauzulach umownych Komisji Europejskiej; w przypadku Apple dodatkowo przetwarzanie jest technicznie niezbędne do dostarczenia żądanych danych mapowych. W przypadku Formspree dane z formularza są przetwarzane wyłącznie w celu przekazania ich administratorowi. Nagrania ani historie lokalizacji nie są przekazywane tym dostawcom.</p>
 <p><strong>Podstawa prawna:</strong> art. 44 i nast. RODO. Przekazanie poza EOG odbywa się na podstawie art. 45 RODO (decyzja stwierdzająca odpowiedni stopień ochrony) w przypadku dostawców certyfikowanych na podstawie EU-US Data Privacy Framework oraz art. 46 ust. 2 lit. c RODO (standardowe klauzule umowne) w przypadku Apple i Formspree.</p>
-<h2>13. Administrator danych osobowych</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Administrator danych osobowych</summary>
 <p>Administratorem Twoich danych osobowych jest:<br>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -598,6 +819,8 @@ Niemcy<br>
 E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
 Kontakt: <a href="#kontakt">formularz kontaktowy</a><br>
 Nota prawna: <a href="impressum.html">Nota prawna</a></p>
+</details>
+
 </section>
 
 
@@ -607,9 +830,13 @@ Nota prawna: <a href="impressum.html">Nota prawna</a></p>
 <p>Această politică descrie ce date prelucrează aplicația Snow Explorer, unde rămân și cui sunt transmise. Principiu: datele de localizare și înregistrările rămân pe dispozitiv.</p>
 
 <p class="lead">Această notă de informare descrie ce date prelucrează aplicația Snow Explorer, unde rămân acestea și către cine sunt transmise. Principiu: datele de localizare și înregistrările rămân pe dispozitiv. Online părăsesc dispozitivul doar datele necesare din punct de vedere tehnic pentru meteo, hărți și publicitate.</p>
-<h2>1. Formularul de contact</h2>
+<details open>
+<summary><span class="num">1.</span> Formularul de contact</summary>
 <p>Pentru mesaje, această pagină utilizează un formular de contact al serviciului Formspree (Formspree, Inc., SUA). Datele pe care le introduceți — nume, adresă de e-mail și mesaj — sunt transmise către Formspree și de acolo sunt înaintate operatorului prin e-mail. Temeiul legal este art. 6 alin. (1) lit. b) din RGPD (soluționarea cererii dumneavoastră), iar în subsidiar art. 6 alin. (1) lit. f) din RGPD (interesul legitim de a răspunde). Transferul în SUA se întemeiază pe clauzele contractuale standard ale furnizorului (art. 44 și urm. din RGPD). Datele sunt șterse de îndată ce cererea a fost soluționată, cu excepția cazului în care există obligații legale de păstrare care se opun ștergerii.</p>
-<h2>2. Localizarea</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Localizarea</summary>
 <p>Aplicația solicită localizarea numai atunci când o utilizați în mod activ — pentru poziția pe hartă, pentru înregistrarea unei zile de schi și pentru afișarea progresului pe un traseu. Autorizarea de localizare este „În timpul utilizării aplicației”.</p>
 <ul>
   <li>Turele înregistrate, traseul detectat și profilul altimetric sunt stocate exclusiv local, pe dispozitiv.</li>
@@ -617,33 +844,66 @@ Nota prawna: <a href="impressum.html">Nota prawna</a></p>
   <li>Puteți șterge înregistrările din aplicație. La ștergerea aplicației sunt eliminate toate datele stocate local.</li>
 </ul>
 <p><strong>Temei legal:</strong> art. 6 alin. (1) lit. a) din RGPD — consimțământul dumneavoastră, exprimat prin autorizarea accesului la localizare în iOS, pe care îl puteți retrage oricând din setările iOS. Prelucrarea are loc exclusiv pe dispozitiv; nu există destinatari și nu are loc un transfer în afara Spațiului Economic European (SEE).</p>
-<h2>3. Hărți și căutare</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Hărți și căutare</summary>
 <p>Cartografia, imaginile satelitare și căutarea localităților provin de la Apple Maps (MapKit). Termenii pe care îi căutați și zona vizibilă a hărții sunt transmise către Apple. Se aplică politica de confidențialitate a Apple.</p>
 <p><strong>Temei legal:</strong> art. 6 alin. (1) lit. b) din RGPD, în măsura în care prelucrarea este necesară pentru furnizarea funcției pe care ați solicitat-o (hartă și căutare), iar în subsidiar art. 6 alin. (1) lit. f) din RGPD (interesul legitim de a pune la dispoziție o hartă funcțională). Datele sunt transferate către Apple în afara SEE; detalii la secțiunea 12.</p>
-<h2>4. Meteo</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Meteo</summary>
 <p>Pentru vremea dintr-o stațiune de schi, coordonatele acesteia sunt transmise către Apple WeatherKit. Apple prelucrează această solicitare pentru a furniza datele meteo. Se aplică politica de confidențialitate a Apple. Datele dumneavoastră de localizare provenite dintr-o înregistrare nu sunt transmise, ci numai coordonatele stațiunii selectate.</p>
 <p><strong>Temei legal:</strong> art. 6 alin. (1) lit. b) din RGPD (furnizarea informațiilor meteo solicitate), iar în subsidiar art. 6 alin. (1) lit. f) din RGPD (interesul legitim de a afișa vremea pentru stațiunea aleasă). Datele sunt transferate către Apple în afara SEE; detalii la secțiunea 12.</p>
-<h2>5. Publicitate</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Publicitate</summary>
 <p>Aplicația se finanțează parțial din publicitate furnizată de Google AdMob. Furnizorul este Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda; Google acționează în calitate de operator independent pentru prelucrarea în scop publicitar, nu în calitate de persoană împuternicită de operatorul aplicației. Temeiul legal pentru publicitatea personalizată este consimțământul dumneavoastră potrivit art. 6 alin. (1) lit. a) din RGPD, iar pentru publicitatea nepersonalizată, interesul legitim de a finanța aplicația potrivit art. 6 alin. (1) lit. f) din RGPD.</p>
 <p>La încărcarea unei reclame, Google prelucrează, printre altele, identificatorul publicitar al dispozitivului (IDFA), adresa IP și regiunea dedusă din aceasta, informații despre dispozitiv și aplicație, precum și interacțiunile cu reclama. Identificatorul publicitar este transmis numai dacă ați consimțit la urmărire prin dialogul de sistem din iOS. Acest dialog de sistem este o solicitare la nivel de platformă și nu înlocuiește consimțământul în materie de protecția datelor; de aceea, înainte de încărcarea publicității personalizate, consimțământul este solicitat suplimentar printr-o fereastră de consimțământ certificată (Google User Messaging Platform). Dacă refuzați ambele, apar numai reclame nepersonalizate. Vă puteți modifica oricând alegerea în aplicație, la „Despre și surse” → „Opțiuni de confidențialitate”.</p>
 <p><strong>Temei legal:</strong> art. 6 alin. (1) lit. a) din RGPD pentru publicitatea personalizată și art. 6 alin. (1) lit. f) din RGPD pentru publicitatea nepersonalizată; pentru stocarea și accesarea informațiilor pe dispozitiv (IDFA, identificatori ai aplicației, memoria locală) se aplică art. 4 din Legea nr. 506/2004, în temeiul consimțământului dumneavoastră. Datele sunt transferate către Google în afara SEE (art. 44 și urm. din RGPD); detalii la secțiunea 12.</p>
-<h2>6. Sănătate și fitness</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Sănătate și fitness</summary>
 <p>La cerere, aplicația salvează ziua de schi pe care ați înregistrat-o ca antrenament în aplicația Health (Sănătate): durată, distanță și diferența de nivel acumulată. În acest scop, solicită o singură dată permisiunea de a scrie antrenamente. Datele privind sănătatea sunt categorii speciale de date, protejate în mod deosebit potrivit art. 9 din RGPD; prelucrarea se întemeiază pe consimțământul dumneavoastră explicit, pe care îl acordați prin autorizarea accesului în aplicația Health și pe care îl puteți retrage oricând de acolo. Aplicația nu citește date privind sănătatea și nu transmite niciunele către un server; înregistrările sunt create exclusiv pe dispozitiv și pot fi șterse oricând din aplicația Health. Datele HealthKit nu sunt utilizate în scop publicitar și nu sunt transmise rețelelor publicitare. Fără consimțământul dumneavoastră nu se scrie nimic, iar înregistrarea în aplicație funcționează independent de acesta.</p>
 <p><strong>Temei legal:</strong> art. 6 alin. (1) lit. a) din RGPD și art. 9 alin. (2) lit. a) din RGPD (consimțământ explicit pentru categorii speciale de date). Retragerea consimțământului este posibilă oricând, din aplicația Health sau din setările iOS, fără a afecta legalitatea prelucrării anterioare. Nu are loc un transfer în afara SEE, deoarece datele rămân pe dispozitiv.</p>
-<h2>7. Fără conturi, fără profil</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Fără conturi, fără profil</summary>
 <p>Aplicația nu solicită înregistrare și nu creează niciun cont de utilizator. Nu există SDK-uri de analiză, de raportare a erorilor sau de urmărire, cu excepția SDK-ului publicitar menționat.</p>
-<h2>8. Perioada de stocare</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Perioada de stocare</summary>
 <p>Datele stocate local (favorite, căutări recente, înregistrări, date cartografice) rămân pe dispozitiv până când le ștergeți sau dezinstalați aplicația. Operatorul nu stochează pe servere date cu caracter personal provenite din această aplicație.</p>
-<h2>9. Drepturile dumneavoastră</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Drepturile dumneavoastră</summary>
 <p>În calitate de persoană vizată, aveți dreptul de acces, dreptul la rectificare, dreptul la ștergerea datelor („dreptul de a fi uitat”), dreptul la restricționarea prelucrării, dreptul la portabilitatea datelor și dreptul la opoziție. Un consimțământ acordat — de exemplu pentru urmărirea în scop publicitar — poate fi retras oricând, la fel de ușor cum a fost acordat: în aplicație, la „Despre și surse” → „Opțiuni de confidențialitate”, sau în setările iOS, la Confidențialitate și securitate → Urmărire. Retragerea produce efecte pentru viitor și nu afectează legalitatea prelucrării efectuate până la momentul retragerii. Întrucât aplicația nu transmite date cu caracter personal către un server propriu, aceste drepturi privesc în principal datele stocate local, pe care le puteți șterge direct din aplicație. Pentru datele publicitare, adresați-vă Google. Aveți, de asemenea, dreptul de a depune plângere la o autoritate de supraveghere — cea de la locul dumneavoastră obișnuit de reședință. În România, autoritatea competentă este Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, Sector 1, cod poștal 010336, București, telefon +40 318 059 211, e-mail anspdcp@dataprotection.ro, website https://www.dataprotection.ro. Înainte de a depune plângere, vă rugăm să vă adresați mai întâi operatorului, prin formularul de contact, pentru a-i permite să remedieze situația; ANSPDCP solicită în mod obișnuit prezentarea demersurilor prealabile efectuate față de operator. Vă puteți adresa de asemenea autorității de supraveghere din statul în care aveți reședința obișnuită, locul de muncă sau în care se presupune că a avut loc încălcarea.</p>
-<h2>10. Copii și vârsta consimțământului</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Copii și vârsta consimțământului</summary>
 <p>Aplicația nu este destinată copiilor și nu li se adresează în mod specific. Vârsta legală a consimțământului pentru serviciile societății informaționale este, în funcție de țară, între 13 și 16 ani: 13 ani în Suedia, Norvegia, Finlanda și Regatul Unit; 14 ani în Austria, Italia, Spania și Bulgaria; 15 ani în Franța, Cehia, Slovenia și Danemarca; 16 ani în Germania, Țările de Jos, Polonia, Slovacia, România și Irlanda. În Elveția și Japonia nu există o limită fixă de vârstă; acolo este determinantă capacitatea de discernământ. Persoanele care nu au atins limita de vârstă din țara lor pot utiliza aplicația numai cu consimțământul părinților sau al reprezentanților legali. Nu se colectează în mod conștient date ale copiilor.</p>
-<h2>11. Modificări</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Modificări</summary>
 <p>Această notă de informare este adaptată atunci când se modifică prelucrarea datelor. Se aplică versiunea publicată pe această pagină.</p>
-<h2>12. Transferul în afara SEE (Statele Unite ale Americii)</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Transferul în afara SEE (Statele Unite ale Americii)</summary>
 <p>Mai multe dintre serviciile menționate își au sediul în Statele Unite ale Americii. Apple prelucrează cereri MapKit, WeatherKit și HealthKit; Google prelucrează date publicitare; Formspree prelucrează mesajele din formular; GitHub găzduiește această pagină. Pentru Google și GitHub există o certificare în temeiul Cadrului de protecție a datelor UE–SUA (EU-US Data Privacy Framework). Pentru Apple și Formspree, transferul se întemeiază pe clauzele contractuale standard ale Comisiei Europene; în cazul Apple, prelucrarea este în plus necesară din punct de vedere tehnic pentru furnizarea datelor cartografice solicitate. În cazul Formspree, datele din formular sunt prelucrate numai pentru a fi transmise operatorului. Nu are loc un transfer de înregistrări sau de trasee de localizare către acești furnizori.</p>
 <p><strong>Temei legal:</strong> art. 44 și urm. din RGPD. Transferurile către Google și GitHub se întemeiază pe decizia de adecvare pentru Cadrul de protecție a datelor UE–SUA (art. 45 din RGPD), iar cele către Apple și Formspree pe clauze contractuale standard (art. 46 alin. (2) lit. c) din RGPD). Puteți solicita o copie a garanțiilor aplicabile prin <a href="#kontakt">formularul de contact</a>.</p>
-<h2>13. Operatorul de date cu caracter personal</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Operatorul de date cu caracter personal</summary>
 <p>În sensul art. 4 pct. 7 din Regulamentul (UE) 2016/679 (RGPD), operatorul de date cu caracter personal este persoana fizică sau juridică care stabilește scopurile și mijloacele prelucrării datelor cu caracter personal. Operatorul acestei aplicații este:</p>
 <p>
 Johannes Menzer<br>
@@ -654,6 +914,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Contact: <a href="#kontakt">formular de contact</a><br>
 Mențiuni legale: <a href="impressum.html">Mențiuni legale</a>
 </p>
+</details>
+
 </section>
 
 
@@ -662,9 +924,13 @@ Mențiuni legale: <a href="impressum.html">Mențiuni legale</a>
 <p class="stand">Snow Explorer · 1. prosince 2026</p>
 <p>Tyto zásady popisují, jaká data aplikace Snow Explorer zpracovává, kde zůstávají a komu se předávají. Zásada: údaje o poloze a nahrávky zůstávají v zařízení.</p>
 
-<h2>1. Kontaktní formulář</h2>
+<details open>
+<summary><span class="num">1.</span> Kontaktní formulář</summary>
 <p>Pro zprávy tato stránka používá kontaktní formulář služby Formspree (Formspree, Inc., USA). Údaje, které zadáte — jméno, e-mailová adresa a zpráva — se předávají do Formspree a odtud se e-mailem předávají správci. <strong>Právní základ:</strong> čl. 6 odst. 1 písm. b) GDPR (vyřízení vašeho požadavku), podpůrně čl. 6 odst. 1 písm. f) GDPR (oprávněný zájem na odpovědi). Předání do USA se opírá o standardní smluvní doložky poskytovatele podle čl. 46 odst. 2 písm. c) GDPR. Údaje se smažou, jakmile je požadavek vyřízen a nebrání tomu zákonné povinnosti uchovávání.</p>
-<h2>2. Poloha</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Poloha</summary>
 <p>Aplikace zjišťuje vaši polohu pouze tehdy, když ji aktivně používáte — pro polohu na mapě, záznam lyžařského dne a zobrazení postupu na trase. Oprávnění k poloze je nastaveno na „Při používání aplikace“.</p>
 <ul>
   <li>Zaznamenané túry, rozpoznaná trasa a výškový profil se ukládají výhradně lokálně v zařízení.</li>
@@ -672,33 +938,66 @@ Mențiuni legale: <a href="impressum.html">Mențiuni legale</a>
   <li>Záznamy můžete v aplikaci smazat. Odstraněním aplikace se smažou všechny lokálně uložené údaje.</li>
 </ul>
 <p><strong>Právní základ:</strong> čl. 6 odst. 1 písm. a) GDPR — váš souhlas s přístupem k poloze, který udělujete v systémovém dialogu iOS a který můžete kdykoli odvolat v nastavení systému — ve spojení s čl. 6 odst. 1 písm. b) GDPR, pokud je zpracování nutné pro poskytnutí funkce, kterou jste si vyžádali (poloha na mapě, záznam dne, zobrazení postupu).</p>
-<h2>3. Mapy a vyhledávání</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Mapy a vyhledávání</summary>
 <p>Mapové podklady, satelitní snímky a vyhledávání míst pocházejí z Apple Maps (MapKit). Přitom se do Apple předávají vámi hledané výrazy a viditelná část mapy. Platí zásady ochrany osobních údajů společnosti Apple.</p>
 <p><strong>Právní základ:</strong> čl. 6 odst. 1 písm. b) GDPR (poskytnutí vámi vyžádané funkce map a vyhledávání) a čl. 6 odst. 1 písm. f) GDPR (oprávněný zájem na technickém zajištění a zabezpečení tohoto obsahu).</p>
-<h2>4. Počasí</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Počasí</summary>
 <p>Pro počasí v lyžařském středisku se jeho souřadnice předávají do Apple WeatherKit. Apple tento požadavek zpracovává, aby dodal meteorologická data. Platí zásady ochrany osobních údajů společnosti Apple. Vaše vlastní údaje o poloze ze záznamu se přitom nepředávají, pouze souřadnice zvoleného střediska.</p>
 <p><strong>Právní základ:</strong> čl. 6 odst. 1 písm. b) GDPR (poskytnutí vámi vyžádané funkce počasí pro zvolené středisko) a čl. 6 odst. 1 písm. f) GDPR (oprávněný zájem na technickém zajištění této funkce).</p>
-<h2>5. Reklama</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Reklama</summary>
 <p>Aplikace se částečně financuje z reklamy Google AdMob. Poskytovatelem a příjemcem údajů je Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irsko; Google přitom vystupuje jako samostatný správce pro reklamní zpracování, nikoli jako zpracovatel provozovatele aplikace. <strong>Právní základ:</strong> personalizovaná reklama — váš souhlas podle čl. 6 odst. 1 písm. a) GDPR; nepersonalizovaná reklama — oprávněný zájem na financování aplikace podle čl. 6 odst. 1 písm. f) GDPR.</p>
 <p>Při načítání reklamy Google zpracovává mimo jiné reklamní identifikátor zařízení (IDFA), IP adresu a z ní odvozenou oblast, informace o zařízení a aplikaci a interakce s reklamou. Reklamní identifikátor se předává pouze tehdy, pokud jste souhlasili se sledováním v systémovém dialogu iOS. Tento systémový dialog je dotaz platformy a nenahrazuje souhlas podle předpisů o ochraně osobních údajů; proto se před načtením personalizované reklamy navíc ptáme prostřednictvím certifikovaného okna souhlasu (Google User Messaging Platform). Pokud odmítnete obojí, zobrazují se pouze nepersonalizované reklamy. Svou volbu můžete kdykoli změnit v aplikaci v části „O aplikaci a zdroje“ → „Možnosti soukromí“.</p>
-<h2>6. Zdraví a kondice</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Zdraví a kondice</summary>
 <p>Na vaše přání zapíše aplikace váš zaznamenaný lyžařský den jako trénink do aplikace Zdraví: dobu trvání, vzdálenost a celkové převýšení. Za tímto účelem si jednorázově vyžádá oprávnění k zápisu tréninků. Údaje o zdraví patří do zvláštní kategorie údajů podle čl. 9 GDPR; zpracování se opírá o váš výslovný souhlas, který udělujete povolením přístupu v aplikaci Zdraví a který můžete kdykoli tamtéž odvolat. <strong>Právní základ:</strong> čl. 6 odst. 1 písm. a) ve spojení s čl. 9 odst. 2 písm. a) GDPR (výslovný souhlas).</p>
 <p>Aplikace žádné údaje o zdraví nečte a žádné nepředává na server; záznamy vznikají výhradně v zařízení a lze je kdykoli smazat v aplikaci Zdraví. Údaje HealthKit se nepoužívají pro reklamu ani se nepředávají reklamním sítím. Bez vašeho souhlasu se nic nezapisuje; záznam v aplikaci funguje nezávisle na tom.</p>
-<h2>7. Žádné účty, žádný profil</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Žádné účty, žádný profil</summary>
 <p>Aplikace nevyžaduje registraci a nezřizuje uživatelský účet. Neexistují žádná SDK pro analýzu, hlášení pádů ani sledování kromě uvedeného reklamního SDK. Ke zpracování osobních údajů pro účely účtu nebo profilu proto nedochází a právní základ podle čl. 6 odst. 1 GDPR není zapotřebí.</p>
-<h2>8. Doba uchovávání</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Doba uchovávání</summary>
 <p>Lokálně uložené údaje (oblíbené položky, poslední hledání, záznamy, mapové podklady) zůstávají v zařízení tak dlouho, dokud je nesmažete nebo dokud aplikaci neodinstalujete. Na serverech správce neukládá žádné osobní údaje z této aplikace.</p>
-<h2>9. Vaše práva</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Vaše práva</summary>
 <p>Jako subjekt údajů máte právo na přístup, opravu, výmaz, omezení zpracování, přenositelnost údajů a námitku. Udělený souhlas — například se sledováním pro reklamu — můžete kdykoli odvolat, a to stejně snadno, jak jste jej udělili: v aplikaci v části „O aplikaci a zdroje“ → „Možnosti soukromí“ nebo v nastavení iOS v části Soukromí → Sledování. Odvolání působí do budoucna a nemá vliv na zákonnost zpracování provedeného do jeho odvolání. Protože aplikace nepředává osobní údaje na vlastní server, týkají se tato práva především údajů uložených lokálně, které můžete přímo v aplikaci smazat. U reklamních údajů se obraťte na Google.</p>
 <p>Máte také právo podat stížnost u dozorového úřadu pro ochranu osobních údajů — příslušný je úřad vašeho obvyklého pobytu; v České republice je to Úřad pro ochranu osobních údajů, Pplk. Sochora 27, 170 00 Praha 7, v Německu například zmocněnkyně pro ochranu osobních údajů a svobodu informací spolkové země Bádensko-Württembersko, Lautenschlagerstraße 20, 70173 Stuttgart. Pro uživatele ve Francii je to CNIL, v Itálii Garante, ve Španělsku AEPD, v Nizozemsku Autoriteit Persoonsgegevens, v Rakousku Datenschutzbehörde a ve Švýcarsku EDÖB.</p>
-<h2>10. Děti a věk souhlasu</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Děti a věk souhlasu</summary>
 <p>Aplikace se neobrací na děti a neoslovuje je cíleně. Zákonem stanovený věk pro udělení souhlasu se službami informační společnosti se v jednotlivých zemích pohybuje mezi 13 a 16 lety: 13 ve Švédsku, Norsku, Finsku a Spojeném království; 14 v Rakousku, Itálii, Španělsku a Bulharsku; 15 ve Francii, Česku, Slovinsku a Dánsku; 16 v Německu, Nizozemsku, Polsku, na Slovensku, v Rumunsku a Irsku. Ve Švýcarsku a Japonsku neplatí pevná věková hranice; rozhodující je schopnost posoudit důsledky svého jednání. Kdo nedosáhl věkové hranice své země, smí aplikaci používat pouze se souhlasem zákonných zástupců. Vědomě neshromažďujeme žádné údaje dětí.</p>
-<h2>11. Změny</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Změny</summary>
 <p>Toto prohlášení se upravuje, pokud se změní zpracování údajů. Platí znění zveřejněné na této stránce.</p>
-<h2>12. Předání do třetích zemí (USA)</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Předání do třetích zemí (USA)</summary>
 <p>Několik z uvedených služeb sídlí ve Spojených státech. Apple zpracovává požadavky MapKit, WeatherKit a HealthKit; Google zpracovává reklamní údaje; Formspree zpracovává zprávy z formuláře; GitHub hostuje tuto stránku. Pro Google a GitHub existuje certifikace podle rámce EU–USA pro ochranu osobních údajů (EU-US Data Privacy Framework). U Apple a Formspree se předání opírá o standardní smluvní doložky Evropské komise; u Apple navíc platí, že zpracování je technicky nutné pro poskytnutí vyžádaných mapových podkladů. U Formspree se údaje z formuláře zpracovávají pouze za účelem předání správci. K předání záznamů nebo průběhů polohy těmto poskytovatelům nedochází.</p>
 <p><strong>Právní základ předání do třetích zemí:</strong> čl. 44 a násl. GDPR — u Google a GitHubu rozhodnutí o odpovídající ochraně podle čl. 45 GDPR (rámec EU–USA pro ochranu osobních údajů), u Apple a Formspree standardní smluvní doložky podle čl. 46 odst. 2 písm. c) GDPR.</p>
-<h2>13. Správce</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Správce</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -708,6 +1007,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Kontakt: <a href="#kontakt">kontaktní formulář</a><br>
 Tiráž: <a href="impressum.html">Tiráž</a>
 </p>
+</details>
+
 </section>
 
 
@@ -716,9 +1017,13 @@ Tiráž: <a href="impressum.html">Tiráž</a>
 <p class="stand">Snow Explorer · 1. decembra 2026</p>
 <p>Tieto zásady opisujú, aké údaje aplikácia Snow Explorer spracúva, kde zostávajú a komu sa odovzdávajú. Zásada: údaje o polohe a nahrávky zostávajú v zariadení.</p>
 
-<h2>1. Kontaktný formulár</h2>
+<details open>
+<summary><span class="num">1.</span> Kontaktný formulár</summary>
 <p>Na správy táto stránka používa kontaktný formulár služby Formspree (Formspree, Inc., USA). Údaje, ktoré zadáte — meno, e-mailová adresa a správa — sa prenášajú do Formspree a odtiaľ sa e-mailom prenášajú prevádzkovateľovi. <strong>Právny základ:</strong> čl. 6 ods. 1 písm. b) GDPR (vybavenie vašej žiadosti), podporne čl. 6 ods. 1 písm. f) GDPR (oprávnený záujem na odpovedi). Prenos do USA sa opiera o štandardné zmluvné doložky poskytovateľa podľa čl. 46 ods. 2 písm. c) GDPR. Údaje sa vymažú, keď je žiadosť vybavená a nebránia tomu zákonné povinnosti uchovávania.</p>
-<h2>2. Poloha</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Poloha</summary>
 <p>Aplikácia zisťuje vašu polohu len vtedy, keď ju aktívne používate — pre polohu na mape, záznam lyžiarskeho dňa a zobrazenie postupu na trase. Oprávnenie na polohu je nastavené na „Pri používaní aplikácie“.</p>
 <ul>
   <li>Zaznamenané túry, rozpoznaná trasa a výškový profil sa ukladajú výlučne lokálne v zariadení.</li>
@@ -726,33 +1031,66 @@ Tiráž: <a href="impressum.html">Tiráž</a>
   <li>Záznamy môžete v aplikácii vymazať. Odstránením aplikácie sa vymažú všetky lokálne uložené údaje.</li>
 </ul>
 <p><strong>Právny základ:</strong> čl. 6 ods. 1 písm. a) GDPR — váš súhlas s prístupom k polohe, ktorý udeľujete v systémovom dialógu iOS a ktorý môžete kedykoľvek odvolať v nastaveniach systému — v spojení s čl. 6 ods. 1 písm. b) GDPR, ak je spracúvanie potrebné na poskytnutie funkcie, ktorú ste si vyžiadali (poloha na mape, záznam dňa, zobrazenie postupu).</p>
-<h2>3. Mapy a vyhľadávanie</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Mapy a vyhľadávanie</summary>
 <p>Mapové podklady, satelitné snímky a vyhľadávanie miest pochádzajú z Apple Maps (MapKit). Pritom sa do Apple prenášajú vami hľadané výrazy a viditeľná časť mapy. Platia zásady ochrany osobných údajov spoločnosti Apple.</p>
 <p><strong>Právny základ:</strong> čl. 6 ods. 1 písm. b) GDPR (poskytnutie vami vyžiadanej funkcie máp a vyhľadávania) a čl. 6 ods. 1 písm. f) GDPR (oprávnený záujem na technickom zabezpečení tohto obsahu).</p>
-<h2>4. Počasie</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Počasie</summary>
 <p>Pre počasie v lyžiarskom stredisku sa jeho súradnice prenášajú do Apple WeatherKit. Apple túto požiadavku spracúva, aby dodal meteorologické údaje. Platia zásady ochrany osobných údajov spoločnosti Apple. Vaše vlastné údaje o polohe zo záznamu sa pritom neprenášajú, iba súradnice zvoleného strediska.</p>
 <p><strong>Právny základ:</strong> čl. 6 ods. 1 písm. b) GDPR (poskytnutie vami vyžiadanej funkcie počasia pre zvolené stredisko) a čl. 6 ods. 1 písm. f) GDPR (oprávnený záujem na technickom zabezpečení tejto funkcie).</p>
-<h2>5. Reklama</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Reklama</summary>
 <p>Aplikácia sa čiastočne financuje z reklamy Google AdMob. Poskytovateľom a príjemcom údajov je Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írsko; Google pritom vystupuje ako samostatný prevádzkovateľ pri reklamovom spracúvaní, nie ako sprostredkovateľ prevádzkovateľa aplikácie. <strong>Právny základ:</strong> personalizovaná reklama — váš súhlas podľa čl. 6 ods. 1 písm. a) GDPR; nepersonalizovaná reklama — oprávnený záujem na financovaní aplikácie podľa čl. 6 ods. 1 písm. f) GDPR.</p>
 <p>Pri načítaní reklamy Google spracúva okrem iného reklamný identifikátor zariadenia (IDFA), IP adresu a z nej odvodenú oblasť, informácie o zariadení a aplikácii a interakcie s reklamou. Reklamný identifikátor sa prenáša len vtedy, ak ste súhlasili so sledovaním v systémovom dialógu iOS. Tento systémový dialóg je dopyt platformy a nenahrádza súhlas podľa predpisov o ochrane osobných údajov; preto sa pred načítaním personalizovanej reklamy dodatočne pýtame prostredníctvom certifikovaného okna súhlasu (Google User Messaging Platform). Ak odmietnete oboje, zobrazujú sa iba nepersonalizované reklamy. Svoju voľbu môžete kedykoľvek zmeniť v aplikácii v časti „O aplikácii a zdroje“ → „Možnosti súkromia“.</p>
-<h2>6. Zdravie a kondícia</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Zdravie a kondícia</summary>
 <p>Na vaše želanie zapíše aplikácia váš zaznamenaný lyžiarsky deň ako tréning do aplikácie Zdravie: trvanie, vzdialenosť a celkové prevýšenie. Na tento účel si jednorazovo vyžiada oprávnenie na zápis tréningov. Údaje o zdraví patria medzi osobitné kategórie údajov podľa čl. 9 GDPR; spracúvanie sa opiera o váš výslovný súhlas, ktorý udeľujete povolením prístupu v aplikácii Zdravie a ktorý môžete kedykoľvek tamže odvolať. <strong>Právny základ:</strong> čl. 6 ods. 1 písm. a) v spojení s čl. 9 ods. 2 písm. a) GDPR (výslovný súhlas).</p>
 <p>Aplikácia žiadne údaje o zdraví nečíta a žiadne neprenáša na server; záznamy vznikajú výlučne v zariadení a možno ich kedykoľvek vymazať v aplikácii Zdravie. Údaje HealthKit sa nepoužívajú na reklamu ani sa neprenášajú reklamným sieťam. Bez vášho súhlasu sa nič nezapisuje; záznam v aplikácii funguje nezávisle od toho.</p>
-<h2>7. Žiadne účty, žiadny profil</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Žiadne účty, žiadny profil</summary>
 <p>Aplikácia nevyžaduje registráciu a nezriaďuje používateľský účet. Neexistujú žiadne SDK na analytiku, hlásenia zlyhaní ani sledovanie okrem uvedeného reklamného SDK. K spracúvaniu osobných údajov na účely účtu alebo profilu preto nedochádza a právny základ podľa čl. 6 ods. 1 GDPR nie je potrebný.</p>
-<h2>8. Doba uchovávania</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Doba uchovávania</summary>
 <p>Lokálne uložené údaje (obľúbené položky, posledné hľadania, záznamy, mapové podklady) zostávajú v zariadení dovtedy, kým ich nevymažete alebo kým aplikáciu neodinstalujete. Na serveroch prevádzkovateľ neukladá žiadne osobné údaje z tejto aplikácie.</p>
-<h2>9. Vaše práva</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Vaše práva</summary>
 <p>Ako dotknutá osoba máte právo na prístup, opravu, vymazanie, obmedzenie spracúvania, prenosnosť údajov a namietanie. Udelený súhlas — napríklad na reklamné sledovanie — môžete kedykoľvek odvolať, a to tak jednoducho, ako ste ho udelili: v aplikácii v časti „O aplikácii a zdroje“ → „Možnosti súkromia“ alebo v nastaveniach iOS v časti Súkromie → Sledovanie. Odvolanie pôsobí do budúcnosti a nemá vplyv na zákonnosť spracúvania vykonaného do jeho odvolania. Keďže aplikácia neprenáša osobné údaje na vlastný server, tieto práva sa týkajú predovšetkým údajov uložených lokálne, ktoré môžete priamo v aplikácii vymazať. V prípade reklamných údajov sa obráťte na Google.</p>
 <p>Máte tiež právo podať sťažnosť dozornému orgánu na ochranu osobných údajov — príslušný je orgán vášho obvyklého pobytu; na Slovensku je to Úrad na ochranu osobných údajov Slovenskej republiky, Hraničná 12, 820 07 Bratislava 27, v Nemecku napríklad splnomocnenkyňa pre ochranu osobných údajov a slobodu informácií spolkovej krajiny Bádensko-Württembersko, Lautenschlagerstraße 20, 70173 Stuttgart. Pre používateľov vo Francúzsku je to CNIL, v Taliansku Garante, v Španielsku AEPD, v Holandsku Autoriteit Persoonsgegevens, v Rakúsku Datenschutzbehörde a vo Švajčiarsku EDÖB.</p>
-<h2>10. Deti a vek súhlasu</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Deti a vek súhlasu</summary>
 <p>Aplikácia sa neobracia na deti a neoslovuje ich cielene. Zákonom stanovený vek na udelenie súhlasu so službami informačnej spoločnosti sa v jednotlivých krajinách pohybuje medzi 13 a 16 rokmi: 13 vo Švédsku, Nórsku, Fínsku a Spojenom kráľovstve; 14 v Rakúsku, Taliansku, Španielsku a Bulharsku; 15 vo Francúzsku, Česku, Slovinsku a Dánsku; 16 v Nemecku, Holandsku, Poľsku, na Slovensku, v Rumunsku a Írsku. Vo Švajčiarsku a Japonsku neplatí pevná veková hranica; rozhodujúca je schopnosť posúdiť dôsledky svojho konania. Kto nedosiahol vekovú hranicu svojej krajiny, smie aplikáciu používať len so súhlasom zákonných zástupcov. Vedome nezhromažďujeme žiadne údaje detí.</p>
-<h2>11. Zmeny</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Zmeny</summary>
 <p>Toto vyhlásenie sa upravuje, ak sa zmení spracúvanie údajov. Platí znenie zverejnené na tejto stránke.</p>
-<h2>12. Prenos do tretích krajín (USA)</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Prenos do tretích krajín (USA)</summary>
 <p>Niekoľko z uvedených služieb sídli v Spojených štátoch. Apple spracúva požiadavky MapKit, WeatherKit a HealthKit; Google spracúva reklamné údaje; Formspree spracúva správy z formulára; GitHub hostuje túto stránku. Pre Google a GitHub existuje certifikácia podľa rámca EÚ – USA na ochranu osobných údajov (EU-US Data Privacy Framework). Pri Apple a Formspree sa prenos opiera o štandardné zmluvné doložky Európskej komisie; pri Apple navyše platí, že spracúvanie je technicky nevyhnutné na poskytnutie vyžiadaných mapových podkladov. Pri Formspree sa údaje z formulára spracúvajú len na účel prenosu prevádzkovateľovi. K prenosu záznamov alebo priebehov polohy týmto poskytovateľom nedochádza.</p>
 <p><strong>Právny základ prenosu do tretích krajín:</strong> čl. 44 a nasl. GDPR — pri Google a GitHube rozhodnutie o primeranej ochrane podľa čl. 45 GDPR (rámec EÚ – USA na ochranu osobných údajov), pri Apple a Formspree štandardné zmluvné doložky podľa čl. 46 ods. 2 písm. c) GDPR.</p>
-<h2>13. Prevádzkovateľ</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Prevádzkovateľ</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -762,6 +1100,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Kontakt: <a href="#kontakt">kontaktný formulár</a><br>
 Tiráž: <a href="impressum.html">Tiráž</a>
 </p>
+</details>
+
 </section>
 
 
@@ -770,9 +1110,13 @@ Tiráž: <a href="impressum.html">Tiráž</a>
 <p class="stand">Snow Explorer · 1. december 2026</p>
 <p>Ta politika opisuje, katere podatke obdeluje aplikacija Snow Explorer, kje ostanejo in komu se posredujejo. Načelo: podatki o lokaciji in posnetki ostanejo v napravi.</p>
 
-<h2>1. Kontaktni obrazec</h2>
+<details open>
+<summary><span class="num">1.</span> Kontaktni obrazec</summary>
 <p>Za sporočila ta stran uporablja kontaktni obrazec storitve Formspree (Formspree, Inc., ZDA). Podatki, ki jih vnesete – ime, e-poštni naslov in sporočilo – se posredujejo podjetju Formspree, ta pa jih po e-pošti posreduje upravljavcu. Pravna podlaga je čl. 6(1)(b) GDPR (obravnava vaše zahteve), podredno čl. 6(1)(f) GDPR (upravičen interes za odgovor); prenos v ZDA temelji na standardnih pogodbenih klavzulah ponudnika (čl. 44 in naslednji GDPR). Podatki se izbrišejo, ko je zahteva rešena in ni zakonskih obveznosti hrambe.</p>
-<h2>2. Lokacija</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Lokacija</summary>
 <p>Aplikacija zahteva dostop do vaše lokacije le takrat, ko jo aktivno uporabljate – za položaj na zemljevidu, beleženje smučarskega dneva in prikaz napredka na poti. Dovoljenje za lokacijo je „Med uporabo aplikacije“.</p>
 <ul>
   <li>Zabeležene ture, zaznana sled poti in višinski profil se shranjujejo izključno lokalno v napravi.</li>
@@ -780,31 +1124,64 @@ Tiráž: <a href="impressum.html">Tiráž</a>
   <li>Posnetke lahko izbrišete v aplikaciji. Z izbrisom aplikacije se odstranijo vsi lokalno shranjeni podatki.</li>
 </ul>
 <p><strong>Pravna podlaga:</strong> vaša privolitev po čl. 6(1)(a) Splošne uredbe (EU) 2016/679 (GDPR), ki jo daste z dovoljenjem v sistemu iOS; dovoljenje lahko kadar koli prekličete v nastavitvah. Posnetki nastanejo in ostanejo v napravi ter se upravljavcu ne posredujejo.</p>
-<h2>3. Zemljevidi in iskanje</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Zemljevidi in iskanje</summary>
 <p>Kartografsko gradivo, satelitske posnetke in iskanje krajev zagotavlja Apple Maps (MapKit). Pri tem se iskani pojmi in vidni izsek zemljevida posredujejo podjetju Apple. Velja Applova politika zasebnosti.</p>
 <p><strong>Pravna podlaga:</strong> čl. 6(1)(b) GDPR (zagotavljanje osnovne funkcionalnosti aplikacije), podredno čl. 6(1)(f) GDPR (upravičen interes za prikaz zemljevida in iskanje krajev).</p>
-<h2>4. Vreme</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Vreme</summary>
 <p>Za vreme v smučarskem središču se njegove koordinate posredujejo storitvi Apple WeatherKit. Apple to zahtevo obdela, da zagotovi vremenske podatke. Velja Applova politika zasebnosti. Vaši lastni podatki o lokaciji iz posnetka se pri tem ne posredujejo, temveč le koordinate izbranega smučarskega središča.</p>
 <p><strong>Pravna podlaga:</strong> čl. 6(1)(b) GDPR, podredno čl. 6(1)(f) GDPR (upravičen interes za prikaz vremenske napovedi za izbrano smučarsko središče).</p>
-<h2>5. Oglaševanje</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Oglaševanje</summary>
 <p>Aplikacija se delno financira z oglaševanjem Google AdMob. Ponudnik je Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irska; Google pri tem nastopa kot samostojen upravljavec obdelave za oglaševalske namene in ne kot obdelovalec ponudnika aplikacije. Pravna podlaga za personalizirano oglaševanje je vaša privolitev po čl. 6(1)(a) GDPR, za nepersonalizirano oglaševanje pa upravičen interes za financiranje aplikacije po čl. 6(1)(f) GDPR. Za dostop do informacij v napravi (IDFA) je poleg tega potrebna privolitev po čl. 225 Zakona o elektronskih komunikacijah (ZEKom-2).</p>
 <p>Ko se oglas naloži, Google med drugim obdela oglaševalski identifikator naprave (IDFA), IP-naslov in iz njega izpeljano regijo, podatke o napravi in aplikaciji ter interakcije z oglasom. Oglaševalski identifikator se posreduje le, če ste sledenju privolili v sistemskem pogovornem oknu sistema iOS. To okno je sistemska zahteva in ne nadomešča privolitve po predpisih o varstvu osebnih podatkov; zato se pred nalaganjem personaliziranih oglasov dodatno prikaže certificirano okno za privolitev (Google User Messaging Platform). Če zavrnete oboje, se prikazujejo le nepersonalizirani oglasi. Svojo izbiro lahko kadar koli spremenite v aplikaciji pod „O aplikaciji in viri“ → „Možnosti zasebnosti“.</p>
-<h2>6. Zdravje in telesna dejavnost</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Zdravje in telesna dejavnost</summary>
 <p>Aplikacija na vašo željo doda zabeleženi smučarski dan kot vadbo v aplikacijo Health: trajanje, razdaljo in skupno višino vzpona. V ta namen enkrat zahteva dovoljenje za pisanje vadb. Podatki o zdravju spadajo med posebne kategorije osebnih podatkov po čl. 9 GDPR; obdelava temelji na vaši izrecni privolitvi, ki jo daste z odobritvijo dostopa v aplikaciji Health in jo lahko kadar koli tam prekličete. Pravna podlaga sta čl. 6(1)(a) in čl. 9(2)(a) GDPR. Aplikacija ne bere podatkov o zdravju in jih ne pošilja na strežnik; vpisi nastanejo izključno na napravi in jih lahko kadar koli izbrišete v aplikaciji Health. Podatki HealthKit se ne uporabljajo za oglaševanje in se ne posredujejo oglaševalskim omrežjem. Brez vaše privolitve se ne zapiše nič, beleženje v aplikaciji pa deluje neodvisno od tega.</p>
-<h2>7. Brez računov, brez profila</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Brez računov, brez profila</summary>
 <p>Aplikacija ne zahteva registracije in ne ustvari uporabniškega računa. Poleg omenjenega oglaševalskega SDK ni nobenih SDK za analitiko, poročanje o sesutjih ali sledenje.</p>
-<h2>8. Obdobje hrambe</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Obdobje hrambe</summary>
 <p>Lokalno shranjeni podatki (priljubljene vsebine, nedavna iskanja, posnetki, kartografski podatki) ostanejo v napravi, dokler jih ne izbrišete ali ne odstranite aplikacije. Ponudnik na strežnikih ne shranjuje osebnih podatkov iz te aplikacije.</p>
-<h2>9. Vaše pravice</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Vaše pravice</summary>
 <p>Kot posameznik, na katerega se nanašajo osebni podatki, imate pravico do dostopa, popravka, izbrisa, omejitve obdelave, prenosljivosti podatkov in ugovora. Privolitev, ki ste jo dali – na primer za oglaševalsko sledenje – lahko kadar koli prekličete tako preprosto, kot ste jo dali: v aplikaciji pod „O aplikaciji in viri“ → „Možnosti zasebnosti“ ali v nastavitvah sistema iOS pod „Zasebnost“ → „Sledenje“. Preklic velja za naprej in ne vpliva na zakonitost obdelave, ki je bila opravljena pred njim. Ker aplikacija ne prenaša osebnih podatkov na lasten strežnik, se te pravice nanašajo predvsem na lokalno shranjene podatke, ki jih lahko izbrišete neposredno v aplikaciji. Za oglaševalske podatke se obrnite na Google. Imate tudi pravico do prijave pri nadzornem organu – pristojen je organ v kraju vašega običajnega prebivališča, v Sloveniji Informacijski pooblaščenec, Dunajska cesta 22, 1000 Ljubljana, gp.ip@ip-rs.si. V Franciji je to CNIL, v Italiji Garante, v Španiji AEPD, na Nizozemskem Autoriteit Persoonsgegevens, v Avstriji Datenschutzbehörde in v Švici EDÖB.</p>
-<h2>10. Otroci in starost za privolitev</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Otroci in starost za privolitev</summary>
 <p>Aplikacija ni namenjena otrokom in jih ne naslavlja ciljno. Zakonska starost za privolitev pri storitvah informacijske družbe je po državah med 13 in 16 let: 13 na Švedskem, Norveškem, Finskem in v Združenem kraljestvu; 14 v Avstriji, Italiji, Španiji in Bolgariji; 15 v Franciji, na Češkem, v Sloveniji in na Danskem; 16 v Nemčiji, na Nizozemskem, Poljskem, Slovaškem, v Romuniji in na Irskem. V Švici in na Japonskem ni fiksne starostne meje; tam je odločilna sposobnost presoje. Kdor še ni dosegel starostne meje svoje države, sme aplikacijo uporabljati le s privolitvijo staršev oziroma skrbnikov. Podatkov otrok zavestno ne zbiramo.</p>
-<h2>11. Spremembe</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Spremembe</summary>
 <p>Ta izjava se prilagodi, ko se spremeni obdelava podatkov. Velja različica, objavljena na tej strani.</p>
-<h2>12. Prenos v tretje države</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Prenos v tretje države</summary>
 <p>Več navedenih storitev ima sedež v Združenih državah Amerike. Apple obdeluje zahteve MapKit, WeatherKit in HealthKit; Google obdeluje oglaševalske podatke; Formspree obdeluje sporočila obrazca; GitHub gosti to stran. Google in GitHub sta certificirana po okviru EU–ZDA za varstvo podatkov (EU-US Data Privacy Framework). Za Apple in Formspree prenos v tretje države temelji na standardnih pogodbenih klavzulah Evropske komisije; pri Applu je obdelava poleg tega tehnično nujna za zagotavljanje zahtevanih kartografskih podatkov. Formspree obdeluje podatke obrazca le za posredovanje upravljavcu. Posnetki ali zgodovina lokacije se tem ponudnikom ne posredujejo.</p>
 <p><strong>Pravna podlaga:</strong> čl. 44 in naslednji GDPR – čl. 45 (sklep o ustreznosti za okvir EU–ZDA) in čl. 46(2)(c) (standardne pogodbene klavzule).</p>
-<h2>13. Upravljavec</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Upravljavec</summary>
 <p>Upravljavec osebnih podatkov je:<br>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -813,6 +1190,8 @@ Nemčija<br>
 E-pošta: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
 Kontakt: <a href="#kontakt">kontaktni obrazec</a><br>
 Impresum: <a href="impressum.html">Impresum</a></p>
+</details>
+
 </section>
 
 
@@ -821,9 +1200,13 @@ Impresum: <a href="impressum.html">Impresum</a></p>
 <p class="stand">Snow Explorer · 1 декември 2026</p>
 <p>Тази политика описва какви данни обработва приложението Snow Explorer, къде остават и на кого се предават. Принцип: данните за местоположение и записите остават на устройството.</p>
 
-<h2>1. Контактна форма</h2>
+<details open>
+<summary><span class="num">1.</span> Контактна форма</summary>
 <p>За съобщения тази страница използва контактна форма на услугата Formspree (Formspree, Inc., САЩ). Въведените от Вас данни – име, имейл адрес и съобщение – се предават на Formspree и оттам се препращат по имейл на администратора. Правно основание е чл. 6, пар. 1, буква „б“ от ОРЗД (обработване на Вашето запитване), субсидиарно – буква „е“ (законен интерес от отговор); предаването в САЩ се основава на стандартните договорни клаузи на доставчика (чл. 44 и следващите от ОРЗД). Данните се изтриват, след като запитването приключи и не съществуват законови задължения за съхранение.</p>
-<h2>2. Местоположение</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Местоположение</summary>
 <p>Приложението поисква достъп до местоположението Ви само когато го използвате активно – за позицията на картата, за запис на ски ден и за показване на напредъка по маршрут. Разрешението за местоположение е „При използване на приложението“.</p>
 <ul>
   <li>Записаните маршрути, разпознатият трак и профилът на надморската височина се съхраняват единствено на устройството.</li>
@@ -831,31 +1214,64 @@ Impresum: <a href="impressum.html">Impresum</a></p>
   <li>Можете да изтриете записите в приложението. При изтриване на приложението всички локално съхранени данни се премахват.</li>
 </ul>
 <p><strong>Правно основание:</strong> Вашето съгласие по чл. 6, пар. 1, буква „а“ от ОРЗД (Регламент (ЕС) 2016/679), което давате чрез разрешението в iOS; разрешението можете да оттеглите по всяко време в настройките. Записите се създават и остават на устройството и не се предават на администратора.</p>
-<h2>3. Карти и търсене</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Карти и търсене</summary>
 <p>Картографският материал, сателитните изображения и търсенето на места идват от Apple Maps (MapKit). При това търсените от Вас термини и видимата част от картата се предават на Apple. Прилага се политиката за поверителност на Apple.</p>
 <p><strong>Правно основание:</strong> чл. 6, пар. 1, буква „б“ от ОРЗД (предоставяне на основната функционалност на приложението), субсидиарно – буква „е“ (законен интерес от показването на карта и търсенето на места).</p>
-<h2>4. Време</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Време</summary>
 <p>За времето в даден ски курорт координатите му се предават на Apple WeatherKit. Apple обработва тази заявка, за да предостави метеорологичните данни. Прилага се политиката за поверителност на Apple. Вашите собствени данни за местоположението от запис не се предават – само координатите на избрания ски курорт.</p>
 <p><strong>Правно основание:</strong> чл. 6, пар. 1, буква „б“ от ОРЗД, субсидиарно – буква „е“ (законен интерес от показването на прогноза за времето за избрания курорт).</p>
-<h2>5. Реклама</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Реклама</summary>
 <p>Приложението се финансира частично чрез реклами от Google AdMob. Доставчик е Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ирландия; Google действа като самостоятелен администратор на обработването за рекламни цели, а не като обработващ лични данни от името на доставчика на приложението. Правно основание за персонализирана реклама е Вашето съгласие по чл. 6, пар. 1, буква „а“ от ОРЗД, а за неперсонализирана реклама – законният интерес от финансирането на приложението по чл. 6, пар. 1, буква „е“ от ОРЗД. За достъпа до информация на устройството (IDFA) е необходимо и съгласие по чл. 4а от Закона за електронната търговия (ЗЕТ).</p>
 <p>При зареждане на реклама Google обработва наред с другото рекламния идентификатор на устройството (IDFA), IP адреса и произтичащия от него регион, информация за устройството и приложението, както и взаимодействията с рекламата. Рекламният идентификатор се предава само ако сте дали съгласие за проследяване чрез системния диалог на iOS. Този системен диалог е платформена заявка и не заменя съгласието по защита на личните данни; затова преди зареждането на персонализирана реклама се показва и сертифициран прозорец за съгласие (Google User Messaging Platform). Ако откажете и двете, се показват само неперсонализирани реклами. Избора си можете да промените по всяко време в приложението под „Относно и източници“ → „Опции за поверителност“.</p>
-<h2>6. Здраве и фитнес</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Здраве и фитнес</summary>
 <p>По Ваше желание приложението добавя записания ски ден като тренировка в приложението Health: продължителност, разстояние и сумарно изкачване. За целта еднократно поисква разрешение за запис на тренировки. Данните за здравословното състояние са специални категории лични данни по чл. 9 от ОРЗД; обработването се основава на Вашето изрично съгласие, което давате чрез разрешаването на достъп в приложението Health и което можете да оттеглите там по всяко време. Правно основание: чл. 6, пар. 1, буква „а“ във връзка с чл. 9, пар. 2, буква „а“ от ОРЗД. Приложението не чете данни за здравословното състояние и не ги предава на сървър; записите се създават единствено на устройството и могат да бъдат изтрити по всяко време в приложението Health. Данните от HealthKit не се използват за реклама и не се споделят с рекламни мрежи. Без Ваше съгласие не се записва нищо, а записът в приложението работи независимо от това.</p>
-<h2>7. Без акаунти, без профил</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Без акаунти, без профил</summary>
 <p>Приложението не изисква регистрация и не създава потребителски акаунт. Няма SDK за анализ, отчитане на сривове или проследяване извън посочения рекламен SDK.</p>
-<h2>8. Срок на съхранение</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Срок на съхранение</summary>
 <p>Локално съхранените данни (любими, последни търсения, записи, картографски данни) остават на устройството, докато ги изтриете или деинсталирате приложението. Доставчикът не съхранява на сървъри лични данни от това приложение.</p>
-<h2>9. Вашите права като субект на данни</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Вашите права като субект на данни</summary>
 <p>Като субект на данни имате право на достъп, коригиране, изтриване, ограничаване на обработването, преносимост на данните и възражение. Дадено съгласие – например за рекламно проследяване – можете да оттеглите по всяко време, толкова лесно, колкото сте го дали: в приложението под „Относно и източници“ → „Опции за поверителност“ или в настройките на iOS под „Поверителност“ → „Проследяване“. Оттеглянето действа занапред и не засяга законосъобразността на обработването, извършено до този момент. Тъй като приложението не предава лични данни на собствен сървър, тези права се отнасят главно до локално съхранените данни, които можете да изтриете директно в приложението. За рекламните данни се обърнете към Google. Имате право и да подадете жалба до надзорен орган – компетентен е органът по обичайното Ви местопребиваване, в България Комисията за защита на личните данни (КЗЛД), бул. „Проф. Цветан Лазаров“ № 2, 1592 София, kzld@cpdp.bg. Във Франция това е CNIL, в Италия – Garante, в Испания – AEPD, в Нидерландия – Autoriteit Persoonsgegevens, в Австрия – Datenschutzbehörde, в Швейцария – EDÖB.</p>
-<h2>10. Деца и възраст за съгласие</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Деца и възраст за съгласие</summary>
 <p>Приложението не е насочено към деца и не се обръща към тях целенасочено. Законната възраст за даване на съгласие за услуги на информационното общество варира според държавата между 13 и 16 години: 13 в Швеция, Норвегия, Финландия и Обединеното кралство; 14 в Австрия, Италия, Испания и България; 15 във Франция, Чехия, Словения и Дания; 16 в Германия, Нидерландия, Полша, Словакия, Румъния и Ирландия. В Швейцария и Япония няма фиксирана възрастова граница; там е определяща способността за преценка. Всеки, който не е достигнал възрастовата граница в своята държава, може да използва приложението само със съгласието на родителите. Данни на деца не се събират съзнателно.</p>
-<h2>11. Промени</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Промени</summary>
 <p>Тази политика се актуализира, когато обработването на данни се промени. Прилага се версията, публикувана на тази страница.</p>
-<h2>12. Предаване в трети държави</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Предаване в трети държави</summary>
 <p>Част от посочените услуги са със седалище в Съединените американски щати. Apple обработва заявките към MapKit, WeatherKit и HealthKit; Google обработва рекламни данни; Formspree обработва съобщенията от формата; GitHub хоства тази страница. Google и GitHub притежават сертификация по Рамката за защита на личните данни между ЕС и САЩ (EU-US Data Privacy Framework). За Apple и Formspree предаването в трети държави се основава на стандартните договорни клаузи на Европейската комисия; при Apple обработването е и технически необходимо за предоставянето на заявените картографски данни. Formspree обработва данните от формата само за да ги препрати на администратора. Записи или истории на местоположението не се предават на тези доставчици.</p>
 <p><strong>Правно основание:</strong> чл. 44 и следващите от ОРЗД – чл. 45 (решение за адекватност за рамката ЕС–САЩ) и чл. 46, пар. 2, буква „в“ (стандартни договорни клаузи).</p>
-<h2>13. Администратор на лични данни</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Администратор на лични данни</summary>
 <p>Администратор на лични данни е:<br>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -864,6 +1280,8 @@ Leimgrubenweg 25<br>
 Имейл: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
 Контакт: <a href="#kontakt">контактна форма</a><br>
 Правна информация: <a href="impressum.html">Правна информация</a></p>
+</details>
+
 </section>
 
 
@@ -874,37 +1292,74 @@ Leimgrubenweg 25<br>
 
 <p>Tässä selosteessa kuvataan, mitä tietoja Snow Explorer-sovellus käsittelee, mihin tiedot jäävät ja kenelle ne siirretään. Periaate: sijaintitiedot ja tallenteet pysyvät laitteella. Verkkoon siirtyvät vain ne tiedot, jotka ovat teknisesti välttämättömiä sään, karttojen ja mainonnan tarjoamiseksi.</p>
 
-<h2>1. Yhteydenottolomake</h2>
+<details open>
+<summary><span class="num">1.</span> Yhteydenottolomake</summary>
 <p>Tämä sivu käyttää viestejä varten Formspree-palvelun (Formspree, Inc., Yhdysvallat) yhteydenottolomaketta. Antamasi tiedot – nimi, sähköpostiosoite ja viesti – siirretään Formspree-palvelulle, joka välittää ne edelleen sähköpostitse rekisterinpitäjälle. Oikeusperuste on yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta (pyyntösi käsitteleminen) ja toissijaisesti f alakohta (oikeutettu etu vastata pyyntöön). Siirto Yhdysvaltoihin perustuu palveluntarjoajan vakiosopimuslausekkeisiin (44–49 artikla). Tiedot poistetaan, kun pyyntö on käsitelty eikä lakisääteisiä säilytysvelvoitteita ole.</p>
-<h2>2. Sijainti</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Sijainti</summary>
 <p>Sovellus kysyy sijaintiasi vain, kun käytät sitä aktiivisesti – kartalla näytettävää sijaintia, skilaskun tallentamista ja reitin edistymisen näyttämistä varten. Sijaintilupa on ”Appia käytettäessä”. Oikeusperuste: käsittely on tarpeen pyytämäsi sovellustoiminnon tarjoamiseksi (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta). iOS:n sijaintilupa on alustan lupa, joka ei sinänsä ole tietosuoja-asetuksen mukainen suostumus.</p>
 <ul>
   <li>Tallennetut reitit, tunnistettu reittiviiva ja korkeusprofiili säilytetään ainoastaan laitteella.</li>
   <li>Sijaintitietoja ei siirretä mainoskumppaneille. Mainosnäyttö on tästä nimenomaisesti rajattu pois; mainos-SDK:n likimääräisen sijainnin keruu on poistettu käytöstä.</li>
   <li>Voit poistaa tallenteet sovelluksessa. Kun poistat sovelluksen, kaikki paikallisesti tallennetut tiedot poistetaan.</li>
 </ul>
-<h2>3. Kartat ja haku</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Kartat ja haku</summary>
 <p>Kartta-aineisto, satelliittikuvat ja paikkahaku tulevat Apple Mapsista (MapKit). Hakemasi termit ja näkyvissä oleva kartta-alue siirretään Applelle. Sovelletaan Applen tietosuojaselostetta. Oikeusperuste: pyytämäsi kartta- ja hakutoiminnon tarjoaminen (6 artiklan 1 kohdan b alakohta).</p>
-<h2>4. Sää</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Sää</summary>
 <p>Hiihtokeskuksen sään näyttämiseksi sen koordinaatit siirretään Apple WeatherKitiin. Apple käsittelee tämän pyynnön säätietojen toimittamiseksi. Sovelletaan Applen tietosuojaselostetta. Tallenteesta peräisin olevia omia sijaintitietojasi ei siirretä, vaan ainoastaan valitun hiihtokeskuksen koordinaatit. Oikeusperuste: pyytämäsi säätietotoiminnon tarjoaminen (6 artiklan 1 kohdan b alakohta).</p>
-<h2>5. Mainonta</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Mainonta</summary>
 <p>Sovellus rahoittuu osittain Google AdMob -mainonnalla. Palveluntarjoaja on Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanti; Google toimii mainonnan käsittelyssä itsenäisenä rekisterinpitäjänä, ei sovelluksen tarjoajan käsittelijänä. Oikeusperuste: henkilökohtaistetun mainonnan osalta suostumuksesi (6 artiklan 1 kohdan a alakohta); muun kuin henkilökohtaistetun mainonnan osalta oikeutettu etu rahoittaa sovellusta (6 artiklan 1 kohdan f alakohta).</p>
 <p>Mainosta ladattaessa Google käsittelee muun muassa laitteen mainostunnistetta (IDFA), IP-osoitetta ja siitä johdettua aluetta, laite- ja sovellustietoja sekä mainoksen kanssa tapahtuvia vuorovaikutuksia. Mainostunniste siirretään vain, jos olet suostunut seurantaan iOS:n järjestelmävalintaikkunassa. Tämä valintaikkuna on alustan kysely, eikä se korvaa tietosuoja-asetuksen mukaista suostumusta; siksi ennen henkilökohtaistetun mainonnan lataamista kysytään lisäksi sertifioidun suostumusikkunan (Google User Messaging Platform) kautta. Jos kieltäydyt molemmista, näytetään vain muuta kuin henkilökohtaistettua mainontaa. Voit muuttaa valintaasi milloin tahansa sovelluksessa kohdassa ”Tietoa ja lähteitä” → ”Tietosuoja-asetukset”.</p>
-<h2>6. Terveys ja kuntoilu</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Terveys ja kuntoilu</summary>
 <p>Pyynnöstä sovellus kirjaa tallennetun skilaskusi harjoitukseksi Terveys-sovellukseen: kesto, matka ja kertyneet nousumetrit. Tätä varten sovellus pyytää kerran lupaa kirjoittaa harjoituksia. Terveystiedot ovat yleisen tietosuoja-asetuksen 9 artiklassa tarkoitettuja erityisiä henkilötietoryhmiä; käsittely perustuu nimenomaiseen suostumukseesi, jonka annat myöntämällä käyttöoikeuden Terveys-sovelluksessa ja jonka voit milloin tahansa peruuttaa siellä. Oikeusperuste: 9 artiklan 2 kohdan a alakohta (nimenomainen suostumus) yhdessä 6 artiklan 1 kohdan a alakohdan kanssa. Sovellus ei lue terveystietoja eikä siirrä niitä palvelimelle; merkinnät syntyvät ainoastaan laitteella, ja ne voi poistaa Terveys-sovelluksessa milloin tahansa. HealthKit-tietoja ei käytetä mainontaan eikä luovuteta mainosverkostoille. Ilman suostumustasi mitään ei kirjoiteta, ja sovelluksen tallennus toimii siitä riippumatta.</p>
-<h2>7. Ei käyttäjätilejä, ei profiilia</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Ei käyttäjätilejä, ei profiilia</summary>
 <p>Sovellus ei edellytä rekisteröitymistä eikä luo käyttäjätiliä. Muita analyysi-, kaatumis- tai seuranta-SDK:ita kuin edellä mainittu mainos-SDK ei ole käytössä.</p>
-<h2>8. Säilytysaika</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Säilytysaika</summary>
 <p>Paikallisesti tallennetut tiedot (suosikit, viimeisimmät haut, tallenteet, karttatiedot) pysyvät laitteella, kunnes poistat ne tai poistat sovelluksen laitteesta. Palveluntarjoaja ei tallenna palvelimille mitään tästä sovelluksesta peräisin olevia henkilötietoja.</p>
-<h2>9. Oikeutesi</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Oikeutesi</summary>
 <p>Rekisteröitynä sinulla on oikeus tutustua tietoihin (15 artikla), oikeus oikaista tiedot (16 artikla), oikeus tietojen poistamiseen (17 artikla), oikeus käsittelyn rajoittamiseen (18 artikla), oikeus tietojen siirrettävyyteen (20 artikla) ja oikeus vastustaa käsittelyä (21 artikla). Voit peruuttaa antamasi suostumuksen – esimerkiksi mainontaan liittyvän seurannan osalta – milloin tahansa yhtä helposti kuin annoit sen: sovelluksessa kohdassa ”Tietoa ja lähteitä” → ”Tietosuoja-asetukset” tai iOS-asetuksissa kohdassa Tietosuoja ja turvallisuus → Seuranta. Peruutus vaikuttaa vain tulevaisuuteen eikä vaikuta siihen asti tapahtuneen käsittelyn lainmukaisuuteen. Koska sovellus ei siirrä henkilötietoja omalle palvelimelleen, nämä oikeudet koskevat pääasiassa paikallisesti tallennettuja tietoja, jotka voit poistaa suoraan sovelluksessa. Mainontatietojen osalta käänny Googlen puoleen. Sinulla on myös oikeus tehdä valitus tietosuojavaltuutetulle – Suomessa tietosuojavaltuutetun toimistolle (Lintulahdenkuja 4, 00530 Helsinki). Muissa maissa toimivaltainen on asuinpaikkasi valvontaviranomainen, esimerkiksi Saksassa Baden-Württembergin tietosuojavaltuutettu (Lautenschlagerstraße 20, 70173 Stuttgart), Ranskassa CNIL, Italiassa Garante, Espanjassa AEPD, Alankomaissa Autoriteit Persoonsgegevens, Itävallassa Datenschutzbehörde ja Sveitsissä EDÖB.</p>
-<h2>10. Lapset ja suostumusikä</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Lapset ja suostumusikä</summary>
 <p>Sovellus ei ole suunnattu lapsille eikä kohdistu heihin. Tietoyhteiskunnan palveluiden osalta laissa säädetty suostumusikä vaihtelee maittain 13 ja 16 ikävuoden välillä: 13 Ruotsissa, Norjassa, Suomessa ja Yhdistyneessä kuningaskunnassa; 14 Itävallassa, Italiassa, Espanjassa ja Bulgariassa; 15 Ranskassa, Tšekissä, Sloveniassa ja Tanskassa; 16 Saksassa, Alankomaissa, Puolassa, Slovakiassa, Romaniassa ja Irlannissa. Sveitsissä ja Japanissa ei ole kiinteää ikärajaa; niissä ratkaisee ymmärrys- ja arviointikyky. Henkilö, joka ei ole saavuttanut oman maansa ikärajaa, saa käyttää sovellusta vain huoltajan suostumuksella. Lasten tietoja ei kerätä tietoisesti.</p>
-<h2>11. Muutokset</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Muutokset</summary>
 <p>Tätä selostetta mukautetaan, kun tietojenkäsittely muuttuu. Sovelletaan tällä sivulla julkaistua versiota.</p>
-<h2>12. Siirto kolmansiin maihin (Yhdysvallat)</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Siirto kolmansiin maihin (Yhdysvallat)</summary>
 <p>Useat edellä mainituista palveluista sijaitsevat Yhdysvalloissa. Apple käsittelee MapKit-, WeatherKit- ja HealthKit-pyynnöt; Google käsittelee mainontatiedot; Formspree käsittelee lomakeviestit; GitHub isännöi tätä sivua. Siirron oikeusperuste: yleisen tietosuoja-asetuksen 44–49 artikla (siirto kolmansiin maihin). Googlella ja GitHubilla on EU:n ja Yhdysvaltojen välisen tietosuojakehyksen (EU-US Data Privacy Framework) mukainen sertifiointi. Applen ja Formspreen osalta siirto perustuu Euroopan komission vakiosopimuslausekkeisiin; Applen osalta lisäksi se, että käsittely on teknisesti välttämätöntä pyydettyjen karttatietojen tarjoamiseksi. Formspree käsittelee lomaketietoja vain välittääkseen ne rekisterinpitäjälle. Tallenteita tai sijaintihistorioita ei siirretä näille palveluntarjoajille.</p>
-<h2>13. Rekisterinpitäjä</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Rekisterinpitäjä</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -914,6 +1369,8 @@ Sähköposti: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.c
 Yhteydenotto: <a href="#kontakt">yhteydenottolomake</a><br>
 Yhteystiedot: <a href="impressum.html">Yhteystiedot</a>
 </p>
+</details>
+
 </section>
 
 
@@ -924,37 +1381,74 @@ Yhteystiedot: <a href="impressum.html">Yhteystiedot</a>
 
 <p>Denna policy beskriver vilka uppgifter appen Snow Explorer behandlar, var de finns kvar och till vem de överförs. Principen: platsdata och inspelningar stannar på enheten. Endast de uppgifter som är tekniskt nödvändiga för väder, kartor och annonsering lämnar enheten.</p>
 
-<h2>1. Kontaktformulär</h2>
+<details open>
+<summary><span class="num">1.</span> Kontaktformulär</summary>
 <p>Denna sida använder ett kontaktformulär från tjänsten Formspree (Formspree, Inc., USA) för meddelanden. Uppgifterna du anger – namn, e-postadress och meddelande – överförs till Formspree och vidarebefordras därifrån via e-post till den personuppgiftsansvarige. Rättslig grund är artikel 6.1 b i dataskyddsförordningen (hantering av din begäran), i andra hand punkt f (berättigat intresse av att svara). Överföringen till USA grundar sig på leverantörens standardavtalsklausuler (artiklarna 44–49). Uppgifterna raderas när begäran har hanterats och inga lagstadgade lagringsskyldigheter hindrar det.</p>
-<h2>2. Plats</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Plats</summary>
 <p>Appen frågar efter din plats endast när du aktivt använder den – för positionen på kartan, inspelningen av en skiddag och förloppsvisningen under en rutt. Platsbehörigheten är ”När appen används”. Rättslig grund: behandlingen är nödvändig för att tillhandahålla den appfunktion du begär (artikel 6.1 b i dataskyddsförordningen). iOS-behörigheten för plats är ett plattformsmedgivande och utgör inte i sig ett samtycke enligt dataskyddsförordningen.</p>
 <ul>
   <li>Inspelade turer, det identifierade spåret och höjdprofilen lagras uteslutande på enheten.</li>
   <li>Platsdata överförs inte till annonspartner. Annonsvisningen är uttryckligen undantagen från detta; insamlingen av ungefärlig plats via annons-SDK:n är avstängd.</li>
   <li>Du kan radera inspelningar i appen. Om du raderar appen tas alla lokalt lagrade uppgifter bort.</li>
 </ul>
-<h2>3. Kartor och sökning</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Kartor och sökning</summary>
 <p>Kartmaterial, satellitbilder och platssökning kommer från Apple Maps (MapKit). De söktermer du anger och det synliga kartutsnittet överförs till Apple. Apples integritetspolicy gäller. Rättslig grund: att tillhandahålla den kart- och sökfunktion du begär (artikel 6.1 b).</p>
-<h2>4. Väder</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Väder</summary>
 <p>För att visa vädret för en skidort överförs dess koordinater till Apple WeatherKit. Apple behandlar denna begäran för att leverera väderdata. Apples integritetspolicy gäller. Dina egna platsdata från en inspelning överförs inte – endast koordinaterna för den valda skidorten. Rättslig grund: att tillhandahålla den väderfunktion du begär (artikel 6.1 b).</p>
-<h2>5. Annonsering</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Annonsering</summary>
 <p>Appen finansieras delvis genom annonser från Google AdMob. Leverantören är Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; Google agerar som självständig personuppgiftsansvarig för annonsbehandlingen, inte som personuppgiftsbiträde åt appleverantören. Rättslig grund: för personanpassad annonsering ditt samtycke (artikel 6.1 a); för icke-personanpassad annonsering det berättigade intresset av att finansiera appen (artikel 6.1 f).</p>
 <p>När en annons laddas behandlar Google bland annat enhetens annonsidentifierare (IDFA), IP-adressen och den region som härleds från den, enhets- och appinformation samt interaktioner med annonsen. Annonsidentifieraren överförs endast om du har samtyckt till spårning i iOS systemdialog. Den dialogen är en plattformsförfrågan och ersätter inte ett samtycke enligt dataskyddsförordningen; därför tillfrågas du dessutom via ett certifierat samtyckesfönster (Google User Messaging Platform) innan personanpassad annonsering laddas. Om du avböjer båda visas endast icke-personanpassade annonser. Du kan ändra ditt val när som helst i appen under ”Om och källor” → ”Integritetsalternativ”.</p>
-<h2>6. Hälsa och träning</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Hälsa och träning</summary>
 <p>På begäran skriver appen in din inspelade skiddag som ett träningspass i appen Hälsa: varaktighet, distans och ackumulerade höjdmeter. För detta begär den en gång behörighet att skriva träningspass. Hälsodata är särskilda kategorier av personuppgifter enligt artikel 9 i dataskyddsförordningen; behandlingen grundar sig på ditt uttryckliga samtycke, som du ger genom att bevilja behörighet i appen Hälsa och som du när som helst kan återkalla där. Rättslig grund: artikel 9.2 a (uttryckligt samtycke) jämförd med artikel 6.1 a. Appen läser inga hälsodata och överför inga till en server; posterna skapas uteslutande på enheten och kan raderas i appen Hälsa när som helst. HealthKit-data används inte för annonsering och delas inte med annonsnätverk. Utan ditt samtycke skrivs ingenting, och inspelningen i appen fungerar oberoende av detta.</p>
-<h2>7. Inga konton, ingen profil</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Inga konton, ingen profil</summary>
 <p>Appen kräver ingen registrering och skapar inget användarkonto. Det finns inga SDK:er för analys, kraschrapportering eller spårning utöver den nämnda annons-SDK:n.</p>
-<h2>8. Lagringstid</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Lagringstid</summary>
 <p>Lokalt lagrade uppgifter (favoriter, senaste sökningar, inspelningar, kartdata) finns kvar på enheten tills du raderar dem eller avinstallerar appen. Leverantören lagrar inga personuppgifter från denna app på servrar.</p>
-<h2>9. Dina rättigheter</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Dina rättigheter</summary>
 <p>Som registrerad har du rätt till tillgång (artikel 15), rättelse (artikel 16), radering (artikel 17), begränsning av behandlingen (artikel 18), dataportabilitet (artikel 20) och att göra invändningar (artikel 21). Du kan när som helst återkalla ett samtycke du har lämnat – till exempel för annonsspårning – lika enkelt som du gav det: i appen under ”Om och källor” → ”Integritetsalternativ” eller i iOS-inställningarna under Sekretess och säkerhet → Spårning. Återkallelsen gäller för framtiden och påverkar inte lagligheten av den behandling som har skett dessförinnan. Eftersom appen inte överför personuppgifter till en egen server gäller dessa rättigheter främst de lokalt lagrade uppgifterna, som du kan radera direkt i appen. För annonsdata vänder du dig till Google. Du har också rätt att lämna klagomål till en tillsynsmyndighet – i Sverige IMY (Integritetsskyddsmyndigheten), Box 8114, 104 20 Stockholm. I andra länder är det myndigheten i det land där du har din hemvist, till exempel i Tyskland LfDI Baden-Württemberg (Lautenschlagerstraße 20, 70173 Stuttgart), i Frankrike CNIL, i Italien Garante, i Spanien AEPD, i Nederländerna Autoriteit Persoonsgegevens, i Österrike Datenschutzbehörde och i Schweiz EDÖB.</p>
-<h2>10. Barn och samtyckesålder</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Barn och samtyckesålder</summary>
 <p>Appen riktar sig inte till barn och vänder sig inte särskilt till dem. Den lagstadgade samtyckesåldern för informationssamhällets tjänster varierar mellan 13 och 16 år beroende på land: 13 i Sverige, Norge, Finland och Storbritannien; 14 i Österrike, Italien, Spanien och Bulgarien; 15 i Frankrike, Tjeckien, Slovenien och Danmark; 16 i Tyskland, Nederländerna, Polen, Slovakien, Rumänien och Irland. Schweiz och Japan har ingen fast åldersgräns; där gäller omdömesförmågan. Den som inte har uppnått sitt lands åldersgräns får använda appen endast med vårdnadshavarens samtycke. Inga uppgifter från barn samlas in medvetet.</p>
-<h2>11. Ändringar</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Ändringar</summary>
 <p>Denna policy anpassas när behandlingen av personuppgifter ändras. Den version som publiceras på denna sida gäller.</p>
-<h2>12. Överföring till tredjeländer (USA)</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Överföring till tredjeländer (USA)</summary>
 <p>Flera av de nämnda tjänsterna finns i USA. Apple behandlar MapKit-, WeatherKit- och HealthKit-begäranden; Google behandlar annonsdata; Formspree behandlar formulärmeddelanden; GitHub är värd för denna sida. Rättslig grund för överföringen: artiklarna 44–49 i dataskyddsförordningen (överföring till tredjeländer). Google och GitHub är certifierade enligt EU–USA:s dataskyddsramverk (EU-US Data Privacy Framework). För Apple och Formspree grundar sig överföringen på Europeiska kommissionens standardavtalsklausuler; för Apple tillkommer att behandlingen är tekniskt nödvändig för att tillhandahålla de begärda kartuppgifterna. Formspree behandlar formulärdata endast för att vidarebefordra dem till den personuppgiftsansvarige. Inga inspelningar eller platshistorik överförs till dessa leverantörer.</p>
-<h2>13. Personuppgiftsansvarig</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Personuppgiftsansvarig</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -964,6 +1458,8 @@ E-post: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 Kontakt: <a href="#kontakt">kontaktformulär</a><br>
 Juridisk information: <a href="impressum.html">Juridisk information</a>
 </p>
+</details>
+
 </section>
 
 
@@ -974,9 +1470,13 @@ Juridisk information: <a href="impressum.html">Juridisk information</a>
 
 <p>Denne erklæringen beskriver hvilke opplysninger appen Snow Explorer behandler, hvor de blir liggende, og hvem de overføres til. Grunnprinsippet: posisjonsdata og opptak blir værende på enheten. Bare de opplysningene som er teknisk nødvendige for vær, kart og reklame, forlater enheten.</p>
 
-<h2>1. Kontaktskjema</h2>
+<details open>
+<summary><span class="num">1.</span> Kontaktskjema</summary>
 <p>For meldinger bruker denne siden et kontaktskjema fra tjenesten Formspree (Formspree, Inc., USA). Opplysningene du fyller inn – navn, e-postadresse og melding – overføres til Formspree og videresendes derfra på e-post til den behandlingsansvarlige. Behandlingsgrunnlaget er art. 6 nr. 1 bokstav b i GDPR (behandling av henvendelsen din), subsidiært bokstav f (berettiget interesse i å svare). Overføringen til USA bygger på leverandørens standard personvernbestemmelser etter art. 46 nr. 2 bokstav c. Opplysningene slettes når henvendelsen er ferdigbehandlet og det ikke finnes lovbestemte lagringsplikter som er til hinder for det.</p>
-<h2>2. Posisjon</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Posisjon</summary>
 <p>Appen ber om posisjonen din bare når du aktivt bruker den – til kartposisjonen, opptak av en skidag og fremdriftsvisningen på en rute. Posisjonstillatelsen er «Når appen brukes».</p>
 <ul>
   <li>Opptak av turer, registrert spor og høydeprofil lagres utelukkende lokalt på enheten.</li>
@@ -984,38 +1484,71 @@ Juridisk information: <a href="impressum.html">Juridisk information</a>
   <li>Du kan slette opptak i appen. Når du sletter appen, fjernes alle lokalt lagrede opplysninger.</li>
 </ul>
 <p><strong>Behandlingsgrunnlag:</strong> Art. 6 nr. 1 bokstav b i personvernforordningen (GDPR), fordi behandlingen er nødvendig for å levere funksjonene du ber om, og art. 6 nr. 1 bokstav a for det samtykket du gir gjennom iOS-tillatelsen. Behandlingen begrenses til det som er nødvendig for formålet, jf. art. 5 nr. 1 bokstav c.</p>
-<h2>3. Kart og søk</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Kart og søk</summary>
 <p>Kartmateriale, satellittbilder og stedsøk kommer fra Apple Maps (MapKit). Søkeordene du oppgir, og det synlige kartutsnittet overføres til Apple. Apples personvernerklæring gjelder.</p>
 <p><strong>Behandlingsgrunnlag:</strong> Art. 6 nr. 1 bokstav b (levering av den kart- og søkefunksjonen du ber om), subsidiært art. 6 nr. 1 bokstav f (berettiget interesse i å kunne vise kart og søkeresultater).</p>
-<h2>4. Vær</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Vær</summary>
 <p>For å vise været for et skianlegg overføres koordinatene til anlegget til Apple WeatherKit. Apple behandler denne forespørselen for å levere værdataene. Apples personvernerklæring gjelder. Dine egne posisjonsdata fra et opptak overføres ikke – bare koordinatene til det valgte skianlegget.</p>
 <p><strong>Behandlingsgrunnlag:</strong> Art. 6 nr. 1 bokstav b (visning av værvarslet du ber om), subsidiært art. 6 nr. 1 bokstav f (berettiget interesse i å vise vær for det valgte skianlegget).</p>
-<h2>5. Reklame</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Reklame</summary>
 <p>Appen finansieres delvis gjennom reklame fra Google AdMob. Leverandøren er Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Google opptrer som selvstendig behandlingsansvarlig for reklamebehandlingen og ikke som databehandler for apptilbyderen. Behandlingsgrunnlaget for personlig tilpasset reklame er ditt samtykke etter art. 6 nr. 1 bokstav a i GDPR; for ikke-personlig tilpasset reklame er grunnlaget den berettigede interessen i å finansiere appen etter art. 6 nr. 1 bokstav f.</p>
 <p>Når en annonse lastes, behandler Google blant annet enhetens annonse-ID (IDFA), IP-adressen og regionen som utledes fra den, opplysninger om enhet og app samt interaksjoner med annonsen. Annonse-ID-en overføres bare hvis du har samtykket til sporing i systemdialogen i iOS. Denne systemdialogen er en plattformforespørsel og erstatter ikke et samtykke etter personvernregelverket; derfor spørres det i tillegg gjennom et sertifisert samtykkevindu (Google User Messaging Platform) før personlig tilpasset reklame lastes. Avslår du begge, vises bare ikke-personlig tilpassede annonser. Du kan når som helst endre valget ditt i appen under «Om og kilder» → «Personvernvalg».</p>
 <p><strong>Behandlingsgrunnlag:</strong> Art. 6 nr. 1 bokstav a (samtykke) for personlig tilpasset reklame og art. 6 nr. 1 bokstav f (berettiget interesse) for ikke-personlig tilpasset reklame. Overføringen av annonse-ID til Google er en overføring til tredjeland og er beskrevet i punkt 12.</p>
-<h2>6. Helse og trening</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Helse og trening</summary>
 <p>Hvis du ønsker det, fører appen skidagen du har registrert, inn i Helse-appen som en treningsøkt: varighet, distanse og summerte høydemeter. For dette ber den én gang om tillatelse til å skrive treningsøkter. Helseopplysninger er særlige kategorier av personopplysninger etter art. 9 i GDPR; behandlingen bygger på ditt uttrykkelige samtykke, som du gir ved å gi tilgang i Helse-appen, og som du når som helst kan trekke tilbake der. Appen leser ingen helseopplysninger og overfører ingen til en server; oppføringene opprettes utelukkende på enheten og kan slettes i Helse-appen når som helst. HealthKit-data brukes ikke til reklame og gis ikke videre til reklamenettverk. Uten ditt samtykke skrives ingenting, og opptaket i appen fungerer uavhengig av dette.</p>
 <p><strong>Behandlingsgrunnlag:</strong> Art. 9 nr. 2 bokstav a i GDPR (uttrykkelig samtykke) sammen med art. 6 nr. 1 bokstav a. Helseopplysninger overføres ikke til tredjeland.</p>
-<h2>7. Ingen kontoer, ingen profil</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Ingen kontoer, ingen profil</summary>
 <p>Appen krever ingen registrering og oppretter ingen brukerkonto. Det finnes ingen analyse-, krasj- eller sporings-SDK-er utenom reklame-SDK-en som er nevnt ovenfor.</p>
 <p><strong>Behandlingsgrunnlag:</strong> Det behandles ingen personopplysninger knyttet til en brukerkonto. Opplysningene som er beskrevet i denne erklæringen, behandles bare på grunnlagene som er angitt i de enkelte punktene.</p>
-<h2>8. Lagringstid</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Lagringstid</summary>
 <p>Lokalt lagrede opplysninger (favoritter, siste søk, opptak, kartdata) blir liggende på enheten til du sletter dem eller avinstallerer appen. Leverandøren lagrer ingen personopplysninger fra denne appen på servere.</p>
 <p><strong>Behandlingsgrunnlag:</strong> Lagringstiden følger prinsippet om lagringsbegrensning i art. 5 nr. 1 bokstav e i GDPR. For opplysninger som sendes inn via kontaktskjemaet, gjelder lagringstiden i punkt 1.</p>
-<h2>9. Dine rettigheter</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Dine rettigheter</summary>
 <p>Du har rett til innsyn, retting, sletting, begrensning av behandlingen, dataportabilitet og til å protestere mot behandlingen (art. 15–21 i GDPR).</p>
 <p>Et samtykke du har gitt – for eksempel til reklamesporing – kan du når som helst trekke tilbake, og like enkelt som du ga det: i appen under «Om og kilder» → «Personvernvalg», eller i iOS-innstillingene under Personvern og sikkerhet → Sporing. Tilbakekallingen virker fremover og berører ikke lovligheten av behandlingen som fant sted før den. Siden appen ikke overfører personopplysninger til en egen server, gjelder disse rettighetene først og fremst de lokalt lagrede opplysningene, som du kan slette direkte i appen. For reklamedata må du henvende deg til Google.</p>
 <p>Du har også rett til å klage til en tilsynsmyndighet (art. 77 i GDPR). Det er tilsynsmyndigheten der du har ditt vanlige bosted. I Norge er dette Datatilsynet, Postboks 458 Sentrum, 0105 Oslo. Siden den behandlingsansvarlige har sitt sete i Tyskland, er også Landesbeauftragte für Datenschutz und Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart, kompetent. For brukere i Frankrike er det CNIL, i Italia Garante, i Spania AEPD, i Nederland Autoriteit Persoonsgegevens, i Østerrike Datenschutzbehörde og i Sveits EDÖB. Vedtak fra Datatilsynet kan påklages til Personvernnemnda.</p>
-<h2>10. Barn og samtykkealder</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Barn og samtykkealder</summary>
 <p>Appen retter seg ikke til barn og henvender seg ikke spesielt til dem. Den lovbestemte samtykkealderen for informasjonssamfunnstjenester ligger mellom 13 og 16 år avhengig av land: 13 år i Sverige, Norge, Finland og Storbritannia; 14 år i Østerrike, Italia, Spania og Bulgaria; 15 år i Frankrike, Tsjekkia, Slovenia og Danmark; 16 år i Tyskland, Nederland, Polen, Slovakia, Romania og Irland. I Sveits og Japan gjelder ingen fast aldersgrense; der er det avgjørende om barnet er i stand til å forstå konsekvensene av samtykket. Den som ikke har nådd aldersgrensen i sitt land, kan bare bruke appen med samtykke fra foreldrene. Det samles ikke bevisst inn opplysninger om barn.</p>
 <p><strong>Behandlingsgrunnlag:</strong> Art. 8 i GDPR fastsetter vilkårene for barns samtykke. I Norge er den digitale samtykkealderen 13 år.</p>
-<h2>11. Endringer</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Endringer</summary>
 <p>Denne erklæringen tilpasses når behandlingen av personopplysninger endres. Det er versjonen som er publisert på denne siden, som gjelder.</p>
-<h2>12. Overføring til tredjeland</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Overføring til tredjeland</summary>
 <p>Flere av tjenestene som er nevnt ovenfor, har base i USA. Apple behandler MapKit-, WeatherKit- og HealthKit-forespørsler; Google behandler reklamedata; Formspree behandler meldinger fra skjemaet; GitHub er vert for denne siden. Overføringen til USA skjer etter reglene om overføring til tredjeland i art. 44 ff. i GDPR.</p>
 <p>For Google og GitHub foreligger det en sertifisering etter EU-US Data Privacy Framework. Rammeverket er innlemmet i EØS-avtalen og gjelder derfor også for overføringer fra Norge. For Apple og Formspree bygger overføringen på EU-kommisjonens standard personvernbestemmelser (standardklausuler) etter art. 46 nr. 2 bokstav c; for Apple kommer det i tillegg at behandlingen er teknisk nødvendig for å levere de kartdataene du ber om. Hos Formspree behandles skjemaopplysningene bare for å videresende dem til den behandlingsansvarlige. Det skjer ingen overføring av opptak eller posisjonshistorikk til disse leverandørene.</p>
-<h2>13. Behandlingsansvarlig</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Behandlingsansvarlig</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -1026,6 +1559,8 @@ Kontakt: <a href="#kontakt">kontaktskjema</a><br>
 Juridisk informasjon: <a href="impressum.html">Juridisk informasjon</a>
 </p>
 <p>Behandlingsansvarlig etter art. 4 nr. 7 i personvernforordningen er den som alene eller sammen med andre fastsetter formålet med behandlingen og hvilke midler som brukes. Det er Johannes Menzer, som er oppført ovenfor.</p>
+</details>
+
 </section>
 
 
@@ -1036,9 +1571,13 @@ Juridisk informasjon: <a href="impressum.html">Juridisk informasjon</a>
 
 <p>Denne politik beskriver, hvilke oplysninger appen Snow Explorer behandler, hvor de bliver liggende, og hvem de overføres til. Grundprincippet: placeringsoplysninger og optagelser bliver på enheden. Kun de oplysninger, der er teknisk nødvendige for vejr, kort og reklame, forlader enheden.</p>
 
-<h2>1. Kontaktformular</h2>
+<details open>
+<summary><span class="num">1.</span> Kontaktformular</summary>
 <p>Til beskeder bruger denne side en kontaktformular fra tjenesten Formspree (Formspree, Inc., USA). De oplysninger, du indtaster – navn, e-mailadresse og besked – overføres til Formspree og videresendes derfra pr. e-mail til den dataansvarlige. Behandlingsgrundlaget er artikel 6, stk. 1, litra b, i GDPR (behandling af din anmodning), subsidiært litra f (legitim interesse i at svare). Overførslen til USA hviler på leverandørens standardkontraktbestemmelser efter artikel 46, stk. 2, litra c. Oplysningerne slettes, når anmodningen er afsluttet, og der ikke gælder lovbestemte opbevaringsforpligtelser.</p>
-<h2>2. Placering</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> Placering</summary>
 <p>Appen anmoder kun om din placering, når du aktivt bruger den – til kortpositionen, optagelse af en skidag og fremdriftsvisningen på en rute. Placeringstilladelsen er »Mens appen brukes«.</p>
 <ul>
   <li>Optagelser af ture, registreret spor og højdeprofil gemmes udelukkende lokalt på enheden.</li>
@@ -1046,38 +1585,71 @@ Juridisk informasjon: <a href="impressum.html">Juridisk informasjon</a>
   <li>Du kan slette optagelser i appen. Når du sletter appen, fjernes alle lokalt gemte oplysninger.</li>
 </ul>
 <p><strong>Behandlingsgrundlag:</strong> Artikel 6, stk. 1, litra b, i databeskyttelsesforordningen (GDPR), fordi behandlingen er nødvendig for at levere de funktioner, du anmoder om, og artikel 6, stk. 1, litra a, for det samtykke, du giver via iOS-tilladelsen. Behandlingen begrænses til det, der er nødvendigt for formålet, jf. artikel 5, stk. 1, litra c.</p>
-<h2>3. Kort og søgning</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> Kort og søgning</summary>
 <p>Kortmateriale, satellitbilleder og stedsøgning kommer fra Apple Maps (MapKit). De søgeord, du indtaster, og det synlige kortudsnit overføres til Apple. Apples privatlivspolitik gælder.</p>
 <p><strong>Behandlingsgrundlag:</strong> Artikel 6, stk. 1, litra b (levering af den kort- og søgefunktion, du anmoder om), subsidiært artikel 6, stk. 1, litra f (legitim interesse i at kunne vise kort og søgeresultater).</p>
-<h2>4. Vejr</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> Vejr</summary>
 <p>For at vise vejret for et skisportssted overføres stedets koordinater til Apple WeatherKit. Apple behandler denne anmodning for at levere vejrdataene. Apples privatlivspolitik gælder. Dine egne placeringsoplysninger fra en optagelse overføres ikke – kun koordinaterne for det valgte skisportssted.</p>
 <p><strong>Behandlingsgrundlag:</strong> Artikel 6, stk. 1, litra b (visning af den vejrudsigt, du anmoder om), subsidiært artikel 6, stk. 1, litra f (legitim interesse i at vise vejr for det valgte skisportssted).</p>
-<h2>5. Reklame</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> Reklame</summary>
 <p>Appen finansieres delvist gennem reklame fra Google AdMob. Leverandøren er Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Google optræder som selvstændig dataansvarlig for reklamebehandlingen og ikke som databehandler for appudbyderen. Behandlingsgrundlaget for personligt tilpasset reklame er dit samtykke efter artikel 6, stk. 1, litra a, i GDPR; for ikke-personligt tilpasset reklame er grundlaget den legitime interesse i at finansiere appen efter artikel 6, stk. 1, litra f.</p>
 <p>Når en annonce indlæses, behandler Google bl.a. enhedens reklame-ID (IDFA), IP-adressen og den region, der udledes heraf, oplysninger om enhed og app samt interaktioner med annoncen. Reklame-ID'et overføres kun, hvis du har givet samtykke til tracking i systemdialogen i iOS. Denne systemdialog er en platformsanmodning og erstatter ikke et databeskyttelsesretligt samtykke; derfor spørges der desuden via et certificeret samtykkevindue (Google User Messaging Platform), før personligt tilpasset reklame indlæses. Afviser du begge, vises kun ikke-personligt tilpassede annoncer. Du kan til enhver tid ændre dit valg i appen under »Om og kilder« → »Privatlivsindstillinger«.</p>
 <p><strong>Behandlingsgrundlag:</strong> Artikel 6, stk. 1, litra a (samtykke), for personligt tilpasset reklame og artikel 6, stk. 1, litra f (legitim interesse) for ikke-personligt tilpasset reklame. Overførslen af reklame-ID'et til Google er en overførsel til tredjelande og er beskrevet i punkt 12.</p>
-<h2>6. Sundhed og motion</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> Sundhed og motion</summary>
 <p>Hvis du ønsker det, registrerer appen din optagede skidag som en træning i Sundhedsappen: varighed, distance og opsummerede højdemeter. Til dette anmoder den én gang om tilladelse til at skrive træninger. Sundhedsoplysninger er særlige kategorier af personoplysninger efter artikel 9 i GDPR; behandlingen hviler på dit udtrykkelige samtykke, som du giver ved at give adgang i Sundhedsappen, og som du til enhver tid kan trække tilbage der. Appen læser ingen sundhedsoplysninger og overfører ingen til en server; posteringerne oprettes udelukkende på enheden og kan slettes i Sundhedsappen til enhver tid. HealthKit-data bruges ikke til reklame og videregives ikke til reklamenetværk. Uden dit samtykke skrives der intet, og optagelsen i appen fungerer uafhængigt heraf.</p>
 <p><strong>Behandlingsgrundlag:</strong> Artikel 9, stk. 2, litra a, i GDPR (udtrykkeligt samtykke) sammen med artikel 6, stk. 1, litra a. Sundhedsoplysninger overføres ikke til tredjelande.</p>
-<h2>7. Ingen konti, ingen profil</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> Ingen konti, ingen profil</summary>
 <p>Appen kræver ingen registrering og opretter ingen brugerkonto. Der findes ingen analyse-, crash- eller tracking-SDK'er ud over det nævnte reklame-SDK.</p>
 <p><strong>Behandlingsgrundlag:</strong> Der behandles ingen personoplysninger knyttet til en brugerkonto. De oplysninger, der er beskrevet i denne politik, behandles kun på de grundlag, der er angivet i de enkelte afsnit.</p>
-<h2>8. Opbevaringsperiode</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> Opbevaringsperiode</summary>
 <p>Lokalt gemte oplysninger (favoritter, seneste søgninger, optagelser, kortdata) bliver på enheden, indtil du sletter dem eller afinstallerer appen. Leverandøren gemmer ingen personoplysninger fra denne app på servere.</p>
 <p><strong>Behandlingsgrundlag:</strong> Opbevaringsperioden følger princippet om opbevaringsbegrænsning i artikel 5, stk. 1, litra e, i GDPR. For oplysninger, der sendes via kontaktformularen, gælder opbevaringsperioden i punkt 1.</p>
-<h2>9. Dine rettigheder</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> Dine rettigheder</summary>
 <p>Du har ret til indsigt, berigtigelse, sletning, begrænsning af behandling, dataportabilitet og indsigelse (artikel 15–21 i GDPR).</p>
 <p>Et samtykke, du har givet – for eksempel til reklametracking – kan du til enhver tid trække tilbage, og lige så let som du gav det: i appen under »Om og kilder« → »Privatlivsindstillinger« eller i indstillingerne i iOS under Privatliv & sikkerhed → Tracking. Tilbagekaldelsen virker fremadrettet og berører ikke lovligheden af den behandling, der fandt sted før den. Da appen ikke overfører personoplysninger til en egen server, vedrører disse rettigheder først og fremmest de lokalt gemte oplysninger, som du kan slette direkte i appen. For reklamedata skal du henvende dig til Google.</p>
 <p>Du har også ret til at klage til en tilsynsmyndighed (artikel 77 i GDPR). Det er tilsynsmyndigheden i dit sædvanlige opholdsland. I Danmark er dette Datatilsynet, Carl Jacobsens Vej 35, 2500 Valby. Da den dataansvarlige har hjemsted i Tyskland, er også Landesbeauftragte für Datenschutz und Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart, kompetent. For brugere i Frankrig er det CNIL, i Italien Garante, i Spanien AEPD, i Nederlandene Autoriteit Persoonsgegevens, i Østrig Datenschutzbehörde og i Schweiz EDÖB.</p>
-<h2>10. Børn og samtykkealder</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> Børn og samtykkealder</summary>
 <p>Appen henvender sig ikke til børn og er ikke målrettet dem. Den lovbestemte samtykkealder for informationssamfundstjenester ligger mellem 13 og 16 år afhængigt af landet: 13 år i Sverige, Norge, Finland og Storbritannien; 14 år i Østrig, Italien, Spanien og Bulgarien; 15 år i Frankrig, Tjekkiet, Slovenien og Danmark; 16 år i Tyskland, Nederlandene, Polen, Slovakiet, Rumænien og Irland. I Schweiz og Japan gælder ingen fast aldersgrænse; der er det afgørende, om barnet er i stand til at forstå konsekvenserne af samtykket. Den, der ikke har nået aldersgrænsen i sit land, må kun bruge appen med forældrenes samtykke. Der indsamles ikke bevidst oplysninger om børn.</p>
 <p><strong>Behandlingsgrundlag:</strong> Artikel 8 i GDPR fastsætter betingelserne for børns samtykke. I Danmark er den digitale samtykkealder 15 år.</p>
-<h2>11. Ændringer</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> Ændringer</summary>
 <p>Denne politik tilpasses, når behandlingen af personoplysninger ændres. Det er versionen, der er offentliggjort på denne side, der gælder.</p>
-<h2>12. Overførsel til tredjelande</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> Overførsel til tredjelande</summary>
 <p>Flere af de nævnte tjenester har hjemsted i USA. Apple behandler MapKit-, WeatherKit- og HealthKit-anmodninger; Google behandler reklamedata; Formspree behandler formularbeskeder; GitHub hoster denne side. Overførslen til USA sker efter reglerne om overførsel til tredjelande i artikel 44 ff. i GDPR.</p>
 <p>For Google og GitHub foreligger der en certificering efter EU-US Data Privacy Framework. For Apple og Formspree hviler overførslen på Europa-Kommissionens standardkontraktbestemmelser efter artikel 46, stk. 2, litra c; for Apple kommer det desuden, at behandlingen er teknisk nødvendig for at levere de ønskede kortdata. Hos Formspree behandles formulardataene kun for at videresende dem til den dataansvarlige. Der finder ingen overførsel af optagelser eller placeringshistorik til disse leverandører sted.</p>
-<h2>13. Dataansvarlig</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> Dataansvarlig</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -1088,6 +1660,8 @@ Kontakt: <a href="#kontakt">kontaktformular</a><br>
 Juridisk information: <a href="impressum.html">Juridisk information</a>
 </p>
 <p>Dataansvarlig efter artikel 4, nr. 7, i databeskyttelsesforordningen er den, som alene eller sammen med andre fastlægger formålet med behandlingen og hvilke midler der anvendes. Det er Johannes Menzer, som er anført ovenfor.</p>
+</details>
+
 </section>
 
 
@@ -1096,11 +1670,15 @@ Juridisk information: <a href="impressum.html">Juridisk information</a>
 <p class="stand">Snow Explorer · 2026年12月1日</p>
 <p>本ポリシーは、Snow Explorer アプリがどのようなデータを処理し、どこに保存し、誰に送信するかを説明します。基本方針：位置情報と記録は端末内に留まります。</p>
 
-<h2>1. お問い合わせフォーム</h2>
+<details open>
+<summary><span class="num">1.</span> お問い合わせフォーム</summary>
 <p>本ページでは、お問い合わせの受付にFormspree（Formspree, Inc.、米国）のフォームを使用しています。入力されたお名前、メールアドレス、メッセージはFormspreeへ送信され、同社から当方へメールで転送されます。</p>
 <p><strong>法的根拠：</strong>お問い合わせへの対応は、GDPR第6条第1項(b)（利用者の依頼の処理）に基づきます。補足的に、同項(f)（お問い合わせに回答する正当な利益）を援用します。米国への移転は、Formspreeが提供する標準契約条項（SCC）に基づきます（GDPR第44条以下）。</p>
 <p>入力内容は、お問い合わせへの対応が完了し、法令上の保存義務がないことを確認した時点で削除します。フォームの同意欄には、入力内容をお問い合わせへの回答のために処理する旨を記載しています（個人情報保護法第21条第2項に基づく利用目的の明示）。</p>
-<h2>2. 位置情報</h2>
+</details>
+
+<details>
+<summary><span class="num">2.</span> 位置情報</summary>
 <p>本アプリが位置情報を取得するのは、利用者が自ら機能を使用したときに限られます。具体的には、地図上の現在地表示、スキー1日分の記録、ルート上の進捗表示に使用します。iOSの位置情報の許可は「Appの使用中」に設定されています。</p>
 <ul>
 <li>記録したツアー、検出した走行軌跡、標高プロファイルは、端末内にのみ保存されます。</li>
@@ -1108,13 +1686,22 @@ Juridisk information: <a href="impressum.html">Juridisk information</a>
 <li>記録はアプリ内で削除できます。アプリを削除すると、端末内に保存されたすべてのデータが消去されます。</li>
 </ul>
 <p><strong>法的根拠：</strong>位置情報の処理は、利用者が選んだ機能（地図上の現在地、記録、ルートの進捗表示）を提供するために必要な範囲で、GDPR第6条第1項(b)（契約の履行）に基づきます。端末内に保存する処理については、同項(f)（アプリを意図どおりに提供する正当な利益）も援用します。なお、iOSの位置情報許可はOSの仕組みであり、それ自体がデータ保護法上の同意を意味するものではありません。</p>
-<h2>3. 地図および検索</h2>
+</details>
+
+<details>
+<summary><span class="num">3.</span> 地図および検索</summary>
 <p>地図データ、衛星画像、地名検索はApple Maps（MapKit）から提供されます。この際、利用者が入力した検索語と、画面に表示されている地図の範囲がAppleへ送信されます。Appleによる取扱いには、Appleのプライバシーポリシーが適用されます。</p>
 <p><strong>法的根拠：</strong>GDPR第6条第1項(b)（地図および検索機能の提供）を主たる根拠とし、同項(f)（アプリを技術的に円滑に提供する正当な利益）を補足的に援用します。検索語と表示範囲は、地図機能の提供という目的にのみ使用します。</p>
-<h2>4. 気象情報</h2>
+</details>
+
+<details>
+<summary><span class="num">4.</span> 気象情報</summary>
 <p>スキー場の天気を表示するため、そのスキー場の座標がApple WeatherKitへ送信されます。Appleは天気データを提供するためにこのリクエストを処理します。Appleのプライバシーポリシーが適用されます。記録から得られた利用者自身の位置情報は送信されず、選択したスキー場の座標のみが送信されます。</p>
 <p><strong>法的根拠：</strong>GDPR第6条第1項(b)（気象情報の表示というアプリ機能の提供）を主たる根拠とし、同項(f)（アプリの円滑な提供に関する正当な利益）を補足的に援用します。位置情報そのものではなくスキー場の座標のみを送信するため、データの最小化にも配慮しています。</p>
-<h2>5. 広告</h2>
+</details>
+
+<details>
+<summary><span class="num">5.</span> 広告</summary>
 <p>本アプリは、費用の一部をGoogle AdMobによる広告で賄っています。提供者はGoogle Ireland Limited（Gordon House, Barrow Street, Dublin 4, アイルランド）です。Googleは広告の処理について、当方の委託先ではなく、GDPR上の独立した管理者として行動します。パーソナライズ広告の法的根拠は、GDPR第6条第1項(a)に基づく利用者の同意です。パーソナライズされていない広告については、アプリの運営費用を確保するという同項(f)の正当な利益を法的根拠とします。</p>
 <p>広告の読み込みにあたり、Googleは、端末の広告識別子（IDFA）、IPアドレスおよびそこから推定される地域、端末およびアプリに関する情報、広告とのインタラクション（表示・クリックなど）に関する情報などを処理します。広告識別子が送信されるのは、iOSのシステムダイアログでトラッキングを許可した場合に限られます。このシステムダイアログはプラットフォームによる確認であり、データ保護法上の同意に代わるものではありません。そのため、パーソナライズ広告を読み込む前に、認定された同意取得画面（Google User Messaging Platform）でも改めて確認を行います。いずれも拒否した場合は、パーソナライズされていない広告のみが表示されます。選択はいつでも、アプリ内の「アプリ情報と出典」→「プライバシー設定」で変更できます。</p>
 <p><strong>情報の外部送信について（電気通信事業法第27条の12）</strong><br>
@@ -1126,35 +1713,59 @@ Juridisk information: <a href="impressum.html">Juridisk information</a>
 </ul>
 <p>Googleによる情報の取扱いの詳細は、Googleのプライバシーポリシー（<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>）をご確認ください。</p>
 <p>広告識別子は、それ自体では特定の個人を識別できない「個人関連情報」に該当し得る情報です。当方がこれを取得したり、個人情報として保存したりすることはありません。氏名、メールアドレス、記録した位置情報が広告SDKへ渡ることもありません。</p>
-<h2>6. 健康・フィットネス</h2>
+</details>
+
+<details>
+<summary><span class="num">6.</span> 健康・フィットネス</summary>
 <p>本アプリは、利用者が希望した場合に限り、記録したスキー1日分をワークアウトとして「ヘルスケア」アプリに書き込みます。書き込む内容は、時間、距離、累計獲得標高です。そのために、ワークアウトの書き込み権限を一度だけ求めます。</p>
 <p>健康に関するデータは、GDPR第9条が定める特別な保護の対象となるデータ（要配慮個人情報）です。処理の法的根拠は、GDPR第9条第2項(a)および第6条第1項(a)に基づく利用者の明示的な同意です。この同意は、ヘルスケアアプリでアクセスを許可することにより付与され、いつでも同アプリで撤回できます。日本の個人情報保護法においても、要配慮個人情報の取得には原則として事前の同意が必要であり、その同意は明示的に行う必要があります（同法第20条第2項）。</p>
 <p>本アプリが健康データを読み取ることはなく、サーバーへ送信することもありません。記録は端末内でのみ作成され、ヘルスケアアプリでいつでも削除できます。HealthKitのデータを広告に利用したり、広告ネットワークへ提供したりすることはありません。同意がない場合は何も書き込まれず、アプリ内の記録機能は同意の有無にかかわらず利用できます。</p>
-<h2>7. アカウントおよびプロファイルの不存在</h2>
+</details>
+
+<details>
+<summary><span class="num">7.</span> アカウントおよびプロファイルの不存在</summary>
 <p>本アプリは登録を必要とせず、利用者アカウントを作成しません。また、上記の広告SDKを除き、分析、クラッシュレポート、トラッキングのためのSDKは組み込んでいません。</p>
 <p><strong>法的根拠：</strong>本項に該当する処理はありません。アカウント情報やプロファイルを取得しないため、これらを対象とする法的根拠は生じません。</p>
-<h2>8. 保存期間</h2>
+</details>
+
+<details>
+<summary><span class="num">8.</span> 保存期間</summary>
 <p>端末内に保存されるデータ（お気に入り、最近の検索、記録、地図データ）の保存期間は、利用者が削除するか、アプリをアンインストールするまでです。当方は、本アプリに由来する個人データをサーバー上に保存しません。</p>
 <p><strong>法的根拠：</strong>端末内での保存は、アプリ機能の提供（GDPR第6条第1項(b)）および利用者の利便性に関する正当な利益（同項(f)）の範囲で行います。保存は、利用者による削除またはアンインストールによって終了します。法令に基づく保存義務がある場合は、その義務が優先されます。</p>
-<h2>9. データ主体の権利</h2>
+</details>
+
+<details>
+<summary><span class="num">9.</span> データ主体の権利</summary>
 <p>利用者（データ主体）は、GDPRに基づき、開示、訂正、削除、処理の制限、データポータビリティ、および異議申立ての権利を有します。日本国内の利用者は、個人情報保護法に基づき、保有個人データについて、利用目的の通知、開示、訂正・追加・削除、利用停止・消去などを請求できます。</p>
 <p>広告トラッキングなどについて一度与えた同意は、いつでも撤回できます。撤回は、同意したときと同じ容易さで行えるものでなければなりません。アプリ内の「アプリ情報と出典」→「プライバシー設定」、またはiOSの「設定」→「プライバシーとセキュリティ」→「トラッキング」から変更できます。撤回は将来に向かって効力を生じ、撤回までの処理の適法性には影響しません。</p>
 <p>本アプリは個人データを当方のサーバーへ送信しないため、これらの権利は主として端末内に保存されたデータに関係します。端末内のデータはアプリ内で直接削除できます。広告に関するデータについては、Googleへお問い合わせください。開示等の請求は、第13条のお問い合わせフォームで受け付けます。ご本人であることを確認したうえで、法令に定める期間内に対応します。</p>
 <p>利用者は、所管の監督機関に苦情を申し立てる権利を有します。ドイツでは常居所がある州の監督機関が所管し、バーデン＝ヴュルテンベルク州ではデータ保護・情報自由担当州委員（Lautenschlagerstraße 20, 70173 Stuttgart）です。フランスはCNIL、イタリアはGarante、スペインはAEPD、オランダはAutoriteit Persoonsgegevens、オーストリアはDatenschutzbehörde、スイスはEDÖBが所管します。</p>
 <p>日本国内の利用者は、個人情報保護委員会（PPC、〒105-0001 東京都港区虎ノ門2-2-3 虎ノ門アルセアタワー12階）に苦情の申出や相談をすることができます。</p>
-<h2>10. 子どもと同意年齢</h2>
+</details>
+
+<details>
+<summary><span class="num">10.</span> 子どもと同意年齢</summary>
 <p>本アプリは子どもを対象としておらず、子どもに向けた案内や広告も行いません。情報社会サービスに係る法定の同意年齢は、国によって13歳から16歳の間で定められています。スウェーデン、ノルウェー、フィンランド、イギリスは13歳、オーストリア、イタリア、スペイン、ブルガリアは14歳、フランス、チェコ、スロベニア、デンマークは15歳、ドイツ、オランダ、ポーランド、スロバキア、ルーマニア、アイルランドは16歳です。スイスおよび日本には一律の年齢基準がなく、判断能力の有無が基準となります。</p>
 <p>自国の年齢基準に達していない方は、保護者の同意がある場合に限り本アプリを利用できます。当方が子どものデータを故意に取得することはありません。</p>
 <p><strong>法的根拠：</strong>当方は子どもから個人データを取得することを目的としていません。未成年者から個人データを取得する必要がある場合は、保護者の同意を法的根拠とします（GDPR第6条第1項(a)および第8条）。</p>
-<h2>11. 本ポリシーの変更</h2>
+</details>
+
+<details>
+<summary><span class="num">11.</span> 本ポリシーの変更</summary>
 <p>本ポリシーは、データの取扱いに変更があった場合に改定します。変更後の内容は、本ページに掲載した時点から適用されます。重要な変更は、アプリ内または本ページでお知らせします。</p>
 <p>最終改定日：2026年12月1日</p>
-<h2>12. 米国への越境移転</h2>
+</details>
+
+<details>
+<summary><span class="num">12.</span> 米国への越境移転</summary>
 <p>上記のサービスのうち複数は米国に所在しています。AppleはMapKit、WeatherKit、HealthKitのリクエストを処理し、Googleは広告データを処理し、Formspreeはフォームのメッセージを処理し、GitHubは本ページをホストしています。</p>
 <p><strong>法的根拠：</strong>EU域外への越境移転は、GDPR第44条以下に基づきます。GoogleおよびGitHubについては、EU・米国データプライバシーフレームワーク（DPF）の認定（GDPR第45条）に依拠します。AppleおよびFormspreeについては、欧州委員会の標準契約条項（SCC、GDPR第46条第2項(c)）を法的根拠とします。Appleについては、要求された地図データの提供に処理が技術的に必要な場合にも該当します。Formspreeは、フォームのデータを当方へ転送するためにのみ処理します。</p>
 <p>日本の個人情報保護法の観点では、これらの取扱いは、外国にある第三者への提供または外国にある委託先への委託に該当し得ます。Googleへの広告データの提供は第三者提供に該当し得ますが、Googleは同法第28条に基づく基準適合体制の認定を受けています。AppleおよびFormspreeへの提供は、委託に該当する範囲において、同法第25条に基づく委託先の監督の対象とし、外国にある委託先としての外的環境の把握に努めます。</p>
 <p>記録や位置情報の履歴が、これらの提供者へ送信されることはありません。</p>
-<h2>13. 個人情報取扱事業者（事業者情報）</h2>
+</details>
+
+<details>
+<summary><span class="num">13.</span> 個人情報取扱事業者（事業者情報）</summary>
 <p>
 Johannes Menzer<br>
 Leimgrubenweg 25<br>
@@ -1166,6 +1777,8 @@ Leimgrubenweg 25<br>
 </p>
 <p>本アプリに関する個人情報の取扱いの責任者は、上記のとおりです。当方はドイツに所在する個人事業者であり、EU一般データ保護規則（以下「GDPR」といいます。）上の管理者です。日本国内の利用者に関する個人情報については、個人情報の保護に関する法律（以下「個人情報保護法」といいます。）上の個人情報取扱事業者として、本ポリシーを公表します。</p>
 <p>個人情報保護法に基づく開示等の請求および苦情のお申出先は、第9条および第13条に記載しています。</p>
+</details>
+
 </section>
 
 <footer>
