@@ -11,15 +11,46 @@
   h1 { font-size: 1.8rem; line-height: 1.2; margin-bottom: 0.25rem; }
   h2 { font-size: 1.15rem; margin-top: 2.25rem; }
   .stand { color: #6b7280; margin-top: 0; }
+  address { font-style: normal; }
   ul { padding-left: 1.25rem; }
   li { margin-bottom: 0.4rem; }
-  address { font-style: normal; }
   footer { margin-top: 3rem; color: #6b7280; font-size: 0.9rem; }
   a { color: inherit; }
+  .lang-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
+  .lang-switch button { font: inherit; font-size: 0.85rem; padding: 0.35rem 0.7rem;
+                        border: 1px solid #d1d5db; border-radius: 999px;
+                        background: transparent; color: inherit; cursor: pointer; }
+  .lang-switch button[aria-pressed="true"] { background: #111827; color: #fff; border-color: #111827; }
+  @media (prefers-color-scheme: dark) {
+    .lang-switch button[aria-pressed="true"] { background: #f3f4f6; color: #111827; border-color: #f3f4f6; }
+  }
+  section[lang] { display: none; }
+  section[lang].active { display: block; }
 </style>
 </head>
 <body>
 
+<nav class="lang-switch" aria-label="Sprache / Language">
+  <button type="button" data-lang="de">Deutsch</button>
+  <button type="button" data-lang="en">English</button>
+  <button type="button" data-lang="fr">Français</button>
+  <button type="button" data-lang="es">Español</button>
+  <button type="button" data-lang="it">Italiano</button>
+  <button type="button" data-lang="nl">Nederlands</button>
+  <button type="button" data-lang="pl">Polski</button>
+  <button type="button" data-lang="ro">Română</button>
+  <button type="button" data-lang="cz">Čeština</button>
+  <button type="button" data-lang="sk">Slovenčina</button>
+  <button type="button" data-lang="sl">Slovenščina</button>
+  <button type="button" data-lang="bg">Български</button>
+  <button type="button" data-lang="fi">Suomi</button>
+  <button type="button" data-lang="sv">Svenska</button>
+  <button type="button" data-lang="nb">Norsk</button>
+  <button type="button" data-lang="da">Dansk</button>
+  <button type="button" data-lang="ja">日本語</button>
+</nav>
+
+<section lang="de" class="active">
 <h1>Impressum</h1>
 <p class="stand">Snow Explorer · Stand: 1. Dezember 2026</p>
 
@@ -33,64 +64,746 @@ Deutschland
 
 <h2>Kontakt</h2>
 <p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
 E-Mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
-Alternativ über das <a href="datenschutz.html#kontakt">Kontaktformular</a>.
+<a href="datenschutz.html#kontakt">Kontaktformular</a>
 </p>
+
+<h2>Umsatzsteuer</h2>
+<p>Kleinunternehmerregelung nach § 19 UStG. Es wird keine Umsatzsteuer berechnet; eine Umsatzsteuer-Identifikationsnummer ist nicht vorhanden.</p>
 
 <h2>Verantwortlich für den Inhalt</h2>
 <p>Johannes Menzer, Anschrift wie oben.</p>
 
 <h2>Verbraucherstreitbeilegung</h2>
-<p>
-Es besteht keine Verpflichtung und keine Bereitschaft, an Streitbeilegungsverfahren vor einer
-Verbraucherschlichtungsstelle teilzunehmen. Die App verkauft keine Waren oder Dienstleistungen
-an Verbraucher; sie ist kostenlos und finanziert sich über Werbung.
-</p>
+<p>Es besteht keine Verpflichtung und keine Bereitschaft, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Die App verkauft keine Waren oder Dienstleistungen an Verbraucher.</p>
 
-<h2>Umsatzsteuer</h2>
-<p>
-Eine Umsatzsteuer-Identifikationsnummer nach § 27a UStG ist nicht vorhanden. Die App wird als
-Kleinunternehmerleistung ohne Umsatzsteuer betrieben.
-</p>
+<h2>Hoster der Website</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
 
-<h2>Haftung für Inhalte</h2>
-<p>
-Die Inhalte dieser Seiten wurden mit Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und
-Aktualität der Inhalte kann jedoch keine Gewähr übernommen werden. Als Diensteanbieter bin ich
-gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen
-verantwortlich. Nach §§ 8 bis 10 DDG bin ich als Diensteanbieter jedoch nicht verpflichtet,
-übermittelte oder gespeicherte fremde Informationen zu überwachen.
-</p>
-
-<h2>Haftung für Links</h2>
-<p>
-Diese Seiten enthalten Links zu externen Websites Dritter, auf deren Inhalte kein Einfluss
-besteht. Deshalb kann für diese fremden Inhalte auch keine Gewähr übernommen werden. Für die
-Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten
-verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche
-Rechtsverstöße überprüft; rechtswidrige Inhalte waren nicht erkennbar.
-</p>
+<h2>Haftung für Inhalte und Links</h2>
+<p>Die Inhalte dieser Seiten wurden mit Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität kann jedoch keine Gewähr übernommen werden. Für Inhalte verlinkter externer Seiten ist stets der jeweilige Anbieter verantwortlich; rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar.</p>
 
 <h2>Urheberrecht</h2>
-<p>
-Die durch den Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem
-deutschen Urheberrecht. Beiträge Dritter sind als solche gekennzeichnet. Die Vervielfältigung,
-Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes
-bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.
-</p>
-
-<h2>Kartendaten und Software</h2>
-<p>
-Karten-, Lift- und Pistendaten stammen aus OpenStreetMap und stehen unter der Open Database
-License (ODbL) 1.0. Die vollständige Lizenz liegt in der App unter „Über und Quellen“. Die
-Datenbank ist urheberrechtlich geschützt; eine Weiterverwendung setzt die Nennung der Quelle
-und eine Weitergabe unter derselben Lizenz voraus.
-</p>
+<p>Die auf diesen Seiten erstellten Inhalte und Werke unterliegen dem deutschen Urheberrecht. Karten-, Lift- und Pistendaten stammen aus OpenStreetMap und stehen unter der Open Database License (ODbL) 1.0.</p>
 
 <footer>
-<p><a href="datenschutz.html">Datenschutzerklärung</a> · <a href="https://github.com/UserFocusedApplications/UserFocusedApplications.github.io">Quellcode der Seite</a></p>
-<p>Snow Explorer ist eine kostenlose App für iOS und Apple Watch.</p>
+<p><a href="datenschutz.html">Datenschutzerklärung</a> · <a href="./">Startseite</a></p>
+<p>Snow Explorer</p>
 </footer>
+</section>
 
+<section lang="en">
+<h1>Legal notice</h1>
+<p class="stand">Snow Explorer · Last updated: 1 December 2026</p>
+
+<h2>Information according to § 5 DDG (German Digital Services Act)</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Germany
+</address>
+
+<h2>Contact</h2>
+<p>
+Phone: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+Email: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Contact form</a>
+</p>
+
+<h2>VAT</h2>
+<p>Small business regulation under § 19 UStG (German VAT Act). No VAT is charged; no VAT identification number exists.</p>
+
+<h2>Responsible for content</h2>
+<p>Johannes Menzer, address as above.</p>
+
+<h2>Consumer dispute resolution</h2>
+<p>There is no obligation and no willingness to participate in dispute resolution proceedings before a consumer arbitration board. The app does not sell goods or services to consumers.</p>
+
+<h2>Website host</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Liability for content and links</h2>
+<p>The contents of these pages were created with care. However, no guarantee can be given for accuracy, completeness or timeliness. The respective provider is always responsible for the content of linked external pages; unlawful content was not recognisable at the time of linking.</p>
+
+<h2>Copyright</h2>
+<p>The content and works created on these pages are subject to German copyright law. Map, lift and slope data come from OpenStreetMap and are licensed under the Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Privacy policy</a> · <a href="./">Home</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="fr">
+<h1>Mentions légales</h1>
+<p class="stand">Snow Explorer · État : 1er décembre 2026</p>
+
+<h2>Informations selon l’art. 1-1 LCEN</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Allemagne
+</address>
+
+<h2>Contact</h2>
+<p>
+Téléphone: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Formulaire de contact</a>
+</p>
+
+<h2>TVA</h2>
+<p>Régime de la petite entreprise selon le § 19 UStG (droit allemand). Aucune TVA n’est facturée ; aucun numéro de TVA intracommunautaire n’existe.</p>
+
+<h2>Responsable de la publication</h2>
+<p>Johannes Menzer, adresse ci-dessus.</p>
+
+<h2>Règlement des litiges de consommation</h2>
+<p>Aucune obligation ni volonté de participer à une procédure de règlement extrajudiciaire devant un organisme de médiation de la consommation. L’application ne vend ni biens ni services aux consommateurs.</p>
+
+<h2>Hébergeur du site</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages).</p>
+
+<h2>Responsabilité du contenu et des liens</h2>
+<p>Le contenu de ces pages a été créé avec soin. Aucune garantie ne peut toutefois être donnée quant à son exactitude, son exhaustivité ou son actualité. Le fournisseur concerné est toujours responsable du contenu des pages externes liées ; aucun contenu illicite n’était identifiable au moment de la création du lien.</p>
+
+<h2>Droits d’auteur</h2>
+<p>Les contenus et œuvres créés sur ces pages sont soumis au droit d’auteur allemand. Les données de cartes, remontées et pistes proviennent d’OpenStreetMap et sont sous licence Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Politique de confidentialité</a> · <a href="./">Accueil</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="es">
+<h1>Aviso legal</h1>
+<p class="stand">Snow Explorer · Estado: 1 de diciembre de 2026</p>
+
+<h2>Información según el art. 10 LSSI</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Alemania
+</address>
+
+<h2>Contacto</h2>
+<p>
+Teléfono: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+Correo electrónico: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Formulario de contacto</a>
+</p>
+
+<h2>IVA</h2>
+<p>Régimen de pequeña empresa según el § 19 UStG (derecho alemán). No se repercute IVA; no existe número de identificación a efectos del IVA.</p>
+
+<h2>Responsable del contenido</h2>
+<p>Johannes Menzer, dirección arriba indicada.</p>
+
+<h2>Resolución de litigios de consumo</h2>
+<p>No existe obligación ni disposición a participar en procedimientos de resolución de litigios ante una junta de arbitraje de consumo. La aplicación no vende bienes ni servicios a consumidores.</p>
+
+<h2>Proveedor de alojamiento</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EE. UU. (GitHub Pages).</p>
+
+<h2>Responsabilidad por contenidos y enlaces</h2>
+<p>Los contenidos de estas páginas se han elaborado con cuidado. No obstante, no se puede garantizar su exactitud, integridad ni actualidad. El proveedor correspondiente es siempre responsable del contenido de las páginas externas enlazadas; en el momento del enlace no se apreciaban contenidos ilícitos.</p>
+
+<h2>Derechos de autor</h2>
+<p>Los contenidos y obras creados en estas páginas están sujetos al derecho de autor alemán. Los datos de mapas, remontes y pistas proceden de OpenStreetMap y están bajo la Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Política de privacidad</a> · <a href="./">Inicio</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="it">
+<h1>Note legali</h1>
+<p class="stand">Snow Explorer · Aggiornato al 1° dicembre 2026</p>
+
+<h2>Informazioni ai sensi dell’art. 7 D.Lgs. 70/2003</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Germania
+</address>
+
+<h2>Contatti</h2>
+<p>
+Telefono: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Modulo di contatto</a>
+</p>
+
+<h2>IVA</h2>
+<p>Regime della piccola impresa ai sensi del § 19 UStG (diritto tedesco). Non viene applicata IVA; non esiste un numero di partita IVA.</p>
+
+<h2>Responsabile dei contenuti</h2>
+<p>Johannes Menzer, indirizzo come sopra.</p>
+
+<h2>Risoluzione delle controversie dei consumatori</h2>
+<p>Non sussiste alcun obbligo né disponibilità a partecipare a procedure di risoluzione delle controversie dinanzi a un organismo di conciliazione dei consumatori. L’app non vende beni o servizi ai consumatori.</p>
+
+<h2>Fornitore di hosting</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Responsabilità per contenuti e link</h2>
+<p>I contenuti di queste pagine sono stati redatti con cura. Non è tuttavia possibile garantire correttezza, completezza e attualità. Per i contenuti delle pagine esterne collegate è sempre responsabile il rispettivo fornitore; al momento del collegamento non erano riconoscibili contenuti illeciti.</p>
+
+<h2>Diritto d’autore</h2>
+<p>I contenuti e le opere realizzati su queste pagine sono soggetti al diritto d’autore tedesco. I dati di mappe, impianti e piste provengono da OpenStreetMap e sono distribuiti con licenza Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Informativa sulla privacy</a> · <a href="./">Home</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="nl">
+<h1>Colofon</h1>
+<p class="stand">Snow Explorer · Stand: 1 december 2026</p>
+
+<h2>Informatie volgens art. 3:15d BW</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Duitsland
+</address>
+
+<h2>Contact</h2>
+<p>
+Telefoon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Contactformulier</a>
+</p>
+
+<h2>Btw</h2>
+<p>Regeling kleine onderneming volgens § 19 UStG (Duits recht). Er wordt geen btw berekend; er is geen btw-identificatienummer.</p>
+
+<h2>Verantwoordelijk voor de inhoud</h2>
+<p>Johannes Menzer, adres zoals hierboven.</p>
+
+<h2>Geschillenbeslechting consumenten</h2>
+<p>Er bestaat geen verplichting en geen bereidheid om deel te nemen aan geschillenbeslechtingsprocedures bij een consumentenarbitragecommissie. De app verkoopt geen goederen of diensten aan consumenten.</p>
+
+<h2>Hostingprovider</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, VS (GitHub Pages).</p>
+
+<h2>Aansprakelijkheid voor inhoud en links</h2>
+<p>De inhoud van deze pagina’s is met zorg samengesteld. Voor juistheid, volledigheid en actualiteit kan echter geen garantie worden gegeven. Voor de inhoud van gelinkte externe pagina’s is altijd de betreffende aanbieder verantwoordelijk; onrechtmatige inhoud was ten tijde van de link niet kenbaar.</p>
+
+<h2>Auteursrecht</h2>
+<p>De op deze pagina’s gemaakte inhoud en werken vallen onder het Duitse auteursrecht. Kaart-, lift- en pistgegevens komen van OpenStreetMap en vallen onder de Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Privacyverklaring</a> · <a href="./">Startpagina</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="pl">
+<h1>Nota prawna</h1>
+<p class="stand">Snow Explorer · Stan na 1 grudnia 2026</p>
+
+<h2>Informacje zgodnie z art. 5 ustawy o świadczeniu usług drogą elektroniczną</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Niemcy
+</address>
+
+<h2>Kontakt</h2>
+<p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Formularz kontaktowy</a>
+</p>
+
+<h2>VAT</h2>
+<p>Regulacja małego przedsiębiorcy zgodnie z § 19 UStG (prawo niemieckie). VAT nie jest naliczany; nie istnieje numer identyfikacji VAT.</p>
+
+<h2>Odpowiedzialny za treść</h2>
+<p>Johannes Menzer, adres jak wyżej.</p>
+
+<h2>Rozstrzyganie sporów konsumenckich</h2>
+<p>Nie istnieje obowiązek ani gotowość uczestnictwa w postępowaniach przed sądem polubownym ds. konsumentów. Aplikacja nie sprzedaje towarów ani usług konsumentom.</p>
+
+<h2>Dostawca hostingu</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Odpowiedzialność za treści i linki</h2>
+<p>Treści tych stron zostały opracowane starannie. Nie można jednak zagwarantować ich poprawności, kompletności ani aktualności. Za treści połączonych stron zewnętrznych odpowiada zawsze ich dostawca; w chwili tworzenia linku nie stwierdzono treści bezprawnych.</p>
+
+<h2>Prawo autorskie</h2>
+<p>Treści i utwory powstałe na tych stronach podlegają niemieckiemu prawu autorskiemu. Dane map, wyciągów i tras pochodzą z OpenStreetMap i są objęte licencją Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Polityka prywatności</a> · <a href="./">Strona główna</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="ro">
+<h1>Mențiuni legale</h1>
+<p class="stand">Snow Explorer · Actualizat: 1 decembrie 2026</p>
+
+<h2>Informații conform art. 5 din Legea nr. 365/2002</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Germania
+</address>
+
+<h2>Contact</h2>
+<p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Formular de contact</a>
+</p>
+
+<h2>TVA</h2>
+<p>Regimul întreprinderii mici conform § 19 UStG (drept german). Nu se percepe TVA; nu există un număr de identificare TVA.</p>
+
+<h2>Responsabil pentru conținut</h2>
+<p>Johannes Menzer, adresa de mai sus.</p>
+
+<h2>Soluționarea litigiilor consumatorilor</h2>
+<p>Nu există obligație și nici disponibilitate de a participa la proceduri de soluționare a litigiilor în fața unei entități de mediere a consumatorilor. Aplicația nu vinde bunuri sau servicii consumatorilor.</p>
+
+<h2>Furnizor de găzduire</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SUA (GitHub Pages).</p>
+
+<h2>Răspundere pentru conținut și linkuri</h2>
+<p>Conținutul acestor pagini a fost creat cu atenție. Cu toate acestea, nu se poate garanta exactitatea, completitudinea sau actualitatea. Pentru conținutul paginilor externe linkate este întotdeauna responsabil furnizorul respectiv; la momentul creării linkului nu erau identificabile conținuturi ilegale.</p>
+
+<h2>Drepturi de autor</h2>
+<p>Conținuturile și operele create pe aceste pagini sunt supuse dreptului de autor german. Datele despre hărți, instalații și pârtii provin din OpenStreetMap și sunt licențiate sub Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Politica de confidențialitate</a> · <a href="./">Pagina principală</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="cz">
+<h1>Tiráž</h1>
+<p class="stand">Snow Explorer · Stav k 1. prosinci 2026</p>
+
+<h2>Údaje podle § 435 občanského zákoníku</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Německo
+</address>
+
+<h2>Kontakt</h2>
+<p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Kontaktní formulář</a>
+</p>
+
+<h2>DPH</h2>
+<p>Režim malého podnikatele podle § 19 UStG (německé právo). DPH se neúčtuje; neexistuje identifikační číslo pro DPH.</p>
+
+<h2>Odpovědný za obsah</h2>
+<p>Johannes Menzer, adresa viz výše.</p>
+
+<h2>Řešení spotřebitelských sporů</h2>
+<p>Neexistuje povinnost ani ochota účastnit se řízení o řešení sporů před spotřebitelským arbitrážním orgánem. Aplikace neprodává spotřebitelům zboží ani služby.</p>
+
+<h2>Poskytovatel hostingu</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Odpovědnost za obsah a odkazy</h2>
+<p>Obsah těchto stránek byl vytvořen pečlivě. Přesto nelze zaručit jeho správnost, úplnost ani aktuálnost. Za obsah odkazovaných externích stránek odpovídá vždy příslušný poskytovatel; v době vytvoření odkazu nebyly protiprávní obsahy rozpoznatelné.</p>
+
+<h2>Autorská práva</h2>
+<p>Obsahy a díla vytvořená na těchto stránkách podléhají německému autorskému právu. Údaje o mapách, lanovkách a sjezdovkách pocházejí z OpenStreetMap a jsou licencovány pod Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Zásady ochrany osobních údajů</a> · <a href="./">Domovská stránka</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="sk">
+<h1>Tiráž</h1>
+<p class="stand">Snow Explorer · Stav k 1. decembru 2026</p>
+
+<h2>Údaje podľa § 4 zákona č. 22/2004 Z. z.</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Německo
+</address>
+
+<h2>Kontakt</h2>
+<p>
+Telefón: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Kontaktný formulár</a>
+</p>
+
+<h2>DPH</h2>
+<p>Režim malého podnikateľa podľa § 19 UStG (nemecké právo). DPH sa neúčtuje; neexistuje identifikačné číslo pre DPH.</p>
+
+<h2>Zodpovedný za obsah</h2>
+<p>Johannes Menzer, adresa ako vyššie.</p>
+
+<h2>Riešenie spotrebiteľských sporov</h2>
+<p>Neexistuje povinnosť ani ochota zúčastniť sa na konaní o riešení sporov pred spotrebiteľským arbitrážnym orgánom. Aplikácia nepredáva spotrebiteľom tovar ani služby.</p>
+
+<h2>Poskytovateľ hostingu</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Zodpovednosť za obsah a odkazy</h2>
+<p>Obsah týchto stránok bol vytvorený starostlivo. Napriek tomu nemožno zaručiť jeho správnosť, úplnosť ani aktuálnosť. Za obsah odkazovaných externých stránok zodpovedá vždy príslušný poskytovateľ; v čase vytvorenia odkazu neboli protiprávne obsahy rozpoznateľné.</p>
+
+<h2>Autorské práva</h2>
+<p>Obsahy a diela vytvorené na týchto stránkach podliehajú nemeckému autorskému právu. Údaje o mapách, vlekoch a zjazdovkách pochádzajú z OpenStreetMap a sú licencované pod Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Zásady ochrany osobných údajov</a> · <a href="./">Domovská stránka</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="sl">
+<h1>Impresum</h1>
+<p class="stand">Snow Explorer · Stanje: 1. december 2026</p>
+
+<h2>Podatki v skladu s 5. členom ZEPT</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Nemčija
+</address>
+
+<h2>Kontakt</h2>
+<p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-pošta: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Kontaktni obrazec</a>
+</p>
+
+<h2>DDV</h2>
+<p>Režim malega podjetja v skladu s § 19 UStG (nemško pravo). DDV se ne obračunava; identifikacijska številka za DDV ne obstaja.</p>
+
+<h2>Odgovoren za vsebino</h2>
+<p>Johannes Menzer, naslov kot zgoraj.</p>
+
+<h2>Reševanje potrošniških sporov</h2>
+<p>Ni obveznosti niti pripravljenosti za sodelovanje v postopkih reševanja sporov pred potrošniškim arbitražnim organom. Aplikacija potrošnikom ne prodaja blaga ali storitev.</p>
+
+<h2>Ponudnik gostovanja</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ZDA (GitHub Pages).</p>
+
+<h2>Odgovornost za vsebino in povezave</h2>
+<p>Vsebina teh strani je bila pripravljena skrbno. Kljub temu ni mogoče jamčiti za pravilnost, popolnost ali ažurnost. Za vsebino povezanih zunanjih strani je vedno odgovoren ustrezni ponudnik; ob vzpostavitvi povezave protipravne vsebine niso bile prepoznavne.</p>
+
+<h2>Avtorske pravice</h2>
+<p>Vsebine in dela, ustvarjena na teh straneh, so predmet nemškega avtorskega prava. Podatki o zemljevidih, žičnicah in smučeh izvirajo iz OpenStreetMap in so licencirani pod Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Politika zasebnosti</a> · <a href="./">Domača stran</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="bg">
+<h1>Правна информация</h1>
+<p class="stand">Snow Explorer · Актуализирано: 1 декември 2026</p>
+
+<h2>Данни съгласно чл. 4 от ЗЕТ</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Германия
+</address>
+
+<h2>Контакт</h2>
+<p>
+Телефон: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+Имейл: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Контактна форма</a>
+</p>
+
+<h2>ДДС</h2>
+<p>Режим на малко предприятие съгласно § 19 UStG (германско право). ДДС не се начислява; няма идентификационен номер за ДДС.</p>
+
+<h2>Отговорен за съдържанието</h2>
+<p>Johannes Menzer, адрес както по-горе.</p>
+
+<h2>Решаване на потребителски спорове</h2>
+<p>Няма задължение и няма готовност за участие в производства за решаване на спорове пред потребителски арбитражен орган. Приложението не продава стоки или услуги на потребители.</p>
+
+<h2>Доставчик на хостинг</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, САЩ (GitHub Pages).</p>
+
+<h2>Отговорност за съдържание и връзки</h2>
+<p>Съдържанието на тези страници е изготвено грижливо. Въпреки това не може да се гарантира точност, пълнота или актуалност. За съдържанието на свързани външни страници отговорен е винаги съответният доставчик; към момента на създаване на връзката незаконно съдържание не беше разпознаваемо.</p>
+
+<h2>Авторски права</h2>
+<p>Съдържанията и произведенията, създадени на тези страници, са предмет на германското авторско право. Данните за карти, лифтове и писти произхождат от OpenStreetMap и са лицензирани под Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Политика за поверителност</a> · <a href="./">Начална страница</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="fi">
+<h1>Yhteystiedot</h1>
+<p class="stand">Snow Explorer · Päivitetty: 1. joulukuuta 2026</p>
+
+<h2>Tiedot 7 §:n mukaisesti (laki 458/2002)</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Saksa
+</address>
+
+<h2>Yhteystiedot</h2>
+<p>
+Puhelin: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+Sähköposti: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Yhteydenottolomake</a>
+</p>
+
+<h2>ALV</h2>
+<p>Pienyritysjärjestelmä § 19 UStG:n mukaisesti (Saksan laki). ALV:a ei veloiteta; ALV-tunnusta ei ole.</p>
+
+<h2>Sisällöstä vastaava</h2>
+<p>Johannes Menzer, osoite kuten yllä.</p>
+
+<h2>Kuluttajariitojen ratkaiseminen</h2>
+<p>Velvollisuutta tai halukkuutta osallistua kuluttajariitalautakunnan menettelyyn ei ole. Sovellus ei myy tavaroita tai palveluita kuluttajille.</p>
+
+<h2>Verkkosivuston ylläpitäjä</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Vastuu sisällöstä ja linkeistä</h2>
+<p>Näiden sivujen sisältö on laadittu huolellisesti. Oikeellisuudesta, täydellisyydestä tai ajantasaisuudesta ei kuitenkaan voida antaa takuuta. Linkitettyjen ulkoisten sivujen sisällöstä vastaa aina kyseinen tarjoaja; linkityshetkellä lainvastaisia sisältöjä ei ollut havaittavissa.</p>
+
+<h2>Tekijänoikeus</h2>
+<p>Näille sivuille luodut sisällöt ja teokset ovat Saksan tekijänoikeuslain alaisia. Kartta-, hissi- ja rinnetiedot ovat peräisin OpenStreetMapista ja lisensoitu Open Database License (ODbL) 1.0 -lisenssillä.</p>
+
+<footer>
+<p><a href="datenschutz.html">Tietosuojaseloste</a> · <a href="./">Etusivu</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="sv">
+<h1>Juridisk information</h1>
+<p class="stand">Snow Explorer · Uppdaterad: 1 december 2026</p>
+
+<h2>Uppgifter enligt 8 § lag (2002:562) om elektronisk handel</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Tyskland
+</address>
+
+<h2>Kontakt</h2>
+<p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-post: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Kontaktformulär</a>
+</p>
+
+<h2>Moms</h2>
+<p>Småföretagsregel enligt § 19 UStG (tysk rätt). Ingen moms tas ut; det finns inget momsregistreringsnummer.</p>
+
+<h2>Ansvarig för innehållet</h2>
+<p>Johannes Menzer, adress enligt ovan.</p>
+
+<h2>Tvistlösning för konsumenter</h2>
+<p>Det finns ingen skyldighet och ingen vilja att delta i tvistlösningsförfaranden vid en konsumenttvistnämnd. Appen säljer inga varor eller tjänster till konsumenter.</p>
+
+<h2>Webbplatsens värd</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Ansvar för innehåll och länkar</h2>
+<p>Innehållet på dessa sidor har skapats med omsorg. Någon garanti för riktighet, fullständighet eller aktualitet kan dock inte lämnas. För innehållet på länkade externa sidor ansvarar alltid respektive leverantör; olagligt innehåll var inte igenkännbart vid länkningen.</p>
+
+<h2>Upphovsrätt</h2>
+<p>Innehåll och verk som skapats på dessa sidor omfattas av tysk upphovsrätt. Kart-, lift- och pistdata kommer från OpenStreetMap och är licensierade under Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Integritetspolicy</a> · <a href="./">Startsida</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="nb">
+<h1>Juridisk informasjon</h1>
+<p class="stand">Snow Explorer · Oppdatert: 1. desember 2026</p>
+
+<h2>Opplysninger etter § 8 ehandelsloven</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Tyskland
+</address>
+
+<h2>Kontakt</h2>
+<p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-post: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Kontaktskjema</a>
+</p>
+
+<h2>MVA</h2>
+<p>Småbedriftsordning etter § 19 UStG (tysk rett). Det beregnes ikke MVA; det finnes ikke noe MVA-nummer.</p>
+
+<h2>Ansvarlig for innholdet</h2>
+<p>Johannes Menzer, adresse som ovenfor.</p>
+
+<h2>Tvisteløsning for forbrukere</h2>
+<p>Det foreligger ingen plikt og ingen vilje til å delta i tvisteløsningsprosedyrer for en forbrukertvistnemnd. Appen selger ingen varer eller tjenester til forbrukere.</p>
+
+<h2>Vert for nettstedet</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Ansvar for innhold og lenker</h2>
+<p>Innholdet på disse sidene er utarbeidet med omhu. Det kan likevel ikke gis garanti for riktighet, fullstendighet eller aktualitet. For innholdet på lenkede eksterne sider er alltid den respektive tilbyderen ansvarlig; ulovlig innhold var ikke gjenkjennelig på lenketidspunktet.</p>
+
+<h2>Opphavsrett</h2>
+<p>Innhold og verk som er laget på disse sidene, er underlagt tysk opphavsrett. Kart-, heis- og løypedata kommer fra OpenStreetMap og er lisensiert under Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Personvernerklæring</a> · <a href="./">Hjem</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="da">
+<h1>Juridisk information</h1>
+<p class="stand">Snow Explorer · Opdateret: 1. december 2026</p>
+
+<h2>Oplysninger i henhold til § 7 e-handelsloven</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Tyskland
+</address>
+
+<h2>Kontakt</h2>
+<p>
+Telefon: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">Kontaktformular</a>
+</p>
+
+<h2>Moms</h2>
+<p>Småvirksomhedsordning efter § 19 UStG (tysk ret). Der opkræves ingen moms; der findes ikke et momsnummer.</p>
+
+<h2>Ansvarlig for indholdet</h2>
+<p>Johannes Menzer, adresse som ovenfor.</p>
+
+<h2>Tvistløsning for forbrugere</h2>
+<p>Der er ingen pligt og ingen vilje til at deltage i tvistløsningsprocedurer ved et forbrugerklagenævn. Appen sælger ikke varer eller tjenesteydelser til forbrugere.</p>
+
+<h2>Webstedets vært</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages).</p>
+
+<h2>Ansvar for indhold og links</h2>
+<p>Indholdet på disse sider er udarbejdet med omhu. Der kan dog ikke gives garanti for rigtighed, fuldstændighed eller aktualitet. For indholdet på linkede eksterne sider er den pågældende udbyder altid ansvarlig; ulovligt indhold var ikke genkendeligt på linktidspunktet.</p>
+
+<h2>Ophavsret</h2>
+<p>Indhold og værker, der er skabt på disse sider, er underlagt tysk ophavsret. Kort-, lift- og pistdata stammer fra OpenStreetMap og er licenseret under Open Database License (ODbL) 1.0.</p>
+
+<footer>
+<p><a href="datenschutz.html">Privatlivspolitik</a> · <a href="./">Forside</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<section lang="ja">
+<h1>運営者情報</h1>
+<p class="stand">Snow Explorer · 2026年12月1日更新</p>
+
+<h2>事業者情報（ドイツ DDG 第5条に基づく）</h2>
+<address>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+ドイツ
+</address>
+
+<h2>お問い合わせ</h2>
+<p>
+電話: <a href="tel:+4917662382152">+49 176 62382152</a><br>
+メールアドレス: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html#kontakt">お問い合わせフォーム</a>
+</p>
+
+<h2>付加価値税</h2>
+<p>ドイツ UStG 第19条に基づく小規模事業者制度を適用しています。付加価値税は請求しません。VAT 番号はありません。</p>
+
+<h2>コンテンツ責任者</h2>
+<p>Johannes Menzer（上記住所）。</p>
+
+<h2>消費者紛争解決</h2>
+<p>消費者仲裁機関における紛争解決手続に参加する義務も意思もありません。本アプリは消費者に商品やサービスを販売しません。</p>
+
+<h2>ウェブサイトのホスティング事業者</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA（GitHub Pages）。</p>
+
+<h2>コンテンツおよびリンクに関する責任</h2>
+<p>本ページの内容は慎重に作成していますが、正確性・完全性・最新性を保証するものではありません。リンク先の外部ページの内容については、各提供者が責任を負います。リンク作成時点で違法な内容は認識していませんでした。</p>
+
+<h2>著作権</h2>
+<p>本ページで作成された内容および著作物はドイツ著作権法の適用を受けます。地図・リフト・ゲレンデのデータは OpenStreetMap に由来し、Open Database License（ODbL）1.0 の下で提供されています。</p>
+
+<footer>
+<p><a href="datenschutz.html">プライバシーポリシー</a> · <a href="./">ホーム</a></p>
+<p>Snow Explorer</p>
+</footer>
+</section>
+
+<script>
+(function () {
+  var supported = ["de", "en", "fr", "es", "it", "nl", "pl", "ro", "cz", "sk", "sl", "bg", "fi", "sv", "nb", "da", "ja"];
+  var buttons = document.querySelectorAll('.lang-switch button');
+  function setLang(lang) {
+    if (supported.indexOf(lang) === -1) lang = 'en';
+    document.querySelectorAll('section[lang]').forEach(function (s) {
+      s.classList.toggle('active', s.lang === lang);
+    });
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false');
+    });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('snowexplorer-lang', lang); } catch (e) {}
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.dataset.lang); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem('snowexplorer-lang'); } catch (e) {}
+  var nav = (navigator.language || 'de').slice(0, 2);
+  setLang(saved || (supported.indexOf(nav) !== -1 ? nav : 'de'));
+})();
+</script>
 </body>
 </html>
