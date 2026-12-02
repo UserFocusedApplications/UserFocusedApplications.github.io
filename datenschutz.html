@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutzerklärung — SkiExplorer</title>
+<title>Datenschutzerklärung / Privacy Policy — SkiExplorer</title>
 <style>
   :root { color-scheme: light dark; }
   body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -15,10 +15,41 @@
   li { margin-bottom: 0.4rem; }
   code { font-size: 0.9em; }
   footer { margin-top: 3rem; color: #6b7280; font-size: 0.9rem; }
+  .lang-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
+  .lang-switch button { font: inherit; font-size: 0.85rem; padding: 0.35rem 0.7rem;
+                        border: 1px solid #d1d5db; border-radius: 999px;
+                        background: transparent; color: inherit; cursor: pointer; }
+  .lang-switch button[aria-pressed="true"] { background: #111827; color: #fff; border-color: #111827; }
+  @media (prefers-color-scheme: dark) {
+    .lang-switch button[aria-pressed="true"] { background: #f3f4f6; color: #111827; border-color: #f3f4f6; }
+  }
+  section[lang] { display: none; }
+  section[lang].active { display: block; }
+
+  .contact { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #d1d5db; }
+  .contact form { display: grid; gap: 1rem; max-width: 32rem; }
+  .contact label { display: grid; gap: 0.35rem; font-size: 0.95rem; }
+  .contact input, .contact textarea { font: inherit; padding: 0.6rem 0.7rem;
+      border: 1px solid #d1d5db; border-radius: 8px; background: transparent; color: inherit; }
+  .contact .consent { grid-template-columns: auto 1fr; align-items: start; gap: 0.6rem; font-size: 0.9rem; }
+  .contact button { font: inherit; padding: 0.7rem 1.2rem; border-radius: 999px; border: 0;
+      background: #111827; color: #fff; cursor: pointer; justify-self: start; }
+  .contact .note { font-size: 0.8rem; color: #6b7280; margin: 0; }
+  .authoritative { font-size: 0.85rem; color: #6b7280; margin-top: 0.25rem; }
 </style>
 </head>
 <body>
 
+<nav class="lang-switch" aria-label="Sprache / Language">
+  <button type="button" data-lang="de">Deutsch</button>
+  <button type="button" data-lang="en">English</button>
+  <button type="button" data-lang="fr">Français</button>
+  <button type="button" data-lang="es">Español</button>
+  <button type="button" data-lang="it">Italiano</button>
+</nav>
+
+<!-- ===================== DEUTSCH ===================== -->
+<section lang="de" class="active">
 <h1>Datenschutzerklärung</h1>
 <p class="stand">SkiExplorer · Stand: 1. Dezember 2026</p>
 
@@ -33,7 +64,7 @@ Johannes Menzer<br>
 Leimgrubenweg 25<br>
 89075 Ulm<br>
 Deutschland<br>
-E-Mail: johannes.menzer@gmail.com
+Kontakt: <a href="#kontakt">Kontaktformular</a>
 </p>
 
 <h2>2. Standort</h2>
@@ -60,7 +91,6 @@ Es gilt die Datenschutzerklärung von Apple.</p>
 Apple verarbeitet diese Anfrage, um die Wetterdaten zu liefern. Es gilt die
 Datenschutzerklärung von Apple. Eigene Standortdaten aus einer Aufzeichnung werden dabei nicht
 übermittelt, sondern nur die Koordinaten des gewählten Skigebiets.</p>
-
 
 <h2>5. Werbung</h2>
 <p>Die App finanziert sich teilweise über Werbung von Google AdMob. Anbieter ist die Google
@@ -114,10 +144,495 @@ Kindern erhoben.</p>
 <h2>11. Änderungen</h2>
 <p>Diese Erklärung wird angepasst, wenn sich die Datenverarbeitung ändert. Es gilt die auf
 dieser Seite veröffentlichte Fassung.</p>
+<h2>12. Kontaktformular</h2>
+<p>Für Nachrichten nutzt diese Seite ein Kontaktformular des Dienstes Formspree (Formspree, Inc., USA). Die von dir eingegebenen Angaben — Name, E-Mail-Adresse und Nachricht — werden an Formspree übermittelt und von dort per E-Mail an den Verantwortlichen weitergeleitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bearbeitung deiner Anfrage), hilfsweise lit. f (berechtigtes Interesse an der Beantwortung). Die Übermittlung in die USA stützt sich auf die Standardvertragsklauseln des Anbieters. Die Angaben werden gelöscht, sobald die Anfrage erledigt ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+</section>
+
+<!-- ===================== ENGLISH ===================== -->
+<section lang="en">
+<h1>Privacy Policy</h1>
+<p class="stand">SkiExplorer · Last updated: 1 December 2026</p>
+<p class="authoritative">This is a translation. The German version is the authoritative text.</p>
+
+<p>This policy explains what data the SkiExplorer app processes, where it stays, and who it is
+sent to. The principle: location data and recordings stay on the device. Only the data that is
+technically required for weather, maps and advertising leaves the device.</p>
+
+<h2>1. Controller</h2>
+<p>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Germany<br>
+Contact: <a href="#kontakt">contact form</a>
+</p>
+
+<h2>2. Location</h2>
+<p>The app requests your location only when you actively use it — for the map position, for
+recording a ski day, and for progress display during a route. The location permission is
+"While Using the App".</p>
+<ul>
+  <li>Recorded tours, detected tracks and elevation profiles are stored exclusively on the
+      device.</li>
+  <li>Location data is not transmitted to advertising partners. The ad display is expressly
+      exempt from this; collection of approximate location by the ad SDK is disabled.</li>
+  <li>You can delete recordings in the app. Deleting the app removes all locally stored data.</li>
+</ul>
+
+<h2>3. Maps and search</h2>
+<p>Map material, satellite imagery and place search come from Apple Maps (MapKit). The search
+terms you enter and the visible map area are transmitted to Apple. Apple's privacy policy
+applies.</p>
+
+<h2>4. Weather</h2>
+<p>For a resort's weather, its coordinates are sent to Apple WeatherKit. Apple processes this
+request to deliver the weather data. Apple's privacy policy applies. Your own location data from
+a recording is not transmitted — only the coordinates of the selected resort.</p>
+
+<h2>5. Advertising</h2>
+<p>The app is partly financed by advertising from Google AdMob. The provider is Google Ireland
+Limited, Gordon House, Barrow Street, Dublin 4, Ireland.</p>
+<p>When an ad loads, Google processes among other things:</p>
+<ul>
+  <li>the device advertising identifier (IDFA), but only if you have expressly consented to
+      tracking via the system dialog,</li>
+  <li>IP address and the approximate region derived from it,</li>
+  <li>device and app information (model, OS version, language, app version),</li>
+  <li>interactions with the ad (impression, click).</li>
+</ul>
+<p>Without your consent to tracking, no advertising identifier is transmitted; the ad is then
+not tailored to you. The app itself does not transmit any location data, recordings or search
+queries to Google. Which ad appears depends on the resort you have open and its website.</p>
+<p>For users in the European Economic Area, the United Kingdom and Switzerland, consent is
+obtained via a certified consent window (Google User Messaging Platform) before personalised
+advertising. You can change your choice at any time in the app under "About and sources" →
+"Privacy options".</p>
+<p>More information: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></p>
+
+<h2>6. Health and fitness</h2>
+<p>On request, the app writes your recorded ski day into the Health app as a workout: duration,
+distance and accumulated elevation gain. For this it asks once for permission to write workouts.
+The app does not read any health data and does not transmit any to a server; entries are created
+exclusively on the device and can be deleted in the Health app at any time. Without your consent
+nothing is written, and recording in the app works independently of it.</p>
+
+<h2>7. No accounts, no profile</h2>
+<p>The app requires no registration and creates no user account. There are no analytics, crash
+or tracking SDKs other than the advertising SDK mentioned above.</p>
+
+<h2>8. Retention</h2>
+<p>Locally stored data (favourites, recent searches, recordings, map data) remains on the device
+until you delete it or uninstall the app. The provider stores no personal data from this app on
+servers.</p>
+
+<h2>9. Your rights</h2>
+<p>You have the right to access, rectification, erasure, restriction of processing, data
+portability and objection. Since the app does not transmit personal data to a server, these
+rights mainly concern the locally stored data, which you can delete directly in the app. For
+advertising data, contact Google. You also have the right to lodge a complaint with a data
+protection supervisory authority.</p>
+
+<h2>10. Children</h2>
+<p>The app is not directed at children under 13. No data from children is knowingly collected.</p>
+
+<h2>11. Changes</h2>
+<p>This policy is updated when data processing changes. The version published on this page
+applies.</p>
+<h2>12. Contact form</h2>
+<p>This page uses a contact form provided by Formspree (Formspree, Inc., USA) for messages. The details you enter — name, email address and message — are transmitted to Formspree and forwarded from there by email to the controller. The legal basis is Art. 6(1)(b) GDPR (handling your request), alternatively Art. 6(1)(f) (legitimate interest in responding). The transfer to the USA is based on the provider's standard contractual clauses. The details are deleted once the request has been dealt with and no statutory retention obligations apply.</p>
+</section>
+
+<!-- ===================== FRANÇAIS ===================== -->
+<section lang="fr">
+<h1>Politique de confidentialité</h1>
+<p class="stand">SkiExplorer · Mise à jour : 1<sup>er</sup> décembre 2026</p>
+<p class="authoritative">Ceci est une traduction. La version allemande fait foi.</p>
+
+<p>Cette politique décrit quelles données l'application SkiExplorer traite, où elles restent et à
+qui elles sont transmises. Principe : les données de localisation et les enregistrements restent
+sur l'appareil. Seules les données techniquement nécessaires à la météo, aux cartes et à la
+publicité quittent l'appareil.</p>
+
+<h2>1. Responsable du traitement</h2>
+<p>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Allemagne<br>
+Contact : <a href="#kontakt">formulaire de contact</a>
+</p>
+
+<h2>2. Localisation</h2>
+<p>L'application ne demande votre position que lorsque vous l'utilisez activement — pour la
+position sur la carte, l'enregistrement d'une journée de ski et l'affichage de la progression
+pendant un itinéraire. L'autorisation de localisation est « Lors de l'utilisation de
+l'application ».</p>
+<ul>
+  <li>Les sorties enregistrées, les tracés détectés et les profils d'altitude sont stockés
+      exclusivement sur l'appareil.</li>
+  <li>Les données de localisation ne sont pas transmises à des partenaires publicitaires.
+      L'affichage publicitaire en est expressément exclu ; la collecte de la localisation
+      approximative par le SDK publicitaire est désactivée.</li>
+  <li>Vous pouvez supprimer les enregistrements dans l'application. La suppression de
+      l'application efface toutes les données stockées localement.</li>
+</ul>
+
+<h2>3. Cartes et recherche</h2>
+<p>Les cartes, les images satellites et la recherche de lieux proviennent d'Apple Maps (MapKit).
+Les termes recherchés et la zone de carte visible sont transmis à Apple. La politique de
+confidentialité d'Apple s'applique.</p>
+
+<h2>4. Météo</h2>
+<p>Pour la météo d'un domaine skiable, ses coordonnées sont transmises à Apple WeatherKit. Apple
+traite cette demande pour fournir les données météo. La politique de confidentialité d'Apple
+s'applique. Vos propres données de localisation issues d'un enregistrement ne sont pas
+transmises — uniquement les coordonnées du domaine sélectionné.</p>
+
+<h2>5. Publicité</h2>
+<p>L'application est en partie financée par la publicité de Google AdMob. Le fournisseur est
+Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande.</p>
+<p>Lors du chargement d'une annonce, Google traite notamment :</p>
+<ul>
+  <li>l'identifiant publicitaire de l'appareil (IDFA), mais uniquement si vous avez
+      expressément consenti au suivi via la boîte de dialogue système,</li>
+  <li>l'adresse IP et la région approximative qui en est déduite,</li>
+  <li>les informations sur l'appareil et l'application (modèle, version du système, langue,
+      version de l'application),</li>
+  <li>les interactions avec l'annonce (impression, clic).</li>
+</ul>
+<p>Sans votre consentement au suivi, aucun identifiant publicitaire n'est transmis ; l'annonce
+n'est alors pas personnalisée. L'application elle-même ne transmet aucune donnée de
+localisation, aucun enregistrement et aucune recherche à Google. L'annonce affichée dépend du
+domaine ouvert et de son site web.</p>
+<p>Pour les utilisateurs de l'Espace économique européen, du Royaume-Uni et de Suisse, un
+consentement est recueilli via une fenêtre de consentement certifiée (Google User Messaging
+Platform) avant toute publicité personnalisée. Vous pouvez modifier votre choix à tout moment
+dans l'application sous « À propos et sources » → « Options de confidentialité ».</p>
+<p>Plus d'informations : <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></p>
+
+<h2>6. Santé et forme physique</h2>
+<p>Sur demande, l'application enregistre votre journée de ski comme entraînement dans
+l'application Santé : durée, distance et dénivelé cumulé. Pour cela, elle demande une fois
+l'autorisation d'écrire des entraînements. L'application ne lit aucune donnée de santé et n'en
+transmet aucune à un serveur ; les entrées sont créées exclusivement sur l'appareil et peuvent
+être supprimées à tout moment dans l'application Santé. Sans votre consentement, rien n'est
+écrit, et l'enregistrement dans l'application fonctionne indépendamment.</p>
+
+<h2>7. Aucun compte, aucun profil</h2>
+<p>L'application ne nécessite aucune inscription et ne crée aucun compte utilisateur. Il n'y a
+aucun SDK d'analyse, de plantage ou de suivi en dehors du SDK publicitaire mentionné.</p>
+
+<h2>8. Durée de conservation</h2>
+<p>Les données stockées localement (favoris, recherches récentes, enregistrements, données
+cartographiques) restent sur l'appareil jusqu'à ce que vous les supprimiez ou désinstalliez
+l'application. Le fournisseur ne stocke aucune donnée personnelle issue de cette application sur
+des serveurs.</p>
+
+<h2>9. Vos droits</h2>
+<p>Vous disposez des droits d'accès, de rectification, d'effacement, de limitation du
+traitement, de portabilité des données et d'opposition. Comme l'application ne transmet aucune
+donnée personnelle à un serveur, ces droits concernent principalement les données stockées
+localement, que vous pouvez supprimer directement dans l'application. Pour les données
+publicitaires, adressez-vous à Google. Vous avez également le droit d'introduire une réclamation
+auprès d'une autorité de contrôle en matière de protection des données.</p>
+
+<h2>10. Enfants</h2>
+<p>L'application ne s'adresse pas aux enfants de moins de 13 ans. Aucune donnée d'enfant n'est
+collectée sciemment.</p>
+
+<h2>11. Modifications</h2>
+<p>Cette politique est adaptée lorsque le traitement des données change. La version publiée sur
+cette page fait foi.</p>
+<h2>12. Formulaire de contact</h2>
+<p>Cette page utilise un formulaire de contact du service Formspree (Formspree, Inc., États-Unis) pour les messages. Les informations que vous saisissez — nom, adresse e-mail et message — sont transmises à Formspree puis transmises par e-mail au responsable. La base juridique est l'art. 6, par. 1, point b) du RGPD (traitement de votre demande), à défaut le point f) (intérêt légitime à répondre). Le transfert vers les États-Unis repose sur les clauses contractuelles types du fournisseur. Les informations sont supprimées dès que la demande est traitée et qu'aucune obligation légale de conservation ne s'y oppose.</p>
+</section>
+
+<!-- ===================== ESPAÑOL ===================== -->
+<section lang="es">
+<h1>Política de privacidad</h1>
+<p class="stand">SkiExplorer · Actualizada: 1 de diciembre de 2026</p>
+<p class="authoritative">Esta es una traducción. La versión alemana es la versión vinculante.</p>
+
+<p>Esta política describe qué datos procesa la aplicación SkiExplorer, dónde permanecen y a quién
+se transmiten. Principio: los datos de ubicación y las grabaciones permanecen en el dispositivo.
+Solo salen del dispositivo los datos técnicamente necesarios para el tiempo, los mapas y la
+publicidad.</p>
+
+<h2>1. Responsable</h2>
+<p>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Alemania<br>
+Contacto: <a href="#kontakt">formulario de contacto</a>
+</p>
+
+<h2>2. Ubicación</h2>
+<p>La aplicación solo solicita tu ubicación cuando la usas activamente — para la posición en el
+mapa, la grabación de un día de esquí y la indicación del progreso durante una ruta. El permiso
+de ubicación es «Al usar la aplicación».</p>
+<ul>
+  <li>Las rutas grabadas, el trazado detectado y el perfil de altitud se almacenan
+      exclusivamente en el dispositivo.</li>
+  <li>Los datos de ubicación no se transmiten a socios publicitarios. La visualización de
+      anuncios queda expresamente excluida; la captura de la ubicación aproximada por el SDK
+      publicitario está desactivada.</li>
+  <li>Puedes eliminar las grabaciones en la aplicación. Al borrar la aplicación se eliminan
+      todos los datos almacenados localmente.</li>
+</ul>
+
+<h2>3. Mapas y búsqueda</h2>
+<p>La cartografía, las imágenes satelitales y la búsqueda de lugares provienen de Apple Maps
+(MapKit). Los términos buscados y la zona visible del mapa se transmiten a Apple. Se aplica la
+política de privacidad de Apple.</p>
+
+<h2>4. Tiempo</h2>
+<p>Para el tiempo de una estación de esquí se transmiten sus coordenadas a Apple WeatherKit.
+Apple procesa esta solicitud para entregar los datos meteorológicos. Se aplica la política de
+privacidad de Apple. Tus propios datos de ubicación de una grabación no se transmiten, solo las
+coordenadas de la estación seleccionada.</p>
+
+<h2>5. Publicidad</h2>
+<p>La aplicación se financia en parte con publicidad de Google AdMob. El proveedor es Google
+Ireland Limited, Gordon House, Barrow Street, Dublín 4, Irlanda.</p>
+<p>Al cargar un anuncio, Google procesa, entre otros:</p>
+<ul>
+  <li>el identificador publicitario del dispositivo (IDFA), pero solo si has consentido
+      expresamente el seguimiento mediante el diálogo del sistema,</li>
+  <li>la dirección IP y la región aproximada derivada de ella,</li>
+  <li>información del dispositivo y de la aplicación (modelo, versión del sistema, idioma,
+      versión de la aplicación),</li>
+  <li>interacciones con el anuncio (impresión, clic).</li>
+</ul>
+<p>Sin tu consentimiento al seguimiento no se transmite ningún identificador publicitario; el
+anuncio entonces no se personaliza. La aplicación en sí no transmite datos de ubicación,
+grabaciones ni búsquedas a Google. El anuncio que aparece depende de la estación abierta y de su
+sitio web.</p>
+<p>Para usuarios del Espacio Económico Europeo, del Reino Unido y de Suiza se recaba el
+consentimiento mediante una ventana de consentimiento certificada (Google User Messaging
+Platform) antes de la publicidad personalizada. Puedes cambiar tu elección en cualquier momento
+en la aplicación en «Acerca de y fuentes» → «Opciones de privacidad».</p>
+<p>Más información: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></p>
+
+<h2>6. Salud y forma física</h2>
+<p>Si lo deseas, la aplicación guarda tu día de esquí grabado como entrenamiento en la app Salud:
+duración, distancia y desnivel acumulado. Para ello solicita una vez el permiso para escribir
+entrenamientos. La aplicación no lee datos de salud ni los transmite a un servidor; las entradas
+se crean exclusivamente en el dispositivo y pueden borrarse en la app Salud en cualquier
+momento. Sin tu consentimiento no se escribe nada, y la grabación en la aplicación funciona
+independientemente de ello.</p>
+
+<h2>7. Sin cuentas, sin perfil</h2>
+<p>La aplicación no requiere registro ni crea ninguna cuenta de usuario. No hay SDK de análisis,
+de fallos ni de seguimiento aparte del SDK publicitario mencionado.</p>
+
+<h2>8. Conservación</h2>
+<p>Los datos almacenados localmente (favoritos, búsquedas recientes, grabaciones, datos
+cartográficos) permanecen en el dispositivo hasta que los elimines o desinstales la aplicación.
+El proveedor no almacena en servidores ningún dato personal de esta aplicación.</p>
+
+<h2>9. Tus derechos</h2>
+<p>Tienes derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad
+de los datos y oposición. Como la aplicación no transmite datos personales a un servidor, estos
+derechos afectan principalmente a los datos almacenados localmente, que puedes eliminar
+directamente en la aplicación. Para los datos publicitarios, dirígete a Google. También tienes
+derecho a presentar una reclamación ante una autoridad de control de protección de datos.</p>
+
+<h2>10. Menores</h2>
+<p>La aplicación no está dirigida a menores de 13 años. No se recopilan conscientemente datos de
+menores.</p>
+
+<h2>11. Cambios</h2>
+<p>Esta política se adapta cuando cambia el tratamiento de datos. Se aplica la versión publicada
+en esta página.</p>
+<h2>12. Formulario de contacto</h2>
+<p>Esta página utiliza un formulario de contacto del servicio Formspree (Formspree, Inc., EE. UU.) para los mensajes. Los datos que introduzcas — nombre, dirección de correo y mensaje — se transmiten a Formspree y desde allí se reenvían por correo al responsable. La base jurídica es el art. 6, apdo. 1, letra b) del RGPD (tramitación de tu solicitud), subsidiariamente la letra f) (interés legítimo en responder). La transferencia a EE. UU. se basa en las cláusulas contractuales tipo del proveedor. Los datos se eliminan una vez tramitada la solicitud y siempre que no existan obligaciones legales de conservación.</p>
+</section>
+
+<!-- ===================== ITALIANO ===================== -->
+<section lang="it">
+<h1>Informativa sulla privacy</h1>
+<p class="stand">SkiExplorer · Aggiornata: 1 dicembre 2026</p>
+<p class="authoritative">Questa è una traduzione. Fa fede la versione tedesca.</p>
+
+<p>Questa informativa descrive quali dati tratta l'app SkiExplorer, dove restano e a chi vengono
+trasmessi. Principio: i dati di posizione e le registrazioni restano sul dispositivo. Lasciano il
+dispositivo solo i dati tecnicamente necessari per meteo, mappe e pubblicità.</p>
+
+<h2>1. Titolare del trattamento</h2>
+<p>
+Johannes Menzer<br>
+Leimgrubenweg 25<br>
+89075 Ulm<br>
+Germania<br>
+Contatto: <a href="#kontakt">modulo di contatto</a>
+</p>
+
+<h2>2. Posizione</h2>
+<p>L'app richiede la posizione solo quando la usi attivamente — per la posizione sulla mappa, la
+registrazione di una giornata di sci e l'indicazione del progresso durante un percorso. Il
+permesso di localizzazione è «Durante l'uso dell'app».</p>
+<ul>
+  <li>I percorsi registrati, la traccia rilevata e il profilo altimetrico vengono salvati
+      esclusivamente sul dispositivo.</li>
+  <li>I dati di posizione non vengono trasmessi a partner pubblicitari. La visualizzazione
+      pubblicitaria ne è espressamente esclusa; la rilevazione della posizione approssimativa da
+      parte dell'SDK pubblicitario è disattivata.</li>
+  <li>Puoi eliminare le registrazioni nell'app. Eliminando l'app vengono rimossi tutti i dati
+      salvati localmente.</li>
+</ul>
+
+<h2>3. Mappe e ricerca</h2>
+<p>Cartografia, immagini satellitari e ricerca dei luoghi provengono da Apple Maps (MapKit). I
+termini cercati e l'area visibile della mappa vengono trasmessi ad Apple. Si applica
+l'informativa sulla privacy di Apple.</p>
+
+<h2>4. Meteo</h2>
+<p>Per il meteo di un comprensorio sciistico le sue coordinate vengono trasmesse ad Apple
+WeatherKit. Apple elabora questa richiesta per fornire i dati meteo. Si applica l'informativa
+sulla privacy di Apple. I tuoi dati di posizione di una registrazione non vengono trasmessi,
+solo le coordinate del comprensorio selezionato.</p>
+
+<h2>5. Pubblicità</h2>
+<p>L'app si finanzia in parte con pubblicità di Google AdMob. Il fornitore è Google Ireland
+Limited, Gordon House, Barrow Street, Dublino 4, Irlanda.</p>
+<p>Durante il caricamento di un annuncio, Google tratta tra l'altro:</p>
+<ul>
+  <li>l'identificatore pubblicitario del dispositivo (IDFA), ma solo se hai acconsentito
+      espressamente al tracciamento tramite la finestra di sistema,</li>
+  <li>l'indirizzo IP e la regione approssimativa da esso derivata,</li>
+  <li>informazioni su dispositivo e app (modello, versione del sistema, lingua, versione
+      dell'app),</li>
+  <li>interazioni con l'annuncio (impression, clic).</li>
+</ul>
+<p>Senza il tuo consenso al tracciamento non viene trasmesso alcun identificatore pubblicitario;
+l'annuncio non viene quindi personalizzato. L'app stessa non trasmette a Google dati di
+posizione, registrazioni o ricerche. L'annuncio mostrato dipende dal comprensorio aperto e dal
+suo sito web.</p>
+<p>Per gli utenti dello Spazio economico europeo, del Regno Unito e della Svizzera il consenso
+viene raccolto tramite una finestra di consenso certificata (Google User Messaging Platform)
+prima della pubblicità personalizzata. Puoi modificare la tua scelta in qualsiasi momento
+nell'app sotto «Informazioni e fonti» → «Opzioni privacy».</p>
+<p>Ulteriori informazioni: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></p>
+
+<h2>6. Salute e fitness</h2>
+<p>Su richiesta, l'app salva la giornata di sci registrata come allenamento nell'app Salute:
+durata, distanza e dislivello accumulato. Per questo richiede una volta il permesso di scrivere
+allenamenti. L'app non legge dati sanitari e non li trasmette a un server; le voci vengono create
+esclusivamente sul dispositivo e possono essere eliminate in qualsiasi momento nell'app Salute.
+Senza il tuo consenso non viene scritto nulla e la registrazione nell'app funziona comunque.</p>
+
+<h2>7. Nessun account, nessun profilo</h2>
+<p>L'app non richiede registrazione e non crea alcun account utente. Non ci sono SDK di analisi,
+crash o tracciamento oltre all'SDK pubblicitario menzionato.</p>
+
+<h2>8. Conservazione</h2>
+<p>I dati salvati localmente (preferiti, ricerche recenti, registrazioni, dati cartografici)
+restano sul dispositivo finché non li elimini o disinstalli l'app. Il fornitore non memorizza su
+server alcun dato personale di questa app.</p>
+
+<h2>9. I tuoi diritti</h2>
+<p>Hai diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei
+dati e opposizione. Poiché l'app non trasmette dati personali a un server, questi diritti
+riguardano principalmente i dati salvati localmente, che puoi eliminare direttamente nell'app.
+Per i dati pubblicitari rivolgiti a Google. Hai inoltre il diritto di proporre reclamo a
+un'autorità di controllo per la protezione dei dati.</p>
+
+<h2>10. Minori</h2>
+<p>L'app non è rivolta a minori di 13 anni. Non vengono raccolti consapevolmente dati di
+minori.</p>
+
+<h2>11. Modifiche</h2>
+<p>Questa informativa viene adattata quando cambia il trattamento dei dati. Fa fede la versione
+pubblicata su questa pagina.</p>
+<h2>12. Modulo di contatto</h2>
+<p>Questa pagina utilizza un modulo di contatto del servizio Formspree (Formspree, Inc., USA) per i messaggi. I dati che inserisci — nome, indirizzo e-mail e messaggio — vengono trasmessi a Formspree e da lì inoltrati via e-mail al titolare. La base giuridica è l'art. 6, par. 1, lett. b) del GDPR (gestione della tua richiesta), in subordine la lett. f) (interesse legittimo a rispondere). Il trasferimento negli USA si basa sulle clausole contrattuali tipo del fornitore. I dati vengono cancellati non appena la richiesta è stata evasa e non sussistono obblighi legali di conservazione.</p>
+</section>
+
+
+<section id="kontakt" class="contact">
+<h2 data-i18n="contactTitle">Kontakt</h2>
+<p data-i18n="contactIntro">Fragen zum Datenschutz oder zur App? Schreib über dieses Formular.</p>
+<form action="https://formspree.io/f/xvkaerkb" method="POST">
+  <label><span data-i18n="fName">Name</span><input type="text" name="name" required autocomplete="name"></label>
+  <label><span data-i18n="fEmail">E-Mail</span><input type="email" name="email" required autocomplete="email"></label>
+  <label><span data-i18n="fMessage">Nachricht</span><textarea name="message" rows="5" required></textarea></label>
+  <label class="consent"><input type="checkbox" name="consent" required><span data-i18n="consent">Ich habe die Datenschutzerklärung gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung einverstanden.</span></label>
+  <button type="submit" data-i18n="send">Senden</button>
+  <p class="note" data-i18n="note">Versand über Formspree (USA).</p>
+</form>
+</section>
 
 <footer>
-  SkiExplorer · Datenschutzerklärung · <a href="./">Startseite</a>
+  SkiExplorer · <a href="./">Startseite / Home</a>
 </footer>
+
+<script>
+(function () {
+  var supported = ['de', 'en', 'fr', 'es', 'it'];
+  var sections = document.querySelectorAll('section[lang]');
+  var buttons = document.querySelectorAll('.lang-switch button');
+
+
+  var formText = {
+    de: {contactTitle:'Kontakt', contactIntro:'Fragen zum Datenschutz oder zur App? Schreib über dieses Formular.',
+         fName:'Name', fEmail:'E-Mail', fMessage:'Nachricht',
+         consent:'Ich habe die Datenschutzerklärung gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung einverstanden.',
+         send:'Senden', note:'Versand über Formspree (USA).'},
+    en: {contactTitle:'Contact', contactIntro:'Questions about privacy or the app? Use this form.',
+         fName:'Name', fEmail:'Email', fMessage:'Message',
+         consent:'I have read the privacy policy and agree to my details being processed to answer my request.',
+         send:'Send', note:'Delivered via Formspree (USA).'},
+    fr: {contactTitle:'Contact', contactIntro:'Des questions sur la confidentialité ou l\'application ? Utilisez ce formulaire.',
+         fName:'Nom', fEmail:'E-mail', fMessage:'Message',
+         consent:'J\'ai lu la politique de confidentialité et j\'accepte que mes données soient traitées pour répondre à ma demande.',
+         send:'Envoyer', note:'Envoi via Formspree (États-Unis).'},
+    es: {contactTitle:'Contacto', contactIntro:'¿Preguntas sobre privacidad o la app? Usa este formulario.',
+         fName:'Nombre', fEmail:'Correo', fMessage:'Mensaje',
+         consent:'He leído la política de privacidad y acepto que mis datos se procesen para responder a mi solicitud.',
+         send:'Enviar', note:'Envío mediante Formspree (EE. UU.).'},
+    it: {contactTitle:'Contatto', contactIntro:'Domande sulla privacy o sull\'app? Usa questo modulo.',
+         fName:'Nome', fEmail:'E-mail', fMessage:'Messaggio',
+         consent:'Ho letto l\'informativa sulla privacy e acconsento al trattamento dei miei dati per rispondere alla richiesta.',
+         send:'Invia', note:'Invio tramite Formspree (USA).'}
+  };
+  function applyFormText(lang) {
+    var t = formText[lang] || formText.en;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      if (t[key]) el.textContent = t[key];
+    });
+  }
+
+  function apply(lang) {
+    if (supported.indexOf(lang) === -1) lang = 'en';
+    sections.forEach(function (section) {
+      section.classList.toggle('active', section.getAttribute('lang') === lang);
+    });
+    buttons.forEach(function (button) {
+      button.setAttribute('aria-pressed', button.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+    document.documentElement.lang = lang;
+    applyFormText(lang);
+    try { localStorage.setItem('privacyLang', lang); } catch (e) {}
+  }
+
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      apply(button.getAttribute('data-lang'));
+    });
+  });
+
+  var fromUrl = new URLSearchParams(location.search).get('lang');
+  var stored = null;
+  try { stored = localStorage.getItem('privacyLang'); } catch (e) {}
+  var browser = (navigator.language || 'en').slice(0, 2).toLowerCase();
+
+  if (fromUrl && supported.indexOf(fromUrl) !== -1) apply(fromUrl);
+  else if (stored && supported.indexOf(stored) !== -1) apply(stored);
+  else apply(browser);   // Fallback inside apply(): English
+})();
+</script>
 
 </body>
 </html>
