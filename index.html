@@ -4,29 +4,569 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Snow Explorer</title>
+<meta name="description" content="Skigebiete erkunden, Skirouten planen und den Skitag aufzeichnen. Kostenlos für iPhone mit Begleit-App für Apple Watch.">
+<link rel="icon" href="snow-explorer-icon.png" type="image/png">
 <style>
-  :root { color-scheme: light dark; }
-  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         max-width: 36rem; margin: 0 auto; padding: 4rem 1.25rem; }
-  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
-  p { color: #6b7280; }
-  a { color: inherit; }
-  nav { margin-top: 2rem; display: grid; gap: .5rem; }
-  footer { margin-top: 3rem; font-size: .9rem; color: #6b7280; }
+  :root {
+    color-scheme: light dark;
+    --background: #eef5fa;
+    --surface: #fff;
+    --text: #132839;
+    --muted: #3d5669;
+    --line: #c9d8e3;
+    --accent: #075582;
+    --button-text: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #0f1c27;
+      --surface: #182b3a;
+      --text: #f1f7fc;
+      --muted: #bed1df;
+      --line: #3b5568;
+      --accent: #92d6ff;
+      --button-text: #0f2738;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto;
+    max-width: 53rem;
+    padding: clamp(1.25rem, 5vw, 3.5rem);
+    background: var(--background);
+    color: var(--text);
+    font: 1rem/1.6 system-ui, sans-serif;
+    overflow-wrap: break-word;
+  }
+  a { color: var(--accent); text-underline-offset: .18em; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .icon { width: clamp(3.75rem, 10vw, 5.5rem); height: auto; border-radius: 22%; }
+  .language { max-width: 65%; }
+  .language label { display: block; color: var(--muted); font-size: .875rem; }
+  select {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    font: inherit;
+    min-height: 2.75rem;
+    max-width: 100%;
+    padding-inline: .5rem;
+  }
+  header { margin-block: 1.5rem 2rem; }
+  .app-name { color: var(--accent); font-weight: 700; margin-block: 0 .25rem; }
+  h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.15; margin: 0; }
+  .intro { max-width: 55ch; font-size: 1.125rem; }
+  .contact {
+    display: inline-block;
+    padding: .65rem 1rem;
+    background: var(--accent);
+    color: var(--button-text);
+    border-radius: .6rem;
+    font-weight: 650;
+  }
+  .features { display: grid; gap: 1rem; }
+  @media (min-width: 40rem) {
+    .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .features section {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: .9rem;
+    padding: 1.25rem;
+  }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 0; }
+  .features p { margin-block: .5rem 0; }
+  footer { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+  footer ul { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; list-style: none; padding: 0; }
 </style>
+<noscript><style>article + article { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }</style></noscript>
 </head>
 <body>
-<h1>Snow Explorer</h1>
-<p>Skigebiete, Lifte, Pisten und Wetter — für iPhone und Apple Watch.</p>
+<div class="topbar">
+  <img class="icon" src="snow-explorer-icon.png" width="192" height="192" alt="">
+  <div class="language" hidden>
+    <label id="language-label" for="language">Sprache</label>
+    <select id="language">
+    <option value="de" lang="de" data-label="Sprache">Deutsch</option>
+    <option value="en" lang="en" data-label="Language">English</option>
+    <option value="fr" lang="fr" data-label="Langue">Français</option>
+    <option value="es" lang="es" data-label="Idioma">Español</option>
+    <option value="it" lang="it" data-label="Lingua">Italiano</option>
+    <option value="nl" lang="nl" data-label="Taal">Nederlands</option>
+    <option value="pl" lang="pl" data-label="Język">Polski</option>
+    <option value="ro" lang="ro" data-label="Limbă">Română</option>
+    <option value="cz" lang="cs" data-label="Jazyk">Čeština</option>
+    <option value="sk" lang="sk" data-label="Jazyk">Slovenčina</option>
+    <option value="sl" lang="sl" data-label="Jezik">Slovenščina</option>
+    <option value="bg" lang="bg" data-label="Език">Български</option>
+    <option value="fi" lang="fi" data-label="Kieli">Suomi</option>
+    <option value="sv" lang="sv" data-label="Språk">Svenska</option>
+    <option value="nb" lang="nb" data-label="Språk">Norsk bokmål</option>
+    <option value="da" lang="da" data-label="Sprog">Dansk</option>
+    <option value="ja" lang="ja" data-label="言語">日本語</option>
+    </select>
+  </div>
+</div>
+<main>
+  <article lang="de" data-language="de">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Plane deinen Skitag</h1>
+      <p class="intro">Entdecke Skigebiete, finde Pisten und Lifte auf der Karte und sieh dir die Wettervorhersage an. Kostenlos für iPhone mit Begleit-App für die Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=de#kontakt">Hilfe &amp; Kontakt</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Skirouten planen</h2>
+        <p>Wähle eine Piste oder einen Lift als Ziel. Die App zeigt dir die Etappen. Auf der Apple Watch siehst du die aktuelle Etappe und deinen Fortschritt.</p>
+      </section>
+      <section>
+        <h2>Skitag aufzeichnen</h2>
+        <p>Zeichne deine Strecke per GPS auf und sieh dir danach das Höhenprofil an. Auf Wunsch kannst du den Skitag in Apple Health als Training speichern.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Grundkarte und Ortssuche: Apple Maps. Skigebiete, Lifte und Pisten: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Wetter: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=de">Datenschutz</a></li>
+        <li><a href="impressum.html?lang=de">Impressum</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="en" data-language="en">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Plan your ski day</h1>
+      <p class="intro">Explore ski resorts, find pistes and lifts on the map, and check the weather forecast. Free for iPhone, with a companion app for Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=en#kontakt">Help &amp; contact</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Plan ski routes</h2>
+        <p>Choose a piste or lift as your destination. The app shows each stage, and your Apple Watch shows the current stage and your progress.</p>
+      </section>
+      <section>
+        <h2>Record your ski day</h2>
+        <p>Record your route with GPS and review the elevation profile afterwards. You can also save your ski day as a workout in Apple Health.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Base map and place search: Apple Maps. Ski resorts, lifts and pistes: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Weather: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=en">Privacy policy</a></li>
+        <li><a href="impressum.html?lang=en">Legal notice</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="fr" data-language="fr">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Préparez votre journée de ski</h1>
+      <p class="intro">Découvrez les domaines skiables, repérez les pistes et les remontées sur la carte et consultez les prévisions météo. Gratuit sur iPhone, avec une app compagnon pour l’Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=fr#kontakt">Aide et contact</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Planifier un itinéraire</h2>
+        <p>Choisissez une piste ou une remontée comme destination. L’app affiche les étapes, et l’Apple Watch indique l’étape en cours et votre progression.</p>
+      </section>
+      <section>
+        <h2>Enregistrer une journée de ski</h2>
+        <p>Enregistrez votre parcours par GPS et consultez ensuite le profil d’altitude. Vous pouvez aussi enregistrer votre journée comme entraînement dans Apple Santé.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Fond de carte et recherche de lieux : Apple Plans. Domaines skiables, remontées et pistes : <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Météo : <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=fr">Politique de confidentialité</a></li>
+        <li><a href="impressum.html?lang=fr">Mentions légales</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="es" data-language="es">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Planifica tu día de esquí</h1>
+      <p class="intro">Explora estaciones de esquí, localiza pistas y remontes en el mapa y consulta la previsión del tiempo. Gratis para iPhone, con una app complementaria para el Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=es#kontakt">Ayuda y contacto</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Planifica rutas de esquí</h2>
+        <p>Elige una pista o un remonte como destino. La app muestra las etapas, y el Apple Watch indica la etapa actual y tu progreso.</p>
+      </section>
+      <section>
+        <h2>Registra tu día de esquí</h2>
+        <p>Graba el recorrido con GPS y consulta después el perfil de altitud. También puedes guardar la jornada como entrenamiento en la app Salud de Apple.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Mapa base y búsqueda de lugares: Mapas de Apple. Estaciones, remontes y pistas: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Tiempo: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=es">Política de privacidad</a></li>
+        <li><a href="impressum.html?lang=es">Aviso legal</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="it" data-language="it">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Organizza la tua giornata sugli sci</h1>
+      <p class="intro">Esplora i comprensori sciistici, trova piste e impianti sulla mappa e consulta le previsioni meteo. Gratis per iPhone, con un’app complementare per Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=it#kontakt">Aiuto e contatti</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Pianifica un itinerario sugli sci</h2>
+        <p>Scegli una pista o un impianto come destinazione. L’app mostra le tappe e su Apple Watch puoi vedere la tappa attuale e i tuoi progressi.</p>
+      </section>
+      <section>
+        <h2>Registra la tua giornata sugli sci</h2>
+        <p>Registra il percorso con il GPS e consulta il profilo altimetrico. Puoi anche salvare la giornata come allenamento nell’app Salute di Apple.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Mappa di base e ricerca dei luoghi: Mappe di Apple. Comprensori, impianti e piste: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Meteo: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=it">Informativa sulla privacy</a></li>
+        <li><a href="impressum.html?lang=it">Note legali</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="nl" data-language="nl">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Plan je skidag</h1>
+      <p class="intro">Verken skigebieden, vind pistes en liften op de kaart en bekijk de weersverwachting. Gratis voor iPhone, met een bijbehorende app voor Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=nl#kontakt">Hulp en contact</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Plan je skiroute</h2>
+        <p>Kies een piste of lift als bestemming. De app toont de etappes en op je Apple Watch zie je de huidige etappe en je voortgang.</p>
+      </section>
+      <section>
+        <h2>Leg je skidag vast</h2>
+        <p>Leg je route vast met gps en bekijk achteraf het hoogteprofiel. Je kunt je skidag ook als work-out bewaren in de Gezondheid-app van Apple.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Basiskaart en locaties zoeken: Apple Kaarten. Skigebieden, liften en pistes: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Weer: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=nl">Privacyverklaring</a></li>
+        <li><a href="impressum.html?lang=nl">Juridische informatie</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="pl" data-language="pl">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Zaplanuj dzień na nartach</h1>
+      <p class="intro">Odkrywaj ośrodki narciarskie, znajdź trasy i wyciągi na mapie oraz sprawdź prognozę pogody. Bezpłatna aplikacja na iPhone’a z aplikacją towarzyszącą na Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=pl#kontakt">Pomoc i kontakt</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Zaplanuj trasę narciarską</h2>
+        <p>Wybierz trasę zjazdową lub wyciąg jako cel. Aplikacja pokaże etapy, a na Apple Watch zobaczysz bieżący etap i swoje postępy.</p>
+      </section>
+      <section>
+        <h2>Zarejestruj dzień na nartach</h2>
+        <p>Zapisz przebieg trasy za pomocą GPS i sprawdź później profil wysokości. Możesz też zapisać dzień na nartach jako trening w aplikacji Zdrowie Apple.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Mapa bazowa i wyszukiwanie miejsc: Mapy Apple. Ośrodki, wyciągi i trasy: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Pogoda: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=pl">Polityka prywatności</a></li>
+        <li><a href="impressum.html?lang=pl">Informacje prawne</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="ro" data-language="ro">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Planifică-ți ziua la schi</h1>
+      <p class="intro">Explorează zonele de schi, găsește pârtiile și instalațiile pe hartă și consultă prognoza meteo. Gratuită pe iPhone, cu o aplicație asociată pentru Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=ro#kontakt">Ajutor și contact</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Planifică un traseu de schi</h2>
+        <p>Alege o pârtie sau o instalație ca destinație. Aplicația îți arată etapele, iar pe Apple Watch vezi etapa curentă și progresul.</p>
+      </section>
+      <section>
+        <h2>Înregistrează-ți ziua la schi</h2>
+        <p>Înregistrează traseul prin GPS și consultă apoi profilul de altitudine. Îți poți salva și ziua la schi ca antrenament în aplicația Sănătate de la Apple.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Harta de bază și căutarea locurilor: Hărți Apple. Zonele de schi, instalațiile și pârtiile: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Vremea: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=ro">Politica de confidențialitate</a></li>
+        <li><a href="impressum.html?lang=ro">Informații juridice</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="cs" data-language="cz">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Naplánujte si den na lyžích</h1>
+      <p class="intro">Prozkoumejte lyžařské areály, najděte na mapě sjezdovky a lanovky a podívejte se na předpověď počasí. Zdarma pro iPhone s doprovodnou aplikací pro Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=cz#kontakt">Nápověda a kontakt</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Naplánujte si trasu</h2>
+        <p>Vyberte si jako cíl sjezdovku nebo lanovku. Aplikace zobrazí jednotlivé úseky a na Apple Watch uvidíte aktuální úsek i postup po trase.</p>
+      </section>
+      <section>
+        <h2>Zaznamenejte si den na lyžích</h2>
+        <p>Zaznamenejte trasu pomocí GPS a později si prohlédněte výškový profil. Den na lyžích si můžete uložit také jako trénink do aplikace Zdraví od Applu.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Podkladová mapa a vyhledávání míst: Mapy Apple. Lyžařské areály, lanovky a sjezdovky: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Počasí: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=cz">Zásady ochrany soukromí</a></li>
+        <li><a href="impressum.html?lang=cz">Právní informace</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="sk" data-language="sk">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Naplánujte si deň na lyžiach</h1>
+      <p class="intro">Preskúmajte lyžiarske strediská, nájdite na mape zjazdovky a vleky a pozrite si predpoveď počasia. Zadarmo pre iPhone so sprievodnou aplikáciou pre Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=sk#kontakt">Pomoc a kontakt</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Naplánujte si lyžiarsku trasu</h2>
+        <p>Vyberte si ako cieľ zjazdovku alebo vlek. Aplikácia zobrazí jednotlivé úseky a na Apple Watch uvidíte aktuálny úsek aj priebeh trasy.</p>
+      </section>
+      <section>
+        <h2>Zaznamenajte si deň na lyžiach</h2>
+        <p>Zaznamenajte trasu pomocou GPS a neskôr si pozrite výškový profil. Deň na lyžiach si môžete uložiť aj ako tréning v apke Zdravie od Apple.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Podkladová mapa a vyhľadávanie miest: Mapy Apple. Lyžiarske strediská, vleky a zjazdovky: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Počasie: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=sk">Zásady ochrany súkromia</a></li>
+        <li><a href="impressum.html?lang=sk">Právne informácie</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="sl" data-language="sl">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Načrtuj svoj smučarski dan</h1>
+      <p class="intro">Razišči smučišča, na zemljevidu poišči proge in žičnice ter preveri vremensko napoved. Brezplačno za iPhone s spremljevalno aplikacijo za Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=sl#kontakt">Pomoč in stik</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Načrtuj smučarsko pot</h2>
+        <p>Za cilj izberi progo ali žičnico. Aplikacija prikaže odseke, na Apple Watch pa vidiš trenutni odsek in svoj napredek.</p>
+      </section>
+      <section>
+        <h2>Zabeleži svoj smučarski dan</h2>
+        <p>Zabeleži pot z GPS-om in si nato oglej višinski profil. Smučarski dan lahko shraniš tudi kot vadbo v Applovi aplikaciji Zdravje.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Osnovni zemljevid in iskanje krajev: Apple Maps. Smučišča, žičnice in proge: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Vreme: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=sl">Pravilnik o zasebnosti</a></li>
+        <li><a href="impressum.html?lang=sl">Pravno obvestilo</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="bg" data-language="bg">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Планирай деня си на ски</h1>
+      <p class="intro">Разгледай ски курорти, намери писти и лифтове на картата и провери прогнозата за времето. Безплатно за iPhone, с придружаващо приложение за Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=bg#kontakt">Помощ и контакт</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Планирай ски маршрут</h2>
+        <p>Избери писта или лифт за крайна цел. Приложението показва етапите, а на Apple Watch виждаш текущия етап и напредъка си.</p>
+      </section>
+      <section>
+        <h2>Запиши деня си на ски</h2>
+        <p>Запиши маршрута с GPS и след това разгледай профила на височината. Можеш да запазиш деня си на ски и като тренировка в приложението „Здраве“ на Apple.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Основна карта и търсене на места: Apple Maps. Ски курорти, лифтове и писти: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Време: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=bg">Политика за поверителност</a></li>
+        <li><a href="impressum.html?lang=bg">Правна информация</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="fi" data-language="fi">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Suunnittele laskettelupäiväsi</h1>
+      <p class="intro">Tutustu hiihtokeskuksiin, löydä rinteet ja hissit kartalta ja tarkista sääennuste. Maksuton iPhonelle, mukana Apple Watch -kumppanisovellus.</p>
+      <a class="contact" href="datenschutz.html?lang=fi#kontakt">Ohjeet ja yhteystiedot</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Suunnittele laskettelureitti</h2>
+        <p>Valitse kohteeksi rinne tai hissi. Sovellus näyttää reitin osuudet, ja Apple Watchissa näet nykyisen osuuden ja etenemisesi.</p>
+      </section>
+      <section>
+        <h2>Tallenna laskettelupäiväsi</h2>
+        <p>Tallenna reitti GPS:llä ja tarkastele korkeusprofiilia jälkikäteen. Voit myös tallentaa päivän treeninä Applen Terveys-appiin.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Pohjakartta ja paikkahaku: Apple Kartat. Hiihtokeskukset, hissit ja rinteet: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Sää: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=fi">Tietosuojakäytäntö</a></li>
+        <li><a href="impressum.html?lang=fi">Oikeudelliset tiedot</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="sv" data-language="sv">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Planera din skiddag</h1>
+      <p class="intro">Utforska skidområden, hitta pister och liftar på kartan och kolla väderprognosen. Gratis för iPhone, med en tillhörande app för Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=sv#kontakt">Hjälp och kontakt</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Planera din skidtur</h2>
+        <p>Välj en pist eller lift som mål. Appen visar etapperna, och på Apple Watch ser du den aktuella etappen och dina framsteg.</p>
+      </section>
+      <section>
+        <h2>Spela in din skiddag</h2>
+        <p>Spela in din rutt med GPS och se höjdprofilen efteråt. Du kan också spara skiddagen som ett träningspass i Apples app Hälsa.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Grundkarta och sökning efter platser: Apple Kartor. Skidområden, liftar och pister: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Väder: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=sv">Integritetspolicy</a></li>
+        <li><a href="impressum.html?lang=sv">Juridisk information</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="nb" data-language="nb">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Planlegg skidagen din</h1>
+      <p class="intro">Utforsk skianlegg, finn bakker og heiser på kartet og sjekk værmeldingen. Gratis for iPhone, med en tilhørende app for Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=nb#kontakt">Hjelp og kontakt</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Planlegg en skirute</h2>
+        <p>Velg en bakke eller en heis som mål. Appen viser etappene, og på Apple Watch ser du gjeldende etappe og fremdriften din.</p>
+      </section>
+      <section>
+        <h2>Registrer skidagen din</h2>
+        <p>Registrer ruten med GPS og se høydeprofilen etterpå. Du kan også lagre skidagen som en treningsøkt i Apples Helse-app.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Grunnkart og stedssøk: Apple Kart. Skianlegg, heiser og bakker: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Vær: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=nb">Personvernerklæring</a></li>
+        <li><a href="impressum.html?lang=nb">Juridisk informasjon</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="da" data-language="da">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>Planlæg din skidag</h1>
+      <p class="intro">Udforsk skiområder, find pister og lifter på kortet, og se vejrudsigten. Gratis til iPhone med en ledsagerapp til Apple Watch.</p>
+      <a class="contact" href="datenschutz.html?lang=da#kontakt">Hjælp og kontakt</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>Planlæg en skirute</h2>
+        <p>Vælg en piste eller lift som mål. Appen viser etaperne, og på Apple Watch kan du se den aktuelle etape og følge med i, hvor langt du er nået.</p>
+      </section>
+      <section>
+        <h2>Registrér din skidag</h2>
+        <p>Registrér din rute med GPS, og se højdeprofilen bagefter. Du kan også gemme skidagen som træning i Apples app Sundhed.</p>
+      </section>
+    </div>
+    <footer>
+      <p>Baggrundskort og søgning efter steder: Apple Kort. Skiområder, lifter og pister: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>. Vejr: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=da">Privatlivspolitik</a></li>
+        <li><a href="impressum.html?lang=da">Juridiske oplysninger</a></li>
+      </ul>
+    </footer>
+  </article>
+  <article lang="ja" data-language="ja">
+    <header>
+      <p class="app-name">Snow Explorer</p>
+      <h1>スキーの一日を計画</h1>
+      <p class="intro">スキー場を探し、地図でゲレンデやリフトを確認して、天気予報をチェックできます。iPhoneで無料で使え、Apple Watch用の連携アプリもあります。</p>
+      <a class="contact" href="datenschutz.html?lang=ja#kontakt">ヘルプ・お問い合わせ</a>
+    </header>
+    <div class="features">
+      <section>
+        <h2>スキールートを計画</h2>
+        <p>ゲレンデやリフトを目的地に選ぶと、アプリにルートの各区間が表示されます。Apple Watchでは、現在の区間と進み具合を確認できます。</p>
+      </section>
+      <section>
+        <h2>スキーの一日を記録</h2>
+        <p>GPSで滑走ルートを記録し、あとから標高プロファイルを確認できます。スキーの一日をAppleの「ヘルスケア」アプリにワークアウトとして保存することもできます。</p>
+      </section>
+    </div>
+    <footer>
+      <p>地図と場所の検索：Appleマップ。スキー場・リフト・ゲレンデ：<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>。天気：<a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>。</p>
+      <ul>
+        <li><a href="datenschutz.html?lang=ja">プライバシーポリシー</a></li>
+        <li><a href="impressum.html?lang=ja">法的情報</a></li>
+      </ul>
+    </footer>
+  </article>
+</main>
+<script>
+(() => {
+  const switcher = document.querySelector("#language");
+  const label = document.querySelector("#language-label");
+  const languages = new Map(Array.from(switcher.options, option => [option.value, option]));
+  const articles = document.querySelectorAll("article[data-language]");
 
-<nav>
-  <a href="datenschutz.html">Datenschutzerklärung / Privacy Policy</a>
-  <a href="impressum.html">Impressum / Legal Notice</a>
-  <a href="app-ads.txt">app-ads.txt</a>
-</nav>
+  function supportedLanguage(value) {
+    const prefix = (value || "").toLowerCase().split("-")[0];
+    const code = {cs: "cz", no: "nb", nn: "nb"}[prefix] || prefix;
+    return languages.has(code) ? code : undefined;
+  }
 
-<footer>
-  <p>Snow Explorer ist eine kostenlose App für iOS und watchOS. Karten-, Lift- und Pistendaten stammen aus OpenStreetMap (ODbL 1.0).</p>
-</footer>
+  function showLanguage(code) {
+    const option = languages.get(code);
+    switcher.value = code;
+    label.textContent = option.dataset.label;
+    document.documentElement.lang = option.lang;
+    articles.forEach(article => { article.hidden = article.dataset.language !== code; });
+  }
+
+  const url = new URL(window.location.href);
+  const preferred = (navigator.languages || [navigator.language]).map(supportedLanguage).find(Boolean);
+  showLanguage(supportedLanguage(url.searchParams.get("lang")) || preferred || "en");
+  switcher.closest(".language").hidden = false;
+  switcher.addEventListener("change", () => {
+    showLanguage(switcher.value);
+    url.searchParams.set("lang", switcher.value);
+    window.history.replaceState(null, "", url);
+  });
+})();
+</script>
 </body>
 </html>
