@@ -82,8 +82,24 @@
   .coverage p:last-child { color: var(--muted); }
   footer { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
   footer ul { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; list-style: none; padding: 0; }
-</style>
+  body { max-width:74rem; padding:clamp(1rem,4vw,3rem); }
+  .hero { display:grid; align-items:center; gap:clamp(1.3rem,4vw,4rem); margin-block:1.75rem 3rem }
+  .hero header { margin:0 }
+  .hero h1 { font-size:clamp(2rem,4.6vw,3.8rem); max-width:20ch; letter-spacing:-.035em; text-wrap:balance; overflow-wrap:anywhere }
+  .hero .intro { font-size:clamp(1.05rem,2vw,1.25rem); color:var(--muted) }
+  .hero .app-name {font-size:1.25rem; margin-bottom:1rem}
+  .hero video { width:min(100%,17rem); aspect-ratio:554/1200; border-radius:1.8rem; box-shadow:0 12px 40px #03263b38; justify-self:center; background:#142c3d; display:block }
+  .actions {display:flex; align-items:center;flex-wrap:wrap; gap:1.25rem}
+  .plan {margin-top:2rem;max-width:62ch}
+  .plan h2 {font-size:1.4rem}
+  .plan p {margin-top:.55rem}
+  @media(min-width:46rem){.hero{grid-template-columns: minmax(0,1fr) 32%}}
+  @media(max-width:45.99rem){.plan{display:none}.mobile-plan{display:block;margin-bottom:1.75rem}}
+  @media(min-width:46rem){.mobile-plan{display:none}}
+  [hidden]{display:none!important}
+  </style>
 <noscript><style>article + article { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }</style></noscript>
+<meta name="apple-itunes-app" content="app-id=6844154209">
 </head>
 <body>
 <div class="topbar">
@@ -108,17 +124,24 @@
     <option value="nb" lang="nb" data-label="Språk">Norsk bokmål</option>
     <option value="da" lang="da" data-label="Sprog">Dansk</option>
     <option value="ja" lang="ja" data-label="言語">日本語</option>
+    <option value="hr" lang="hr" data-label="Jezik">Hrvatski</option>
     </select>
   </div>
 </div>
 <main>
   <article lang="de" data-language="de">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Plane deinen Skitag</h1>
-      <p class="intro">Entdecke Skigebiete, finde Pisten und Lifte auf der Karte. Kostenlos für iPhone mit Begleit-App für die Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=de#kontakt">Hilfe &amp; Kontakt</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Welche Lifte bringen dich zur nächsten Abfahrt?</h1>
+        <p class="intro">Vergleiche Skigebiete nach Neuschnee und offenen Pisten. Wähle dein Ziel auf der Karte und folge der Route auf deiner Apple Watch.</p>
+        <p>Kostenlos für iPhone mit Begleit-App für die Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/de.mp4">▶ Tour ansehen</a><a href="datenschutz.html?lang=de#kontakt">Hilfe &amp; Kontakt</a></div>
+        <section class="plan"><h2>Wohin am Wochenende?</h2><p>Vergleiche Skigebiete in deiner Nähe nach Entfernung, Größe und gemeldeten offenen Pisten. Filtere nach vorhergesagtem Neuschnee und Schneefallgrenze. In der Gebietsansicht findest du je nach Datenlage Wetter und Lawinenlage.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Tour ansehen" data-poster="Tour/de.jpg" data-src="Tour/de.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Wohin am Wochenende?</h2><p>Vergleiche Skigebiete in deiner Nähe nach Entfernung, Größe und gemeldeten offenen Pisten. Filtere nach vorhergesagtem Neuschnee und Schneefallgrenze. In der Gebietsansicht findest du je nach Datenlage Wetter und Lawinenlage.</p></section>
     <div class="features">
       <section>
         <h2>Skirouten planen</h2>
@@ -129,6 +152,7 @@
         <p>Zeichne deine Strecke per GPS auf und sieh dir danach das Höhenprofil an. Auf Wunsch kannst du den Skitag in Apple Health als Training speichern.</p>
       </section>
     </div>
+    <p>In Damüls zeigt dir die Tour, wie du die Hochalpe findest, den Uga-Express als Start wählst und den Status einer Piste für dich korrigierst.</p>
     <section class="coverage">
       <h2>Mehr Skigebiete auf der Karte</h2>
       <p>Die Karte enthält jetzt unter anderem Glenshee (Schottland), Kopaonik (Serbien), Bukowel (Ukraine), Gudauri (Georgien), Alpensia (Südkorea), Cardrona (Neuseeland) und Cerro Catedral (Argentinien).</p>
@@ -143,12 +167,18 @@
     </footer>
   </article>
   <article lang="en" data-language="en">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Plan your ski day</h1>
-      <p class="intro">Explore ski resorts, find pistes and lifts on the map. Free for iPhone, with a companion app for Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=en#kontakt">Help &amp; contact</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Which lifts take you to your next run?</h1>
+        <p class="intro">Compare nearby resorts by forecast snowfall and open runs. Pick a trail on the map and follow your route on Apple Watch.</p>
+        <p>Free for iPhone, with a companion app for Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/en.mp4">▶ Watch the tour</a><a href="datenschutz.html?lang=en#kontakt">Help &amp; contact</a></div>
+        <section class="plan"><h2>Where will you ski this weekend?</h2><p>Sort nearby resorts by distance and narrow the list by size, reported open runs, forecast snowfall and snow line. Check the weather and regional avalanche danger in the resort details where available.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Watch the tour" data-poster="Tour/en.jpg" data-src="Tour/en.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Where will you ski this weekend?</h2><p>Sort nearby resorts by distance and narrow the list by size, reported open runs, forecast snowfall and snow line. Check the weather and regional avalanche danger in the resort details where available.</p></section>
     <div class="features">
       <section>
         <h2>Plan ski routes</h2>
@@ -159,6 +189,7 @@
         <p>Record your route with GPS and review the elevation profile afterwards. You can also save your ski day as a workout in Apple Health.</p>
       </section>
     </div>
+    <p>Try the guided tour in Damüls. Find the Hochalpe run, set Uga-Express as your starting lift and learn how to correct a trail’s status on your device.</p>
     <section class="coverage">
       <h2>More ski areas on the map</h2>
       <p>The map now includes Glenshee (Scotland), Kopaonik (Serbia), Bukovel (Ukraine), Gudauri (Georgia), Alpensia (South Korea), Cardrona (New Zealand) and Cerro Catedral (Argentina), among others.</p>
@@ -173,12 +204,18 @@
     </footer>
   </article>
   <article lang="fr" data-language="fr">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Préparez votre journée de ski</h1>
-      <p class="intro">Découvrez les domaines skiables, repérez les pistes et les remontées sur la carte. Gratuit sur iPhone, avec une app compagnon pour l’Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=fr#kontakt">Aide et contact</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Quelles remontées mènent à votre prochaine piste ?</h1>
+        <p class="intro">Comparez la neige prévue et les pistes ouvertes, choisissez une piste sur la carte et suivez votre itinéraire sur votre Apple Watch.</p>
+        <p>Gratuit sur iPhone, avec une app compagnon pour l’Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/fr.mp4">▶ Voir la visite guidée</a><a href="datenschutz.html?lang=fr#kontakt">Aide et contact</a></div>
+        <section class="plan"><h2>Où skier ce week-end ?</h2><p>Classez les domaines proches par distance. Filtrez par taille, pistes signalées ouvertes, neige prévue et limite pluie-neige. Selon les données disponibles, consultez la météo et le risque d’avalanche dans la fiche du domaine.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Voir la visite guidée" data-poster="Tour/fr.jpg" data-src="Tour/fr.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Où skier ce week-end ?</h2><p>Classez les domaines proches par distance. Filtrez par taille, pistes signalées ouvertes, neige prévue et limite pluie-neige. Selon les données disponibles, consultez la météo et le risque d’avalanche dans la fiche du domaine.</p></section>
     <div class="features">
       <section>
         <h2>Planifier un itinéraire</h2>
@@ -189,6 +226,7 @@
         <p>Enregistrez votre parcours par GPS et consultez ensuite le profil d’altitude. Vous pouvez aussi enregistrer votre journée comme entraînement dans Apple Santé.</p>
       </section>
     </div>
+    <p>À Damüls, le guide vous montre comment trouver la piste Hochalpe, partir de la remontée Uga-Express et rectifier l’état d’une piste sur votre appareil.</p>
     <section class="coverage">
       <h2>Plus de domaines skiables sur la carte</h2>
       <p>La carte inclut désormais, entre autres, Glenshee (Écosse), Kopaonik (Serbie), Bukovel (Ukraine), Gudauri (Géorgie), Alpensia (Corée du Sud), Cardrona (Nouvelle-Zélande) et Cerro Catedral (Argentine).</p>
@@ -203,12 +241,18 @@
     </footer>
   </article>
   <article lang="es" data-language="es">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Planifica tu día de esquí</h1>
-      <p class="intro">Explora estaciones de esquí, localiza pistas y remontes en el mapa. Gratis para iPhone, con una app complementaria para el Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=es#kontakt">Ayuda y contacto</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>¿Qué remontes te llevan a tu próxima pista?</h1>
+        <p class="intro">Compara la nieve prevista y las pistas abiertas en estaciones cercanas. Elige una pista en el mapa y sigue la ruta en el Apple Watch.</p>
+        <p>Gratis para iPhone, con una app complementaria para el Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/es.mp4">▶ Ver la visita guiada</a><a href="datenschutz.html?lang=es#kontakt">Ayuda y contacto</a></div>
+        <section class="plan"><h2>¿Dónde esquiar este fin de semana?</h2><p>Ordena las estaciones por distancia y filtra por tamaño, pistas que figuran abiertas, nieve prevista y cota de nieve. Consulta el tiempo y el peligro de aludes en la ficha de cada estación cuando haya datos.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Ver la visita guiada" data-poster="Tour/es.jpg" data-src="Tour/es.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>¿Dónde esquiar este fin de semana?</h2><p>Ordena las estaciones por distancia y filtra por tamaño, pistas que figuran abiertas, nieve prevista y cota de nieve. Consulta el tiempo y el peligro de aludes en la ficha de cada estación cuando haya datos.</p></section>
     <div class="features">
       <section>
         <h2>Planifica rutas de esquí</h2>
@@ -219,6 +263,7 @@
         <p>Graba el recorrido con GPS y consulta después el perfil de altitud. También puedes guardar la jornada como entrenamiento en la app Salud de Apple.</p>
       </section>
     </div>
+    <p>La visita guiada por Damüls te enseña a localizar la pista Hochalpe, salir del remonte Uga-Express y corregir el estado de una pista en tu dispositivo.</p>
     <section class="coverage">
       <h2>Más zonas de esquí en el mapa</h2>
       <p>El mapa incluye ahora, entre otras, Glenshee (Escocia), Kopaonik (Serbia), Bukovel (Ucrania), Gudauri (Georgia), Alpensia (Corea del Sur), Cardrona (Nueva Zelanda) y Cerro Catedral (Argentina).</p>
@@ -233,12 +278,18 @@
     </footer>
   </article>
   <article lang="it" data-language="it">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Organizza la tua giornata sugli sci</h1>
-      <p class="intro">Esplora i comprensori sciistici, trova piste e impianti sulla mappa. Gratis per iPhone, con un’app complementare per Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=it#kontakt">Aiuto e contatti</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Quali impianti ti portano alla prossima pista?</h1>
+        <p class="intro">Confronta neve prevista e piste aperte nei comprensori vicini. Scegli una pista sulla mappa e segui il percorso su Apple Watch.</p>
+        <p>Gratis per iPhone, con un’app complementare per Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/it.mp4">▶ Guarda la guida</a><a href="datenschutz.html?lang=it#kontakt">Aiuto e contatti</a></div>
+        <section class="plan"><h2>Dove sciare nel fine settimana?</h2><p>Ordina i comprensori per distanza e filtra per dimensioni, piste segnalate come aperte, neve prevista e quota neve. Nella scheda trovi anche meteo e pericolo valanghe, se disponibili.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Guarda la guida" data-poster="Tour/it.jpg" data-src="Tour/it.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Dove sciare nel fine settimana?</h2><p>Ordina i comprensori per distanza e filtra per dimensioni, piste segnalate come aperte, neve prevista e quota neve. Nella scheda trovi anche meteo e pericolo valanghe, se disponibili.</p></section>
     <div class="features">
       <section>
         <h2>Pianifica un itinerario sugli sci</h2>
@@ -249,6 +300,7 @@
         <p>Registra il percorso con il GPS e consulta il profilo altimetrico. Puoi anche salvare la giornata come allenamento nell’app Salute di Apple.</p>
       </section>
     </div>
+    <p>La guida a Damüls ti mostra come trovare la pista Hochalpe, partire dall’impianto Uga-Express e correggere lo stato di una pista sul tuo dispositivo.</p>
     <section class="coverage">
       <h2>Più comprensori sciistici sulla mappa</h2>
       <p>La mappa ora include, tra gli altri, Glenshee (Scozia), Kopaonik (Serbia), Bukovel (Ucraina), Gudauri (Georgia), Alpensia (Corea del Sud), Cardrona (Nuova Zelanda) e Cerro Catedral (Argentina).</p>
@@ -263,12 +315,18 @@
     </footer>
   </article>
   <article lang="nl" data-language="nl">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Plan je skidag</h1>
-      <p class="intro">Verken skigebieden, vind pistes en liften op de kaart. Gratis voor iPhone, met een bijbehorende app voor Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=nl#kontakt">Hulp en contact</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Welke liften brengen je naar de volgende piste?</h1>
+        <p class="intro">Vergelijk de verwachte sneeuw en open pistes in de buurt. Kies een piste op de kaart en volg je route op je Apple Watch.</p>
+        <p>Gratis voor iPhone, met een bijbehorende app voor Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/nl.mp4">▶ Bekijk de rondleiding</a><a href="datenschutz.html?lang=nl#kontakt">Hulp en contact</a></div>
+        <section class="plan"><h2>Waar ga je dit weekend skiën?</h2><p>Sorteer skigebieden op afstand en filter op grootte, als open gemelde pistes, verwachte sneeuwval en sneeuwgrens. Bekijk waar beschikbaar het weer en het lawinegevaar per gebied.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Bekijk de rondleiding" data-poster="Tour/nl.jpg" data-src="Tour/nl.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Waar ga je dit weekend skiën?</h2><p>Sorteer skigebieden op afstand en filter op grootte, als open gemelde pistes, verwachte sneeuwval en sneeuwgrens. Bekijk waar beschikbaar het weer en het lawinegevaar per gebied.</p></section>
     <div class="features">
       <section>
         <h2>Plan je skiroute</h2>
@@ -279,6 +337,7 @@
         <p>Leg je route vast met gps en bekijk achteraf het hoogteprofiel. Je kunt je skidag ook als work-out bewaren in de Gezondheid-app van Apple.</p>
       </section>
     </div>
+    <p>In de rondleiding door Damüls vind je de piste Hochalpe, kies je de Uga-Express als startpunt en leer je hoe je de status van een piste op je toestel aanpast.</p>
     <section class="coverage">
       <h2>Meer skigebieden op de kaart</h2>
       <p>Op de kaart staan nu onder meer Glenshee (Schotland), Kopaonik (Servië), Boekovel (Oekraïne), Goedaoeri (Georgië), Alpensia (Zuid-Korea), Cardrona (Nieuw-Zeeland) en Cerro Catedral (Argentinië).</p>
@@ -293,12 +352,18 @@
     </footer>
   </article>
   <article lang="pl" data-language="pl">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Zaplanuj dzień na nartach</h1>
-      <p class="intro">Odkrywaj ośrodki narciarskie, znajdź trasy i wyciągi na mapie. Bezpłatna aplikacja na iPhone’a z aplikacją towarzyszącą na Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=pl#kontakt">Pomoc i kontakt</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Które wyciągi prowadzą do kolejnej trasy?</h1>
+        <p class="intro">Porównaj prognozy opadów śniegu i otwarte trasy w okolicy. Wybierz cel na mapie i śledź drogę na Apple Watch.</p>
+        <p>Bezpłatna aplikacja na iPhone’a z aplikacją towarzyszącą na Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/pl.mp4">▶ Obejrzyj samouczek</a><a href="datenschutz.html?lang=pl#kontakt">Pomoc i kontakt</a></div>
+        <section class="plan"><h2>Gdzie na narty w ten weekend?</h2><p>Posortuj ośrodki według odległości. Filtrujte według wielkości, tras oznaczonych jako otwarte, prognozowanych opadów i granicy śniegu. Jeśli są dostępne dane, sprawdź pogodę i zagrożenie lawinowe w opisie ośrodka.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Obejrzyj samouczek" data-poster="Tour/pl.jpg" data-src="Tour/pl.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Gdzie na narty w ten weekend?</h2><p>Posortuj ośrodki według odległości. Filtrujte według wielkości, tras oznaczonych jako otwarte, prognozowanych opadów i granicy śniegu. Jeśli są dostępne dane, sprawdź pogodę i zagrożenie lawinowe w opisie ośrodka.</p></section>
     <div class="features">
       <section>
         <h2>Zaplanuj trasę narciarską</h2>
@@ -309,6 +374,7 @@
         <p>Zapisz przebieg trasy za pomocą GPS i sprawdź później profil wysokości. Możesz też zapisać dzień na nartach jako trening w aplikacji Zdrowie Apple.</p>
       </section>
     </div>
+    <p>Samouczek w Damüls pokazuje, jak znaleźć trasę Hochalpe, wybrać wyciąg Uga-Express jako punkt startowy i poprawić status trasy na urządzeniu.</p>
     <section class="coverage">
       <h2>Więcej ośrodków narciarskich na mapie</h2>
       <p>Mapa obejmuje teraz m.in. Glenshee (Szkocja), Kopaonik (Serbia), Bukowel (Ukraina), Gudauri (Gruzja), Alpensia (Korea Południowa), Cardrona (Nowa Zelandia) i Cerro Catedral (Argentyna).</p>
@@ -323,12 +389,18 @@
     </footer>
   </article>
   <article lang="ro" data-language="ro">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Planifică-ți ziua la schi</h1>
-      <p class="intro">Explorează zonele de schi, găsește pârtiile și instalațiile pe hartă. Gratuită pe iPhone, cu o aplicație asociată pentru Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=ro#kontakt">Ajutor și contact</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Cu ce instalații ajungi la următoarea pârtie?</h1>
+        <p class="intro">Compară ninsorile prognozate și pârtiile deschise din apropiere. Alege o pârtie pe hartă și urmărește traseul pe Apple Watch.</p>
+        <p>Gratuită pe iPhone, cu o aplicație asociată pentru Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/ro.mp4">▶ Vezi turul</a><a href="datenschutz.html?lang=ro#kontakt">Ajutor și contact</a></div>
+        <section class="plan"><h2>Unde schiezi în weekend?</h2><p>Sortează stațiunile după distanță și filtrează după mărime, pârtii raportate ca deschise, ninsori prognozate și limita ninsorii. În detaliile stațiunii găsești vremea și pericolul de avalanșă, dacă există date.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Vezi turul" data-poster="Tour/ro.jpg" data-src="Tour/ro.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Unde schiezi în weekend?</h2><p>Sortează stațiunile după distanță și filtrează după mărime, pârtii raportate ca deschise, ninsori prognozate și limita ninsorii. În detaliile stațiunii găsești vremea și pericolul de avalanșă, dacă există date.</p></section>
     <div class="features">
       <section>
         <h2>Planifică un traseu de schi</h2>
@@ -339,6 +411,7 @@
         <p>Înregistrează traseul prin GPS și consultă apoi profilul de altitudine. Îți poți salva și ziua la schi ca antrenament în aplicația Sănătate de la Apple.</p>
       </section>
     </div>
+    <p>Turul din Damüls îți arată cum să găsești pârtia Hochalpe, să alegi Uga-Express ca punct de plecare și să corectezi starea unei pârtii pe dispozitiv.</p>
     <section class="coverage">
       <h2>Mai multe zone de schi pe hartă</h2>
       <p>Harta include acum, printre altele, Glenshee (Scoția), Kopaonik (Serbia), Bukovel (Ucraina), Gudauri (Georgia), Alpensia (Coreea de Sud), Cardrona (Noua Zeelandă) și Cerro Catedral (Argentina).</p>
@@ -353,12 +426,18 @@
     </footer>
   </article>
   <article lang="cs" data-language="cz">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Naplánujte si den na lyžích</h1>
-      <p class="intro">Prozkoumejte lyžařské areály, najděte na mapě sjezdovky a lanovky. Zdarma pro iPhone s doprovodnou aplikací pro Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=cz#kontakt">Nápověda a kontakt</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Které lanovky vás dovezou k další sjezdovce?</h1>
+        <p class="intro">Porovnejte předpověď sněžení a otevřené sjezdovky v okolí. Vyberte si cíl na mapě a sledujte trasu na Apple Watch.</p>
+        <p>Zdarma pro iPhone s doprovodnou aplikací pro Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/cs.mp4">▶ Přehrát průvodce</a><a href="datenschutz.html?lang=cz#kontakt">Nápověda a kontakt</a></div>
+        <section class="plan"><h2>Kam o víkendu na lyže?</h2><p>Seřaďte střediska podle vzdálenosti. Filtrujte podle velikosti, sjezdovek hlášených jako otevřené, očekávaného sněžení a hranice sněžení. Pokud jsou údaje dostupné, najdete v detailu střediska i počasí a lavinové nebezpečí.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Přehrát průvodce" data-poster="Tour/cs.jpg" data-src="Tour/cs.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Kam o víkendu na lyže?</h2><p>Seřaďte střediska podle vzdálenosti. Filtrujte podle velikosti, sjezdovek hlášených jako otevřené, očekávaného sněžení a hranice sněžení. Pokud jsou údaje dostupné, najdete v detailu střediska i počasí a lavinové nebezpečí.</p></section>
     <div class="features">
       <section>
         <h2>Naplánujte si trasu</h2>
@@ -369,6 +448,7 @@
         <p>Zaznamenejte trasu pomocí GPS a později si prohlédněte výškový profil. Den na lyžích si můžete uložit také jako trénink do aplikace Zdraví od Applu.</p>
       </section>
     </div>
+    <p>Průvodce v Damüls vám ukáže, jak najít sjezdovku Hochalpe, zvolit jako start lanovku Uga-Express a upravit stav sjezdovky na svém zařízení.</p>
     <section class="coverage">
       <h2>Více lyžařských areálů na mapě</h2>
       <p>Na mapě jsou nyní mimo jiné Glenshee (Skotsko), Kopaonik (Srbsko), Bukovel (Ukrajina), Gudauri (Gruzie), Alpensia (Jižní Korea), Cardrona (Nový Zéland) a Cerro Catedral (Argentina).</p>
@@ -383,12 +463,18 @@
     </footer>
   </article>
   <article lang="sk" data-language="sk">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Naplánujte si deň na lyžiach</h1>
-      <p class="intro">Preskúmajte lyžiarske strediská, nájdite na mape zjazdovky a vleky. Zadarmo pre iPhone so sprievodnou aplikáciou pre Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=sk#kontakt">Pomoc a kontakt</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Ktoré lanovky vás dovezú k ďalšej zjazdovke?</h1>
+        <p class="intro">Porovnajte predpoveď sneženia a otvorené zjazdovky v okolí. Vyberte si cieľ na mape a sledujte trasu na Apple Watch.</p>
+        <p>Zadarmo pre iPhone so sprievodnou aplikáciou pre Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/sk.mp4">▶ Prehrať sprievodcu</a><a href="datenschutz.html?lang=sk#kontakt">Pomoc a kontakt</a></div>
+        <section class="plan"><h2>Kam cez víkend na lyže?</h2><p>Zoraďte strediská podľa vzdialenosti. Filtrujte podľa veľkosti, zjazdoviek hlásených ako otvorené, očakávaného sneženia a hranice sneženia. Ak sú údaje k dispozícii, v detaile strediska nájdete aj počasie a lavínové nebezpečenstvo.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Prehrať sprievodcu" data-poster="Tour/sk.jpg" data-src="Tour/sk.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Kam cez víkend na lyže?</h2><p>Zoraďte strediská podľa vzdialenosti. Filtrujte podľa veľkosti, zjazdoviek hlásených ako otvorené, očakávaného sneženia a hranice sneženia. Ak sú údaje k dispozícii, v detaile strediska nájdete aj počasie a lavínové nebezpečenstvo.</p></section>
     <div class="features">
       <section>
         <h2>Naplánujte si lyžiarsku trasu</h2>
@@ -399,6 +485,7 @@
         <p>Zaznamenajte trasu pomocou GPS a neskôr si pozrite výškový profil. Deň na lyžiach si môžete uložiť aj ako tréning v apke Zdravie od Apple.</p>
       </section>
     </div>
+    <p>Sprievodca v Damüls vám ukáže, ako nájsť zjazdovku Hochalpe, zvoliť lanovku Uga-Express ako štart a upraviť stav zjazdovky v zariadení.</p>
     <section class="coverage">
       <h2>Viac lyžiarskych stredísk na mape</h2>
       <p>Na mape sú teraz okrem iného Glenshee (Škótsko), Kopaonik (Srbsko), Bukoveľ (Ukrajina), Gudauri (Gruzínsko), Alpensia (Južná Kórea), Cardrona (Nový Zéland) a Cerro Catedral (Argentína).</p>
@@ -413,12 +500,18 @@
     </footer>
   </article>
   <article lang="sl" data-language="sl">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Načrtuj svoj smučarski dan</h1>
-      <p class="intro">Razišči smučišča, na zemljevidu poišči proge in žičnice. Brezplačno za iPhone s spremljevalno aplikacijo za Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=sl#kontakt">Pomoč in stik</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Katere žičnice vodijo do naslednje proge?</h1>
+        <p class="intro">Primerjaj napoved sneženja in odprte proge na bližnjih smučiščih. Izberi cilj na zemljevidu in spremljaj pot na uri Apple Watch.</p>
+        <p>Brezplačno za iPhone s spremljevalno aplikacijo za Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/sl.mp4">▶ Oglej si vodnik</a><a href="datenschutz.html?lang=sl#kontakt">Pomoč in stik</a></div>
+        <section class="plan"><h2>Kam na smučanje ta konec tedna?</h2><p>Razvrsti smučišča po oddaljenosti in jih filtriraj po velikosti, prijavljenih odprtih progah, napovedanem sneženju in meji sneženja. Če so podatki na voljo, v opisu smučišča preveri vreme in nevarnost snežnih plazov.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Oglej si vodnik" data-poster="Tour/sl.jpg" data-src="Tour/sl.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Kam na smučanje ta konec tedna?</h2><p>Razvrsti smučišča po oddaljenosti in jih filtriraj po velikosti, prijavljenih odprtih progah, napovedanem sneženju in meji sneženja. Če so podatki na voljo, v opisu smučišča preveri vreme in nevarnost snežnih plazov.</p></section>
     <div class="features">
       <section>
         <h2>Načrtuj smučarsko pot</h2>
@@ -429,6 +522,7 @@
         <p>Zabeleži pot z GPS-om in si nato oglej višinski profil. Smučarski dan lahko shraniš tudi kot vadbo v Applovi aplikaciji Zdravje.</p>
       </section>
     </div>
+    <p>Vodnik po Damülsu ti pokaže, kako poiščeš progo Hochalpe, izbereš žičnico Uga-Express za začetek poti in popraviš stanje proge v svoji napravi.</p>
     <section class="coverage">
       <h2>Več smučišč na zemljevidu</h2>
       <p>Na zemljevidu so zdaj med drugim Glenshee (Škotska), Kopaonik (Srbija), Bukovel (Ukrajina), Gudauri (Gruzija), Alpensia (Južna Koreja), Cardrona (Nova Zelandija) in Cerro Catedral (Argentina).</p>
@@ -443,12 +537,18 @@
     </footer>
   </article>
   <article lang="bg" data-language="bg">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Планирай деня си на ски</h1>
-      <p class="intro">Разгледай ски курорти, намери писти и лифтове на картата. Безплатно за iPhone, с придружаващо приложение за Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=bg#kontakt">Помощ и контакт</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Кои лифтове водят до следващата ти писта?</h1>
+        <p class="intro">Сравни очакваните снеговалежи и отворените писти наблизо. Избери цел на картата и следвай маршрута си на Apple Watch.</p>
+        <p>Безплатно за iPhone, с придружаващо приложение за Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/bg.mp4">▶ Виж обиколката</a><a href="datenschutz.html?lang=bg#kontakt">Помощ и контакт</a></div>
+        <section class="plan"><h2>Къде ще караш ски през уикенда?</h2><p>Подреди курортите по разстояние и филтрирай по размер, писти, отбелязани като отворени, очакван снеговалеж и граница на снеговалежа. При наличие на данни ще видиш времето и лавинната опасност в подробностите за курорта.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Виж обиколката" data-poster="Tour/bg.jpg" data-src="Tour/bg.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Къде ще караш ски през уикенда?</h2><p>Подреди курортите по разстояние и филтрирай по размер, писти, отбелязани като отворени, очакван снеговалеж и граница на снеговалежа. При наличие на данни ще видиш времето и лавинната опасност в подробностите за курорта.</p></section>
     <div class="features">
       <section>
         <h2>Планирай ски маршрут</h2>
@@ -459,6 +559,7 @@
         <p>Запиши маршрута с GPS и след това разгледай профила на височината. Можеш да запазиш деня си на ски и като тренировка в приложението „Здраве“ на Apple.</p>
       </section>
     </div>
+    <p>Обиколката в Дамюлс показва как да намериш писта Hochalpe, да избереш лифта Uga-Express за начало и да коригираш състоянието на писта на устройството си.</p>
     <section class="coverage">
       <h2>Още ски курорти на картата</h2>
       <p>На картата вече са включени Гленший (Шотландия), Копаоник (Сърбия), Буковел (Украйна), Гудаури (Грузия), Алпенсия (Южна Корея), Кардрона (Нова Зеландия) и Серо Катедрал (Аржентина), наред с други.</p>
@@ -473,12 +574,18 @@
     </footer>
   </article>
   <article lang="fi" data-language="fi">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Suunnittele laskettelupäiväsi</h1>
-      <p class="intro">Tutustu hiihtokeskuksiin, löydä rinteet ja hissit kartalta. Maksuton iPhonelle, mukana Apple Watch -kumppanisovellus.</p>
-      <a class="contact" href="datenschutz.html?lang=fi#kontakt">Ohjeet ja yhteystiedot</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Millä hisseillä pääset seuraavaan rinteeseen?</h1>
+        <p class="intro">Vertaa lähikeskusten lumisade-ennusteita ja avoimia rinteitä. Valitse rinne kartalta ja seuraa reittiä Apple Watchilla.</p>
+        <p>Maksuton iPhonelle, mukana Apple Watch -kumppanisovellus.</p>
+        <div class="actions"><a class="contact play" href="Tour/fi.mp4">▶ Katso opastus</a><a href="datenschutz.html?lang=fi#kontakt">Ohjeet ja yhteystiedot</a></div>
+        <section class="plan"><h2>Minne viikonloppuna laskemaan?</h2><p>Järjestä keskukset etäisyyden mukaan. Rajaa hakua koon, avoimiksi ilmoitettujen rinteiden, ennustetun lumisateen ja lumirajan perusteella. Keskuksen tiedoissa näet myös sään ja lumivyöryvaaran, jos tiedot ovat saatavilla.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Katso opastus" data-poster="Tour/fi.jpg" data-src="Tour/fi.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Minne viikonloppuna laskemaan?</h2><p>Järjestä keskukset etäisyyden mukaan. Rajaa hakua koon, avoimiksi ilmoitettujen rinteiden, ennustetun lumisateen ja lumirajan perusteella. Keskuksen tiedoissa näet myös sään ja lumivyöryvaaran, jos tiedot ovat saatavilla.</p></section>
     <div class="features">
       <section>
         <h2>Suunnittele laskettelureitti</h2>
@@ -489,6 +596,7 @@
         <p>Tallenna reitti GPS:llä ja tarkastele korkeusprofiilia jälkikäteen. Voit myös tallentaa päivän treeninä Applen Terveys-appiin.</p>
       </section>
     </div>
+    <p>Damülsin opastuksella opit etsimään Hochalpen rinteen, valitsemaan Uga-Express-hissin lähtöpaikaksi ja korjaamaan rinteen tilan laitteellasi.</p>
     <section class="coverage">
       <h2>Lisää hiihtokeskuksia kartalla</h2>
       <p>Kartalla ovat nyt muun muassa Glenshee (Skotlanti), Kopaonik (Serbia), Bukovel (Ukraina), Gudauri (Georgia), Alpensia (Etelä-Korea), Cardrona (Uusi-Seelanti) ja Cerro Catedral (Argentiina).</p>
@@ -503,12 +611,18 @@
     </footer>
   </article>
   <article lang="sv" data-language="sv">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Planera din skiddag</h1>
-      <p class="intro">Utforska skidområden, hitta pister och liftar på kartan. Gratis för iPhone, med en tillhörande app för Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=sv#kontakt">Hjälp och kontakt</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Vilka liftar tar dig till nästa nedfart?</h1>
+        <p class="intro">Jämför väntat snöfall och öppna backar i närheten. Välj en nedfart på kartan och följ rutten på din Apple Watch.</p>
+        <p>Gratis för iPhone, med en tillhörande app för Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/sv.mp4">▶ Se guiden</a><a href="datenschutz.html?lang=sv#kontakt">Hjälp och kontakt</a></div>
+        <section class="plan"><h2>Var vill du åka i helgen?</h2><p>Sortera skidområden efter avstånd och filtrera efter storlek, rapporterade öppna backar, väntat snöfall och snögräns. I områdets översikt ser du väder och lavinfara när uppgifter finns.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Se guiden" data-poster="Tour/sv.jpg" data-src="Tour/sv.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Var vill du åka i helgen?</h2><p>Sortera skidområden efter avstånd och filtrera efter storlek, rapporterade öppna backar, väntat snöfall och snögräns. I områdets översikt ser du väder och lavinfara när uppgifter finns.</p></section>
     <div class="features">
       <section>
         <h2>Planera din skidtur</h2>
@@ -519,6 +633,7 @@
         <p>Spela in din rutt med GPS och se höjdprofilen efteråt. Du kan också spara skiddagen som ett träningspass i Apples app Hälsa.</p>
       </section>
     </div>
+    <p>Guiden i Damüls visar hur du hittar nedfarten Hochalpe, väljer liften Uga-Express som start och rättar en backs status på din enhet.</p>
     <section class="coverage">
       <h2>Fler skidområden på kartan</h2>
       <p>Kartan omfattar nu bland annat Glenshee (Skottland), Kopaonik (Serbien), Bukovel (Ukraina), Gudauri (Georgien), Alpensia (Sydkorea), Cardrona (Nya Zeeland) och Cerro Catedral (Argentina).</p>
@@ -533,12 +648,18 @@
     </footer>
   </article>
   <article lang="nb" data-language="nb">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Planlegg skidagen din</h1>
-      <p class="intro">Utforsk skianlegg, finn bakker og heiser på kartet. Gratis for iPhone, med en tilhørende app for Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=nb#kontakt">Hjelp og kontakt</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Hvilke heiser tar deg til neste løype?</h1>
+        <p class="intro">Sammenlign varslet snøfall og åpne løyper i nærheten. Velg en løype på kartet og følg ruta på Apple Watch.</p>
+        <p>Gratis for iPhone, med en tilhørende app for Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/nb.mp4">▶ Se omvisningen</a><a href="datenschutz.html?lang=nb#kontakt">Hjelp og kontakt</a></div>
+        <section class="plan"><h2>Hvor vil du stå på ski i helgen?</h2><p>Sorter skianlegg etter avstand og filtrer etter størrelse, løyper meldt åpne, varslet snøfall og snøgrense. Se vær og skredfare i oversikten for anlegget der det finnes data.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Se omvisningen" data-poster="Tour/nb.jpg" data-src="Tour/nb.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Hvor vil du stå på ski i helgen?</h2><p>Sorter skianlegg etter avstand og filtrer etter størrelse, løyper meldt åpne, varslet snøfall og snøgrense. Se vær og skredfare i oversikten for anlegget der det finnes data.</p></section>
     <div class="features">
       <section>
         <h2>Planlegg en skirute</h2>
@@ -549,6 +670,7 @@
         <p>Registrer ruten med GPS og se høydeprofilen etterpå. Du kan også lagre skidagen som en treningsøkt i Apples Helse-app.</p>
       </section>
     </div>
+    <p>Omvisningen i Damüls viser hvordan du finner Hochalpe, velger heisen Uga-Express som startpunkt og retter løypestatus på enheten din.</p>
     <section class="coverage">
       <h2>Flere skianlegg på kartet</h2>
       <p>Kartet omfatter nå blant annet Glenshee (Skottland), Kopaonik (Serbia), Bukovel (Ukraina), Gudauri (Georgia), Alpensia (Sør-Korea), Cardrona (New Zealand) og Cerro Catedral (Argentina).</p>
@@ -563,12 +685,18 @@
     </footer>
   </article>
   <article lang="da" data-language="da">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>Planlæg din skidag</h1>
-      <p class="intro">Udforsk skiområder, find pister og lifter på kortet. Gratis til iPhone med en ledsagerapp til Apple Watch.</p>
-      <a class="contact" href="datenschutz.html?lang=da#kontakt">Hjælp og kontakt</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Hvilke lifte fører dig til næste piste?</h1>
+        <p class="intro">Sammenlign forventet snefald og åbne pister i nærheden. Vælg en piste på kortet, og følg ruten på dit Apple Watch.</p>
+        <p>Gratis til iPhone med en ledsagerapp til Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/da.mp4">▶ Se rundvisningen</a><a href="datenschutz.html?lang=da#kontakt">Hjælp og kontakt</a></div>
+        <section class="plan"><h2>Hvor vil du stå på ski i weekenden?</h2><p>Sortér skiområder efter afstand, og filtrér efter størrelse, pister meldt åbne, forventet snefald og snegrænse. Se vejret og lavinefaren i områdets oversigt, når der er data.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Se rundvisningen" data-poster="Tour/da.jpg" data-src="Tour/da.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Hvor vil du stå på ski i weekenden?</h2><p>Sortér skiområder efter afstand, og filtrér efter størrelse, pister meldt åbne, forventet snefald og snegrænse. Se vejret og lavinefaren i områdets oversigt, når der er data.</p></section>
     <div class="features">
       <section>
         <h2>Planlæg en skirute</h2>
@@ -579,6 +707,7 @@
         <p>Registrér din rute med GPS, og se højdeprofilen bagefter. Du kan også gemme skidagen som træning i Apples app Sundhed.</p>
       </section>
     </div>
+    <p>Rundvisningen i Damüls viser, hvordan du finder pisten Hochalpe, vælger liften Uga-Express som startpunkt og retter en pistes status på din enhed.</p>
     <section class="coverage">
       <h2>Flere skiområder på kortet</h2>
       <p>Kortet omfatter nu blandt andet Glenshee (Skotland), Kopaonik (Serbien), Bukovel (Ukraine), Gudauri (Georgien), Alpensia (Sydkorea), Cardrona (New Zealand) og Cerro Catedral (Argentina).</p>
@@ -593,12 +722,18 @@
     </footer>
   </article>
   <article lang="ja" data-language="ja">
-    <header>
-      <p class="app-name">Snow Explorer</p>
-      <h1>スキーの一日を計画</h1>
-      <p class="intro">スキー場を探し、地図でゲレンデやリフトを確認できます。iPhoneで無料で使え、Apple Watch用の連携アプリもあります。</p>
-      <a class="contact" href="datenschutz.html?lang=ja#kontakt">ヘルプ・お問い合わせ</a>
-    </header>
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>次のコースへはどのリフトで行く？</h1>
+        <p class="intro">近くのスキー場の予想降雪量や滑走可能なコースを比較。地図から目的のコースを選んで、Apple Watchでルートを確認できます。</p>
+        <p>iPhoneで無料で使え、Apple Watch用の連携アプリもあります。</p>
+        <div class="actions"><a class="contact play" href="Tour/ja.mp4">▶ ガイドを見る</a><a href="datenschutz.html?lang=ja#kontakt">ヘルプ・お問い合わせ</a></div>
+        <section class="plan"><h2>週末はどこで滑る？</h2><p>近くのスキー場を距離順に並べ、規模や滑走可能と報告されたコース数、予想降雪量、雪と雨の境になる標高で絞り込めます。情報がある地域では、スキー場の詳細画面で天気や雪崩の危険度も確認できます。</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="ガイドを見る" data-poster="Tour/ja.jpg" data-src="Tour/ja.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>週末はどこで滑る？</h2><p>近くのスキー場を距離順に並べ、規模や滑走可能と報告されたコース数、予想降雪量、雪と雨の境になる標高で絞り込めます。情報がある地域では、スキー場の詳細画面で天気や雪崩の危険度も確認できます。</p></section>
     <div class="features">
       <section>
         <h2>スキールートを計画</h2>
@@ -609,6 +744,7 @@
         <p>GPSで滑走ルートを記録し、あとから標高プロファイルを確認できます。スキーの一日をAppleの「ヘルスケア」アプリにワークアウトとして保存することもできます。</p>
       </section>
     </div>
+    <p>ダーミュルスを舞台にしたガイドでは、Hochalpeコースの探し方、Uga-Expressリフトを出発点にする方法、端末上でコースの営業状況を修正する方法を紹介します。</p>
     <section class="coverage">
       <h2>地図にスキー場を追加</h2>
       <p>グレンシー（スコットランド）、コパオニク（セルビア）、ブコヴェル（ウクライナ）、グダウリ（ジョージア）、アルペンシア（韓国）、カードローナ（ニュージーランド）、セロ・カテドラル（アルゼンチン）などを地図に追加しました。</p>
@@ -620,6 +756,41 @@
         <li><a href="datenschutz.html?lang=ja">プライバシーポリシー</a></li>
         <li><a href="impressum.html?lang=ja">法的情報</a></li>
       </ul>
+    </footer>
+  </article>
+
+  <article lang="hr" data-language="hr">
+    <div class="hero">
+      <header>
+        <p class="app-name">Snow Explorer</p>
+        <h1>Koje žičare vode do sljedeće staze?</h1>
+        <p class="intro">Usporedi prognozirane snježne oborine i otvorene staze u blizini. Odaberi stazu na karti i prati rutu na satu Apple Watch.</p>
+        <p>Besplatno za iPhone uz prateću aplikaciju za Apple Watch.</p>
+        <div class="actions"><a class="contact play" href="Tour/hr.mp4">▶ Pogledaj vodič</a><a href="datenschutz.html?lang=hr#kontakt">Pomoć i kontakt</a></div>
+        <section class="plan"><h2>Kamo na skijanje ovaj vikend?</h2><p>Poredaj skijališta prema udaljenosti i filtriraj ih po veličini, stazama označenima kao otvorene, očekivanim snježnim oborinama i granici snijega. Ako postoje podaci, provjeri vrijeme i opasnost od lavina u pregledu skijališta.</p></section>
+      </header>
+      <video playsinline controls muted preload="none" aria-label="Pogledaj vodič" data-poster="Tour/hr.jpg" data-src="Tour/hr.mp4"></video>
+    </div>
+    <section class="mobile-plan"><h2>Kamo na skijanje ovaj vikend?</h2><p>Poredaj skijališta prema udaljenosti i filtriraj ih po veličini, stazama označenima kao otvorene, očekivanim snježnim oborinama i granici snijega. Ako postoje podaci, provjeri vrijeme i opasnost od lavina u pregledu skijališta.</p></section>
+    <div class="features">
+      <section>
+        <h2>Isplaniraj rutu</h2>
+        <p>Odaberi stazu ili žičaru kao cilj i pogledaj etape rute. Na satu Apple Watch možeš pratiti trenutačnu etapu i svoj napredak.</p>
+      </section>
+      <section>
+        <h2>Snimi dan na skijanju</h2>
+        <p>Snimi GPS trag i pregledaj visinski profil. Po želji spremi skijanje kao trening u aplikaciji Apple Zdravlje.</p>
+      </section>
+    </div>
+    <p>Vodič kroz Damüls pokazuje kako pronaći stazu Hochalpe, odabrati žičaru Uga-Express za polazište i ispraviti status staze na svojem uređaju.</p>
+    <section class="coverage">
+      <h2>Skijališta na karti</h2>
+      <p>Istraži Glenshee u Škotskoj, Kopaonik u Srbiji, Gudauri u Gruziji ili Cardronu na Novom Zelandu.</p>
+      <p>Dostupni podaci ovise o skijalištu. Provjeri lokalne oznake i obavijesti o zatvorenim stazama i žičarama.</p>
+    </section>
+    <footer>
+      <p>Karta i pretraživanje mjesta uz Apple Maps. Skijališta, žičare i staze prema podacima <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap (ODbL 1.0)</a>.</p>
+      <ul><li><a href="datenschutz.html?lang=hr">Privatnost</a></li><li><a href="impressum.html?lang=hr">Impresum</a></li></ul>
     </footer>
   </article>
 </main>
@@ -641,7 +812,23 @@
     switcher.value = code;
     label.textContent = option.dataset.label;
     document.documentElement.lang = option.lang;
-    articles.forEach(article => { article.hidden = article.dataset.language !== code; });
+    articles.forEach(article => {
+      article.hidden = article.dataset.language !== code;
+      const video = article.querySelector("video");
+      if (article.hidden) { video.pause(); return; }
+      document.title = "Snow Explorer · " + article.querySelector("h1").textContent;
+      document.querySelector('meta[name="description"]').content = article.querySelector(".intro").textContent;
+      video.poster = video.dataset.poster;
+      if (!video.hasAttribute("src")) video.src = video.dataset.src;
+      const play = article.querySelector(".play");
+      play.onclick = event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        video.scrollIntoView({block:"center"});
+        video.focus({preventScroll:true});
+        video.play().catch(() => { location.href = play.href; });
+      };
+    });
   }
 
   const url = new URL(window.location.href);

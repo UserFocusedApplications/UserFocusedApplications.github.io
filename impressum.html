@@ -27,11 +27,13 @@
   section[lang] { display: none; }
   section[lang].active { display: block; }
 </style>
+<meta name="apple-itunes-app" content="app-id=6844154209">
 </head>
 <body>
 
 <nav class="lang-switch" aria-label="Sprache / Language">
   <button type="button" data-lang="de">Deutsch</button>
+  <button type="button" data-lang="hr">Hrvatski</button>
   <button type="button" data-lang="en">English</button>
   <button type="button" data-lang="fr">Français</button>
   <button type="button" data-lang="es">Español</button>
@@ -93,6 +95,29 @@ E-Mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </footer>
 </section>
 
+<section lang="hr">
+<h1>Impresum</h1>
+<p class="stand">Snow Explorer · 17. prosinca 2026.</p>
+<h2>Podaci prema § 5 njemačkog Zakona o digitalnim uslugama (DDG)</h2>
+<address>Johannes Menzer<br>Leimgrubenweg 25<br>89075 Ulm<br>Njemačka</address>
+<h2>Kontakt</h2>
+<p>Telefon <a href="tel:+4917662382153">+49 176 62382153</a><br>
+E-pošta <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><br>
+<a href="datenschutz.html?lang=hr#kontakt">Obrazac za kontakt</a></p>
+<h2>PDV</h2>
+<p>Primjenjuje se odredba za male poduzetnike prema § 19 njemačkog Zakona o PDV-u (UStG). PDV se ne obračunava. Ne postoji identifikacijski broj za PDV.</p>
+<h2>Osoba odgovorna za sadržaj</h2>
+<p>Johannes Menzer, adresa navedena gore.</p>
+<h2>Rješavanje potrošačkih sporova</h2>
+<p>Ne postoji obveza ni spremnost za sudjelovanje u postupcima rješavanja sporova pred tijelom za mirenje u potrošačkim sporovima. Aplikacija ne prodaje robu ni usluge potrošačima.</p>
+<h2>Usluga smještaja stranice</h2>
+<p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SAD (GitHub Pages).</p>
+<h2>Odgovornost za sadržaj i poveznice</h2>
+<p>Sadržaj ovih stranica pažljivo je pripremljen. Međutim, ne jamči se njegova točnost, potpunost ni ažurnost. Za vanjske stranice odgovorni su njihovi pružatelji. U trenutku postavljanja poveznica nije bilo vidljivih nezakonitih sadržaja.</p>
+<h2>Autorska prava</h2>
+<p>Sadržaji i djela na ovim stranicama podliježu njemačkom autorskom pravu. Podaci o skijalištima, žičarama i stazama potječu iz projekta OpenStreetMap i dostupni su pod licencijom Open Database License (ODbL) 1.0.</p>
+<footer><p><a href="datenschutz.html?lang=hr">Privatnost</a> · <a href="./?lang=hr">Snow Explorer</a></p></footer>
+</section>
 <section lang="en">
 <h1>Legal notice</h1>
 <p class="stand">Snow Explorer · Last updated: 3 December 2026</p>
@@ -783,7 +808,7 @@ Leimgrubenweg 25<br>
 
 <script>
 (function () {
-  var supported = ["de", "en", "fr", "es", "it", "nl", "pl", "ro", "cz", "sk", "sl", "bg", "fi", "sv", "nb", "da", "ja"];
+  var supported = ["de", "en", "fr", "es", "it", "nl", "pl", "ro", "cz", "sk", "sl", "bg", "fi", "sv", "nb", "da", "ja", "hr"];
   var buttons = document.querySelectorAll('.lang-switch button');
   function setLang(lang) {
     if (supported.indexOf(lang) === -1) lang = 'en';
