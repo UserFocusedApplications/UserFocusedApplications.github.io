@@ -88,7 +88,7 @@
   .hero h1 { font-size:clamp(2rem,4.6vw,3.8rem); max-width:20ch; letter-spacing:-.035em; text-wrap:balance; overflow-wrap:anywhere }
   .hero .intro { font-size:clamp(1.05rem,2vw,1.25rem); color:var(--muted) }
   .hero .app-name {font-size:1.25rem; margin-bottom:1rem}
-  .hero video { width:min(100%,17rem); aspect-ratio:554/1200; border-radius:1.8rem; box-shadow:0 12px 40px #03263b38; justify-self:center; background:#142c3d; display:block }
+  .hero video { width:min(100%,17rem); aspect-ratio:886/1920; border-radius:1.8rem; box-shadow:0 12px 40px #03263b38; justify-self:center; background:#142c3d; display:block }
   .actions {display:flex; align-items:center;flex-wrap:wrap; gap:1.25rem}
   .plan {margin-top:2rem;max-width:62ch}
   .plan h2 {font-size:1.4rem}
@@ -97,6 +97,14 @@
   @media(max-width:45.99rem){.plan{display:none}.mobile-plan{display:block;margin-bottom:1.75rem}}
   @media(min-width:46rem){.mobile-plan{display:none}}
   [hidden]{display:none!important}
+.gallery{margin-top:2rem}
+.gallery h2{font-size:1.2rem}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+@media(max-width:34rem){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shots img{width:100%;height:auto;border-radius:1rem;border:1px solid var(--line);background:var(--surface)}
+.watches{display:flex;gap:.8rem;margin-top:.9rem;flex-wrap:wrap}
+.watches img{width:6.2rem;height:auto;border-radius:1.3rem;border:1px solid var(--line);background:var(--surface)}
+
   </style>
 <noscript><style>article + article { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }</style></noscript>
 <meta name="apple-itunes-app" content="app-id=6844154209">
@@ -153,6 +161,12 @@
       </section>
     </div>
     <p>In Damüls zeigt dir die Tour, wie du die Hochalpe findest, den Uga-Express als Start wählst und den Status einer Piste für dich korrigierst.</p>
+    
+    <section class="gallery">
+      <h2>So sieht die App aus</h2>
+      <div class="shots"><img src="shots/de/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/de/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/de/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/de/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/de/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/de/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/de/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/de/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/de/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/de/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/de/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Mehr Skigebiete auf der Karte</h2>
       <p>Die Karte enthält jetzt unter anderem Glenshee (Schottland), Kopaonik (Serbien), Bukowel (Ukraine), Gudauri (Georgien), Alpensia (Südkorea), Cardrona (Neuseeland) und Cerro Catedral (Argentinien).</p>
@@ -190,6 +204,12 @@
       </section>
     </div>
     <p>Try the guided tour in Damüls. Find the Hochalpe run, set Uga-Express as your starting lift and learn how to correct a trail’s status on your device.</p>
+    
+    <section class="gallery">
+      <h2>See the app</h2>
+      <div class="shots"><img src="shots/en/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/en/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/en/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/en/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/en/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/en/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/en/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/en/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/en/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/en/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/en/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>More ski areas on the map</h2>
       <p>The map now includes Glenshee (Scotland), Kopaonik (Serbia), Bukovel (Ukraine), Gudauri (Georgia), Alpensia (South Korea), Cardrona (New Zealand) and Cerro Catedral (Argentina), among others.</p>
@@ -227,6 +247,12 @@
       </section>
     </div>
     <p>À Damüls, le guide vous montre comment trouver la piste Hochalpe, partir de la remontée Uga-Express et rectifier l’état d’une piste sur votre appareil.</p>
+    
+    <section class="gallery">
+      <h2>Découvrez l'app</h2>
+      <div class="shots"><img src="shots/fr/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fr/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fr/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fr/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fr/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fr/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fr/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fr/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/fr/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/fr/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/fr/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Plus de domaines skiables sur la carte</h2>
       <p>La carte inclut désormais, entre autres, Glenshee (Écosse), Kopaonik (Serbie), Bukovel (Ukraine), Gudauri (Géorgie), Alpensia (Corée du Sud), Cardrona (Nouvelle-Zélande) et Cerro Catedral (Argentine).</p>
@@ -264,6 +290,12 @@
       </section>
     </div>
     <p>La visita guiada por Damüls te enseña a localizar la pista Hochalpe, salir del remonte Uga-Express y corregir el estado de una pista en tu dispositivo.</p>
+    
+    <section class="gallery">
+      <h2>Así es la app</h2>
+      <div class="shots"><img src="shots/es/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/es/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/es/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/es/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/es/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/es/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/es/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/es/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/es/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/es/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/es/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Más zonas de esquí en el mapa</h2>
       <p>El mapa incluye ahora, entre otras, Glenshee (Escocia), Kopaonik (Serbia), Bukovel (Ucrania), Gudauri (Georgia), Alpensia (Corea del Sur), Cardrona (Nueva Zelanda) y Cerro Catedral (Argentina).</p>
@@ -301,6 +333,12 @@
       </section>
     </div>
     <p>La guida a Damüls ti mostra come trovare la pista Hochalpe, partire dall’impianto Uga-Express e correggere lo stato di una pista sul tuo dispositivo.</p>
+    
+    <section class="gallery">
+      <h2>Dai un'occhiata all'app</h2>
+      <div class="shots"><img src="shots/it/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/it/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/it/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/it/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/it/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/it/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/it/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/it/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/it/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/it/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/it/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Più comprensori sciistici sulla mappa</h2>
       <p>La mappa ora include, tra gli altri, Glenshee (Scozia), Kopaonik (Serbia), Bukovel (Ucraina), Gudauri (Georgia), Alpensia (Corea del Sud), Cardrona (Nuova Zelanda) e Cerro Catedral (Argentina).</p>
@@ -338,6 +376,12 @@
       </section>
     </div>
     <p>In de rondleiding door Damüls vind je de piste Hochalpe, kies je de Uga-Express als startpunt en leer je hoe je de status van een piste op je toestel aanpast.</p>
+    
+    <section class="gallery">
+      <h2>Zo ziet de app eruit</h2>
+      <div class="shots"><img src="shots/nl/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nl/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nl/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nl/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nl/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nl/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nl/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nl/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/nl/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/nl/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/nl/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Meer skigebieden op de kaart</h2>
       <p>Op de kaart staan nu onder meer Glenshee (Schotland), Kopaonik (Servië), Boekovel (Oekraïne), Goedaoeri (Georgië), Alpensia (Zuid-Korea), Cardrona (Nieuw-Zeeland) en Cerro Catedral (Argentinië).</p>
@@ -375,6 +419,12 @@
       </section>
     </div>
     <p>Samouczek w Damüls pokazuje, jak znaleźć trasę Hochalpe, wybrać wyciąg Uga-Express jako punkt startowy i poprawić status trasy na urządzeniu.</p>
+    
+    <section class="gallery">
+      <h2>Zobacz aplikację</h2>
+      <div class="shots"><img src="shots/pl/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/pl/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/pl/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/pl/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/pl/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/pl/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/pl/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/pl/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/pl/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/pl/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/pl/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Więcej ośrodków narciarskich na mapie</h2>
       <p>Mapa obejmuje teraz m.in. Glenshee (Szkocja), Kopaonik (Serbia), Bukowel (Ukraina), Gudauri (Gruzja), Alpensia (Korea Południowa), Cardrona (Nowa Zelandia) i Cerro Catedral (Argentyna).</p>
@@ -412,6 +462,12 @@
       </section>
     </div>
     <p>Turul din Damüls îți arată cum să găsești pârtia Hochalpe, să alegi Uga-Express ca punct de plecare și să corectezi starea unei pârtii pe dispozitiv.</p>
+    
+    <section class="gallery">
+      <h2>Vezi aplicația</h2>
+      <div class="shots"><img src="shots/ro/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ro/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ro/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ro/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ro/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ro/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ro/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ro/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/ro/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/ro/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/ro/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Mai multe zone de schi pe hartă</h2>
       <p>Harta include acum, printre altele, Glenshee (Scoția), Kopaonik (Serbia), Bukovel (Ucraina), Gudauri (Georgia), Alpensia (Coreea de Sud), Cardrona (Noua Zeelandă) și Cerro Catedral (Argentina).</p>
@@ -449,6 +505,11 @@
       </section>
     </div>
     <p>Průvodce v Damüls vám ukáže, jak najít sjezdovku Hochalpe, zvolit jako start lanovku Uga-Express a upravit stav sjezdovky na svém zařízení.</p>
+        <section class="gallery">
+      <h2>Podívejte se na aplikaci</h2>
+      <div class="shots"><img src="shots/cs/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/cs/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/cs/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/cs/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/cs/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/cs/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/cs/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/cs/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/cs/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/cs/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/cs/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Více lyžařských areálů na mapě</h2>
       <p>Na mapě jsou nyní mimo jiné Glenshee (Skotsko), Kopaonik (Srbsko), Bukovel (Ukrajina), Gudauri (Gruzie), Alpensia (Jižní Korea), Cardrona (Nový Zéland) a Cerro Catedral (Argentina).</p>
@@ -486,6 +547,12 @@
       </section>
     </div>
     <p>Sprievodca v Damüls vám ukáže, ako nájsť zjazdovku Hochalpe, zvoliť lanovku Uga-Express ako štart a upraviť stav zjazdovky v zariadení.</p>
+    
+    <section class="gallery">
+      <h2>Pozrite si aplikáciu</h2>
+      <div class="shots"><img src="shots/sk/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sk/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sk/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sk/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sk/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sk/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sk/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sk/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/sk/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/sk/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/sk/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Viac lyžiarskych stredísk na mape</h2>
       <p>Na mape sú teraz okrem iného Glenshee (Škótsko), Kopaonik (Srbsko), Bukoveľ (Ukrajina), Gudauri (Gruzínsko), Alpensia (Južná Kórea), Cardrona (Nový Zéland) a Cerro Catedral (Argentína).</p>
@@ -523,6 +590,12 @@
       </section>
     </div>
     <p>Vodnik po Damülsu ti pokaže, kako poiščeš progo Hochalpe, izbereš žičnico Uga-Express za začetek poti in popraviš stanje proge v svoji napravi.</p>
+    
+    <section class="gallery">
+      <h2>Oglejte si aplikacijo</h2>
+      <div class="shots"><img src="shots/sl/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sl/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sl/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sl/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sl/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sl/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sl/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sl/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/sl/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/sl/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/sl/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Več smučišč na zemljevidu</h2>
       <p>Na zemljevidu so zdaj med drugim Glenshee (Škotska), Kopaonik (Srbija), Bukovel (Ukrajina), Gudauri (Gruzija), Alpensia (Južna Koreja), Cardrona (Nova Zelandija) in Cerro Catedral (Argentina).</p>
@@ -560,6 +633,12 @@
       </section>
     </div>
     <p>Обиколката в Дамюлс показва как да намериш писта Hochalpe, да избереш лифта Uga-Express за начало и да коригираш състоянието на писта на устройството си.</p>
+    
+    <section class="gallery">
+      <h2>Вижте приложението</h2>
+      <div class="shots"><img src="shots/bg/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/bg/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/bg/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/bg/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/bg/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/bg/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/bg/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/bg/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/bg/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/bg/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/bg/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Още ски курорти на картата</h2>
       <p>На картата вече са включени Гленший (Шотландия), Копаоник (Сърбия), Буковел (Украйна), Гудаури (Грузия), Алпенсия (Южна Корея), Кардрона (Нова Зеландия) и Серо Катедрал (Аржентина), наред с други.</p>
@@ -597,6 +676,12 @@
       </section>
     </div>
     <p>Damülsin opastuksella opit etsimään Hochalpen rinteen, valitsemaan Uga-Express-hissin lähtöpaikaksi ja korjaamaan rinteen tilan laitteellasi.</p>
+    
+    <section class="gallery">
+      <h2>Katso sovellusta</h2>
+      <div class="shots"><img src="shots/fi/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fi/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fi/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fi/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fi/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fi/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fi/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/fi/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/fi/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/fi/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/fi/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Lisää hiihtokeskuksia kartalla</h2>
       <p>Kartalla ovat nyt muun muassa Glenshee (Skotlanti), Kopaonik (Serbia), Bukovel (Ukraina), Gudauri (Georgia), Alpensia (Etelä-Korea), Cardrona (Uusi-Seelanti) ja Cerro Catedral (Argentiina).</p>
@@ -634,6 +719,12 @@
       </section>
     </div>
     <p>Guiden i Damüls visar hur du hittar nedfarten Hochalpe, väljer liften Uga-Express som start och rättar en backs status på din enhet.</p>
+    
+    <section class="gallery">
+      <h2>Se appen</h2>
+      <div class="shots"><img src="shots/sv/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sv/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sv/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sv/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sv/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sv/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sv/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/sv/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/sv/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/sv/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/sv/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Fler skidområden på kartan</h2>
       <p>Kartan omfattar nu bland annat Glenshee (Skottland), Kopaonik (Serbien), Bukovel (Ukraina), Gudauri (Georgien), Alpensia (Sydkorea), Cardrona (Nya Zeeland) och Cerro Catedral (Argentina).</p>
@@ -671,6 +762,12 @@
       </section>
     </div>
     <p>Omvisningen i Damüls viser hvordan du finner Hochalpe, velger heisen Uga-Express som startpunkt og retter løypestatus på enheten din.</p>
+    
+    <section class="gallery">
+      <h2>Se appen</h2>
+      <div class="shots"><img src="shots/nb/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nb/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nb/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nb/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nb/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nb/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nb/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/nb/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/nb/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/nb/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/nb/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Flere skianlegg på kartet</h2>
       <p>Kartet omfatter nå blant annet Glenshee (Skottland), Kopaonik (Serbia), Bukovel (Ukraina), Gudauri (Georgia), Alpensia (Sør-Korea), Cardrona (New Zealand) og Cerro Catedral (Argentina).</p>
@@ -708,6 +805,12 @@
       </section>
     </div>
     <p>Rundvisningen i Damüls viser, hvordan du finder pisten Hochalpe, vælger liften Uga-Express som startpunkt og retter en pistes status på din enhed.</p>
+    
+    <section class="gallery">
+      <h2>Se appen</h2>
+      <div class="shots"><img src="shots/da/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/da/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/da/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/da/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/da/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/da/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/da/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/da/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/da/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/da/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/da/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Flere skiområder på kortet</h2>
       <p>Kortet omfatter nu blandt andet Glenshee (Skotland), Kopaonik (Serbien), Bukovel (Ukraine), Gudauri (Georgien), Alpensia (Sydkorea), Cardrona (New Zealand) og Cerro Catedral (Argentina).</p>
@@ -745,6 +848,12 @@
       </section>
     </div>
     <p>ダーミュルスを舞台にしたガイドでは、Hochalpeコースの探し方、Uga-Expressリフトを出発点にする方法、端末上でコースの営業状況を修正する方法を紹介します。</p>
+    
+    <section class="gallery">
+      <h2>アプリを見る</h2>
+      <div class="shots"><img src="shots/ja/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ja/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ja/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ja/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ja/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ja/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ja/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/ja/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/ja/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/ja/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/ja/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>地図にスキー場を追加</h2>
       <p>グレンシー（スコットランド）、コパオニク（セルビア）、ブコヴェル（ウクライナ）、グダウリ（ジョージア）、アルペンシア（韓国）、カードローナ（ニュージーランド）、セロ・カテドラル（アルゼンチン）などを地図に追加しました。</p>
@@ -783,6 +892,12 @@
       </section>
     </div>
     <p>Vodič kroz Damüls pokazuje kako pronaći stazu Hochalpe, odabrati žičaru Uga-Express za polazište i ispraviti status staze na svojem uređaju.</p>
+    
+    <section class="gallery">
+      <h2>Pogledajte aplikaciju</h2>
+      <div class="shots"><img src="shots/hr/01-route.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/hr/02-stages.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/hr/03-nav.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/hr/04-piste.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/hr/05-lift.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/hr/06-resort.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/hr/07-overview.jpg" alt="" loading="lazy" width="600" height="1304"><img src="shots/hr/08-details.jpg" alt="" loading="lazy" width="600" height="1304"></div>
+      <div class="watches"><img src="shots/hr/w1.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/hr/w2.jpg" alt="" loading="lazy" width="416" height="496"><img src="shots/hr/w3.jpg" alt="" loading="lazy" width="416" height="496"></div>
+    </section>
     <section class="coverage">
       <h2>Skijališta na karti</h2>
       <p>Istraži Glenshee u Škotskoj, Kopaonik u Srbiji, Gudauri u Gruziji ili Cardronu na Novom Zelandu.</p>
