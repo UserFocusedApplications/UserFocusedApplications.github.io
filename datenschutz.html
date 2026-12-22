@@ -4,55 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Datenschutzerklärung / Privacy Policy — Snow Explorer</title>
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-  h1 { font-size: 1.8rem; line-height: 1.2; margin-bottom: 0.25rem; }
-  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
-  .stand { color: #6b7280; margin-top: 0; }
-  ul { padding-left: 1.25rem; }
-  li { margin-bottom: 0.4rem; }
-  code { font-size: 0.9em; }
-  footer { margin-top: 3rem; color: #6b7280; font-size: 0.9rem; }
-  .lang-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
-  .lang-switch button { font: inherit; font-size: 0.85rem; padding: 0.35rem 0.7rem;
-                        border: 1px solid #d1d5db; border-radius: 999px;
-                        background: transparent; color: inherit; cursor: pointer; }
-  .lang-switch button[aria-pressed="true"] { background: #111827; color: #fff; border-color: #111827; }
-  @media (prefers-color-scheme: dark) {
-    .lang-switch button[aria-pressed="true"] { background: #f3f4f6; color: #111827; border-color: #f3f4f6; }
-  }
-  section[lang] { display: none; }
-  section[lang].active { display: block; }
-  details { border-bottom: 1px solid #e5e7eb; padding: 0.35rem 0 0.9rem; }
-  details[open] { padding-bottom: 1.1rem; }
-  summary { font-size: 1.15rem; font-weight: 600; cursor: pointer; list-style: none;
-            padding: 0.85rem 2rem 0.85rem 0; position: relative; }
-  summary::-webkit-details-marker { display: none; }
-  summary::marker { content: ""; }
-  summary { list-style: none; }
-  summary::after { content: "+"; position: absolute; right: 0.15rem; top: 0.7rem;
-                   font-weight: 400; font-size: 1.4rem; line-height: 1; color: #6b7280; }
-  details[open] summary::after { content: "\2212"; }
-  summary .num { color: #6b7280; font-weight: 400; }
-  @media (prefers-color-scheme: dark) { details { border-color: #374151; } }
-
-
-  .contact { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #d1d5db; }
-  .contact form { display: grid; gap: 1rem; max-width: 32rem; }
-  .contact label { display: grid; gap: 0.35rem; font-size: 0.95rem; }
-  .contact input, .contact textarea { font: inherit; padding: 0.6rem 0.7rem;
-      border: 1px solid #d1d5db; border-radius: 8px; background: transparent; color: inherit; }
-  .contact .consent { grid-template-columns: auto 1fr; align-items: start; gap: 0.6rem; font-size: 0.9rem; }
-  .contact button { font: inherit; padding: 0.7rem 1.2rem; border-radius: 999px; border: 0;
-      background: #111827; color: #fff; cursor: pointer; justify-self: start; }
-  .contact .note { font-size: 0.8rem; color: #6b7280; margin: 0; }
-</style>
+<link rel="stylesheet" href="/alpine.css">
+<link rel="stylesheet" href="/legal.css">
+<link rel="icon" href="/snow-explorer-icon.png">
 </head>
 <body>
 
 <nav class="lang-switch" aria-label="Sprache / Language">
+<strong><a class="brand" href="./"><span style="display:flex;align-items:center;gap:.5rem"><img src="/snow-explorer-icon.png" width="42" height="42" alt="">Snow Explorer</span></a></strong>
+<details class="languages"><summary>Deutsch</summary><div>
   <button type="button" data-lang="de">Deutsch</button>
   <button type="button" data-lang="en">English</button>
   <button type="button" data-lang="fr">Français</button>
@@ -71,12 +31,13 @@
   <button type="button" data-lang="da">Dansk</button>
   <button type="button" data-lang="ja">日本語</button>
   <button type="button" data-lang="hr">Hrvatski</button>
-</nav>
+</div></details></nav>
+<main>
 
 <!-- ===================== DEUTSCH ===================== -->
 <section lang="de" class="active">
-<h1>Datenschutzerklärung</h1>
-<p class="stand">Snow Explorer · Stand: 22. Dezember 2026</p>
+<header class="hero"><h1>Datenschutzerklärung</h1>
+<p class="stand">Snow Explorer · Stand: 22. Dezember 2026</p></header>
 
 <p>Diese Erklärung beschreibt, welche Daten die App Snow Explorer verarbeitet, wo sie bleiben und an wen sie übermittelt werden. Grundsatz: Standortdaten und Aufzeichnungen bleiben auf dem Gerät. Online verlassen nur die Daten das Gerät, die für Karte, Suche, Wetter, Betreiberstatus, Lawinenlage und Werbung technisch nötig sind.</p>
 
@@ -179,8 +140,8 @@ Impressum: <a href="impressum.html">Impressum</a>
 
 <!-- ===================== ENGLISH ===================== -->
 <section lang="en">
-<h1>Privacy Policy</h1>
-<p class="stand">Snow Explorer · Last updated: 16 December 2026</p>
+<header class="hero"><h1>Privacy Policy</h1>
+<p class="stand">Snow Explorer · Last updated: 16 December 2026</p></header>
 <p>This policy explains what data the Snow Explorer app processes, where it stays, and who it is sent to. The principle: location data and recordings stay on the device. Only the data that is technically required for maps, search, weather, operator status, avalanche reports and advertising leaves the device.</p>
 
 <details open>
@@ -281,8 +242,8 @@ Legal notice: <a href="impressum.html">Legal notice</a>
 
 <!-- ===================== FRANÇAIS ===================== -->
 <section lang="fr">
-<h1>Politique de confidentialité</h1>
-<p class="stand">Snow Explorer · Mise à jour : 16 décembre 2026</p>
+<header class="hero"><h1>Politique de confidentialité</h1>
+<p class="stand">Snow Explorer · Mise à jour : 16 décembre 2026</p></header>
 <p>Cette politique décrit quelles données l'application Snow Explorer traite, où elles restent et à qui elles sont transmises. Principe : les données de localisation et les enregistrements restent sur l'appareil. Seules les données techniquement nécessaires aux cartes, à la recherche, à la météo, au statut des exploitants, aux bulletins d'avalanche et à la publicité quittent l'appareil.</p>
 
 <details open>
@@ -387,8 +348,8 @@ Mentions légales: <a href="impressum.html">Mentions légales</a>
 
 <!-- ===================== ESPAÑOL ===================== -->
 <section lang="es">
-<h1>Política de privacidad</h1>
-<p class="stand">Snow Explorer · Actualizada: 16 de diciembre de 2026</p>
+<header class="hero"><h1>Política de privacidad</h1>
+<p class="stand">Snow Explorer · Actualizada: 16 de diciembre de 2026</p></header>
 <p>Esta política describe qué datos procesa la aplicación Snow Explorer, dónde permanecen y a quién se transmiten. Principio: los datos de ubicación y las grabaciones permanecen en el dispositivo. Solo salen del dispositivo los datos técnicamente necesarios para los mapas, la búsqueda, el tiempo, el estado de los operadores, los boletines de aludes y la publicidad.</p>
 
 <details open>
@@ -491,8 +452,8 @@ Aviso legal: <a href="impressum.html">Aviso legal</a>
 
 <!-- ===================== ITALIANO ===================== -->
 <section lang="it">
-<h1>Informativa sulla privacy</h1>
-<p class="stand">Snow Explorer · Aggiornata: 16 dicembre 2026</p>
+<header class="hero"><h1>Informativa sulla privacy</h1>
+<p class="stand">Snow Explorer · Aggiornata: 16 dicembre 2026</p></header>
 <p>Questa informativa descrive quali dati tratta l'app Snow Explorer, dove restano e a chi vengono trasmessi. Principio: i dati di posizione e le registrazioni restano sul dispositivo. Lasciano il dispositivo solo i dati tecnicamente necessari per mappe, ricerca, meteo, stato degli impianti, bollettini valanghe e pubblicità.</p>
 
 <details open>
@@ -609,8 +570,8 @@ Note legali: <a href="impressum.html">Note legali</a>
 
 
 <section lang="nl">
-<h1>Privacyverklaring</h1>
-<p class="stand">Snow Explorer · 16 december 2026</p>
+<header class="hero"><h1>Privacyverklaring</h1>
+<p class="stand">Snow Explorer · 16 december 2026</p></header>
 <p>Deze verklaring beschrijft welke gegevens de app Snow Explorer verwerkt, waar ze blijven en aan wie ze worden doorgegeven. Uitgangspunt: locatiegegevens en opnames blijven op je toestel. Alleen de gegevens die technisch nodig zijn voor kaarten, zoeken, weer, status van de exploitant, lawineberichten en advertenties verlaten het toestel.</p>
 
 <details open>
@@ -704,8 +665,8 @@ Colofon: <a href="impressum.html">Colofon</a>
 
 
 <section lang="pl">
-<h1>Polityka prywatności</h1>
-<p class="stand">Snow Explorer · 16 grudnia 2026</p>
+<header class="hero"><h1>Polityka prywatności</h1>
+<p class="stand">Snow Explorer · 16 grudnia 2026</p></header>
 <p>Niniejsza polityka opisuje, jakie dane przetwarza aplikacja Snow Explorer, gdzie pozostają i komu są przekazywane. Zasada: dane lokalizacyjne i nagrania pozostają na urządzeniu. Urządzenie opuszczają wyłącznie dane technicznie niezbędne do map, wyszukiwania, pogody, statusu operatorów, ostrzeżeń lawinowych i reklam.</p>
 
 <details open>
@@ -799,8 +760,8 @@ Nota prawna: <a href="impressum.html">Nota prawna</a></p>
 
 
 <section lang="ro">
-<h1>Politica de confidențialitate</h1>
-<p class="stand">Snow Explorer · 16 decembrie 2026</p>
+<header class="hero"><h1>Politica de confidențialitate</h1>
+<p class="stand">Snow Explorer · 16 decembrie 2026</p></header>
 <p>Această politică descrie ce date prelucrează aplicația Snow Explorer, unde rămân și cui sunt transmise. Principiu: datele de localizare și înregistrările rămân pe dispozitiv. Dispozitivul părăsesc doar datele necesare din punct de vedere tehnic pentru hărți, căutare, vreme, starea operatorilor, buletinele de avalanșă și reclame.</p>
 
 <p class="lead">Această notă de informare descrie ce date prelucrează aplicația Snow Explorer, unde rămân acestea și către cine sunt transmise. Principiu: datele de localizare și înregistrările rămân pe dispozitiv. Online părăsesc dispozitivul doar datele necesare din punct de vedere tehnic pentru hărți și publicitate.</p>
@@ -894,8 +855,8 @@ Mențiuni legale: <a href="impressum.html">Mențiuni legale</a>
 
 
 <section lang="cs">
-<h1>Zásady ochrany osobních údajů</h1>
-<p class="stand">Snow Explorer · 16. prosince 2026</p>
+<header class="hero"><h1>Zásady ochrany osobních údajů</h1>
+<p class="stand">Snow Explorer · 16. prosince 2026</p></header>
 <p>Tyto zásady popisují, jaká data aplikace Snow Explorer zpracovává, kde zůstávají a komu se předávají. Zásada: údaje o poloze a nahrávky zůstávají v zařízení. Zařízení opouštějí jen údaje technicky potřebné pro mapy, vyhledávání, počasí, stav provozovatelů, lavinové zprávy a reklamu.</p>
 
 <details open>
@@ -987,8 +948,8 @@ Tiráž: <a href="impressum.html">Tiráž</a>
 
 
 <section lang="sk">
-<h1>Zásady ochrany osobných údajov</h1>
-<p class="stand">Snow Explorer · 16. decembra 2026</p>
+<header class="hero"><h1>Zásady ochrany osobných údajov</h1>
+<p class="stand">Snow Explorer · 16. decembra 2026</p></header>
 <p>Tieto zásady opisujú, aké údaje aplikácia Snow Explorer spracúva, kde zostávajú a komu sa odovzdávajú. Zásada: údaje o polohe a nahrávky zostávajú v zariadení. Zo zariadenia odchádzajú len údaje technicky potrebné na mapy, vyhľadávanie, počasie, stav prevádzkovateľov, lavínové správy a reklamu.</p>
 
 <details open>
@@ -1080,8 +1041,8 @@ Tiráž: <a href="impressum.html">Tiráž</a>
 
 
 <section lang="sl">
-<h1>Politika zasebnosti</h1>
-<p class="stand">Snow Explorer · 16. december 2026</p>
+<header class="hero"><h1>Politika zasebnosti</h1>
+<p class="stand">Snow Explorer · 16. december 2026</p></header>
 <p>Ta politika opisuje, katere podatke obdeluje aplikacija Snow Explorer, kje ostanejo in komu se posredujejo. Načelo: podatki o lokaciji in posnetki ostanejo v napravi. Iz naprave odidejo le podatki, ki so tehnično potrebni za zemljevide, iskanje, vreme, stanje upravljavcev, plazovne razmere in oglaševanje.</p>
 
 <details open>
@@ -1170,8 +1131,8 @@ Impresum: <a href="impressum.html">Impresum</a></p>
 
 
 <section lang="bg">
-<h1>Политика за поверителност</h1>
-<p class="stand">Snow Explorer · 16 декември 2026</p>
+<header class="hero"><h1>Политика за поверителност</h1>
+<p class="stand">Snow Explorer · 16 декември 2026</p></header>
 <p>Тази политика описва какви данни обработва приложението Snow Explorer, къде остават и на кого се предават. Принцип: данните за местоположение и записите остават на устройството. Устройството напускат само данните, технически необходими за карти, търсене, време, статус на операторите, лавинна информация и реклами.</p>
 
 <details open>
@@ -1260,8 +1221,8 @@ Leimgrubenweg 25<br>
 
 
 <section lang="fi">
-<h1>Tietosuojaseloste</h1>
-<p class="stand">Snow Explorer · 16. joulukuuta 2026</p>
+<header class="hero"><h1>Tietosuojaseloste</h1>
+<p class="stand">Snow Explorer · 16. joulukuuta 2026</p></header>
 <p>Tämä seloste kuvaa, mitä tietoja Snow Explorer-sovellus käsittelee, missä ne säilyvät ja kenelle ne luovutetaan. Periaate: sijaintitiedot ja tallenteet pysyvät laitteessa. Laitteesta lähtevät vain ne tiedot, jotka ovat teknisesti välttämättömiä karttoja, hakua, säätä, hissiyhtiöiden tilaa, lumivaroituksia ja mainoksia varten.</p>
 
 <p>Tässä selosteessa kuvataan, mitä tietoja Snow Explorer-sovellus käsittelee, mihin tiedot jäävät ja kenelle ne siirretään. Periaate: sijaintitiedot ja tallenteet pysyvät laitteella. Verkkoon siirtyvät vain ne tiedot, jotka ovat teknisesti välttämättömiä karttojen ja mainonnan tarjoamiseksi.</p>
@@ -1350,8 +1311,8 @@ Yhteystiedot: <a href="impressum.html">Yhteystiedot</a>
 
 
 <section lang="sv">
-<h1>Integritetspolicy</h1>
-<p class="stand">Snow Explorer · 16 december 2026</p>
+<header class="hero"><h1>Integritetspolicy</h1>
+<p class="stand">Snow Explorer · 16 december 2026</p></header>
 <p>Denna policy beskriver vilka uppgifter appen Snow Explorer behandlar, var de stannar och till vem de överförs. Princip: platsuppgifter och inspelningar stannar på enheten. Endast uppgifter som tekniskt krävs för kartor, sökning, väder, liftoperatörernas status, lavinprognoser och annonser lämnar enheten.</p>
 
 <p>Denna policy beskriver vilka uppgifter appen Snow Explorer behandlar, var de finns kvar och till vem de överförs. Principen: platsdata och inspelningar stannar på enheten. Endast de uppgifter som är tekniskt nödvändiga för kartor och annonsering lämnar enheten.</p>
@@ -1440,8 +1401,8 @@ Juridisk information: <a href="impressum.html">Juridisk information</a>
 
 
 <section lang="nb">
-<h1>Personvernerklæring</h1>
-<p class="stand">Snow Explorer · 16. desember 2026</p>
+<header class="hero"><h1>Personvernerklæring</h1>
+<p class="stand">Snow Explorer · 16. desember 2026</p></header>
 <p>Denne erklæringen beskriver hvilke opplysninger appen Snow Explorer behandler, hvor de blir liggende og hvem de overføres til. Prinsipp: posisjonsdata og opptak blir værende på enheten. Bare opplysninger som teknisk er nødvendige for kart, søk, vær, heisoperatørenes status, skredvarsler og annonser forlater enheten.</p>
 
 <p>Denne erklæringen beskriver hvilke opplysninger appen Snow Explorer behandler, hvor de blir liggende, og hvem de overføres til. Grunnprinsippet: posisjonsdata og opptak blir værende på enheten. Bare de opplysningene som er teknisk nødvendige for kart og reklame, forlater enheten.</p>
@@ -1541,8 +1502,8 @@ Juridisk informasjon: <a href="impressum.html">Juridisk informasjon</a>
 
 
 <section lang="da">
-<h1>Privatlivspolitik</h1>
-<p class="stand">Snow Explorer · 16. december 2026</p>
+<header class="hero"><h1>Privatlivspolitik</h1>
+<p class="stand">Snow Explorer · 16. december 2026</p></header>
 <p>Denne politik beskriver, hvilke data appen Snow Explorer behandler, hvor de bliver og til hvem de overføres. Princip: placeringsdata og optagelser bliver på enheden. Kun data, der teknisk er nødvendige for kort, søgning, vejr, liftoperatørernes status, lavinevarsler og annoncer, forlader enheden.</p>
 
 <p>Denne politik beskriver, hvilke oplysninger appen Snow Explorer behandler, hvor de bliver liggende, og hvem de overføres til. Grundprincippet: placeringsoplysninger og optagelser bliver på enheden. Kun de oplysninger, der er teknisk nødvendige for kort og reklame, forlader enheden.</p>
@@ -1642,8 +1603,8 @@ Juridisk information: <a href="impressum.html">Juridisk information</a>
 
 
 <section lang="ja">
-<h1>プライバシーポリシー</h1>
-<p class="stand">Snow Explorer · 2026年12月16日</p>
+<header class="hero"><h1>プライバシーポリシー</h1>
+<p class="stand">Snow Explorer · 2026年12月16日</p></header>
 <p>本ポリシーは、Snow Explorer アプリがどのようなデータを処理し、どこに保存し、誰に送信するかを説明します。基本方針：位置情報と記録は端末内に留まります。端末外に送信されるのは、地図、検索、天気、リフト運営状況、雪崩情報、広告に技術上必要なデータだけです。</p>
 
 <details open>
@@ -1758,8 +1719,8 @@ Leimgrubenweg 25<br>
 </section>
 
 <section lang="hr">
-<h1>Izjava o zaštiti podataka</h1>
-<p class="stand">Snow Explorer · Stanje: 16. prosinca 2026.</p>
+<header class="hero"><h1>Izjava o zaštiti podataka</h1>
+<p class="stand">Snow Explorer · Stanje: 16. prosinca 2026.</p></header>
 
 <p>U ovoj izjavi opisujemo koje podatke aplikacija Snow Explorer obrađuje, gdje se oni čuvaju i kome se prenose. Osnovno je načelo da podaci o lokaciji i zapisi ostaju na uređaju. Putem interneta s uređaja se šalju samo podaci koji su tehnički nužni za prikaz karte, pretraživanje, prikaz vremenske prognoze, obavijesti o radu skijališta i opasnosti od lavina te oglašavanje.</p>
 
@@ -1852,6 +1813,7 @@ Impresum: <a href="impressum.html">Impresum</a>
   Snow Explorer · <a href="./">Startseite / Home</a> · <a href="impressum.html">Impressum</a>
 </footer>
 
+</main>
 <script>
 (function () {
   var supported = ['de','en','fr','es','it','nl','pl','ro','cs','sk','sl','bg','fi','sv','nb','da','ja','hr'];
@@ -1922,6 +1884,7 @@ Impresum: <a href="impressum.html">Impresum</a>
   });
 
   var fromUrl = new URLSearchParams(location.search).get('lang');
+  if (fromUrl === 'cz') fromUrl = 'cs';
   var stored = null;
   try { stored = localStorage.getItem('privacyLang'); } catch (e) {}
   var browser = (navigator.language || 'en').slice(0, 2).toLowerCase();
@@ -1932,5 +1895,21 @@ Impresum: <a href="impressum.html">Impresum</a>
 })();
 </script>
 
+<script>
+const picker=document.querySelector('.languages'),toggle=picker.querySelector('summary');
+function syncNav(){
+ const lang=document.documentElement.lang;
+ toggle.textContent=picker.querySelector('[aria-pressed=true]').textContent;
+ document.title=document.querySelector('.active h1').textContent+' · Snow Explorer';
+ document.querySelectorAll('a[href]').forEach(a=>{
+  const url=new URL(a.href,location.href);if(url.origin!==location.origin||a.getAttribute('href').startsWith('#'))return;
+  if(a.matches('.brand,[data-home]') || a.getAttribute('href').startsWith('./')){a.dataset.home='';a.href='/'+lang+'/';}
+  else if(['/impressum.html','/datenschutz.html'].includes(url.pathname)){url.searchParams.set('lang',lang);a.href=url.href}
+ });
+}
+syncNav();picker.addEventListener('click',e=>{if(e.target.matches('button')){syncNav();picker.open=false;toggle.focus();const url=new URL(location.href);url.searchParams.set('lang',document.documentElement.lang);history.replaceState(null,'',url)}});
+document.addEventListener('click',e=>{if(!picker.contains(e.target))picker.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&picker.open){picker.open=false;toggle.focus()}});
+</script>
 </body>
 </html>

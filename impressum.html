@@ -4,34 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Impressum — Snow Explorer</title>
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-  h1 { font-size: 1.8rem; line-height: 1.2; margin-bottom: 0.25rem; }
-  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
-  .stand { color: #6b7280; margin-top: 0; }
-  address { font-style: normal; }
-  ul { padding-left: 1.25rem; }
-  li { margin-bottom: 0.4rem; }
-  footer { margin-top: 3rem; color: #6b7280; font-size: 0.9rem; }
-  a { color: inherit; }
-  .lang-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 2rem; }
-  .lang-switch button { font: inherit; font-size: 0.85rem; padding: 0.35rem 0.7rem;
-                        border: 1px solid #d1d5db; border-radius: 999px;
-                        background: transparent; color: inherit; cursor: pointer; }
-  .lang-switch button[aria-pressed="true"] { background: #111827; color: #fff; border-color: #111827; }
-  @media (prefers-color-scheme: dark) {
-    .lang-switch button[aria-pressed="true"] { background: #f3f4f6; color: #111827; border-color: #f3f4f6; }
-  }
-  section[lang] { display: none; }
-  section[lang].active { display: block; }
-</style>
+<link rel="stylesheet" href="/alpine.css">
+<link rel="stylesheet" href="/legal.css">
+<link rel="icon" href="/snow-explorer-icon.png">
 <meta name="apple-itunes-app" content="app-id=6844154209">
 </head>
 <body>
 
 <nav class="lang-switch" aria-label="Sprache / Language">
+<strong><a class="brand" href="./"><span style="display:flex;align-items:center;gap:.5rem"><img src="/snow-explorer-icon.png" width="42" height="42" alt="">Snow Explorer</span></a></strong>
+<details class="languages"><summary>Deutsch</summary><div>
   <button type="button" data-lang="de">Deutsch</button>
   <button type="button" data-lang="hr">Hrvatski</button>
   <button type="button" data-lang="en">English</button>
@@ -50,11 +32,12 @@
   <button type="button" data-lang="nb">Norsk</button>
   <button type="button" data-lang="da">Dansk</button>
   <button type="button" data-lang="ja">日本語</button>
-</nav>
+</div></details></nav>
+<main>
 
 <section lang="de" class="active">
-<h1>Impressum</h1>
-<p class="stand">Snow Explorer · Stand: 3. Dezember 2026</p>
+<header class="hero"><h1>Impressum</h1>
+<p class="stand">Snow Explorer · Stand: 3. Dezember 2026</p></header>
 
 <h2>Angaben gemäß § 5 DDG</h2>
 <address>
@@ -96,8 +79,8 @@ E-Mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="hr">
-<h1>Impresum</h1>
-<p class="stand">Snow Explorer · 17. prosinca 2026.</p>
+<header class="hero"><h1>Impresum</h1>
+<p class="stand">Snow Explorer · 17. prosinca 2026.</p></header>
 <h2>Podaci prema § 5 njemačkog Zakona o digitalnim uslugama (DDG)</h2>
 <address>Johannes Menzer<br>Leimgrubenweg 25<br>89075 Ulm<br>Njemačka</address>
 <h2>Kontakt</h2>
@@ -119,8 +102,8 @@ E-pošta <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a
 <footer><p><a href="datenschutz.html?lang=hr">Privatnost</a> · <a href="./?lang=hr">Snow Explorer</a></p></footer>
 </section>
 <section lang="en">
-<h1>Legal notice</h1>
-<p class="stand">Snow Explorer · Last updated: 3 December 2026</p>
+<header class="hero"><h1>Legal notice</h1>
+<p class="stand">Snow Explorer · Last updated: 3 December 2026</p></header>
 
 <h2>Information according to § 5 DDG (German Digital Services Act)</h2>
 <address>
@@ -162,8 +145,8 @@ Email: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a><
 </section>
 
 <section lang="fr">
-<h1>Mentions légales</h1>
-<p class="stand">Snow Explorer · État : 3 décembre 2026</p>
+<header class="hero"><h1>Mentions légales</h1>
+<p class="stand">Snow Explorer · État : 3 décembre 2026</p></header>
 
 <h2>Informations selon l’art. 1-1 LCEN</h2>
 <address>
@@ -205,8 +188,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="es">
-<h1>Aviso legal</h1>
-<p class="stand">Snow Explorer · Estado: 3 de diciembre de 2026</p>
+<header class="hero"><h1>Aviso legal</h1>
+<p class="stand">Snow Explorer · Estado: 3 de diciembre de 2026</p></header>
 
 <h2>Información según el art. 10 LSSI</h2>
 <address>
@@ -248,8 +231,8 @@ Correo electrónico: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@
 </section>
 
 <section lang="it">
-<h1>Note legali</h1>
-<p class="stand">Snow Explorer · Aggiornato al 3 dicembre 2026</p>
+<header class="hero"><h1>Note legali</h1>
+<p class="stand">Snow Explorer · Aggiornato al 3 dicembre 2026</p></header>
 
 <h2>Informazioni ai sensi dell’art. 7 D.Lgs. 70/2003</h2>
 <address>
@@ -291,8 +274,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="nl">
-<h1>Colofon</h1>
-<p class="stand">Snow Explorer · Stand: 3 december 2026</p>
+<header class="hero"><h1>Colofon</h1>
+<p class="stand">Snow Explorer · Stand: 3 december 2026</p></header>
 
 <h2>Informatie volgens art. 3:15d BW</h2>
 <address>
@@ -334,8 +317,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="pl">
-<h1>Nota prawna</h1>
-<p class="stand">Snow Explorer · Stan na 3 grudnia 2026</p>
+<header class="hero"><h1>Nota prawna</h1>
+<p class="stand">Snow Explorer · Stan na 3 grudnia 2026</p></header>
 
 <h2>Informacje zgodnie z art. 5 ustawy o świadczeniu usług drogą elektroniczną</h2>
 <address>
@@ -377,8 +360,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="ro">
-<h1>Mențiuni legale</h1>
-<p class="stand">Snow Explorer · Actualizat: 3 decembrie 2026</p>
+<header class="hero"><h1>Mențiuni legale</h1>
+<p class="stand">Snow Explorer · Actualizat: 3 decembrie 2026</p></header>
 
 <h2>Informații conform art. 5 din Legea nr. 365/2002</h2>
 <address>
@@ -420,8 +403,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="cs" data-language="cz">
-<h1>Tiráž</h1>
-<p class="stand">Snow Explorer · Stav k 3. prosinci 2026</p>
+<header class="hero"><h1>Tiráž</h1>
+<p class="stand">Snow Explorer · Stav k 3. prosinci 2026</p></header>
 
 <h2>Údaje podle § 435 občanského zákoníku</h2>
 <address>
@@ -463,8 +446,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="sk">
-<h1>Tiráž</h1>
-<p class="stand">Snow Explorer · Stav k 3. decembru 2026</p>
+<header class="hero"><h1>Tiráž</h1>
+<p class="stand">Snow Explorer · Stav k 3. decembru 2026</p></header>
 
 <h2>Údaje podľa § 4 zákona č. 22/2004 Z. z.</h2>
 <address>
@@ -506,8 +489,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="sl">
-<h1>Impresum</h1>
-<p class="stand">Snow Explorer · Stanje: 3. december 2026</p>
+<header class="hero"><h1>Impresum</h1>
+<p class="stand">Snow Explorer · Stanje: 3. december 2026</p></header>
 
 <h2>Podatki v skladu s 5. členom ZEPT</h2>
 <address>
@@ -549,8 +532,8 @@ E-pošta: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</
 </section>
 
 <section lang="bg">
-<h1>Правна информация</h1>
-<p class="stand">Snow Explorer · Актуализирано: 3 декември 2026</p>
+<header class="hero"><h1>Правна информация</h1>
+<p class="stand">Snow Explorer · Актуализирано: 3 декември 2026</p></header>
 
 <h2>Данни съгласно чл. 4 от ЗЕТ</h2>
 <address>
@@ -592,8 +575,8 @@ Leimgrubenweg 25<br>
 </section>
 
 <section lang="fi">
-<h1>Yhteystiedot</h1>
-<p class="stand">Snow Explorer · Päivitetty: 3. joulukuuta 2026</p>
+<header class="hero"><h1>Yhteystiedot</h1>
+<p class="stand">Snow Explorer · Päivitetty: 3. joulukuuta 2026</p></header>
 
 <h2>Tiedot 7 §:n mukaisesti (laki 458/2002)</h2>
 <address>
@@ -635,8 +618,8 @@ Sähköposti: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.c
 </section>
 
 <section lang="sv">
-<h1>Juridisk information</h1>
-<p class="stand">Snow Explorer · Uppdaterad: 3 december 2026</p>
+<header class="hero"><h1>Juridisk information</h1>
+<p class="stand">Snow Explorer · Uppdaterad: 3 december 2026</p></header>
 
 <h2>Uppgifter enligt 8 § lag (2002:562) om elektronisk handel</h2>
 <address>
@@ -678,8 +661,8 @@ E-post: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="nb">
-<h1>Juridisk informasjon</h1>
-<p class="stand">Snow Explorer · Oppdatert: 3. desember 2026</p>
+<header class="hero"><h1>Juridisk informasjon</h1>
+<p class="stand">Snow Explorer · Oppdatert: 3. desember 2026</p></header>
 
 <h2>Opplysninger etter § 8 ehandelsloven</h2>
 <address>
@@ -721,8 +704,8 @@ E-post: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="da">
-<h1>Juridisk information</h1>
-<p class="stand">Snow Explorer · Opdateret: 3. december 2026</p>
+<header class="hero"><h1>Juridisk information</h1>
+<p class="stand">Snow Explorer · Opdateret: 3. december 2026</p></header>
 
 <h2>Oplysninger i henhold til § 7 e-handelsloven</h2>
 <address>
@@ -764,8 +747,8 @@ E-mail: <a href="mailto:johannes.menzer@gmail.com">johannes.menzer@gmail.com</a>
 </section>
 
 <section lang="ja">
-<h1>運営者情報</h1>
-<p class="stand">Snow Explorer · 2026年12月3日更新</p>
+<header class="hero"><h1>運営者情報</h1>
+<p class="stand">Snow Explorer · 2026年12月3日更新</p></header>
 
 <h2>事業者情報（ドイツ DDG 第5条に基づく）</h2>
 <address>
@@ -806,6 +789,7 @@ Leimgrubenweg 25<br>
 </footer>
 </section>
 
+</main>
 <script>
 (function () {
   var supported = ["de", "en", "fr", "es", "it", "nl", "pl", "ro", "cz", "sk", "sl", "bg", "fi", "sv", "nb", "da", "ja", "hr"];
@@ -832,6 +816,22 @@ Leimgrubenweg 25<br>
   if (fromUrl === 'cs') fromUrl = 'cz';
   setLang(supported.indexOf(fromUrl) !== -1 ? fromUrl : saved || (supported.indexOf(nav) !== -1 ? nav : 'de'));
 })();
+</script>
+<script>
+const picker=document.querySelector('.languages'),toggle=picker.querySelector('summary');
+function syncNav(){
+ const lang=document.documentElement.lang;
+ toggle.textContent=picker.querySelector('[aria-pressed=true]').textContent;
+ document.title=document.querySelector('.active h1').textContent+' · Snow Explorer';
+ document.querySelectorAll('a[href]').forEach(a=>{
+  const url=new URL(a.href,location.href);if(url.origin!==location.origin||a.getAttribute('href').startsWith('#'))return;
+  if(a.matches('.brand,[data-home]') || a.getAttribute('href').startsWith('./')){a.dataset.home='';a.href='/'+lang+'/';}
+  else if(['/impressum.html','/datenschutz.html'].includes(url.pathname)){url.searchParams.set('lang',lang);a.href=url.href}
+ });
+}
+syncNav();picker.addEventListener('click',e=>{if(e.target.matches('button')){syncNav();picker.open=false;toggle.focus();const url=new URL(location.href);url.searchParams.set('lang',document.documentElement.lang);history.replaceState(null,'',url)}});
+document.addEventListener('click',e=>{if(!picker.contains(e.target))picker.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&picker.open){picker.open=false;toggle.focus()}});
 </script>
 </body>
 </html>
